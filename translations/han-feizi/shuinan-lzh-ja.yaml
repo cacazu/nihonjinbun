@@ -4,197 +4,197 @@ metadata:
   title_ja: 韓非子「説難」
   title_original: 韓非子說難
   original_languages:
-    - lzh
+  - lzh
   target_language: ja
   contributors:
-    - id: han-fei
-      name_ja: 韓非
-      name_original: 韓非
-      roles:
-        - author
-    - id: chatgpt
-      name_ja: ChatGPT
-      name_original: ChatGPT
-      url: https://chatgpt.com/
-      roles:
-        - translator
+  - id: han-fei
+    name_ja: 韓非
+    name_original: 韓非
+    roles:
+    - author
+  - id: chatgpt
+    name_ja: ChatGPT
+    name_original: ChatGPT
+    url: https://chatgpt.com/
+    roles:
+    - translator
   translation_rights:
     status: licensed
     license_id: CC0-1.0
     license_url: https://creativecommons.org/publicdomain/zero/1.0/
     attribution: ChatGPT
   genres:
-    - 中国古典
-    - 思想
+  - 中国古典
+  - 思想
 sources:
-  - id: zh-wikisource-2327684
-    role: primary
-    title: 韓非子・說難
-    languages:
-      - lzh
-    url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
-    edition: 中国語ウィキソース固定版 oldid=2327684。第十二篇の本文。
-    contributor_ids:
-      - han-fei
-    work_rights:
-      status: public_domain
-      jurisdiction: 日本・米国
-      evidence_url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
-      note_ja: 戦国時代の古典本文であり、原著の著作権保護期間は満了している。
-    transcription_rights:
-      status: licensed
-      license_id: CC-BY-SA-4.0
-      license_url: https://creativecommons.org/licenses/by-sa/4.0/
-      attribution: Wikisource contributors
-      evidence_url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
-      note_ja: 古典本文の翻刻・句読は中国語版ウィキソースの固定版に拠る。同サイトが掲げる利用条件を記録する。
+- id: zh-wikisource-2327684
+  role: primary
+  title: 韓非子・說難
+  languages:
+  - lzh
+  url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
+  edition: 中国語ウィキソース固定版 oldid=2327684。第十二篇の本文。
+  contributor_ids:
+  - han-fei
+  work_rights:
+    status: public_domain
+    jurisdiction: 日本・米国
+    evidence_url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
+    note_ja: 戦国時代の古典本文であり、原著の著作権保護期間は満了している。
+  transcription_rights:
+    status: licensed
+    license_id: CC-BY-SA-4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    attribution: Wikisource contributors
+    evidence_url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
+    note_ja: 古典本文の翻刻・句読は中国語版ウィキソースの固定版に拠る。同サイトが掲げる利用条件を記録する。
 scope:
   included:
-    - source_id: zh-wikisource-2327684
-      section_ids:
-        - shuinan
-      description_ja: 『韓非子』第五巻（通行本「說難第十二」）のうち、説難の見出しと本文全6段落。
+  - source_id: zh-wikisource-2327684
+    section_ids:
+    - shuinan
+    description_ja: 『韓非子』第十二篇「説難」の見出しと本文全6段落。
   excluded:
-    - source_id: zh-wikisource-2327684
-      description_ja: 『韓非子』の他の篇と、電子版の隣接ページ案内。この底本に含まれない諸家注は収録しない。
+  - source_id: zh-wikisource-2327684
+    description_ja: 『韓非子』の他の篇と、電子版の隣接ページ案内。この底本に含まれない諸家注は収録しない。
   known_gaps: []
 sections:
-  - id: shuinan
-    parent_id: null
-    kind: chapter
-    origin: source
-    source_locations:
-      - source_id: zh-wikisource-2327684
-        precision: work
-        url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
-    heading_segment_ids:
-      - sn-000
+- id: shuinan
+  parent_id: null
+  kind: chapter
+  origin: source
+  source_locations:
+  - source_id: zh-wikisource-2327684
+    precision: work
+    url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
+  heading_segment_ids:
+  - sn-000
 segments:
-  - id: sn-000
-    section_id: shuinan
-    kind: heading
-    origin: source
-    source_text: 說難
-    source_languages:
-      - lzh
-    source_locations:
-      - source_id: zh-wikisource-2327684
-        precision: work
-        url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
-        source_sequence: 0
-    source_alignment:
-      - source_id: zh-wikisource-2327684
-        original_unit_id: oldid-2327684-block-0
-    translation_ja: 説難
-    translation_status: reviewed
-  - id: sn-001
-    section_id: shuinan
-    kind: paragraph
-    origin: source
-    source_text: 凡說之難，非吾知之有以說之之難也，又非吾辯之能明吾意之難也，又非吾敢横失而能盡之難也。凡說之難，在知所說之心，可以吾說當之。所說出於爲名高者也，而說之以厚利，則見下節而遇卑賤，必弃遠矣。所說出於厚利者也，而說之以名高，則見無心而遠事情，必不收矣。所說陰爲厚利而顯爲名高者也，而說之以名高，則陽收其身而實䟽之；說之以厚利，則陰用其言顯弃其身矣。此不可不察也。
-    source_languages:
-      - lzh
-    source_locations:
-      - source_id: zh-wikisource-2327684
-        precision: work
-        url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
-        source_sequence: 1
-    source_alignment:
-      - source_id: zh-wikisource-2327684
-        original_unit_id: oldid-2327684-block-1
-    translation_ja: 君主を説くのが難しいというのは、私の知恵では相手を説得する手立てが見つからないということではない。私の弁舌では言いたいことを明らかにできないということでも、意を決して遠慮なく思うところを言い尽くせないということでもない。そもそも説くことの難しさは、説く相手の心を知って、自分の説をそれに合わせるところにある。相手が高い名声を求めているのに大きな利益を説けば、志が低いと見られ、卑しい者として扱われ、きっと退けられる。相手が大きな利益を求めているのに高い名声を説けば、何もわかっておらず実情からもかけ離れていると見なされ、きっと取り上げてもらえない。内心では大きな利益を求めながら、表向きは高い名声を求める者には、高い名声を説けば、表向きはその人を受け入れても実際には遠ざける。大きな利益を説けば、ひそかにその言葉を用いながら、表向きはその人を捨てる。この違いを見誤ってはならない。
-    translation_status: reviewed
-  - id: sn-002
-    section_id: shuinan
-    kind: paragraph
-    origin: source
-    source_text: 夫事以密成，語以泄敗。未必其身泄之也，而語及所匿之事，如此者身危。彼顯有所出事，而乃以成他故，說者不徒知所出而已矣，又知其所以爲，如此者身危。規異事而當，知者揣之外而得之，事泄於外，必以爲己也，如此者身危。周澤未渥也，而語極知，說行而有功，則德忘；說不行而有敗，則見疑，如此者身危。貴人有過端，而說者明言礼義以挑其惡，如此者身危。貴人或得計而欲自以爲功，說者与知焉，如此者身危。彊以其所不能爲，止以其所不能已，如此者身危。故与之論大人，則以爲間己矣；与之論細人，則以爲賣重。論其所愛，則以爲藉資；論其所憎，則以爲嘗己也。徑省其說，則以爲不智而拙之；米鹽博辯，則以爲多而久之。略事陳意，則曰怯懦而不尽；慮事廣肆，則曰草野而倨侮。此說之難，不可不知也。
-    source_languages:
-      - lzh
-    source_locations:
-      - source_id: zh-wikisource-2327684
-        precision: work
-        url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
-        source_sequence: 2
-    source_alignment:
-      - source_id: zh-wikisource-2327684
-        original_unit_id: oldid-2327684-block-2
-    translation_ja: 物事は秘密を守れば成り、口外すれば失敗する。本人が漏らしたとは限らなくても、話が隠しておくべき事柄に触れれば、身が危うい。相手が表向きにはあることをするように見せ、実は別の目的を果たそうとしているとき、説く者が表に出たことばかりか、その裏の目的まで知っていれば、身が危うい。別の事柄について意見したのがたまたま隠し事に当たり、察しのよい者が外から推し量ってそれを知り、事が外に漏れれば、必ず自分が漏らしたと思われる。この場合も身が危うい。相手の親愛や恩顧がまだ厚くならないうちに、知っていることを残らず語れば、その説が通って功を挙げても恩を忘れられ、その説が通らず失敗すれば疑われる。この場合も身が危うい。身分の高い人に落ち度の兆しがあるとき、説く者が礼義をあからさまに持ち出し、その悪を突けば、身が危うい。身分の高い人が何かよい策を得て自分の手柄にしようとしているとき、説く者もそのことを知っていれば、身が危うい。相手にできないことを無理にさせようとし、やめられないことをやめさせようとすれば、身が危うい。だから、有力者のことを話せば、君主は、自分とその人との間を裂くつもりだと思う。身分の低い人のことを話せば、その人に恩を売って自分の重みを増そうとしていると思う。君主の愛する人を論じれば、その人を足がかりにしようとしていると思う。嫌う人を論じれば、君主の腹を探っていると思う。話を手短にすれば、知恵がなく口下手だと見なされる。米や塩のような細事までくどくど論じれば、話が多くて長いと見なされる。事実をはしょって趣旨だけ述べれば、臆病で言い尽くせないと言われ、広いところまで考えて思い切って述べれば、田舎者でおごり高ぶっていると言われる。これが人を説く難しさであり、よく知っておかねばならない。
-    translation_status: reviewed
-  - id: sn-003
-    section_id: shuinan
-    kind: paragraph
-    origin: source
-    source_text: 凡說之務，在知飾所說之所矜而滅其所恥。彼有私急也，必以公義示而强之。其意有下也，然而不能已，說者因爲之飾其美而少其不爲也。其心有高也，而實不能及，說者爲之㪯其過而見其惡，而多其不行也。有欲矜以智能，則爲之㪯異事之同類者，多爲之地，使之資說於我，而佯不知也以資其智。欲内相存之言，則必以美名明之，而微見其合於私利也。欲陳危害之事，則顯其毁誹而微見其合於私患也。譽異人與同行者，規異事與同計者。有與同汙者，則必以大飾其無傷也；有與同敗者，則必以明飾其無失也。彼自多其力，則毋以其難概之也；自勇其断，則無以其謫怒之；自智其計，則毋以其敗窮之。大意無所拂悟，辭言無所繫縻，然後極騁智辯焉。此道所得，親近不疑而得盡辭也。伊尹爲宰，百里奚爲虜，皆所以干其上也。此二人者，皆聖人也；然猶不能無役身以進，如此其汙也！今以吾言爲宰虜，而可以聽用而振世，此非能仕之所恥也。夫曠日離久，而周澤既渥，深計而不疑，引爭而不罪，則明割利害以致其功，直指是非以飾其身，以此相持，此說之成也。
-    source_languages:
-      - lzh
-    source_locations:
-      - source_id: zh-wikisource-2327684
-        precision: work
-        url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
-        source_sequence: 3
-    source_alignment:
-      - source_id: zh-wikisource-2327684
-        original_unit_id: oldid-2327684-block-3
-    translation_ja: およそ人を説くときに肝心なのは、相手が誇りとするところを飾り立て、恥とするところを目立たなくすることだ。相手に私事で切迫した望みがあれば、必ず公の道義を掲げて、それを後押しする。相手の考えに卑しいところがあり、しかも手を引けないなら、その中のよいところを飾り、よくないところを小さく見せる。相手に高い志があっても実際には達しえないなら、そうした試みの行き過ぎを挙げて弊害を示し、あえて実行しないところを褒める。相手が自分の知恵と才覚を誇りたいのなら、別の事柄で同じ型の例を挙げ、考えを巡らせる余地を十分に作り、私の話を材料にして相手に説明させる。そうしてこちらは知らぬふりをし、相手が知恵を披露できるようにする。ともに身を保つための言葉を聞き入れてもらいたいのなら、必ず美しい名目でこれを明らかにし、そのうえで相手自身の利益にもかなうことをほのめかす。危害をもたらす事柄を申し述べたいのなら、世の非難やそしりをはっきりと示し、それが相手自身の懸念にも重なることをほのめかす。相手と同じ行いをした別人を褒め、相手と同じ策で扱える別件について意見する。相手と同じ汚点のある人を取り上げるなら、必ず大きな見地から見て傷ではないと言い立てる。相手と同じ失敗をした人を取り上げるなら、必ず道理を明らかにして落ち度ではないと言い立てる。相手が自分の力を誇っているなら、難事を持ち出してその力を値踏みしてはいけない。自分の決断を勇ましいと思っているなら、過ちを責めて怒らせてはいけない。自分の策を賢いと思っているなら、その策の失敗を挙げて追い詰めてはいけない。趣旨がおよそ相手の心に逆らわず、言葉も縛られて出せないことがなくなってから、初めて知恵と弁舌を存分に働かせる。このやり方で得られるのは、親しくなって疑われず、言いたいことを言い尽くせることである。伊尹は料理人となり、百里奚は捕虜の身となった。どちらも君主に近づくためである。この二人は聖人だった。それでも、世に出るため身を使役され、これほど身を低くせずにはいられなかったのだ。いま、自分の言葉をいわば料理人や捕虜として差し出しても、それが聞き入れられ、用いられて世を立て直せるなら、よく仕える者にとって恥ではない。長い日々が過ぎ、相手の親愛と恩顧がもう十分に厚くなり、深い計策を立てても疑われず、強く諫めても罪にされない。そうなったら、利害を明確に切り分けて君主に功を挙げさせ、是非をまっすぐに指摘してその身を正す。これで関係を支えてゆくのが、人を説くことの成就である。
-    translation_status: reviewed
-  - id: sn-004
-    section_id: shuinan
-    kind: paragraph
-    origin: source
-    source_text: 昔者鄭武公欲伐胡，故先以其女妻胡君以娛其意。因問於群臣：「吾欲用兵，誰可伐者？」大夫關其思對曰：「胡可伐。」武公怒而戮之，曰：「胡，兄弟之國也。子言伐之，何也？」胡君聞之，以鄭爲親己，遂不備鄭。鄭人襲胡，取之。宋有富人，天雨墻壞。其子曰：「不築，必將有盜。」其鄰人之父亦云。暮而果大亡其財。其家甚智其子，而疑鄰人之父。此二人說者皆當矣，厚者爲戮，薄者見疑，則非知之難也，處知則難也。故繞朝之言當矣，其爲聖人於晋，而爲戮於秦也，此不可不察。
-    source_languages:
-      - lzh
-    source_locations:
-      - source_id: zh-wikisource-2327684
-        precision: work
-        url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
-        source_sequence: 4
-    source_alignment:
-      - source_id: zh-wikisource-2327684
-        original_unit_id: oldid-2327684-block-4
-    translation_ja: 昔、鄭の武公は胡を討ちたいと思い、まず娘を胡の君に嫁がせて、その心を喜ばせた。それから群臣に、「兵を出したい。どこなら討てるか」と尋ねた。大夫の関其思が「胡なら討てます」と答えると、武公は怒ってこれを殺し、「胡は兄弟の国だ。おまえはなぜ討てなどと言うのか」と言った。胡の君はこれを聞き、鄭は自分に親しんでいると思って、鄭に備えなかった。鄭の軍は胡を急襲し、これを奪った。宋に富裕な人がいた。雨が降って塀が壊れると、その息子は「塀を直さなければ、きっと盗人が入ります」と言った。隣家の老人も同じことを言った。夜になると、果たしてその家は財産を大いに失った。家の者は息子をたいへん賢いと思い、隣家の老人を疑った。この二つの話で意見を述べた者は、どちらも的を射ていた。それでも重い場合は殺され、軽い場合は疑われた。難しいのは正しく知ることではなく、その知っていることをどう扱うかなのである。だから、繞朝の言葉は的を射ていたのに、晋では聖人とされ、秦では殺された。このことをよく見ておかねばならない。
-    translation_status: reviewed
-  - id: sn-005
-    section_id: shuinan
-    kind: paragraph
-    origin: source
-    source_text: 昔者彌子瑕有寵於衛君。衛國之法：竊駕君車者罪刖。彌子瑕母病，人間往夜告彌子，彌子矯駕君車以出。君聞而賢之，曰：「孝哉！爲母之故，忘其刖罪。」異日，與君遊於果園，食桃而甘，不盡，以其半啗君。君曰：「愛我哉！忘其口味以啗寡人。」及彌子色衰愛㢮，得罪於君，君曰：「是固嘗矯駕吾車，又嘗啗我以餘桃。」故彌子之行未變於初也，而以前之所以見賢而後獲罪者，愛憎之變也。故有愛於主，則智當而加親；有憎於主，則智不當見罪而加䟽。故諫說談論之士，不可不察愛憎之主而後說焉。
-    source_languages:
-      - lzh
-    source_locations:
-      - source_id: zh-wikisource-2327684
-        precision: work
-        url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
-        source_sequence: 5
-    source_alignment:
-      - source_id: zh-wikisource-2327684
-        original_unit_id: oldid-2327684-block-5
-    translation_ja: 昔、弥子瑕は衛の君の寵愛を受けていた。衛の法では、君主の車を無断で使った者は、足を切る刑に処される。弥子瑕の母が病気になり、人がひそかに夜中に行って弥子に知らせた。弥子は君命と偽って君主の車に乗り出かけた。君主はこれを聞いて、立派だと認め、「なんと親孝行なことか。母のために足を切られる罪を忘れている」と言った。またある日、弥子は君主と果樹園に出かけ、口にした桃が甘かったので、食べ切らずにその半分を君主に食べさせた。君主は「なんと私を愛していることか。自分が味わうことを忘れて私に食べさせてくれる」と言った。ところが、弥子の容色が衰え、寵愛が薄れ、君主の不興を買うと、君主は「こいつは前に君命と偽って私の車に乗ったことがある。食べ残した桃を私に食べさせたこともある」と言った。弥子の行いは初めの頃と変わっていない。それなのに、かつては立派とされたことで後になって罪を得たのは、相手の愛憎が変わったからだ。だから君主に好かれていれば、知恵が適切だと認められて親しみが増し、君主に憎まれていれば、知恵が不適切だとされて罪を問われ、ますます遠ざけられる。よって君主を諫め、意見を説き論じる者は、君主が自分をどう思っているかをよく察してからでなければ、説いてはならない。
-    translation_status: reviewed
-  - id: sn-006
-    section_id: shuinan
-    kind: paragraph
-    origin: source
-    source_text: 夫龍之爲虫也，柔可狎而騎也；然其喉下有逆鱗徑尺，若人有嬰之者，則必殺人。人主亦有逆鱗，說者能無嬰人主之逆鱗，則幾矣。
-    source_languages:
-      - lzh
-    source_locations:
-      - source_id: zh-wikisource-2327684
-        precision: work
-        url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
-        source_sequence: 6
-    source_alignment:
-      - source_id: zh-wikisource-2327684
-        original_unit_id: oldid-2327684-block-6
-    translation_ja: そもそも竜はおとなしい生き物で、人がなれ親しんで背に乗ることもできる。だが、喉の下に直径一尺の逆鱗がある。人がそこに触れれば、必ずその人を殺す。君主にも逆鱗がある。説く者が君主の逆鱗に触れずにすむなら、説く道にほぼ通じている。
-    translation_status: reviewed
+- id: sn-000
+  section_id: shuinan
+  kind: heading
+  origin: source
+  source_text: 說難
+  source_languages:
+  - lzh
+  source_locations:
+  - source_id: zh-wikisource-2327684
+    precision: work
+    url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
+    source_sequence: 0
+  source_alignment:
+  - source_id: zh-wikisource-2327684
+    original_unit_id: oldid-2327684-block-0
+  translation_ja: 説難
+  translation_status: reviewed
+- id: sn-001
+  section_id: shuinan
+  kind: paragraph
+  origin: source
+  source_text: 凡說之難，非吾知之有以說之之難也，又非吾辯之能明吾意之難也，又非吾敢横失而能盡之難也。凡說之難，在知所說之心，可以吾說當之。所說出於爲名高者也，而說之以厚利，則見下節而遇卑賤，必弃遠矣。所說出於厚利者也，而說之以名高，則見無心而遠事情，必不收矣。所說陰爲厚利而顯爲名高者也，而說之以名高，則陽收其身而實䟽之；說之以厚利，則陰用其言顯弃其身矣。此不可不察也。
+  source_languages:
+  - lzh
+  source_locations:
+  - source_id: zh-wikisource-2327684
+    precision: work
+    url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
+    source_sequence: 1
+  source_alignment:
+  - source_id: zh-wikisource-2327684
+    original_unit_id: oldid-2327684-block-1
+  translation_ja: 君主を説くのが難しいというのは、私の知恵では相手を説得する手立てが見つからないということではない。私の弁舌では言いたいことを明らかにできないということでも、意を決して遠慮なく思うところを言い尽くせないということでもない。そもそも説くことの難しさは、説く相手の心を知って、自分の説をそれに合わせるところにある。相手が高い名声を求めているのに大きな利益を説けば、志が低いと見られ、卑しい者として扱われ、きっと退けられる。相手が大きな利益を求めているのに高い名声を説けば、何もわかっておらず実情からもかけ離れていると見なされ、きっと取り上げてもらえない。内心では大きな利益を求めながら、表向きは高い名声を求める者には、高い名声を説けば、表向きはその人を受け入れても実際には遠ざける。大きな利益を説けば、ひそかにその言葉を用いながら、表向きはその人を捨てる。この違いを見誤ってはならない。
+  translation_status: reviewed
+- id: sn-002
+  section_id: shuinan
+  kind: paragraph
+  origin: source
+  source_text: 夫事以密成，語以泄敗。未必其身泄之也，而語及所匿之事，如此者身危。彼顯有所出事，而乃以成他故，說者不徒知所出而已矣，又知其所以爲，如此者身危。規異事而當，知者揣之外而得之，事泄於外，必以爲己也，如此者身危。周澤未渥也，而語極知，說行而有功，則德忘；說不行而有敗，則見疑，如此者身危。貴人有過端，而說者明言礼義以挑其惡，如此者身危。貴人或得計而欲自以爲功，說者与知焉，如此者身危。彊以其所不能爲，止以其所不能已，如此者身危。故与之論大人，則以爲間己矣；与之論細人，則以爲賣重。論其所愛，則以爲藉資；論其所憎，則以爲嘗己也。徑省其說，則以爲不智而拙之；米鹽博辯，則以爲多而久之。略事陳意，則曰怯懦而不尽；慮事廣肆，則曰草野而倨侮。此說之難，不可不知也。
+  source_languages:
+  - lzh
+  source_locations:
+  - source_id: zh-wikisource-2327684
+    precision: work
+    url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
+    source_sequence: 2
+  source_alignment:
+  - source_id: zh-wikisource-2327684
+    original_unit_id: oldid-2327684-block-2
+  translation_ja: 物事は秘密を守れば成り、口外すれば失敗する。本人が漏らしたとは限らなくても、話が隠しておくべき事柄に触れれば、身が危うい。相手が表向きにはあることをするように見せ、実は別の目的を果たそうとしているとき、説く者が表に出たことばかりか、その裏の目的まで知っていれば、身が危うい。別の事柄について意見したのがたまたま隠し事に当たり、察しのよい者が外から推し量ってそれを知り、事が外に漏れれば、必ず自分が漏らしたと思われる。この場合も身が危うい。相手の親愛や恩顧がまだ厚くならないうちに、知っていることを残らず語れば、その説が通って功を挙げても恩を忘れられ、その説が通らず失敗すれば疑われる。この場合も身が危うい。身分の高い人に落ち度の兆しがあるとき、説く者が礼義をあからさまに持ち出し、その悪を突けば、身が危うい。身分の高い人が何かよい策を得て自分の手柄にしようとしているとき、説く者もそのことを知っていれば、身が危うい。相手にできないことを無理にさせようとし、やめられないことをやめさせようとすれば、身が危うい。だから、有力者のことを話せば、君主は、自分とその人との間を裂くつもりだと思う。身分の低い人のことを話せば、その人に恩を売って自分の重みを増そうとしていると思う。君主の愛する人を論じれば、その人を足がかりにしようとしていると思う。嫌う人を論じれば、君主の腹を探っていると思う。話を手短にすれば、知恵がなく口下手だと見なされる。米や塩のような細事までくどくど論じれば、話が多くて長いと見なされる。事実をはしょって趣旨だけ述べれば、臆病で言い尽くせないと言われ、広いところまで考えて思い切って述べれば、田舎者でおごり高ぶっていると言われる。これが人を説く難しさであり、よく知っておかねばならない。
+  translation_status: reviewed
+- id: sn-003
+  section_id: shuinan
+  kind: paragraph
+  origin: source
+  source_text: 凡說之務，在知飾所說之所矜而滅其所恥。彼有私急也，必以公義示而强之。其意有下也，然而不能已，說者因爲之飾其美而少其不爲也。其心有高也，而實不能及，說者爲之㪯其過而見其惡，而多其不行也。有欲矜以智能，則爲之㪯異事之同類者，多爲之地，使之資說於我，而佯不知也以資其智。欲内相存之言，則必以美名明之，而微見其合於私利也。欲陳危害之事，則顯其毁誹而微見其合於私患也。譽異人與同行者，規異事與同計者。有與同汙者，則必以大飾其無傷也；有與同敗者，則必以明飾其無失也。彼自多其力，則毋以其難概之也；自勇其断，則無以其謫怒之；自智其計，則毋以其敗窮之。大意無所拂悟，辭言無所繫縻，然後極騁智辯焉。此道所得，親近不疑而得盡辭也。伊尹爲宰，百里奚爲虜，皆所以干其上也。此二人者，皆聖人也；然猶不能無役身以進，如此其汙也！今以吾言爲宰虜，而可以聽用而振世，此非能仕之所恥也。夫曠日離久，而周澤既渥，深計而不疑，引爭而不罪，則明割利害以致其功，直指是非以飾其身，以此相持，此說之成也。
+  source_languages:
+  - lzh
+  source_locations:
+  - source_id: zh-wikisource-2327684
+    precision: work
+    url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
+    source_sequence: 3
+  source_alignment:
+  - source_id: zh-wikisource-2327684
+    original_unit_id: oldid-2327684-block-3
+  translation_ja: およそ人を説くときに肝心なのは、相手が誇りとするところを飾り立て、恥とするところを目立たなくすることだ。相手に私事で切迫した望みがあれば、必ず公の道義を掲げて、それを後押しする。相手の考えに卑しいところがあり、しかも手を引けないなら、その中のよいところを飾り、よくないところを小さく見せる。相手に高い志があっても実際には達しえないなら、そうした試みの行き過ぎを挙げて弊害を示し、あえて実行しないところを褒める。相手が自分の知恵と才覚を誇りたいのなら、別の事柄で同じ型の例を挙げ、考えを巡らせる余地を十分に作り、私の話を材料にして相手に説明させる。そうしてこちらは知らぬふりをし、相手が知恵を披露できるようにする。ともに身を保つための言葉を聞き入れてもらいたいのなら、必ず美しい名目でこれを明らかにし、そのうえで相手自身の利益にもかなうことをほのめかす。危害をもたらす事柄を申し述べたいのなら、世の非難やそしりをはっきりと示し、それが相手自身の懸念にも重なることをほのめかす。相手と同じ行いをした別人を褒め、相手と同じ策で扱える別件について意見する。相手と同じ汚点のある人を取り上げるなら、必ず大きな見地から見て傷ではないと言い立てる。相手と同じ失敗をした人を取り上げるなら、必ず道理を明らかにして落ち度ではないと言い立てる。相手が自分の力を誇っているなら、難事を持ち出してその力を値踏みしてはいけない。自分の決断を勇ましいと思っているなら、過ちを責めて怒らせてはいけない。自分の策を賢いと思っているなら、その策の失敗を挙げて追い詰めてはいけない。趣旨がおよそ相手の心に逆らわず、言葉も縛られて出せないことがなくなってから、初めて知恵と弁舌を存分に働かせる。このやり方で得られるのは、親しくなって疑われず、言いたいことを言い尽くせることである。伊尹は料理人となり、百里奚は捕虜の身となった。どちらも君主に近づくためである。この二人は聖人だった。それでも、世に出るため身を使役され、これほど身を低くせずにはいられなかったのだ。いま、自分の言葉をいわば料理人や捕虜として差し出しても、それが聞き入れられ、用いられて世を立て直せるなら、よく仕える者にとって恥ではない。長い日々が過ぎ、相手の親愛と恩顧がもう十分に厚くなり、深い計策を立てても疑われず、強く諫めても罪にされない。そうなったら、利害を明確に切り分けて君主に功を挙げさせ、是非をまっすぐに指摘してその身を正す。これで関係を支えてゆくのが、人を説くことの成就である。
+  translation_status: reviewed
+- id: sn-004
+  section_id: shuinan
+  kind: paragraph
+  origin: source
+  source_text: 昔者鄭武公欲伐胡，故先以其女妻胡君以娛其意。因問於群臣：「吾欲用兵，誰可伐者？」大夫關其思對曰：「胡可伐。」武公怒而戮之，曰：「胡，兄弟之國也。子言伐之，何也？」胡君聞之，以鄭爲親己，遂不備鄭。鄭人襲胡，取之。宋有富人，天雨墻壞。其子曰：「不築，必將有盜。」其鄰人之父亦云。暮而果大亡其財。其家甚智其子，而疑鄰人之父。此二人說者皆當矣，厚者爲戮，薄者見疑，則非知之難也，處知則難也。故繞朝之言當矣，其爲聖人於晋，而爲戮於秦也，此不可不察。
+  source_languages:
+  - lzh
+  source_locations:
+  - source_id: zh-wikisource-2327684
+    precision: work
+    url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
+    source_sequence: 4
+  source_alignment:
+  - source_id: zh-wikisource-2327684
+    original_unit_id: oldid-2327684-block-4
+  translation_ja: 昔、鄭の武公は胡を討ちたいと思い、まず娘を胡の君に嫁がせて、その心を喜ばせた。それから群臣に、「兵を出したい。どこなら討てるか」と尋ねた。大夫の関其思が「胡なら討てます」と答えると、武公は怒ってこれを殺し、「胡は兄弟の国だ。おまえはなぜ討てなどと言うのか」と言った。胡の君はこれを聞き、鄭は自分に親しんでいると思って、鄭に備えなかった。鄭の軍は胡を急襲し、これを奪った。宋に富裕な人がいた。雨が降って塀が壊れると、その息子は「塀を直さなければ、きっと盗人が入ります」と言った。隣家の老人も同じことを言った。夜になると、果たしてその家は財産を大いに失った。家の者は息子をたいへん賢いと思い、隣家の老人を疑った。この二つの話で意見を述べた者は、どちらも的を射ていた。それでも重い場合は殺され、軽い場合は疑われた。難しいのは正しく知ることではなく、その知っていることをどう扱うかなのである。だから、繞朝の言葉は的を射ていたのに、晋では聖人とされ、秦では殺された。このことをよく見ておかねばならない。
+  translation_status: reviewed
+- id: sn-005
+  section_id: shuinan
+  kind: paragraph
+  origin: source
+  source_text: 昔者彌子瑕有寵於衛君。衛國之法：竊駕君車者罪刖。彌子瑕母病，人間往夜告彌子，彌子矯駕君車以出。君聞而賢之，曰：「孝哉！爲母之故，忘其刖罪。」異日，與君遊於果園，食桃而甘，不盡，以其半啗君。君曰：「愛我哉！忘其口味以啗寡人。」及彌子色衰愛㢮，得罪於君，君曰：「是固嘗矯駕吾車，又嘗啗我以餘桃。」故彌子之行未變於初也，而以前之所以見賢而後獲罪者，愛憎之變也。故有愛於主，則智當而加親；有憎於主，則智不當見罪而加䟽。故諫說談論之士，不可不察愛憎之主而後說焉。
+  source_languages:
+  - lzh
+  source_locations:
+  - source_id: zh-wikisource-2327684
+    precision: work
+    url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
+    source_sequence: 5
+  source_alignment:
+  - source_id: zh-wikisource-2327684
+    original_unit_id: oldid-2327684-block-5
+  translation_ja: 昔、弥子瑕は衛の君の寵愛を受けていた。衛の法では、君主の車を無断で使った者は、足を切る刑に処される。弥子瑕の母が病気になり、人がひそかに夜中に行って弥子に知らせた。弥子は君命と偽って君主の車に乗り出かけた。君主はこれを聞いて、立派だと認め、「なんと親孝行なことか。母のために足を切られる罪を忘れている」と言った。またある日、弥子は君主と果樹園に出かけ、口にした桃が甘かったので、食べ切らずにその半分を君主に食べさせた。君主は「なんと私を愛していることか。自分が味わうことを忘れて私に食べさせてくれる」と言った。ところが、弥子の容色が衰え、寵愛が薄れ、君主の不興を買うと、君主は「こいつは前に君命と偽って私の車に乗ったことがある。食べ残した桃を私に食べさせたこともある」と言った。弥子の行いは初めの頃と変わっていない。それなのに、かつては立派とされたことで後になって罪を得たのは、相手の愛憎が変わったからだ。だから君主に好かれていれば、知恵が適切だと認められて親しみが増し、君主に憎まれていれば、知恵が不適切だとされて罪を問われ、ますます遠ざけられる。よって君主を諫め、意見を説き論じる者は、君主が自分をどう思っているかをよく察してからでなければ、説いてはならない。
+  translation_status: reviewed
+- id: sn-006
+  section_id: shuinan
+  kind: paragraph
+  origin: source
+  source_text: 夫龍之爲虫也，柔可狎而騎也；然其喉下有逆鱗徑尺，若人有嬰之者，則必殺人。人主亦有逆鱗，說者能無嬰人主之逆鱗，則幾矣。
+  source_languages:
+  - lzh
+  source_locations:
+  - source_id: zh-wikisource-2327684
+    precision: work
+    url: https://zh.wikisource.org/w/index.php?title=%E9%9F%93%E9%9D%9E%E5%AD%90/%E8%AA%AA%E9%9B%A3&oldid=2327684
+    source_sequence: 6
+  source_alignment:
+  - source_id: zh-wikisource-2327684
+    original_unit_id: oldid-2327684-block-6
+  translation_ja: そもそも竜はおとなしい生き物で、人がなれ親しんで背に乗ることもできる。だが、喉の下に直径一尺の逆鱗がある。人がそこに触れれば、必ずその人を殺す。君主にも逆鱗がある。説く者が君主の逆鱗に触れずにすむなら、説く道にほぼ通じている。
+  translation_status: reviewed
 workflow:
   stage: ready
   full_review:
     status: complete
-    completed_at: '2026-11-29T01:15:13Z'
+    completed_at: '2026-11-29T01:28:23Z'
     reviewed_by: Dot編集（翻訳担当エージェントとは別担当）
-    content_sha256: fa61db66b958b97098fb0fff909dcdd12b43580baab0363a0f0da0d41b36caa9
+    content_sha256: cac366673f2c4f6bd0e8771f3f71b293df9c49ce0d3904e48080f7b082f4f935
 provenance:
   normalization_ja: 固定版の本文字形と句読、段落を保存し、見出しと本文を別の単位とした。
