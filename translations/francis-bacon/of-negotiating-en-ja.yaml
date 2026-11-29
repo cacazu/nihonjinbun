@@ -1,0 +1,614 @@
+schema_version: '2.0'
+work_id: bacon-of-negotiating
+metadata:
+  title_ja: 交渉について
+  title_original: Of Negociating
+  original_languages:
+    - en
+  target_language: ja
+  contributors:
+    - id: francis-bacon
+      name_ja: フランシス・ベーコン
+      name_original: Francis Bacon
+      roles:
+        - author
+    - id: mary-augusta-scott
+      name_ja: メアリー・オーガスタ・スコット
+      name_original: Mary Augusta Scott
+      roles:
+        - editor
+    - id: chatgpt
+      name_ja: ChatGPT
+      name_original: ChatGPT
+      roles:
+        - translator
+  translation_rights:
+    status: licensed
+    license_id: CC0-1.0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: ChatGPT
+  genres:
+    - 随筆
+    - 政治思想
+  reader_notes_ja:
+    - 『随筆集』のうち、交渉の伝え方、人の選び方、物事を進める時機について述べた第四十七篇。底本の篇題は Of Negociating と綴る。
+sources:
+  - id: scott-1908
+    role: primary
+    title: The Essays of Francis Bacon
+    edition: 'Mary Augusta Scott, ed. New York: Charles Scribner’s Sons, 1908. Essay XLVII, “Of Negociating”, pp. 225–227.'
+    languages:
+      - en
+    url: https://upload.wikimedia.org/wikipedia/commons/4/49/The_essays_of_Francis_Bacon%3B_%28IA_essaysoffrancisb00bac%29.pdf
+    sha256: 8983440c6b3ff75e78e2989848da2f0c239cf424e2360300f4e1aca328146fe1
+    work_rights:
+      status: public_domain
+      jurisdiction: 日本・米国
+      evidence_url: https://archive.org/details/essaysoffrancisb00bac
+      note_ja: ベーコンの著作は1625年の増補版に収載。1908年版で当該篇に付されたスコットによる語注も採用した。両者の本文の保護期間は満了している。
+    transcription_rights:
+      status: public_domain
+      jurisdiction: 日本・米国
+      evidence_url: https://archive.org/details/essaysoffrancisb00bac
+      note_ja: 1908年米国刊本から、行末分綴・行送りを連結して本文を独自翻刻。
+    contributor_ids:
+      - francis-bacon
+      - mary-augusta-scott
+scope:
+  included:
+    - source_id: scott-1908
+      description_ja: 底本の第四十七篇「交渉について」の篇題・本文一段落（八つの対訳単位）と、同篇に属する編者の脚注七件。225頁の篇題から227頁の直後の横罫まで。
+  excluded:
+    - source_id: scott-1908
+      description_ja: 本篇の前後に同居する別篇、前付・他篇・索引、当該篇とは別の脚注、柱・頁番号・装飾罫。
+  known_gaps: []
+sections:
+  - id: essay
+    parent_id: null
+    kind: section
+    origin: source
+    heading_segment_ids:
+      - title
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '225'
+        pdf_page: 335
+        url: https://archive.org/details/essaysoffrancisb00bac/page/225/mode/1up
+        printed_page_end: '227'
+        pdf_page_end: 337
+segments:
+  - id: title
+    kind: heading
+    section_id: essay
+    origin: source
+    source_text: XLVII. Of Negociating.
+    translation_ja: 第四十七　交渉について
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '225'
+        pdf_page: 335
+        url: https://archive.org/details/essaysoffrancisb00bac/page/225/mode/1up
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: title
+    translation_status: reviewed
+  - id: body-01
+    kind: paragraph
+    section_id: essay
+    origin: source
+    source_text: It is generally better to deal by speech than by letter; and by the mediation of a third than by a man’s self. Letters are good, when a man would draw an answer by letter back again; or when it may serve for a man’s justification afterwards to produce his own letter; or where it may be danger to be interrupted, or heard by pieces.
+    translation_ja: 交渉はふつう、手紙より口頭のほうがよく、自分で直接出向くより第三者に仲介を頼むほうがよい。手紙がよいのは、相手からも手紙で返事を取りつけたいとき、あとで自分を弁明するために送った手紙を示せると都合がよいとき、あるいは、口を挟まれたり、話をとぎれとぎれにしか聞いてもらえなかったりするおそれがあるときである。
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '225'
+        pdf_page: 335
+        url: https://archive.org/details/essaysoffrancisb00bac/page/225/mode/1up
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: body-01
+    translation_status: reviewed
+  - id: body-02
+    kind: paragraph
+    section_id: essay
+    origin: source
+    source_text: To deal in person is good, when a man’s face breedeth regard, as commonly with inferiors; or in tender cases, where a man’s eye upon the countenance of him with whom he speaketh may give him a direction how far to go; and generally where a man will reserve to himself liberty either to disavow or to expound.
+    translation_ja: 自分で出向くとよいのは、目下の者を相手にする場合など、顔を見せれば相手が一目置くときである。また、微妙な案件で、話し相手の顔色を見ながらどこまで踏み込むかを加減したいときもよい。広くいえば、自分が言ったことを後から認めないにせよ、詳しく説明するにせよ、その余地を手元に残しておきたい場合である。
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '225'
+        pdf_page: 335
+        url: https://archive.org/details/essaysoffrancisb00bac/page/225/mode/1up
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: body-02
+    translation_status: reviewed
+  - id: body-03
+    kind: paragraph
+    section_id: essay
+    origin: source
+    source_text: In choice of instruments, it is better to choose men of a plainer sort, that are like to do that that is committed to them, and to report back again faithfully the success, than those that are cunning to contrive out of other men’s business somewhat to grace themselves, and will help the matter in report for satisfaction sake.
+    translation_ja: 人に交渉を任せるなら、まっすぐな人を選んだほうがよい。そういう人は、任されたことをそのとおりに行い、結果をありのままに報告してくれるだろう。他人の用事から自分の手柄になることを抜け目なくひねり出し、こちらを喜ばせようと報告に色をつける人よりも、そういう人がよい。
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '225'
+        pdf_page: 335
+        url: https://archive.org/details/essaysoffrancisb00bac/page/225/mode/1up
+        printed_page_end: '226'
+        pdf_page_end: 336
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: body-03
+    translation_status: reviewed
+  - id: body-04
+    kind: paragraph
+    section_id: essay
+    origin: source
+    source_text: Use also such persons as affect the business wherein they are employed; for that quickeneth much; and such as are fit for the matter; as bold men for expostulation, fair-spoken men for persuasion, crafty men for inquiry and observation, froward¹ and absurd men for business that doth not well bear out² itself. Use also such as have been lucky, and prevailed before in things wherein you have employed them; for that breeds confidence, and they will strive to maintain their prescription.³
+    translation_ja: また、任せる仕事を好む人を使うとよい。それで仕事の進みがずいぶん違う。用件に見合った人を選ぶのもよい。異議を申し立てるには物おじしない人、説得には口当たりのよい人、調査や観察には抜け目のない人、筋の通りにくい² 用件には強情¹ で道理を顧みない人、といった具合だ。以前に任せた仕事で運に恵まれ、うまくやり遂げた人を使うのもよい。それは自信につながり、その人たちは、これまでの実績で得た評判³ を守ろうと力を尽くすだろう。
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: body-04
+    translation_status: reviewed
+  - id: body-05
+    kind: paragraph
+    section_id: essay
+    origin: source
+    source_text: It is better to sound a person with whom one deals afar off, than to fall upon the point at first; except you mean to surprise him by some short question. It is better dealing with men in appetite,⁴ than with those that are where they would be.
+    translation_ja: 交渉相手には、初めから本題をぶつけるより、遠回しに腹を探るほうがよい。ただし、短い問いで相手の不意を突くつもりなら別である。すでに望みをかなえた人より、まだ何かを欲しがっている⁴ 人のほうが交渉しやすい。
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: body-05
+    translation_status: reviewed
+  - id: body-06
+    kind: paragraph
+    section_id: essay
+    origin: source
+    source_text: If a man deal with another upon conditions, the start or first performance is all; which a man cannot reasonably demand, except either the nature of the thing be such, which must go before; or else a man can persuade the other party that he shall still need him in some other thing; or else that he be counted the honester man. All practice⁵ is to discover, or to work. Men discover themselves in trust, in passion, at unawares, and of necessity, when they would have somewhat done and cannot find an apt pretext.
+    translation_ja: 互いに条件をつけて交渉するなら、肝心なのはどちらが先に約束を果たすかである。相手に先に約束を果たすよう求めるのに筋が通るのは、その事柄の性質から相手が先でなければならない場合か、別のことでなおこちらの助けが要ると相手に納得してもらえる場合か、こちらのほうが誠実だと見られている場合に限られる。交渉⁵ で行うことは、相手の内を知るか、相手を動かすかのいずれかだ。人が自分の内を明かすのは、相手を信頼したとき、感情が高ぶったとき、不意を突かれたとき、あるいは、どうしても何かをやってもらいたいのに、よい口実が見つからず、明かさざるを得ないときである。
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: body-06
+    translation_status: reviewed
+  - id: body-07
+    kind: paragraph
+    section_id: essay
+    origin: source
+    source_text: If you would work⁶ any man, you must either know his nature and fashion,¹ and so lead him; or his ends, and so persuade him; or his weakness and disadvantages, and so awe him; or those that have interest in him, and so govern him. In dealing with cunning persons, we must ever consider their ends, to interpret their speeches; and it is good to say little to them, and that which they least look for.
+    translation_ja: 人を動かし⁶ たいなら、その人の性質と物事のやり方¹ を知って導くか、目的を知って説得するか、弱みや不利な点を知ってひるませるか、あるいはその人に影響を及ぼせる人々を知って、そこから思う方へと向けるかである。抜け目のない人と渡り合うときは、言葉の意味を見きわめるため、いつもその人の目的を考えに入れなければならない。こちらからはあまり多くを語らず、その人が最も予期しないことを口にするのがよい。
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+        printed_page_end: '227'
+        pdf_page_end: 337
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: body-07
+    translation_status: reviewed
+  - id: body-08
+    kind: paragraph
+    section_id: essay
+    origin: source
+    source_text: In all negociations of difficulty, a man may not look to sow and reap at once; but must prepare business, and so ripen it by degrees.
+    translation_ja: 難しい交渉ではどんなときも、種をまいてすぐに刈り取れるとは思わないことだ。前もって手を打ち、少しずつ機が熟するようにしなければならない。
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '227'
+        pdf_page: 337
+        url: https://archive.org/details/essaysoffrancisb00bac/page/227/mode/1up
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: body-08
+    translation_status: reviewed
+  - id: froward-note
+    kind: note_body
+    section_id: essay
+    origin: source
+    source_text: ¹ Froward. Difficult to deal with; refractory; ungovernable; perverse. “Russell had always been froward, arrogant, mutinous.” Macaulay. History of England. Vol. IV. Chapter xix. 233 (1867).
+    translation_ja: ¹ Froward。扱いにくい、反抗的な、手に負えない、ひねくれた。「ラッセルはいつも強情で、傲慢で、反抗的だった。」マコーリー『イングランド史』第4巻、第19章、233頁（1867年）。
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: froward-note
+    translation_status: reviewed
+  - id: bear-out-note
+    kind: note_body
+    section_id: essay
+    origin: source
+    source_text: ² To bear out. To justify; to establish.
+    translation_ja: ² To bear out。正当性を示す、立証する。
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: bear-out-note
+    translation_status: reviewed
+  - id: prescription-note
+    kind: note_body
+    section_id: essay
+    origin: source
+    source_text: ³ Prescription. Custom continued until it has the force of law; a right acquired by long or immemorial use.
+    translation_ja: ³ Prescription。法律と同じ効力を持つほど長く続いた慣習。長年、またはいつ始まったか分からないほど古くからの慣行によって取得した権利。
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: prescription-note
+    translation_status: reviewed
+  - id: appetite-note
+    kind: note_body
+    section_id: essay
+    origin: source
+    source_text: ⁴ Appetite. Inclination; desire.
+    translation_ja: ⁴ Appetite。心が向くこと、欲すること。
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: appetite-note
+    translation_status: reviewed
+  - id: practice-note
+    kind: note_body
+    section_id: essay
+    origin: source
+    source_text: ⁵ Practice. Negotiation.
+    translation_ja: ⁵ Practice。交渉。
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: practice-note
+    translation_status: reviewed
+  - id: work-note
+    kind: note_body
+    section_id: essay
+    origin: source
+    source_text: ⁶ Work. To manage; handle.
+    translation_ja: ⁶ Work。取り扱うこと、意のままに動かすこと。
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: work-note
+    translation_status: reviewed
+  - id: fashion-note
+    kind: note_body
+    section_id: essay
+    origin: source
+    source_text: ¹ Fashion. Way; habit; manner. “Let’s do it after the high Roman fashion.” Shakspere. Antony and Cleopatra. iv. 15.
+    translation_ja: ¹ Fashion。やり方、習慣、物腰。「誇り高いローマの流儀でやろう。」シェイクスピア『アントニーとクレオパトラ』第4幕第15場。
+    source_languages:
+      - en
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '227'
+        pdf_page: 337
+        url: https://archive.org/details/essaysoffrancisb00bac/page/227/mode/1up
+    source_alignment:
+      - source_id: scott-1908
+        original_unit_id: fashion-note
+    translation_status: reviewed
+notes:
+  - id: froward
+    origin: editor
+    form: footnote
+    label: ¹
+    contributor_id: mary-augusta-scott
+    body:
+      - segment_id: froward-note
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+  - id: bear-out
+    origin: editor
+    form: footnote
+    label: ²
+    contributor_id: mary-augusta-scott
+    body:
+      - segment_id: bear-out-note
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+  - id: prescription
+    origin: editor
+    form: footnote
+    label: ³
+    contributor_id: mary-augusta-scott
+    body:
+      - segment_id: prescription-note
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+  - id: appetite
+    origin: editor
+    form: footnote
+    label: ⁴
+    contributor_id: mary-augusta-scott
+    body:
+      - segment_id: appetite-note
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+  - id: practice
+    origin: editor
+    form: footnote
+    label: ⁵
+    contributor_id: mary-augusta-scott
+    body:
+      - segment_id: practice-note
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+  - id: work
+    origin: editor
+    form: footnote
+    label: ⁶
+    contributor_id: mary-augusta-scott
+    body:
+      - segment_id: work-note
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '226'
+        pdf_page: 336
+        url: https://archive.org/details/essaysoffrancisb00bac/page/226/mode/1up
+  - id: fashion
+    origin: editor
+    form: footnote
+    label: ¹
+    contributor_id: mary-augusta-scott
+    body:
+      - segment_id: fashion-note
+    source_locations:
+      - source_id: scott-1908
+        precision: page
+        printed_page: '227'
+        pdf_page: 337
+        url: https://archive.org/details/essaysoffrancisb00bac/page/227/mode/1up
+references:
+  - id: ref-froward
+    origin: source
+    kind: note
+    from:
+      segment_id: body-04
+      source_span:
+        start: 244
+        end: 245
+        exact: ¹
+      translation_span:
+        start: 112
+        end: 113
+        exact: ¹
+    to:
+      type: note
+      id: froward
+    status: verified
+    label: ¹
+  - id: ref-bear-out
+    origin: source
+    kind: note
+    from:
+      segment_id: body-04
+      source_span:
+        start: 301
+        end: 302
+        exact: ²
+      translation_span:
+        start: 104
+        end: 105
+        exact: ²
+    to:
+      type: note
+      id: bear-out
+    status: verified
+    label: ²
+  - id: ref-prescription
+    origin: source
+    kind: note
+    from:
+      segment_id: body-04
+      source_span:
+        start: 488
+        end: 489
+        exact: ³
+      translation_span:
+        start: 194
+        end: 195
+        exact: ³
+    to:
+      type: note
+      id: prescription
+    status: verified
+    label: ³
+  - id: ref-appetite
+    origin: source
+    kind: note
+    from:
+      segment_id: body-05
+      source_span:
+        start: 197
+        end: 198
+        exact: ⁴
+      translation_span:
+        start: 88
+        end: 89
+        exact: ⁴
+    to:
+      type: note
+      id: appetite
+    status: verified
+    label: ⁴
+  - id: ref-practice
+    origin: source
+    kind: note
+    from:
+      segment_id: body-06
+      source_span:
+        start: 340
+        end: 341
+        exact: ⁵
+      translation_span:
+        start: 148
+        end: 149
+        exact: ⁵
+    to:
+      type: note
+      id: practice
+    status: verified
+    label: ⁵
+  - id: ref-work
+    origin: source
+    kind: note
+    from:
+      segment_id: body-07
+      source_span:
+        start: 17
+        end: 18
+        exact: ⁶
+      translation_span:
+        start: 5
+        end: 6
+        exact: ⁶
+    to:
+      type: note
+      id: work
+    status: verified
+    label: ⁶
+  - id: ref-fashion
+    origin: source
+    kind: note
+    from:
+      segment_id: body-07
+      source_span:
+        start: 72
+        end: 73
+        exact: ¹
+      translation_span:
+        start: 25
+        end: 26
+        exact: ¹
+    to:
+      type: note
+      id: fashion
+    status: verified
+    label: ¹
+groups:
+  - id: printed-paragraph
+    kind: paragraph
+    members:
+      - segment_id: body-01
+      - segment_id: body-02
+      - segment_id: body-03
+      - segment_id: body-04
+      - segment_id: body-05
+      - segment_id: body-06
+      - segment_id: body-07
+      - segment_id: body-08
+    separator: ' '
+    description_ja: 原刊で一段落。文の切れ目で対訳単位を分けた。
+workflow:
+  stage: ready
+  full_review:
+    status: complete
+    completed_at: '2026-11-29T01:15:13Z'
+    reviewed_by: Dot編集（翻訳担当エージェントとは別担当）
+    content_sha256: 80657313684a5db3f74659186aa1784405a5a3640db0ea3610498e8de9cba2e3
+provenance:
+  normalization_ja: 225–227頁の写真版（PDFの物理335–337頁）で行単位に確認。巻頭目次及び篇題のローマ数字はXLVII。本文の印刷はNegociating／negociations。1908年版固有の「cannot reasonably demand」は底本どおり。スコット編者注の上付き印刷番号を保持した。
