@@ -1,0 +1,3936 @@
+schema_version: '2.0'
+work_id: babbitt-french-literature
+metadata:
+  title_ja: フランス文学
+  title_original: French Literature
+  original_languages:
+    - en
+  target_language: ja
+  contributors:
+    - id: irving-babbitt
+      name_original: Irving Babbitt
+      name_ja: アーヴィング・バビット
+      roles:
+        - author
+    - id: chatgpt
+      name_original: ChatGPT
+      name_ja: ChatGPT
+      roles:
+        - translator
+      url: https://chatgpt.com/
+  translation_rights:
+    status: licensed
+    license_id: CC0-1.0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: ChatGPT
+  genres:
+    - 文学史
+    - フランス文学
+    - 読書案内
+sources:
+  - id: ala-1928
+    role: primary
+    title: French Literature (Reading with a Purpose, no. 37)
+    languages:
+      - en
+    url: https://archive.org/download/frenchliterature0000unse_u2d3/frenchliterature0000unse_u2d3.pdf
+    edition: 'Chicago: American Library Association, June 1928. Reading with a Purpose, no. 37. Internet Archive掲載のスキャン。'
+    contributor_ids:
+      - irving-babbitt
+    sha256: ce3ee4415b04cf15a7dba5c4f8495003af8f2a621c6cf8e551a9d2a01ca50768
+    work_rights:
+      status: public_domain
+      jurisdiction: US・日本
+      evidence_url: https://archive.org/details/frenchliterature0000unse_u2d3
+      note_ja: 1928年米国初刊。著者アーヴィング・バビットは1933年没。
+    transcription_rights:
+      status: public_domain
+      note_ja: 1928年刊本の紙面からの機械認識を補正した翻刻。
+scope:
+  included:
+    - source_id: ala-1928
+      section_ids:
+        - cover
+        - catalog
+        - forthcoming
+        - portrait
+        - title
+        - purpose
+        - author
+        - essay
+        - characteristics
+        - medieval
+        - renaissance
+        - rebirth
+        - seventeenth
+        - drama
+        - enlightenment
+        - modern
+        - books
+      description_ja: 表紙、既刊・近刊講座、口絵の画題とクレジット、扉・刊記、刊行趣旨・著者紹介、全評論、欄外の推薦書名、脚注・巻末推薦書目、その版・価格・注を収録。
+  excluded:
+    - source_id: ala-1928
+      description_ja: 白紙・見返し・後世の整理記号、反復する柱とノンブル、装丁模様、扉のマークの画像そのものは対訳本文に含めない。著者の口絵は別途画像とキャプションで収録。
+  known_gaps: []
+sections:
+  - id: cover
+    parent_id: null
+    kind: section
+    heading_segment_ids:
+      - cover-title
+    origin: source
+  - id: catalog
+    parent_id: null
+    kind: section
+    heading_segment_ids:
+      - catalog-head
+    origin: source
+  - id: forthcoming
+    parent_id: catalog
+    kind: section
+    heading_segment_ids:
+      - forthcoming-head
+    origin: source
+  - id: portrait
+    parent_id: null
+    kind: section
+    heading_segment_ids: []
+    origin: editorial
+    label_ja: 口絵
+  - id: title
+    parent_id: null
+    kind: section
+    heading_segment_ids:
+      - title-head
+    origin: source
+  - id: purpose
+    parent_id: null
+    kind: section
+    heading_segment_ids:
+      - purpose-head
+    origin: source
+  - id: author
+    parent_id: null
+    kind: section
+    heading_segment_ids:
+      - author-head
+    origin: source
+  - id: essay
+    parent_id: null
+    kind: section
+    heading_segment_ids:
+      - essay-head
+    origin: source
+  - id: characteristics
+    parent_id: essay
+    kind: section
+    heading_segment_ids:
+      - general-head
+    origin: source
+  - id: medieval
+    parent_id: essay
+    kind: section
+    heading_segment_ids:
+      - medieval-head
+    origin: source
+  - id: renaissance
+    parent_id: essay
+    kind: section
+    heading_segment_ids:
+      - renaissance-head
+    origin: source
+  - id: rebirth
+    parent_id: renaissance
+    kind: section
+    heading_segment_ids:
+      - rebirth-head
+    origin: source
+  - id: seventeenth
+    parent_id: renaissance
+    kind: section
+    heading_segment_ids:
+      - seventeenth-head
+    origin: source
+  - id: drama
+    parent_id: seventeenth
+    kind: section
+    heading_segment_ids:
+      - drama-head
+    origin: source
+  - id: enlightenment
+    parent_id: essay
+    kind: section
+    heading_segment_ids:
+      - eighteenth-head
+    origin: source
+  - id: modern
+    parent_id: essay
+    kind: section
+    heading_segment_ids:
+      - modern-head
+    origin: source
+  - id: books
+    parent_id: null
+    kind: section
+    heading_segment_ids:
+      - books-head
+    origin: source
+segments:
+  - id: cover-series
+    section_id: cover
+    kind: paragraph
+    origin: source
+    source_text: Reading with a Purpose
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 1
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n1/mode/1up
+        source_sequence: 0
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-cover-series
+    translation_ja: 目的をもった読書
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: cover-title
+    section_id: cover
+    kind: heading
+    origin: source
+    source_text: French Literature
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 1
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n1/mode/1up
+        source_sequence: 1
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-cover-title
+    translation_ja: フランス文学
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: cover-author
+    section_id: cover
+    kind: paragraph
+    origin: source
+    source_text: Irving Babbitt
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 1
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n1/mode/1up
+        source_sequence: 2
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-cover-author
+    translation_ja: アーヴィング・バビット
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: cover-publisher
+    section_id: cover
+    kind: paragraph
+    origin: source
+    source_text: American Library Association
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 1
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n1/mode/1up
+        source_sequence: 3
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-cover-publisher
+    translation_ja: アメリカ図書館協会
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: catalog-series
+    section_id: catalog
+    kind: paragraph
+    origin: source
+    source_text: Reading with a Purpose
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 4
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-catalog-series
+    translation_ja: 目的をもった読書
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: catalog-head
+    section_id: catalog
+    kind: heading
+    origin: source
+    source_text: A Series of Reading Courses
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 5
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-catalog-head
+    translation_ja: 読書講座シリーズ
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c01
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 1. Biology — Vernon Kellogg
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 6
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c01
+    translation_ja: 1　生物学　ヴァーノン・ケロッグ
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c02
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 2. English Literature — W. N. C. Carlton
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 7
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c02
+    translation_ja: 2　英文学　W・N・C・カールトン
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c03
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 3. Ten Pivotal Figures of History — Ambrose W. Vernon
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 8
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c03
+    translation_ja: 3　歴史を動かした十人　アンブローズ・W・ヴァーノン
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c04
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 4. Some Great American Books — Dallas Lore Sharp
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 9
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c04
+    translation_ja: 4　アメリカの名著から　ダラス・ロア・シャープ
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c06
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 6. Frontiers of Knowledge — Jesse Lee Bennett
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 10
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c06
+    translation_ja: 6　知識の最前線　ジェシー・リー・ベネット
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c07
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: '7. Ears to Hear: A Guide for Music Lovers — Daniel Gregory Mason'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 11
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c07
+    translation_ja: 7　聴く耳をもつために：音楽愛好家の手引き　ダニエル・グレゴリー・メイソン
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c08
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 8. Sociology and Social Problems — Howard W. Odum
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 12
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c08
+    translation_ja: 8　社会学と社会問題　ハワード・W・オーダム
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c09
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 9. The Physical Sciences — Edwin E. Slosson
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 13
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c09
+    translation_ja: 9　物理科学　エドウィン・E・スロッソン
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c10
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 10. Conflicts in American Public Opinion — William Allen White and Walter E. Myer
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 14
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c10
+    translation_ja: 10　アメリカ世論の対立　ウィリアム・アレン・ホワイト、ウォルター・E・マイヤー
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c11
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 11. Psychology and Its Use — Everett Dean Martin
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 15
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c11
+    translation_ja: 11　心理学とその活用　エヴァレット・ディーン・マーティン
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c12
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 12. Philosophy — Alexander Meiklejohn
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 16
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c12
+    translation_ja: 12　哲学　アレグザンダー・ミクルジョン
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c13
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 13. Our Children — M. V. O’Shea
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 17
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c13
+    translation_ja: 13　私たちの子ども　M・V・オシェイ
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c14
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 14. Religion in Everyday Life — Wilfred T. Grenfell
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 18
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c14
+    translation_ja: 14　日々の暮らしにおける宗教　ウィルフレッド・T・グレンフェル
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c15
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 15. The Life of Christ — Rufus M. Jones
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 19
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c15
+    translation_ja: 15　キリストの生涯　ルーファス・M・ジョーンズ
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c17
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 17. The Appreciation of Sculpture — Lorado Taft
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 20
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c17
+    translation_ja: 17　彫刻鑑賞　ロラド・タフト
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c18
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 18. The Europe of Our Day — Herbert Adams Gibbons
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 21
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c18
+    translation_ja: 18　現代のヨーロッパ　ハーバート・アダムズ・ギボンズ
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c19
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 19. The Poetry of Our Own Times — Marguerite Wilkinson
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 22
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c19
+    translation_ja: 19　私たちの時代の詩　マーガリート・ウィルキンソン
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c20
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 20. The United States in Recent Times — Frederic L. Paxson
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 23
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c20
+    translation_ja: 20　近年のアメリカ合衆国　フレデリック・L・パクソン
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c21
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 21. Pleasure from Pictures — Henry Turner Bailey
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 24
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c21
+    translation_ja: 21　絵を見る楽しみ　ヘンリー・ターナー・ベイリー
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c22
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 22. American Education — William F. Russell
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 25
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c22
+    translation_ja: 22　アメリカの教育　ウィリアム・F・ラッセル
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c23
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 23. Architecture — Lewis Mumford
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 26
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c23
+    translation_ja: 23　建築　ルイス・マンフォード
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c24
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 24. The Modern Essay — Samuel McChord Crothers
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 27
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c24
+    translation_ja: 24　近代の随筆　サミュエル・マコード・クロザーズ
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c25
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 25. Americans from Abroad — John Palmer Gavit
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 28
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c25
+    translation_ja: 25　海の向こうから来たアメリカ人　ジョン・パーマー・ギャヴィット
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c26
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 26. The French Revolution as Told in Fiction — William Stearns Davis
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 29
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c26
+    translation_ja: 26　小説が語るフランス革命　ウィリアム・スターンズ・デイヴィス
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c27
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 27. The Practice of Politics — Raymond Moley
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 30
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c27
+    translation_ja: 27　政治の実践　レイモンド・モーリー
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c28
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 28. The Modern Drama — Barrett H. Clark
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 31
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c28
+    translation_ja: 28　近代演劇　バレット・H・クラーク
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c29
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 29. The Westward March of American Settlement — Hamlin Garland
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 32
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c29
+    translation_ja: 29　西へ進むアメリカの入植　ハムリン・ガーランド
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c30
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 30. The Stars — Harlow Shapley
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 33
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c30
+    translation_ja: 30　恒星　ハーロー・シャプレー
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c31
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 31. The Founders of the Republic — Claude G. Bowers
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 34
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c31
+    translation_ja: 31　共和国の創設者たち　クロード・G・バワーズ
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c32
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 32. The Foreign Relations of the United States — Paul Scott Mowrer
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 6
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n6/mode/1up
+        source_sequence: 35
+        printed_page: '2'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c32
+    translation_ja: 32　アメリカ合衆国の対外関係　ポール・スコット・モーラー
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c-cont
+    section_id: catalog
+    kind: paragraph
+    origin: source
+    source_text: Reading with a Purpose
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 36
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c-cont
+    translation_ja: 目的をもった読書
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c33
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 33. Twentieth Century American Novels — William Lyon Phelps
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 37
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c33
+    translation_ja: 33　二十世紀のアメリカ小説　ウィリアム・ライアン・フェルプス
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c34
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 34. A Study of English Drama on the Stage — Walter Prichard Eaton
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 38
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c34
+    translation_ja: 34　舞台から見たイギリス演劇　ウォルター・プリチャード・イートン
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c35
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 35. Good English — Virginia C. Bacon
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 39
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c35
+    translation_ja: 35　正しい英語　ヴァージニア・C・ベイコン
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c36
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 36. Adventures in Flower Gardening — Sydney B. Mitchell
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 40
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c36
+    translation_ja: 36　花づくりの冒険　シドニー・B・ミッチェル
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c37
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 37. French Literature — Irving Babbitt
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 41
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c37
+    translation_ja: 37　フランス文学　アーヴィング・バビット
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c41
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 41. Pivotal Figures of Science — Arthur E. Bostwick
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 42
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c41
+    translation_ja: 41　科学を動かした人々　アーサー・E・ボストウィック
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c42
+    section_id: catalog
+    kind: list_item
+    origin: source
+    source_text: 42. George Washington — Albert Bushnell Hart
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 43
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c42
+    translation_ja: 42　ジョージ・ワシントン　アルバート・ブッシュネル・ハート
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: forthcoming-head
+    section_id: forthcoming
+    kind: heading
+    origin: source
+    source_text: Courses in Preparation
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 44
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-forthcoming-head
+    translation_ja: 刊行準備中の講座
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c05
+    section_id: forthcoming
+    kind: list_item
+    origin: source
+    source_text: 5. Economics — Leon C. Marshall
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 45
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c05
+    translation_ja: 5　経済学　レオン・C・マーシャル
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c16
+    section_id: forthcoming
+    kind: list_item
+    origin: source
+    source_text: 16. Mental Hygiene — Frankwood E. Williams
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 46
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c16
+    translation_ja: 16　精神衛生　フランクウッド・E・ウィリアムズ
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c38
+    section_id: forthcoming
+    kind: list_item
+    origin: source
+    source_text: 38. The Young Child — Bird T. Baldwin
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 47
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c38
+    translation_ja: 38　幼児　バード・T・ボールドウィン
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c39
+    section_id: forthcoming
+    kind: list_item
+    origin: source
+    source_text: 39. Interior Decoration — Harold D. Eberlein
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 48
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c39
+    translation_ja: 39　室内装飾　ハロルド・D・エバーライン
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c40
+    section_id: forthcoming
+    kind: list_item
+    origin: source
+    source_text: 40. Geography — J. Russell Smith
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 49
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c40
+    translation_ja: 40　地理学　J・ラッセル・スミス
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c43
+    section_id: forthcoming
+    kind: list_item
+    origin: source
+    source_text: 43. Prehistory — George Grant MacCurdy
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 50
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c43
+    translation_ja: 43　先史時代　ジョージ・グラント・マッカーディ
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c44
+    section_id: forthcoming
+    kind: list_item
+    origin: source
+    source_text: 44. Living Religions of the World — Robert Ernest Hume
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 51
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c44
+    translation_ja: 44　世界に生きる諸宗教　ロバート・アーネスト・ヒューム
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: c45
+    section_id: forthcoming
+    kind: list_item
+    origin: source
+    source_text: 45. English History — George H. Locke
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 52
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-c45
+    translation_ja: 45　イギリス史　ジョージ・H・ロック
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: course-prices
+    section_id: forthcoming
+    kind: paragraph
+    origin: source
+    source_text: 'Prices: cloth, 50c each; paper, 35c each
+
+      Special prices for quantity orders'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 7
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n7/mode/1up
+        source_sequence: 53
+        printed_page: '3'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-course-prices
+    translation_ja: '各冊の定価：布装50セント、紙装35セント。
+
+      まとめての注文には割引あり。'
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: portrait-caption
+    section_id: portrait
+    kind: figure_text
+    origin: source
+    source_text: 'Irving Babbitt
+
+      Courtesy of The Forum
+
+      From a drawing by Johan Bu[ll]'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 8
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n8/mode/1up
+        source_sequence: 54
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-portrait-caption
+    translation_ja: 'アーヴィング・バビット
+
+      『フォーラム』誌提供。
+
+      ヨハン・ブルの素描による。'
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: series-title
+    section_id: title
+    kind: paragraph
+    origin: source
+    source_text: Reading with a Purpose
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 9
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n9/mode/1up
+        source_sequence: 55
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-series-title
+    translation_ja: 目的をもった読書
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: title-head
+    section_id: title
+    kind: heading
+    origin: source
+    source_text: French Literature
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 9
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n9/mode/1up
+        source_sequence: 56
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-title-head
+    translation_ja: フランス文学
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: title-by
+    section_id: title
+    kind: paragraph
+    origin: source
+    source_text: By IRVING BABBITT
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 9
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n9/mode/1up
+        source_sequence: 57
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-title-by
+    translation_ja: アーヴィング・バビット著
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: title-imprint
+    section_id: title
+    kind: paragraph
+    origin: source
+    source_text: 'Chicago
+
+      American Library Association
+
+      1928'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 9
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n9/mode/1up
+        source_sequence: 58
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-title-imprint
+    translation_ja: 'シカゴ
+
+      アメリカ図書館協会
+
+      1928年'
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: copyright
+    section_id: title
+    kind: paragraph
+    origin: source
+    source_text: 'Copyright, 1928, by the American Library Association
+
+      86 East Randolph St., Chicago'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 10
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n10/mode/1up
+        source_sequence: 59
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-copyright
+    translation_ja: '著作権表示：1928年、アメリカ図書館協会。
+
+      シカゴ、東ランドルフ通り86番地'
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: imprint
+    section_id: title
+    kind: paragraph
+    origin: source
+    source_text: 'Published June, 1928
+
+      Printed in the U. S. A.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 10
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n10/mode/1up
+        source_sequence: 60
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-imprint
+    translation_ja: '1928年6月刊
+
+      アメリカ合衆国にて印刷'
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: purpose-head
+    section_id: purpose
+    kind: heading
+    origin: source
+    source_text: WHY THIS COURSE IS PUBLISHED
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 11
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n11/mode/1up
+        source_sequence: 61
+        printed_page: '7'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-purpose-head
+    translation_ja: この講座を刊行する理由
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: purpose-a
+    section_id: purpose
+    kind: paragraph
+    origin: source
+    source_text: THIS course has been prepared for those who wish to know more about French literature. It comprises a brief introduction to the subject and a guide to a few of the best books. The books should be available in any general library or may be obtained through any good bookstore.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 11
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n11/mode/1up
+        source_sequence: 62
+        printed_page: '7'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-purpose-a
+    translation_ja: この講座は、フランス文学についてもっと知りたい方のために用意したものです。この分野への短い入門と、数ある名著のうち何冊かへの手引きからなります。紹介する本は一般の図書館に備えられているはずですし、品ぞろえのよい書店を通じて取り寄せることもできます。
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: purpose-b
+    section_id: purpose
+    kind: paragraph
+    origin: source
+    source_text: If you wish to continue your reading in this field, the librarian of your Public Library will be glad to make suggestions. If you desire to increase your knowledge of other subjects, you are referred to the other courses in this Reading with a Purpose series and to your Public Library.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 11
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n11/mode/1up
+        source_sequence: 63
+        printed_page: '7'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-purpose-b
+    translation_ja: この分野の読書をさらに続けたい方には、お近くの公共図書館の司書が喜んで本をご紹介します。他の分野について知識を広げたいとお考えの方は、この「目的をもった読書」シリーズの他の講座もご覧になり、公共図書館をご利用ください。
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: purpose-sign
+    section_id: purpose
+    kind: paragraph
+    origin: source
+    source_text: THE AMERICAN LIBRARY ASSOCIATION
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 11
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n11/mode/1up
+        source_sequence: 64
+        printed_page: '7'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-purpose-sign
+    translation_ja: アメリカ図書館協会
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: author-head
+    section_id: author
+    kind: heading
+    origin: source
+    source_text: THE AUTHOR
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 13
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n13/mode/1up
+        source_sequence: 65
+        printed_page: '9'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-author-head
+    translation_ja: 著者について
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: author-a
+    section_id: author
+    kind: paragraph
+    origin: source
+    source_text: PAUL ELMER MORE recently spoke of Irving Babbitt, professor of French Literature at Harvard, as “perhaps our most powerful intellect, as he is certainly the most virile personality, in the whole realm of criticism and scholarship.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 13
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n13/mode/1up
+        source_sequence: 66
+        printed_page: '9'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-author-a
+    translation_ja: ポール・エルマー・モアは最近、ハーヴァード大学のフランス文学教授アーヴィング・バビットのことを、「批評と学問の全領域において、おそらくはわが国で最も力強い知性であり、最も剛健な気性の持ち主であることはたしかだ」と評した。
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: author-b
+    section_id: author
+    kind: paragraph
+    origin: source
+    source_text: Professor Babbitt’s numerous students at Harvard, his former students at Williams College, and those of Yale and The Sorbonne (France) who have studied under him for short periods of time, can attest to the depth and poise of his criticism, not only of literature, and especially French literature, but of many problems confronting the world today.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 13
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n13/mode/1up
+        source_sequence: 67
+        printed_page: '9'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-author-b
+    translation_ja: ハーヴァードでバビット教授に学ぶ多くの学生、かつてウィリアムズ大学で教えを受けた学生、短い期間ながらイェール大学やフランスのソルボンヌでその講義を聴いた人々は、教授の批評がいかに深く、均衡を保っているかを証言できる。これは文学、とりわけフランス文学の批評だけでなく、今日の世界が直面する多くの問題についてもいえる。
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: author-c
+    section_id: author
+    kind: paragraph
+    origin: source
+    source_text: A glance at Professor Babbitt’s books will at once show his range. He began in LITERATURE AND THE AMERICAN COLLEGE by attempting to clarify the muddled problems of college education. In THE NEW LAOKOON he makes firm and valid distinctions between the arts. Then follow THE MASTERS OF MODERN FRENCH CRITICISM, ROUSSEAU AND ROMANTICISM and DEMOCRACY AND LEADERSHIP. These and other of his writings which appear frequently in periodicals have given him a place of leadership among the critics of today, both in America and abroad.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 13
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n13/mode/1up
+        source_sequence: 68
+        printed_page: '9'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-author-c
+    translation_ja: その関心の広さは著書を一瞥すればわかる。まず『文学とアメリカの大学』で、混乱した大学教育の問題を解きほぐそうとした。『新ラオコーン』では、諸芸術のあいだに確かな、根拠のある区別を立てる。次いで『近代フランス批評の大家たち』『ルソーとロマン主義』『民主主義と指導力』がある。これらの著書、さらには定期刊行物にたびたび載る文章によって、彼はいまやアメリカ国内でも国外でも、批評家たちを導く地位を占めている。
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: author-d
+    section_id: author
+    kind: paragraph
+    origin: source
+    source_text: 'Lynn Harold Hough, writing in the London Quarterly Review, says of Professor Babbitt: “Long after the crude ways of certain noisy captains of industry are forgotten, and weary Europe has rest from the type of tourist who carelessly flutters by with no priceless memories of the past and no wistful hopes for the future, it will doubtless be remembered of the United States of America, in the first quarter of the twentieth century, that it was capable of producing a mind reproducing the very cadences of the great old voices through qualities of memory which only the ripest culture gives, and submitting contemporary life and thought to tests of searching criticism of which only the sharpest instruments are capable, and expressing the results of its analysis in language of a simple muscular strength.”'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 14
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n14/mode/1up
+        source_sequence: 69
+        printed_page: '10'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-author-d
+    translation_ja: リン・ハロルド・ハフは『ロンドン・クォータリー・レヴュー』に寄せて、バビット教授をこう論じている。「やかましい実業界の大立者たちのうち、ある者らの粗野なふるまいなどとうに忘れられ、過去のかけがえのない記憶も未来への切なる望みもなく気ままに飛び回るたぐいの観光客から、疲れきったヨーロッパがようやく解放されて久しくなっても、二十世紀の最初の四半世紀のアメリカ合衆国については、おそらく次のことが記憶に残るであろう。すなわち、そこには一つの知性を生み出す力があった。教養が熟しきって初めて備わる記憶の働きによって、いにしえの偉大な声の抑揚そのものまで響かせ、切れ味鋭い道具でなければなしえない徹底した批評の吟味に同時代の生活と思想をかけ、その分析の結果を、飾り気なく力のこもった言葉で述べる知性である。」
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: essay-head
+    section_id: essay
+    kind: heading
+    origin: source
+    source_text: FRENCH LITERATURE
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 15
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n15/mode/1up
+        source_sequence: 70
+        printed_page: '11'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-essay-head
+    translation_ja: フランス文学
+    translation_status: reviewed
+  - id: general-head
+    section_id: characteristics
+    kind: heading
+    origin: source
+    source_text: GENERAL CHARACTERISTICS
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 15
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n15/mode/1up
+        source_sequence: 71
+        printed_page: '11'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-general-head
+    translation_ja: 全般的な特色
+    translation_status: reviewed
+  - id: general-one
+    section_id: characteristics
+    kind: paragraph
+    origin: source
+    source_text: PROBABLY no other modern literature, not even English, has been so richly and continuously productive from the medieval period to the present day, and has exercised so wide an influence as that of France. It would seem worth while to become acquainted with this literature even through the medium of translation. Familiarity with some of the great French writers will prove rewarding in itself; it will also put one on guard against preconceived notions, and enable one to some extent to form a first hand estimate of a great national culture. Certain traditional English views of the French, not entirely obsolete even now, are so unfair as partly to justify the French suspicion of “perfidious Albion.” At the very moment when France of the classical period was producing a series of literary masterpieces, Dryden accused the French of “want of genius.” Coleridge says that the French judgment on Shakespeare is that “of monkeys, by some wonderful phenomenon, put into the mouths of people shaped like men.” This Coleridgean prejudice is echoed at times by our own Emerson.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 15
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n15/mode/1up
+        source_sequence: 72
+        printed_page: '11'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-general-one
+    translation_ja: 中世から今日に至るまで、フランスほど豊かな実りを絶えずもたらし、これほど広範な影響を及ぼしてきた近代文学は、おそらく英文学を含めてほかにはない。たとえ翻訳を通じてでも、この文学に親しむだけの値打ちはある。フランスの大作家の何人かをよく知ることは、それ自体が喜びであるうえ、先入観への用心を教え、一国の偉大な文化をいくぶんなりとも自分で見定める力を与えてくれる。イギリス人が古くからフランス人に抱いてきた見方のなかには、今もまったくは消えておらず、フランス人が「背信のアルビオン」とイギリスを疑うのもいくらか無理はないと思わせるほど不当なものがある。古典期のフランスがまさに次々と文学上の傑作を生み出していたその時に、ドライデンはフランス人には「天分が欠けている」と非難した。フランス人のシェイクスピア評についてコールリッジは、「猿の判断が、何か不思議な現象で、人間の形をした者どもの口から出てきたのだ」という。わが国のエマソンからも、時にはこのコールリッジ流の偏見のこだまが聞こえる。
+    translation_status: reviewed
+  - id: general-logic
+    section_id: characteristics
+    kind: paragraph
+    origin: source
+    source_text: Instead of viewing the French too exclusively from our own angle, we should strive to grasp those very merits in French literature which are not exhibited to the same degree in the literature of the English-speaking peoples. The first of these merits is that of clear and consistent thinking. This logicality is closely related to what Pascal, the great French religious philosopher and mathematician, calls the “spirit of geometry.” France has not only produced great abstract reasoners, from the scholastic philosophers of the Middle Ages down, but also eminent geometricians like Lagrange and Laplace. The two aptitudes, the geometrical and the logical, are combined in Descartes, the father of modern philosophy (1596-1650).
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 15
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n15/mode/1up
+        source_sequence: 73
+        pdf_page_end: 16
+        printed_page: '11'
+        printed_page_end: '12'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-general-logic
+    translation_ja: フランス人をひたすらこちら側の角度から眺めるのでなく、英語を話す諸国民の文学には同じ程度には見られない、まさにそうした長所をフランス文学のなかに捉えるよう努めたい。その第一は、明晰で筋の通った思考である。この論理性は、フランスの偉大な宗教哲学者で数学者でもあったパスカルが「幾何学の精神」と呼ぶものに近い。フランスは、中世のスコラ哲学者以来、抽象的推論の大家を生んできたばかりか、ラグランジュやラプラスのような優れた幾何学者も生んだ。幾何学と論理というこの二つの才を兼ね備えたのが、近代哲学の父デカルト（1596～1650）である。
+    translation_status: reviewed
+  - id: general-fence
+    section_id: characteristics
+    kind: paragraph
+    origin: source
+    source_text: To be sure, the French have often suffered, like the rest of us, from the “defects of their virtues.” Their undue confidence in logic reminds one at times of the character in Molière who had acquired a knowledge of fencing that enabled him “to kill a man by demonstrative reasoning,” and who is at last disarmed by his servant-girl with a broomstick. One may admit the occasional logical excess of the French mind and yet not prefer the English habit of “muddling through,” or acquiesce in the half ironical praise bestowed by Walter Bagehot on the English; namely, that “in real sound stupidity they are unrivalled.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 16
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n16/mode/1up
+        source_sequence: 74
+        printed_page: '12'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-general-fence
+    translation_ja: むろんフランス人も私たちと同じように、しばしば「長所の裏にある短所」に苦しんできた。彼らが論理に寄せる過度の信頼を見ていると、モリエールの劇中人物を思い出すことがある。剣術の心得を得て「論証によって人を殺せる」ようになったのに、とうとう女中に箒の柄で剣を叩き落とされてしまう男だ。フランス人の知性がときに論理に走りすぎることを認めても、だからといってイギリス流の「成りゆきまかせで何とか切り抜ける」やり方のほうを好む必要はないし、ウォルター・バジョットがイギリス人に捧げた半ば皮肉な賛辞、すなわち「まぎれもない筋金入りの愚かさにかけては並ぶものがない」という評を甘受する必要もない。
+    translation_status: reviewed
+  - id: general-prose
+    section_id: characteristics
+    kind: paragraph
+    origin: source
+    source_text: The French have not only displayed a love of logic but also of discriminating and artistic speech. As a result, French prose, especially since the seventeenth century, has achieved a general level of excellence that has not been equalled by any other modern literature. Here again, as always in human nature, the defect is close to the virtue. It has been said that “what is not clear is not French.” Unfortunately the deepest things in life are not clear and the too exclusive pursuit of clearness has resulted at times in France in superficiality.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 16
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n16/mode/1up
+        source_sequence: 75
+        pdf_page_end: 17
+        printed_page: '12'
+        printed_page_end: '13'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-general-prose
+    translation_ja: フランス人が愛してきたのは論理だけでなく、違いを細やかに言い分ける、芸術的な言葉遣いでもある。その結果、フランスの散文は、とりわけ十七世紀以来、全般にわたってほかのどの近代文学も及ばぬ高みに達した。ここでも、人間の性質の常として、短所は長所に隣り合う。「明晰でないものはフランス語ではない」といわれる。困ったことに、人生の最も深い事柄は明晰ではない。そしてひたすら明晰さを追い求めたために、フランスでは時としてものの見方が浅薄になった。
+    translation_status: reviewed
+  - id: general-criticism
+    section_id: characteristics
+    kind: paragraph
+    origin: source
+    source_text: The keen and sensitive intelligence of the French, in combination with their artistic sense, has given them preeminence in another field, that of literary criticism. “Critic-learning flourished most in France,” says Pope. This saying is as true of the period that has followed Pope as of the one that preceded him. The older type of criticism, which aimed primarily at judgment, culminated in Boileau, the chief critical figure of the second half of the seventeenth century; the modern type, which aims primarily at breadth of comprehension and sympathy, has a supreme exponent in Sainte-Beuve, the great critic of the century just past. England has never had either a Boileau or a Sainte-Beuve.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 17
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n17/mode/1up
+        source_sequence: 76
+        printed_page: '13'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-general-criticism
+    translation_ja: フランス人の鋭敏できめ細かな知性は、芸術的感覚と相まって、もう一つの領域、すなわち文芸批評においても彼らに首位を占めさせた。「批評の学がひときわ栄えたのはフランスであった」とポープはいう。この言葉は、彼以前の時代についてと同じほど、彼以後についても正しい。判断を下すことを第一の目的とした旧来の批評は、十七世紀後半の批評界の中心人物ボワローにおいて頂点に達した。理解と共感の幅を広げることを第一とする近代の批評には、過ぎたばかりの世紀の大批評家サント＝ブーヴという無比の体現者がいる。イギリスにはボワローもサント＝ブーヴも出たためしがない。
+    translation_status: reviewed
+  - id: general-three
+    section_id: characteristics
+    kind: paragraph
+    origin: source
+    source_text: 'As a result of the French clarity and logicality it is perhaps easier to trace in France than elsewhere the interplay, and at times conflict, of certain main conceptions of life from the Middle Ages to the present day. These main conceptions can be reduced to three: the religious, the humanistic and the naturalistic. One must, of course, allow for numerous sub-varieties of each conception and also keep in mind that a classification of this kind, if it is not to be misleading, must be used very flexibly. Practically, religion has in the Occident meant various types of Christianity, whereas humanism has appeared in greater or lesser degree in the varying conceptions of the gentleman. “Nothing is more certain,” says Burke, “than that our manners, our civilization and all the good things which are connected with manners and with civilization, have, in this European world of ours, depended for ages upon two principles; and were indeed the result of both combined; I mean the spirit of a gentleman, and the spirit of religion.”'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 17
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n17/mode/1up
+        source_sequence: 77
+        pdf_page_end: 18
+        printed_page: '13'
+        printed_page_end: '14'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-general-three
+    translation_ja: フランス人のこうした明晰さと論理性のために、中世から現在まで、いくつかの主要な人生観が互いに働きかけ、ときには衝突してきた跡をたどることは、おそらくほかの国よりもフランスにおいて容易である。主要な人生観は三つに絞られる。宗教的なもの、人文主義的なもの、自然主義的なものだ。むろん、それぞれに数多くの変種があることを認めなければならず、この種の分類は、きわめて柔軟に用いなければ誤解を招くことも忘れてはならない。実際上、西洋で宗教といえばさまざまな形のキリスト教を意味してきたが、人文主義のほうは、時とともに変化する紳士像のなかに濃淡さまざまに現れてきた。バークはいう。「このヨーロッパの世界において、われわれの礼節も、文明も、礼節と文明に結びつく一切のよきものも、長い歳月にわたって二つの原理に支えられ、実にその両者が合わさって初めて生じた、ということほど確かな事実はない。私がいうのは紳士の精神と宗教の精神とである。」
+    translation_status: reviewed
+  - id: general-naturalism
+    section_id: characteristics
+    kind: paragraph
+    origin: source
+    source_text: Naturalism does not become a major factor until the sixteenth century and does not threaten to overthrow the religious and humanistic points of view until the eighteenth century.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 18
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n18/mode/1up
+        source_sequence: 78
+        printed_page: '14'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-general-naturalism
+    translation_ja: 自然主義が大きな力になるのは十六世紀になってからのことであり、宗教と人文主義の立場を覆しかねない勢いを見せるのはようやく十八世紀になってからである。
+    translation_status: reviewed
+  - id: medieval-head
+    section_id: medieval
+    kind: heading
+    origin: source
+    source_text: THE MEDIEVAL PERIOD
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 18
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n18/mode/1up
+        source_sequence: 79
+        printed_page: '14'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-medieval-head
+    translation_ja: 中世
+    translation_status: reviewed
+  - id: medieval-knight
+    section_id: medieval
+    kind: paragraph
+    origin: source
+    source_text: The medieval outlook on life was, it is scarcely necessary to say, predominantly religious. The Christianity of the period, in theory at least, was not satisfied with anything short of the renunciation of the world, and found its embodiment in the saint. Even in the knightly and chivalric ideal of the Middle Ages the religious element was more marked than in the ideal of the gentleman that has prevailed at other periods. There also appears at times in the medieval knight an element of romantic extravagance—the element that Cervantes satirized in his Don Quixote.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 18
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n18/mode/1up
+        source_sequence: 80
+        pdf_page_end: 19
+        printed_page: '14'
+        printed_page_end: '15'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-medieval-knight
+    translation_ja: 中世の人生観は、いうまでもないが、主として宗教的であった。当時のキリスト教は、少なくとも理論の上では、現世を捨てるのでなければ満足せず、その体現者を聖人に見いだした。中世の騎士と騎士道の理想にすら、他の時代に行われた紳士の理想よりも宗教的要素が色濃い。また中世の騎士には、ときに空想に駆られた度はずれなところが顔を出す。セルバンテスが『ドン・キホーテ』で風刺したのはそれである。
+    translation_status: reviewed
+  - id: medieval-spirit
+    section_id: medieval
+    kind: paragraph
+    origin: source
+    source_text: The crusading spirit. Medieval France had poets of no mean merit, from the unknown author of the epic, Song of Roland (twelfth century), with its ideal of almost superhuman courage and knightly devotion, to Villon (fifteenth century), with his poignant sense of the evanescence of all things human. No work is, however, found in French medieval literature which, like the Divine comedy of Dante, gives adequate expression to the religious aspiration of the age. That this aspiration was not lacking in France is evident from its great cathedrals. One important aspect of the Middle Ages is, however, fully reflected in French literature—the crusading spirit. The French have perhaps more than any other people been animated by this spirit. In the Middle Ages they crusaded in the name of God, in the great Revolution and later they have crusaded in the name of humanity. The relation of the crusading spirit, in any of its forms, to genuine Christianity would seem remote, at least if one accept the principle that the things of God and the things of Caesar should be kept separate; for the essence of the crusading spirit is to confound them, to seek to achieve some spiritual good by collective action in the secular order. The Crusades had important results, but these results were political, economic and cultural rather than primarily religious.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 19
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n19/mode/1up
+        source_sequence: 81
+        pdf_page_end: 20
+        printed_page: '15'
+        printed_page_end: '16'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-medieval-spirit
+    translation_ja: 十字軍の精神。中世フランスには優れた詩人がいた。超人的とさえいえる勇気と騎士の献身を理想とする叙事詩『ロランの歌』（十二世紀）の作者不詳の詩人から、人間に属するものはことごとく過ぎ去るという痛切な感覚をもつヴィヨン（十五世紀）にまで及ぶ。しかし時代の宗教的な希求を、ダンテの『神曲』のように余すところなく表現した作品は、フランスの中世文学には見当たらない。フランスにその希求が欠けていなかったことは、壮麗な大聖堂を見ればわかる。とはいえ、中世の重要な一面でフランス文学に十分映し出されているものがある。十字軍の精神である。おそらく他のどの国民にもましてフランス人はこの精神に動かされてきた。中世には神の名のもとに、大革命の際には、またそれ以後にも、人類の名のもとに聖戦に乗り出した。いかなる形をとろうとも、十字軍の精神と真のキリスト教とのあいだには、かなりの隔たりがあるように思われる。少なくとも、神のものとカエサルのものは区別すべきだという原則を認めるなら、そういわねばならない。この二つを混同し、現世の秩序のなかで集団の行動によって何らかの霊的な善を達成しようとするのが、十字軍の精神の本質だからである。十字軍は重大な結果をもたらしたが、その結果は第一に宗教的というよりは、政治的、経済的、文化的なものであった。
+    translation_status: reviewed
+  - id: medieval-chronicles
+    section_id: medieval
+    kind: paragraph
+    origin: source
+    source_text: One can reach one’s own conclusions as to the relation of the Crusades to religion by reading the Chronicles of Villehardouin, who took part in the Fourth Crusade (1202-1204), and of Joinville, who participated in the first Crusade of Saint Louis (1248–1254). In Villehardouin’s account of the conquest of Constantinople the reader is more conscious of the crusaders’ push for power and sheer lust of adventure than of their zeal for religion. Religion plays a somewhat larger role in Joinville’s narrative. He himself displays admirable knightly virtues. As for Saint Louis, King of France, he is so presented as to make clear why the Church has deemed him worthy of canonization.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 20
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n20/mode/1up
+        source_sequence: 82
+        printed_page: '16'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-medieval-chronicles
+    translation_ja: 十字軍と宗教の関係については、第四回十字軍（1202～1204）に加わったヴィルアルドゥアンと、聖ルイが最初に率いた十字軍（1248～1254）に従ったジョワンヴィルの『年代記』を読めば、読者は自分で判断を下せる。ヴィルアルドゥアンのコンスタンティノープル征服の記述を読むと、十字軍士たちの信仰の熱意よりも、権力へと突き進む姿と、冒険に対するむき出しの渇望とがいっそう強く感じられる。ジョワンヴィルの物語では、宗教の果たす役割がいくらか大きい。彼自身もみごとな騎士の徳を示す。フランス王聖ルイについていえば、教会がなぜこの人を列聖にふさわしいとしたかが、その描写からおのずとわかる。
+    translation_status: reviewed
+  - id: box-crusades
+    section_id: medieval
+    kind: paragraph
+    origin: source
+    source_text: 'Memoirs of the Crusades
+
+      By Villehardouin and Joinville'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 20
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n20/mode/1up
+        source_sequence: 83
+        printed_page: '16'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-box-crusades
+    translation_ja: '『十字軍回想録』
+
+      ヴィルアルドゥアン、ジョワンヴィル著'
+    translation_status: reviewed
+  - id: medieval-protest
+    section_id: medieval
+    kind: paragraph
+    origin: source
+    source_text: A tale of protest. The otherworldliness encouraged by the Church led to an occasional protest in the Middle Ages themselves. One may read a protest of this kind in one of the most attractive tales that has come down to us from medieval France—Aucassin and Nicolette.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 20
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n20/mode/1up
+        source_sequence: 84
+        printed_page: '16'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-medieval-protest
+    translation_ja: 異議を唱える物語。教会が奨励した来世本位の考えに対しては、中世そのものにおいてもときおり異議が上がった。その一つを、中世フランスから伝わる最も魅力的な物語の一つ、『オーカッサンとニコレット』に読むことができる。
+    translation_status: reviewed
+  - id: box-aucassin
+    section_id: medieval
+    kind: paragraph
+    origin: source
+    source_text: Aucassin and Nicolette
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 20
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n20/mode/1up
+        source_sequence: 85
+        printed_page: '16'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-box-aucassin
+    translation_ja: 『オーカッサンとニコレット』
+    translation_status: reviewed
+  - id: medieval-quote
+    section_id: medieval
+    kind: paragraph
+    origin: source
+    source_text: “In Paradise what have I to do?” says the hero of this tale. “I care not to enter, but only to have Nicolette, my very sweet friend, whom I love so dearly well. For into Paradise go none but such people as I will tell you of. There go those aged priests, and those old cripples, and the maimed who all day long and all night cough before the altars; . . . Such as these enter into Paradise, and with them I have nought to do. But in Hell will I go. For to Hell go the fair clerks and the fair knights who are slain in the tourney and the great wars . . . With them will I go. And there go the fair and courteous ladies, who have friends, two or three, together with their wedded lords. And there pass . . . harpers and minstrels and the happy of the world. With these will I go, so only that I have Nicolette, my very sweet friend, by my side.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 20
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n20/mode/1up
+        source_sequence: 86
+        pdf_page_end: 21
+        printed_page: '16'
+        printed_page_end: '17'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-medieval-quote
+    translation_ja: 「天国になんぞ何の用がある」と物語の主人公はいう。「そこに入ることなど私は望まない。心からいとしく思う恋人、わがニコレットさえいてくれればよい。だって天国に行くのは、いまからいって聞かせるような連中ばかりなのだ。あそこには年老いた司祭たちも、足の萎えた老人たちも、手足を損じて昼も夜も祭壇の前で咳をしている者たちも行く。……そんな人たちが天国に入るのだし、私にはなんの縁もない。それより私は地獄へ行こう。地獄へ行くのは見目のよい学僧や、馬上試合や大いくさで命を落とした美しい騎士たちだから。……私は彼らと行く。そしてそこへ行くのは、結婚した夫のほかに恋人を二人三人ともっている、優雅で美しい貴婦人たちなのだ。さらには……竪琴弾きや吟遊詩人や、この世の楽しみを知る者たちもそこへ行く。私はそういう人たちと行こう。ただ、いとしい恋人ニコレットが私のかたわらにいてくれさえすれば。」
+    translation_status: reviewed
+  - id: renaissance-head
+    section_id: renaissance
+    kind: heading
+    origin: source
+    source_text: THE RENAISSANCE
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 21
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n21/mode/1up
+        source_sequence: 87
+        printed_page: '17'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-renaissance-head
+    translation_ja: ルネサンス
+    translation_status: reviewed
+  - id: rebirth-head
+    section_id: rebirth
+    kind: heading
+    origin: source
+    source_text: Sixteenth Century “Rebirth”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 21
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n21/mode/1up
+        source_sequence: 88
+        printed_page: '17'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-rebirth-head
+    translation_ja: 十六世紀の「再生」
+    translation_status: reviewed
+  - id: renaissance-protest
+    section_id: rebirth
+    kind: paragraph
+    origin: source
+    source_text: The effective protest against the medieval self-denial and belittlement of the natural man did not come until the Renaissance (literally rebirth). An essential aspect of this rebirth was the revival of the classic literature of Greece and Rome in which the men of the time sought models of humanity in opposition to the excess of divinity that had marked the Middle Ages.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 21
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n21/mode/1up
+        source_sequence: 89
+        printed_page: '17'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-renaissance-protest
+    translation_ja: 中世の自己否定と、生来の人間を低く見る態度に対する異議が実際に力をもったのは、ルネサンス（文字どおりには再生）に至ってからだった。この再生の重要な一面は、ギリシア・ローマの古典文学の復興である。当時の人々は、中世の特色であった神的なものへの過度な傾斜に対し、そこに人間らしさの範を求めた。
+    translation_status: reviewed
+  - id: rabelais
+    section_id: rebirth
+    kind: paragraph
+    origin: source
+    source_text: 'Rabelais. The Renaissance is in France, as in other countries, a vast and confused movement. There is a tendency in certain quarters to throw off all controls and permit man’s natural faculties to expand freely. An example of this expansiveness of the early Renaissance in France is Rabelais, whose tale of mythical giants (Pantagruel, etc.) began to appear in 1533. This work has been described as an “enigma”: one portion of it has such verbal felicity and genuine human breadth that it is the delight of the discriminating; another and even larger portion is, as a result of its grossness, the joy of the rabble. The epithet Rabelaisian has come to connote a sheer animal exuberance.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 21
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n21/mode/1up
+        source_sequence: 90
+        pdf_page_end: 22
+        printed_page: '17'
+        printed_page_end: '18'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-rabelais
+    translation_ja: ラブレー。フランスでも、ほかの国々と同様、ルネサンスは広大で雑然とした運動である。一部には制約を一切投げ捨て、人間に生来そなわる能力を自由に伸ばそうとする傾向が見られる。フランスの初期ルネサンスにおけるこうした伸びやかさを体現するのがラブレーで、その架空の巨人たちの物語（『パンタグリュエル』など）は1533年から刊行された。この作品は「謎」と呼ばれたことがある。一方では言葉の運びの妙と、真に人間的な幅の広さとが目の肥えた読者を喜ばせるのに、他方、作品のさらに大きな部分は、下品さゆえに群衆を喜ばせる。「ラブレー風」という形容には、むき出しの動物的な活力という意味合いが生まれた。
+    translation_status: reviewed
+  - id: montaigne
+    section_id: rebirth
+    kind: paragraph
+    origin: source
+    source_text: Montaigne. If Rabelais, the chief French prose writer of the first half of the sixteenth century, is an individualist in the sense that he encourages a free unfolding of man’s capacities, Montaigne, the chief prose writer of the second half of the century, is also highly individualistic. He is at bottom, however, less expansive than Rabelais. Men were becoming aware in his time of the dangers of an unchecked individualism, especially in matters of religion. France was being drenched with blood during this period by Catholic and Protestant factions, all about equally intolerant.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 22
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n22/mode/1up
+        source_sequence: 91
+        printed_page: '18'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-montaigne
+    translation_ja: モンテーニュ。十六世紀前半のフランスを代表する散文家ラブレーが、人間の能力を自由に開花させることを勧めるという意味で個人主義者なら、後半を代表する散文家モンテーニュもきわめて個人主義的である。ただし根はラブレーほど奔放でない。彼の時代には、歯止めのない個人主義の危険が、とりわけ宗教に関して人々に見えるようになっていた。この時期のフランスを血で染めたのは、どの派も似たりよったりに不寛容な、カトリックとプロテスタントの党派であった。
+    translation_status: reviewed
+  - id: montaigne-skeptic
+    section_id: rebirth
+    kind: paragraph
+    origin: source
+    source_text: To every form of fanaticism Montaigne opposes a sceptical attitude. He has indeed frequently been regarded as a pure sceptic. He refused even to affirm his doubt, taking as his motto “What do I know?” This scepticism may, however, be exaggerated. It is in part a humanistic attempt to restore the balance, a protest against the “horrible mania of certainty” that he saw prevailing about him. Superficially Montaigne often seems only an amiable egotist mainly concerned with bestowing his idiosyncrasies upon us. He is, however, less whimsical than he appears. One may even question whether essayists who are really whimsical—Charles Lamb, for example—are of his true literary posterity. When one penetrates more deeply into his spirit one finds that he is capable, if not of a religious, at least of a humanistic affirmation.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 22
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n22/mode/1up
+        source_sequence: 92
+        pdf_page_end: 23
+        printed_page: '18'
+        printed_page_end: '19'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-montaigne-skeptic
+    translation_ja: あらゆる狂信に対して、モンテーニュは懐疑の態度で臨む。事実、彼は徹底した懐疑論者と見なされることが多かった。自分の疑いを断言することすら拒み、「私は何を知っているか」を座右の銘にしたのである。だがこの懐疑は強調しすぎると誤る。それは一面、均衡を取り戻そうとする人文主義者の試みであり、彼の周囲を席巻していた「確実であろうとする恐ろしい熱狂」への抗議である。表面だけを見れば、モンテーニュは人好きのする自己中心家にすぎず、変わった自分の癖をこちらに披露するのが主な関心のように見えることが多い。しかし見かけほど気まぐれな人ではない。たとえばチャールズ・ラムのような、心底から気まぐれな随筆家を、本当に彼の文学上の後継者と呼べるかさえ疑わしい。彼の精神にさらに深く分け入れば、宗教によってとまではいかずとも、少なくとも人文主義の立場から積極的に肯定できるものをもっていることがわかる。
+    translation_status: reviewed
+  - id: montaigne-essays
+    section_id: rebirth
+    kind: paragraph
+    origin: source
+    source_text: The Essays, though rightly regarded as one of the most original works of modern times, are largely composed, one should note, of classical quotations. With the help of the classics, above all of the Latin classics, Montaigne is working out a standard of what a man should be if he is to be truly human. He is on the side of the man who accepts this standard rather than of the man who develops a more or less freakish originality. “To my thinking,” he says, “the finest lives are those that conform to the common model without anything astonishing or extravagant.” Such utterances look forward to the ideal of the gentleman that was to prevail in France during the neo-classic period. This ideal, though having points of contact with the chivalric ideal, is more definitely humanistic. The gentleman of this type is on his guard against every form of excess and one-sidedness. He avoids everything that savors of the pedant and the specialist, even at the risk of falling into a polite superficialty. It is difficult for us, living as we do in an age of triumphant specialism, to recover this point of view. There can be no sharper contrast than that between the neo-classic maxim that “the gentleman is he who does not plume himself on anything” and the saying, sometimes heard in American business circles, that “the man who knows two things is damned.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 23
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n23/mode/1up
+        source_sequence: 93
+        pdf_page_end: 24
+        printed_page: '19'
+        printed_page_end: '20'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-montaigne-essays
+    translation_ja: 『エセー』が近代で最も独創的な著作の一つと評されるのはもっともだが、その相当部分が古典からの引用でできていることには注意したい。モンテーニュは古典、とりわけラテンの古典を助けにして、人が真に人間らしくあるためにはいかにあるべきかという規範を練り上げている。彼が味方するのは、多かれ少なかれ奇抜な独創性を伸ばす人よりも、その規範を受け入れる人のほうである。「私の考えでは」と彼はいう。「最も立派な生涯とは、何一つ人を驚かせることも、度をはずすこともなく、共通の手本にかなうものだ。」こういう発言は、新古典主義期のフランスで優勢となる紳士の理想を先取りしている。この理想は騎士道の理想との接点をもちつつも、より明確に人文主義的である。この種の紳士は、あらゆる行きすぎと偏りに警戒する。たとえ上品な皮相さに陥るおそれがあっても、学者ぶったところ、専門家めいたところはすべて避ける。専門分化が勝利を収めた時代に生きる私たちにとって、こういう見方を取り戻すのは難しい。「紳士とは、何ごとも得意がってひけらかさない人のことだ」という新古典主義の格言と、アメリカの実業界でときどき耳にする「二つのことを知っている男はもうおしまいだ」という言葉ほど、くっきり対照をなすものはあるまい。
+    translation_status: reviewed
+  - id: box-essays
+    section_id: rebirth
+    kind: paragraph
+    origin: source
+    source_text: 'Essays
+
+      By Michel de Montaigne'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 23
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n23/mode/1up
+        source_sequence: 94
+        printed_page: '19'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-box-essays
+    translation_ja: '『エセー』
+
+      ミシェル・ド・モンテーニュ著'
+    translation_status: reviewed
+  - id: montaigne-style
+    section_id: rebirth
+    kind: paragraph
+    origin: source
+    source_text: The style of Montaigne is in its own way a creation of genius. It is above all vividly metaphorical. “Cut these words,” says Emerson, who has, in Representative men, written one of the best critiques of Montaigne, “and they would bleed; they are vascular and alive.” Montaigne’s prose, however, is still remote from modern French prose, the standards of which were elaborated later. If we are to trace the outer form of French neo-classicism and not merely its inner spirit, we need to take account of the efforts of Ronsard and the group of poets and scholars known as the Pléiade. This group, writing towards the middle of the sixteenth century, desired to substitute the imitation of classical models for the medieval literary forms which seemed to them lacking in distinction and nobility.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 24
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n24/mode/1up
+        source_sequence: 95
+        printed_page: '20'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-montaigne-style
+    translation_ja: モンテーニュの文体は、それ自体一つの天才的創造である。何にもましてその比喩が生き生きとしている。『代表的人物』にモンテーニュ論の傑作の一つを書いたエマソンはいう。「これらの言葉に切りつけてみよ。きっと血が出る。血管が通い、生きているのだから。」しかしモンテーニュの散文は、のちに規範が整えられた近代フランス散文からはまだ遠い。フランス新古典主義の内面の精神ばかりでなくその外形をもたどろうと思うなら、ロンサールと、プレイヤード派として知られる詩人・学者の一団の働きを考慮に入れなければならない。十六世紀半ばに執筆したこの人々は、気品と高貴さに欠けると見た中世の文学形式に代えて、古典の範を模倣しようと望んだ。
+    translation_status: reviewed
+  - id: malherbe
+    section_id: rebirth
+    kind: paragraph
+    origin: source
+    source_text: Malherbe. The later classicists looked upon the members of the Pléiade as at once too slavish in their imitation of the ancients and too disrespectful of usage; in other words, as too individualistic, above all in their coining of words. The chief representative of this more rigorous and also less imaginative type of classicism is Malherbe (1556-1628). The success of the “reform” he initiated made plain that the expansive Renaissance was definitely giving way to an era of concentration. Malherbe was a minute technician. In matters of vocabulary he defended tradition, as embodied in usage, with a puristic strictness that threatened to impoverish the French language. The work of this “tyrant of words and syllables,” as he was termed by a contemporary, was continued by the Academy (founded in 1635), and has left its stamp on French prose at least as much as on French poetry. In one’s total estimate of Malherbe and his reform, one should remember how admirable is the tradition of prose that he helped to establish. It is also well to keep in mind that he counted among his admirers La Fontaine (1621–1695), perhaps the most poetical of all French poets, whose Fables at their best combine an exquisite finish of form with an effect of perfect ease and spontaneity.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 25
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n25/mode/1up
+        source_sequence: 96
+        printed_page: '21'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-malherbe
+    translation_ja: マレルブ。後世の古典主義者がプレイヤード派に見たのは、古人をまねる際のあまりの盲従と、慣用に対するあまりの軽視とであった。言い換えれば、とりわけ造語において、個人の裁量に頼りすぎていたのである。いっそう厳格で、かつ想像力にも乏しい古典主義を代表するのが、マレルブ（1556～1628）である。彼が始めた「改革」の成功によって、拡張へ向かったルネサンスが決定的に集中の時代へ席を譲りつつあることが明らかになった。マレルブは細部をおろそかにしない技巧家だった。語彙の問題では、慣用に結晶した伝統をあくまで守ったが、その純粋主義の厳しさはフランス語を貧しくするおそれもあった。同時代人が「語と音節の暴君」と呼んだこの人の事業は、1635年創設のアカデミーに継承され、フランスの詩に劣らぬほど散文にも刻印を残している。マレルブとその改革を総体として評価するには、彼が確立に手を貸した散文の伝統がいかに見事かを忘れてはならない。彼の賛美者のうちに、フランスの詩人のなかでおそらく誰よりも詩人らしいラ・フォンテーヌ（1621～1695）がいたことも心に留めてよい。その『寓話』の最も優れたものでは、繊細に磨き上げられた形式が、いかにも自在でおのずから湧き出したような印象と一つに結ばれている。
+    translation_status: reviewed
+  - id: centralization
+    section_id: rebirth
+    kind: paragraph
+    origin: source
+    source_text: Malherbe reflected in the literary domain the same need for centralized authority, for order and discipline, that Henry IV represented in the field of politics. One may trace a parallel, not merely between Malherbe and Henry IV, but between the Academy and Richelieu, and finally between Boileau and Louis XIV. In both literature and politics there is a progressive triumph of the general sense of the community over the private sense of the individual. The effect aimed at and actually achieved in the classic age is that of a majestic unity. Cultivated Frenchmen had prepared the way for this unity by getting together on the essentials of humanism and religion. In the literal sense of the word, they had worked out a convention.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 25
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n25/mode/1up
+        source_sequence: 97
+        pdf_page_end: 26
+        printed_page: '21'
+        printed_page_end: '22'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-centralization
+    translation_ja: 政治の領域ではアンリ四世が求めた権威の集中、秩序と規律を、文学の領域で同じように求めたのがマレルブである。マレルブとアンリ四世の間だけでなく、アカデミーとリシュリュー、最後にボワローとルイ十四世との間にも対応をたどることができる。文学と政治のいずれにおいても、共同体の共通感覚が個々人の私的な感覚にしだいに打ち勝っていく。古典期に目標とされ、実際に達成されたのは、堂々たる統一という効果であった。教養あるフランス人たちは、人文主義と宗教の根本に関して意見を一つにすることで、この統一の下地をつくっていた。彼らは、文字どおりの意味で、一つの「取り決め」を作り上げていたのである。
+    translation_status: reviewed
+  - id: convention
+    section_id: rebirth
+    kind: paragraph
+    origin: source
+    source_text: For several generations past the world has been in revolt against conventions. It has been said of our radicals that their only convention is that there shall be no more conventions. Our prime interest is not in the element of unity in things but in the element of variety and change. It is therefore difficult—and also very salutary—for us to enter into the spirit of an age that imposed a pattern upon life with reference to definite standards and acted restrictively on the individual in so far as he tended to depart from the established norm.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 26
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n26/mode/1up
+        source_sequence: 98
+        printed_page: '22'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-convention
+    translation_ja: ここ数世代、世界は慣習というものに反抗してきた。わが国の急進派に唯一の取り決めがあるとすれば、それは今後いっさい取り決めを設けないというものだ、といわれている。私たちの関心をまず引くのは、物事の統一の面ではなく、多様さと変化の面である。したがって私たちには、明確な基準に照らして人生に一定の型を与え、既定の規範から外れようとするかぎりで個人を制約した時代の精神に入り込むことは難しい。同時に、それは私たちのためになることでもある。
+    translation_status: reviewed
+  - id: seventeenth-head
+    section_id: seventeenth
+    kind: heading
+    origin: source
+    source_text: The Seventeenth Century
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 26
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n26/mode/1up
+        source_sequence: 99
+        printed_page: '22'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-seventeenth-head
+    translation_ja: 十七世紀
+    translation_status: reviewed
+  - id: realism
+    section_id: seventeenth
+    kind: paragraph
+    origin: source
+    source_text: 'Nowadays the person who regards the imposition of any definite pattern upon life as arbitrary sets up as a “realist.” The more advanced realists of the modern type can discover in life only a “cluttered incoherency.” But in the seventeenth century, when men talked of “reason,” “truth” and “nature,” what they meant was conformity to the reigning convention, based finally on the assertion of an abiding element in man. Their realism was humanistic and religious; whereas the realism of the modern, who sees in man only one phenomenon among other phenomena, may be designated as naturalistic. When Boileau says: “Let nature be your only study,” he means not merely normal human nature but this nature chiefly in its polite and urban aspects. Literary revolutions, one may remark in passing, may be traced above all in the shifting meanings of the word nature.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 26
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n26/mode/1up
+        source_sequence: 100
+        pdf_page_end: 27
+        printed_page: '22'
+        printed_page_end: '23'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-realism
+    translation_ja: 今日では、人生に一定の型を押しつけるのはどんな場合にも恣意的だと考える人が、「リアリスト」をもって任じる。近代型のリアリストのなかで最も先を行く人々の目には、人生とは「とり散らかった、つじつまの合わぬもの」でしかない。しかし十七世紀の人々が「理性」「真理」「自然」という言葉を口にしたとき、彼らが意味していたのは、行きわたっている慣習に合致することで、その慣習の根底には、人間のなかに変わらぬ何かがあるという確信があった。彼らのリアリズムは人文主義的かつ宗教的だったのに対し、人間も数ある現象の一つとしか見ない近代人のリアリズムは、自然主義的と呼べるだろう。ボワローが「ただ自然のみを学べ」というとき、単に正常な人性一般を意味するのではなく、主としてその礼儀正しく洗練された側面を指している。ついでながら、文学上の革命は、何よりも「自然」という語の意味が移り変わるさまに跡をたどることができる。
+    translation_status: reviewed
+  - id: descartes
+    section_id: seventeenth
+    kind: paragraph
+    origin: source
+    source_text: To be sure, the strong naturalistic current that set in with the Renaissance runs through the seventeenth century, even if at times it is forced underground. There was during this period no lack of free thinkers (known as “libertines”) and even of downright atheists. No other century, indeed, offers such a curious interplay, often in the same individual, of religious, humanistic and naturalistic elements, as the seventeenth. An interplay of this kind is found in Descartes, whose paramount place in modern philosophy I have already mentioned. Descartes’ main influence, however, has been on the side of naturalism. He encouraged men to turn from the past to the future and so prepared the way for the doctrine known in the eighteenth century as “perfectibility” and in our own day as “progress.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 27
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n27/mode/1up
+        source_sequence: 101
+        pdf_page_end: 28
+        printed_page: '23'
+        printed_page_end: '24'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-descartes
+    translation_ja: もっとも、ルネサンスに始まった自然主義の強い流れは、ときに地下に押しこめられながらも十七世紀を貫いている。この時期にも自由思想家（「リベルタン」と呼ばれた）には事欠かず、はっきりした無神論者さえ少なくなかった。実際、しばしば一人の人間のなかでさえ、宗教、人文主義、自然主義の要素がこれほど不思議に作用しあう世紀はほかにない。先に近代哲学に占める比類ない地位に触れたデカルトにも、このような作用が見られる。ただし彼の影響が最も大きかったのは自然主義の側である。人々の目を過去から未来へ向けるよう促して、十八世紀には「完全化可能性」、今日では「進歩」と呼ばれる説への道を開いたのだ。
+    translation_status: reviewed
+  - id: pascal-science
+    section_id: seventeenth
+    kind: paragraph
+    origin: source
+    source_text: Pascal. An even more striking example of the interplay of naturalistic, humanistic and religious elements is found in Blaise Pascal (1623-1662), who, more than any other one person, may be regarded as the founder of modern French prose. Few writers, ancient or modern, give one the sense of sheer genius to the same degree as Pascal. He had, when still in his early twenties, attained eminence as a mathematician, a physicist and an inventor. As an instance of his practical bent, one may cite his arithmetical or adding machine. His best known experiments are those that determined the weight of the atmosphere. As a man of science Pascal tends to depart as little as possible from positive observation. He does not, like Descartes, indulge in ambitious hypothesis, in an attempt, for example, to work out a mechanical formula that will embrace the whole of nature. He prefers, in short, the intuitive to the abstract.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 28
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n28/mode/1up
+        source_sequence: 102
+        printed_page: '24'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-pascal-science
+    translation_ja: パスカル。自然主義と人文主義と宗教の諸要素の交錯は、ブレーズ・パスカル（1623～1662）においていっそう鮮やかに見える。近代フランス散文の創始者の名が誰か一人にふさわしいとすれば、それはこの人であろう。古今を通じて、パスカルほど天才そのものに触れる思いをさせる著作家は少ない。彼は二十代も前半にして、すでに数学者、物理学者、発明家として卓越していた。実際に役立つものへ向かう性向の例には、彼の計算機、すなわち加算機が挙げられる。最もよく知られた実験は、大気の重さを確かめたものである。科学者としてのパスカルは、実証的な観察からできるだけ離れないようにしている。デカルトのように壮大な仮説にふけり、たとえば全自然を包摂する力学的な公式を立てようとすることはない。要するに、抽象よりも直観を好むのである。
+    translation_status: reviewed
+  - id: pascal-religion
+    section_id: seventeenth
+    kind: paragraph
+    origin: source
+    source_text: The same preference for intuition appears in his dealings with humanism and religion. About 1650 he came in contact with certain men of the world in whom the influence of Montaigne was combined with that of the drawing-rooms and the ladies who presided over them. He was thus initiated into the new politeness and urbanity. The poise of the gentleman of this type is based upon an intuition, a fine tact or perception that Pascal himself terms the “spirit of finesse.” But he finally came to feel the need of a still deeper intuition, and on the twenty-third of November, 1654, this came to him in the form of a sudden conversion. An account of this conversion was at his death found sewn into the lining of his doublet. Henceforth he sacrificed both science and humanism to religion. He condemned those who delved too deeply into the secrets of nature, and also affirmed that the mere gentleman may mask his ego, but that he does not get rid of it. The religion he had thus embraced was known as Jansenism, from Jansen, Bishop of Ypres, who had revived in an extremely austere form the Pauline and Augustinian doctrine of divine grace. We are reminded of our own Jonathan Edwards and his sermon “God glorified in man’s dependence.” Pascal’s type of religion was so austere that it brought him into conflict not merely with the “libertines” but with those who, while remaining in the Church, sought to dissimulate the gap between supernatural religion and the instincts of the natural man. The Jesuits in particular were accused of so dealing with “cases” of conscience as to make religion unduly easy for their penitents; of “putting cushions under the elbows of sinners.” Pascal attacked the relaxed morality of the casuists in his Letters written to a provincial, a masterpiece of irony and polemical wit, still unsurpassed as a model of French prose.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 28
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n28/mode/1up
+        source_sequence: 103
+        pdf_page_end: 29
+        printed_page: '24'
+        printed_page_end: '25'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-pascal-religion
+    translation_ja: 直観を好むこの同じ性向は、人文主義や宗教への接し方にも現れている。1650年ごろ彼は、モンテーニュに感化されると同時に、社交界のサロンとそれを主宰する女性たちの感化をも受けた、何人かの世慣れた人物と交わった。こうして新しい礼節と、世慣れた洗練を身につけたのである。この種の紳士の落ち着きは、一種の直観、繊細な機微をつかむ感覚に基づく。パスカル自身が「繊細の精神」と名づけたのがそれだ。しかし遂には、なお深い直観が必要だと感じるようになり、1654年11月23日、その直観は不意の回心という形で彼を訪れた。その体験を記したものが、死後、彼の上着の裏地に縫いこまれているのが見つかった。以後は科学も人文主義も宗教のために犠牲にした。自然の秘密をあまり深く探ろうとする者を非難し、また単なる紳士は自我を覆い隠せても、自我をなくすことはできないと断じた。彼がこうして帰依した信仰は、イープルの司教ヤンセンにちなんでジャンセニスムと呼ばれた。ヤンセンは神の恩寵をめぐるパウロとアウグスティヌスの教えを、きわめて厳格な形で復興させたのである。わが国のジョナサン・エドワーズとその説教「人間が神に依存することにおいて神は栄光を受ける」が思い出される。パスカルの信仰はあまりに峻厳で、「リベルタン」とぶつかったばかりか、教会にとどまりながら、超自然の宗教と生来の人間の本能との隔たりを目立たなくしようとした人々とも衝突した。とりわけイエズス会士は、良心にかかわる個々の「事例」の扱い方が、告解に来る者にとって宗教を不当にたやすいものにしている、「罪びとの肘の下に座布団を入れてやっている」と非難された。パスカルは『田舎の友人に宛てた手紙（プロヴァンシアル）』で、こうした決疑論者の弛緩した道徳を攻撃した。皮肉と論争の機知の傑作であり、フランス散文の模範として今もこれに勝るものはない。
+    translation_status: reviewed
+  - id: pensees
+    section_id: seventeenth
+    kind: paragraph
+    origin: source
+    source_text: Pascal devoted the latter part of his life to writing a Defence of Christianity, but died in his thirty-ninth year before completing it. The fragments of this Defence that were found among his papers are known as the Thoughts, a work at once profound and poignant, that has retained and is likely to retain its appeal through all changes of literary fashion and religious belief.*
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 30
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n30/mode/1up
+        source_sequence: 104
+        printed_page: '26'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-pensees
+    translation_ja: パスカルは晩年をキリスト教の『弁証論』の執筆に捧げたが、完成を見ず、三十九歳を迎える年に没した。遺稿のなかにあったこの『弁証論』の断片が、『パンセ』として知られている。深遠であると同時に胸を刺すこの著作は、文学の流行や信仰がどう変わろうとも訴える力を保ってきたし、今後も保つにちがいない。*
+    translation_status: reviewed
+  - id: pensees-note-body
+    section_id: seventeenth
+    kind: note_body
+    origin: source
+    source_text: '*Unfortunately no single English translation of Pascal’s Thoughts is in print in this country. Until recently it was available in the Temple Classics series. It is included in Volume 48 of Harvard Classics, which may be found at many libraries. Brief extracts from the Thoughts are included in Harper''s anthology of prose (see note at end of the reading course). If a copy of the Thoughts is accessible, the reader will do well to read it in connection with this study.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 30
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n30/mode/1up
+        source_sequence: 105
+        printed_page: '26'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-pensees-note-body
+    translation_ja: '*残念ながら、当国でいま刊行されているパスカル『パンセ』の単行の英訳は一つもない。最近まではテンプル・クラシックス版が入手できた。多くの図書館にある『ハーヴァード・クラシックス』第48巻に収録されている。『ハーパー散文選集』にも『パンセ』の短い抜粋がある（本講座末尾の注参照）。『パンセ』を手にできるなら、この講座とあわせて読むのがよい。'
+    translation_status: reviewed
+  - id: pensees-montaigne
+    section_id: seventeenth
+    kind: paragraph
+    origin: source
+    source_text: A large proportion of the Thoughts of Pascal are inspired, one should observe, by the Essays of Montaigne. The purpose of the thoughts that thus derive from the great sceptic is to show the inability of unaided reason to attain to certainty and so to undermine man’s growing confidence in himself. Man should put his trust not in his reason but in his heart, by which Pascal means the illumination of grace. “The heart,” he says, “has reasons of which the reason knows nothing.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 30
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n30/mode/1up
+        source_sequence: 106
+        printed_page: '26'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-pensees-montaigne
+    translation_ja: パスカルの『パンセ』のかなりの部分がモンテーニュの『エセー』から着想を得ていることに注意しよう。この偉大な懐疑家に由来する省察が狙うのは、理性は自力では確実な知に届かないと示し、かくしてますます増大する人間の自己への信頼を切り崩すことである。人間が信を置くべきは理性でなく心であり、パスカルのいう心とは、恩寵によって与えられる照明を指している。「心には」と彼はいう。「理性がまったく知らぬ理由の数々がある。」
+    translation_status: reviewed
+  - id: port-royal
+    section_id: seventeenth
+    kind: paragraph
+    origin: source
+    source_text: The influence of Pascal and the Jansenists is so marked that Sainte-Beuve has been able to include in his monumental history of Port-Royal (the monastery with which the Jansenist movement is associated) a study of most of the great French writers of the seventeenth century. The work of Bossuet (1627-1704), the chief religious figure of the second half of the century, is more finely poised than that of Pascal, less suggestive, one is tempted to say, of spiritual overstrain. It remains inferior to the Thoughts, however, in intimate appeal. The writers of the age of Louis XIV do not in general take a flattering view of man. They seem at times to have retained the Christian despair of human nature but to have lost the Christian hope—the positive principle of joy that one still finds in Pascal. La Rochefoucauld, for example, develops in his Maxims (1665) the thesis that man’s fairest virtues are only more or less subtle disguises of his self-love. One comes at last to sympathize with the old gentleman who remarked that he, too, once set out to be a philosopher but that cheerfulness would keep breaking in. A similar misanthropic touch can be detected in La Bruyère, who has in his Characters (1688) depicted the men and the women of his time in a way that is relevant to all time. He is a master of what one may term the literary miniature.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 30
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n30/mode/1up
+        source_sequence: 107
+        pdf_page_end: 31
+        printed_page: '26'
+        printed_page_end: '27'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-port-royal
+    translation_ja: パスカルとジャンセニストの影響は際立って大きい。おかげでサント＝ブーヴは、ジャンセニスムの運動と結びついた修道院ポール＝ロワイヤルの記念碑的な歴史を著すに当たり、十七世紀フランスの大作家の大半を取り上げることができた。十七世紀後半の宗教界第一の人物であるボシュエ（1627～1704）の著作は、パスカルの著作よりもよく均衡が取れ、霊的な緊張が過ぎる感じも少ない、といいたくなる。しかし親しく心に訴える力では『パンセ』に及ばない。ルイ十四世時代の作家たちの人間観は概して人間に甘くない。人性に対するキリスト教の絶望は保ちながら、キリスト教の希望、つまりパスカルにまだ見られる喜びの積極的な原理のほうは失ってしまったかに見えることがある。たとえばラ・ロシュフコーは『箴言集』（1665年）で、人の最も立派な美徳も、多少なりとも巧妙に自己愛を隠す衣にすぎない、という主張を展開する。読んでいるとしまいには、「私も一度は哲学者になりかけたのだが、どうしても陽気さが割り込んできてね」と語った老紳士に同情したくなる。これに似た厭世の気配は、ラ・ブリュイエールにも感じ取れる。彼は『人さまざま（カラクテール）』（1688年）で、時代を超えて通じるかたちで当代の男女を描いた。文学の細密画ともいうべきものの大家である。
+    translation_status: reviewed
+  - id: drama-head
+    section_id: drama
+    kind: heading
+    origin: source
+    source_text: Development in the Drama
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 31
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n31/mode/1up
+        source_sequence: 108
+        printed_page: '27'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-drama-head
+    translation_ja: 演劇の展開
+    translation_status: reviewed
+  - id: drama-intro
+    section_id: drama
+    kind: paragraph
+    origin: source
+    source_text: The seventeenth century in France was an age of important achievement in the drama. French classical tragedies, of which the most noteworthy specimens are those of Corneille (1606-1684) and Racine (1639-1699), are not in general very popular with the English-speaking reader. They appear to him to suffer from an unduly artificial type of decorum, a somewhat stilted elegance and dignity. They also seem to him subject to too many rules, especially the rule of the three unities, in virtue of which the action must not only be strictly motivated, but must be confined to one place and to a period of twenty-four hours. One effect of the unities is to reduce the amount of visible action, so that the complaint has been made that a French tragedy is only a five-act conversation.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 31
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n31/mode/1up
+        source_sequence: 109
+        pdf_page_end: 32
+        printed_page: '27'
+        printed_page_end: '28'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-drama-intro
+    translation_ja: フランスの十七世紀は、演劇に重要な成果があった時代である。コルネイユ（1606～1684）とラシーヌ（1639～1699）を代表例とするフランス古典悲劇は、英語圏の読者には一般にあまり好まれない。その目には、これらの悲劇を損なっているのは、あまりに作りものめいた節度の規範、いささかぎこちない優雅さと威厳である。また規則が多すぎるようにも見える。とりわけ三一致の法則によれば、劇の筋には厳密に動機づけがなされなければならず、場所も一か所に、時間も二十四時間以内に限られる。三一致を守った結果、目に見える動作が減るので、フランス悲劇とは全五幕の会話にすぎない、という不平さえ聞かれた。
+    translation_status: reviewed
+  - id: corneille
+    section_id: drama
+    kind: paragraph
+    origin: source
+    source_text: Corneille. Corneille is more romantic in spirit and therefore more accessible to us than Racine. Perhaps no other classical play has from the outset enjoyed so much popularity in France itself as the Cid (1636). In his Polyeucte (1640) Corneille has put a saint on the stage and dealt with the problem of divine grace in a way that suggests the proximity of Port-Royal. Corneille’s characters often display a tension of will, combined with a disregard of accepted standards of good and evil, that is more suggestive of the superman than of normal human nature.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 32
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n32/mode/1up
+        source_sequence: 110
+        printed_page: '28'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-corneille
+    translation_ja: コルネイユ。コルネイユの精神はラシーヌよりもロマン的で、そのぶん私たちには近づきやすい。フランス本国においても、初演から『ル・シッド』（1636年）ほど人気を博した古典劇はおそらくほかにない。『ポリュークト』（1640年）では、一人の聖者を舞台に上げ、神の恩寵という問題を、ポール＝ロワイヤルとの近さを思わせる仕方で扱った。コルネイユの人物たちには、張りつめた意志と、善悪について世間に認められた基準を意に介さない態度とがしばしば結びついていて、普通の人間性よりも超人を思わせる。
+    translation_status: reviewed
+  - id: racine
+    section_id: drama
+    kind: paragraph
+    origin: source
+    source_text: Racine. Corneille found it hard to adjust himself to the unities and other conventions that were being imposed on the drama about his time. There is a perfect accord, on the other hand, between these conventions and the genius of Racine. His plays may be lacking in outer action, but the inner psychological action is intense. Racine is probably most himself in the portrayal of love, especially in his heroines. He displays no such confidence as Corneille in the power of will to prevail over passion. Racine was educated partly at Port-Royal and this early influence has left traces on his work. Though the scene of his Phædra (1677) is laid in prehistoric Athens, it has been said that the heroine is, in her inability to resist temptation, the type of the Christian woman abandoned by grace.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 32
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n32/mode/1up
+        source_sequence: 111
+        pdf_page_end: 33
+        printed_page: '28'
+        printed_page_end: '29'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-racine
+    translation_ja: ラシーヌ。コルネイユにとっては、ちょうど彼の時代に劇に課されつつあった三一致などの約束事に合わせるのがむずかしかった。これに対して、ラシーヌの天分とこれらの約束事とのあいだには、完全な調和が見られる。彼の劇には外的な動きは乏しくとも、内面の心理の動きは激しい。ラシーヌの面目が最もよく現れるのは、おそらく恋愛の、とりわけ女主人公たちの恋の描写であろう。情念に打ち勝つ意志の力に対して、彼はコルネイユのような信頼を示さない。ラシーヌは教育の一部をポール＝ロワイヤルで受け、その幼いころの影響は作品に跡を残した。『フェードル』（1677年）の舞台は歴史以前のアテナイだが、その女主人公は誘惑に抗しえないという点で、恩寵に見放されたキリスト教徒の女性の典型だ、といわれている。
+    translation_status: reviewed
+  - id: racine-bible
+    section_id: drama
+    kind: paragraph
+    origin: source
+    source_text: The Jansenists, like other austere Christians, had a radical distrust of the stage. Racine himself developed religious scruples after the performance of Phædra and wrote no more profane plays. At the request of Madame de Maintenon, however, he composed two Biblical dramas, Esther (1689) and Athaliah (1691), the latter of which has been rated by some as his masterpiece and by others as second only to Phædra. Athaliah is conspicuous even among the plays of Racine for the excellence of its dramatic technique. In general, it is well to remember that, though French classical art suffers from an element of formalism, it also at its best achieves genuine perfection of form.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 33
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n33/mode/1up
+        source_sequence: 112
+        printed_page: '29'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-racine-bible
+    translation_ja: ジャンセニストも、他の厳格なキリスト教徒と同様、演劇を根本から疑っていた。ラシーヌ自身、『フェードル』上演後に信仰上のためらいを抱くようになり、以後は世俗劇を書かなかった。ただしマントノン夫人の求めで、聖書劇を二作、『エステル』（1689年）と『アタリー』（1691年）を書いた。後者を彼の最高作とする人もあれば、『フェードル』に次ぐとする人もいる。劇作の技法の見事さにかけては、『アタリー』はラシーヌの作品のなかでも際立っている。総じて覚えておきたいのは、フランス古典主義芸術が形式主義という一面に損なわれているにしても、その最良のものはまた、形式の真の完成に達してもいるということだ。
+    translation_status: reviewed
+  - id: moliere
+    section_id: drama
+    kind: paragraph
+    origin: source
+    source_text: Molière. In the field of comedy the seventeenth century produced in Molière (1622-1673) a master who has remained without rival in French or any other modern literature. In his point of view Molière belongs to the posterity of Montaigne. His humanism, however, even more perhaps than that of Montaigne himself, leans to the naturalistic rather than to the religious side. His Tartuffe is not merely an attack on hypocrisy, but is, one cannot help feeling, unfriendly to Christianity itself.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 33
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n33/mode/1up
+        source_sequence: 113
+        pdf_page_end: 34
+        printed_page: '29'
+        printed_page_end: '30'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-moliere
+    translation_ja: モリエール。喜劇の領域で十七世紀が生み出したモリエール（1622～1673）は、フランス文学でも、ほかのいずれの近代文学でも、今日に至るまで肩を並べる者のない巨匠である。その見方からいえば、彼はモンテーニュの後裔である。しかし彼の人文主義は、モンテーニュ自身の場合以上に、宗教よりも自然主義の側に傾いているようだ。『タルチュフ』は偽善を攻撃するだけでなく、どうしてもキリスト教そのものに対して非友好的だと感じられる。
+    translation_status: reviewed
+  - id: misanthrope
+    section_id: drama
+    kind: paragraph
+    origin: source
+    source_text: One needs to keep in mind Molière’s acceptance of the humanistic convention of his time if one is to interpret aright the comedy that is usually taken to be his masterpiece, The Misanthrope. “Human life,” says Molière, “is only a perpetual illusion, only mutual deceit and flattery; no one speaks of us in our presence as he does when we are away . . . I set it down as a fact that if all men knew what they said of one another there would not be four friends left in the world.” In short, politeness involves an element of insincerity, an element especially marked perhaps in the politeness of the seventeenth century. Alceste, the misanthropist, decides to oppose to this insincerity a stern veracity—with results that may be imagined. In his desire to set society straight he anticipates in some respects the psychology of the modern reformer. Most of us have so much of the same psychology that we are inclined to look on him as a heroic rather than a comic figure.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 34
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n34/mode/1up
+        source_sequence: 114
+        printed_page: '30'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-misanthrope
+    translation_ja: モリエールの最高傑作と目されるのが常である喜劇『人間嫌い』を正しく解するには、当代の人文主義的な約束事を彼が受け入れていたことを忘れてはならない。「人間の生活は」とモリエールはいう。「絶えざる幻想にすぎず、互いの欺きと追従にすぎない。われわれが席を外したときと同じように、われわれの面前でわれわれのことを話す者はいない。……すべての人が互いについて何といっているかを知れば、この世に友人は四人も残らない、これを私は事実と認める。」要するに、礼儀には不誠実な要素が伴うのであって、十七世紀の礼儀ではそれがことに目立っていたのであろう。人間嫌いのアルセストは、こうした不誠実に対して峻厳な正直さをもって立ち向かおうと決心する。その結果は想像がつく。社会をただそうと願う点で、彼は幾つかの意味で近代の改革者の心理を先取りしている。私たちの多くは、自分にも同じ心理が相当あるので、彼を滑稽な人物というよりはむしろ英雄的人物と見たくなる。
+    translation_status: reviewed
+  - id: box-misanthrope
+    section_id: drama
+    kind: paragraph
+    origin: source
+    source_text: 'The Misanthrope
+
+      By Molière'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 34
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n34/mode/1up
+        source_sequence: 115
+        printed_page: '30'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-box-misanthrope
+    translation_ja: '『人間嫌い』
+
+      モリエール著'
+    translation_status: reviewed
+  - id: philinte
+    section_id: drama
+    kind: paragraph
+    origin: source
+    source_text: It is important to remember, however, that though Molière is at times in sympathy with the candor of Alceste, he is in general on the side of Philinte, the poised and moderate gentleman and man of the world, who seeks to dissuade his friend from his mad project of deserting mankind.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 35
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n35/mode/1up
+        source_sequence: 116
+        printed_page: '31'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-philinte
+    translation_ja: しかし覚えておくべきなのは、モリエールはアルセストの率直さに共感を寄せることが時にあっても、全体としてはフィラントの側にいるということである。落ち着きと節度を備えたこの紳士は世事にも通じ、人間社会から出ていこうなどという途方もない計画を友人に思いとどまらせようとする。
+    translation_status: reviewed
+  - id: eighteenth-head
+    section_id: enlightenment
+    kind: heading
+    origin: source
+    source_text: THE EIGHTEENTH CENTURY
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 35
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n35/mode/1up
+        source_sequence: 117
+        printed_page: '31'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-eighteenth-head
+    translation_ja: 十八世紀
+    translation_status: reviewed
+  - id: enlightenment-intro
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: The Enlightenment. In spite of untraditional elements in Molière and others, the fixed standards of the age of Louis XIV rest in the main on highly traditional foundations. The eighteenth century is marked by a steady undermining of these foundations by various naturalistic tendencies. During the first half of the century the attack on the past is primarily rationalistic. This is the period, not merely of French but of European culture, known as the “Enlightenment.” Anything that failed to justify itself when summoned before the bar of abstract reason or a superficial good sense was dismissed as mere “prejudice.” A powerful weapon in the war on the past was the doctrine of perfectibility or progress I have already mentioned, which began to take definite shape in the so-called Quarrel of Ancients and Moderns.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 35
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n35/mode/1up
+        source_sequence: 118
+        printed_page: '31'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-enlightenment-intro
+    translation_ja: 啓蒙。モリエールその他の作家に非伝統的な面があるにせよ、ルイ十四世時代の確固とした規範は、大筋ではきわめて伝統的な基盤の上に立っている。十八世紀を特徴づけるのは、さまざまな自然主義の傾向がこの基盤をしだいに掘り崩したことである。前半には、過去に対する攻撃はおもに合理主義的であった。フランス文化に限らずヨーロッパ文化において「啓蒙」と呼ばれるのはこの時期である。抽象的理性、あるいは表層的な良識の法廷に召し出され、自らの存在理由を示せないものは何であれ、たんなる「偏見」として退けられた。過去と戦うに当たって強力な武器となったのは、すでに述べた完全化可能性ないし進歩の教説である。それがはっきりとした輪郭を見せ始めたのは、いわゆる「新旧論争」においてであった。
+    translation_status: reviewed
+  - id: voltaire
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: 'Voltaire. The writer who sums up most completely the period of the Enlightenment and indeed the whole French eighteenth century is Voltaire (1694-1778). He is far from being a consistent writer. Incompatible views are often expressed in sentences each one of which, taken separately, is of a crystalline clarity; the resulting effect, according to a French critic, is that of “a chaos of clear ideas.” Voltaire defends classical tradition but without any adequate perception of its deeper justification. His plays are less dramatic and more formal than those of Racine. If Voltaire is often a rather tame traditionalist in literature, he is an arch-iconoclast in religion. His warfare against religious “prejudice” he summed up in the phrase: “Crush the infamous one,” in other words, the Catholic Church. His chief weapon in this warfare was mockery. The very epithet Voltairian implies an attitude at once rationalistic and irreverent. Voltaire himself professed faith in the Deity; the quality of this faith is perhaps sufficiently revealed by his saying that “if God did not exist, it would be necessary to invent him.”'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 35
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n35/mode/1up
+        source_sequence: 119
+        pdf_page_end: 36
+        printed_page: '31'
+        printed_page_end: '32'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-voltaire
+    translation_ja: ヴォルテール。啓蒙期を、いや十八世紀フランスの全体を最もよく集約している作家はヴォルテール（1694～1778）である。けっして一貫した作家ではない。相いれぬ見解が、それぞれの文だけとれば水晶のように澄んだ言葉でしばしば表明される。その結果生じる印象は、あるフランスの批評家の言葉を借りれば「明晰な観念の混沌」である。彼は古典の伝統を擁護するが、それを奥深いところで正当化するものには十分な理解を示さない。その劇はラシーヌの劇ほど劇的でなく、いっそう形式的である。文学においてはしばしばかなりおとなしい伝統主義者だが、宗教においては偶像破壊者の最たるものだ。宗教的「偏見」との戦いを一語に要約して、彼は「かの忌まわしきものを叩きつぶせ」といった。すなわち、カトリック教会のことである。この戦いにおける第一の武器は嘲笑だった。「ヴォルテール流」という形容そのものが、合理主義的であると同時に不敬な態度を意味する。ヴォルテール自身は神への信仰を公言していた。その信仰の性質は「もし神が存在しないなら、神を発明する必要がある」という彼の言葉に十分現れていよう。
+    translation_status: reviewed
+  - id: voltaire-tales
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: Voltaire is at his best in certain minor literary forms in which he is not hampered by neo-classic convention; above all, in his tales, letters and light verse. If one wishes to get a notion of the incomparable neatness of his style and of the rapier thrust of his wit and also of his somewhat superficial rationalism, one cannot do better than to read his stories, notably Zadig and Candide.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 36
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n36/mode/1up
+        source_sequence: 120
+        printed_page: '32'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-voltaire-tales
+    translation_ja: ヴォルテールは、新古典主義的約束事に縛られないいくつかの小規模な文学形式、とりわけ短い物語、手紙、軽妙な詩において本領を発揮する。その文体の比類ない歯切れのよさと、細身の剣で突くような機知、それに幾分浅薄な合理主義をも知りたいなら、彼の物語、ことに『ザディーグ』と『カンディード』を読むに越したことはない。
+    translation_status: reviewed
+  - id: box-zadig
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: 'Zadig and Other Tales
+
+      By Voltaire'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 36
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n36/mode/1up
+        source_sequence: 121
+        printed_page: '32'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-box-zadig
+    translation_ja: '『ザディーグほか物語集』
+
+      ヴォルテール著'
+    translation_status: reviewed
+  - id: lesage
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: Lesage. Certain works of the eighteenth century display the characteristic wit of the age without reflecting, like those of Voltaire, its anti-traditional temper; for instance, Gil Blas by Lesage (1668–1747).
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 37
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n37/mode/1up
+        source_sequence: 122
+        printed_page: '33'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-lesage
+    translation_ja: ルサージュ。十八世紀の作品には、時代に特有の機知を示しながら、ヴォルテールの作品とは違って反伝統的な気分を反映しないものもある。たとえばルサージュ（1668～1747）の『ジル・ブラース』である。
+    translation_status: reviewed
+  - id: box-gil
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: 'The Adventures of Gil Blas of Santillane
+
+      By Alain-René Lesage'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 37
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n37/mode/1up
+        source_sequence: 123
+        printed_page: '33'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-box-gil
+    translation_ja: '『サンティリャーナのジル・ブラースの冒険』
+
+      アラン＝ルネ・ルサージュ著'
+    translation_status: reviewed
+  - id: gil-blas
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: Gil Blas is the best specimen of the “picaresque” fiction, mainly of Spanish origin, which deals with characters who, if not downright rogues, are at least, from the point of view of accepted conventions, more or less disreputable. One may ask, in view of the numerous rogueries and semi-rogueries in Gil Blas and in general its very unflattering picture of human nature, whether one should not associate Lesage with certain modern “realists,” whose delight is in the seamy side of life, rather than with the humanists who derive from Montaigne. Without going into the topic fully, one may make at least one essential distinction. The realist of the modern type is a determinist, that is he eliminates free will and tends to portray man as the mere puppet and plaything of natural forces. Gil Blas, as presented by Lesage, is, on the contrary, a responsible moral agent and, as such, he learns from experience. He is nearly a rascal at the beginning of the tale and very nearly or quite a decent member of society at the end.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 37
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n37/mode/1up
+        source_sequence: 124
+        printed_page: '33'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-gil-blas
+    translation_ja: 『ジル・ブラース』は「ピカレスク小説」の最上の例である。主としてスペインに起源をもつこの種の小説は、まったくの悪党ではないにせよ、少なくとも世間の通念から見ればいくらかいかがわしい人々を扱う。『ジル・ブラース』には悪事や悪事まがいの行為が数多く現れ、人性に対する描写は全体にまことに容赦がない。そのため、ルサージュをモンテーニュに発する人文主義者たちよりも、人生の裏面を描くことを喜びとする近代のある種の「リアリスト」に結びつけるべきではないか、と問う人もあろう。ここで詳論はしないが、少なくとも本質的な相違が一つある。近代型のリアリストは決定論者である。すなわち自由意志を排し、人間を、自然の諸力に操られる人形、もてあそばれる玩具にすぎぬものとして描きがちなのだ。これに対して、ルサージュの描くジル・ブラースは道徳的責任を負う行為者であり、それゆえ経験から学ぶ。物語の冒頭では悪党同然だったが、最後にはほとんど、いやまったくといってもよいほど、れっきとした社会の一員になっている。
+    translation_status: reviewed
+  - id: montesquieu
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: Montesquieu. The rationalistic and naturalistic break with the past that I have noted in Voltaire reappears in two other great writers of the eighteenth century—Montesquieu and Buffon. Montesquieu, author of The greatness and decline of the Romans (1734) and of The spirit of laws (1748), is important for Americans because of his influence on the makers of our Constitution. This influence is perhaps most conspicuous in the sharpness with which we have discriminated between the legislative, judicial and executive functions of government. In The spirit of laws a deterministic trend is manifest, especially in the stressing of the influence of climate on human institutions.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 37
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n37/mode/1up
+        source_sequence: 125
+        pdf_page_end: 38
+        printed_page: '33'
+        printed_page_end: '34'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-montesquieu
+    translation_ja: モンテスキュー。ヴォルテールに見た合理主義的、自然主義的な過去との断絶は、十八世紀の他の二大作家、モンテスキューとビュフォンにも再び現れる。『ローマ人盛衰原因論』（1734年）と『法の精神』（1748年）の著者モンテスキューがアメリカ人にとって重要なのは、わが国の憲法の起草者たちに及ぼしたその影響のためである。おそらく最も目立つのは、私たちが政府の立法・司法・行政の機能をきわめてはっきりと区別してきたことだろう。『法の精神』には決定論的な傾向がはっきり見える。人間の制度に対する気候の影響を強調するところに、とくにそれが現れている。
+    translation_status: reviewed
+  - id: buffon
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: Buffon. Buffon, though a man of science, has written an essay on Style that is classical and at times even pseudo-classical in spirit. A famous phrase of this essay, somewhat incorrectly quoted in the form “The style is the man,” has been much misunderstood. Read in the context it is far from encouraging our modern eagerness for self-expression. For the scientific Buffon we need to turn to his Natural history (1749-1788). In his “Epochs of nature” at the end of this work, he is plainly reaching out for the evolutionary conception of life. Lamarck, who at the beginning of the nineteenth century set forth this conception in a form that appeals to many biologists today more than that of Darwin, had, indeed, various French precursors. Diderot (1713-1784), one of these precursors, is best known as editor-in-chief of the Encyclopedia. This work was intended not only to promote the Baconian and utilitarian idea of progress but also to serve as a huge battering-ram against tradition, especially religious tradition.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 38
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n38/mode/1up
+        source_sequence: 126
+        pdf_page_end: 39
+        printed_page: '34'
+        printed_page_end: '35'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-buffon
+    translation_ja: ビュフォン。科学者であったが、ビュフォンには「文体について」という一篇があり、その精神は古典主義的で、時に擬古典主義的でさえある。この論の有名な一句は「文体は人である」と少し不正確な形で引かれることがあり、しばしば誤解されてきた。文脈のなかで読めば、これは現代の私たちが自己表現に向ける熱意を励ますどころではない。科学者ビュフォンを知るには、『博物誌』（1749～1788年）に当たらなければならない。その終わりに置かれた「自然の諸時期」では、彼が生命の進化という考えに手を伸ばしているのがはっきりわかる。十九世紀初めにこの考えを説いたラマルクには、実際、フランスに何人もの先駆者がいた。彼の説き方のほうがダーウィンのそれよりも今日の多くの生物学者を引きつけている。その先駆者の一人ディドロ（1713～1784）は、『百科全書』の編集主幹として最もよく知られている。この事業には、ベーコン流の功利的な進歩理念を推し進めるだけでなく、伝統、とりわけ宗教的伝統に打ちつける巨大な破城槌となる意図があった。
+    translation_status: reviewed
+  - id: rousseau-influence
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: Rousseau. Diderot seems to us to anticipate the contemporary view of life much more than Voltaire. Important as he is in this respect, however, he cannot compare in his far-ranging influence on the whole modern movement with Jean Jacques Rousseau (1712-1778). In Goethe’s phrase, Voltaire marks the end of the old world, Rousseau the beginning of the new. The influence of Rousseau has been pervasive not merely in the field of letters but in politics, education, philosophy and religion. The late Lord Acton is reported to have said (with some exaggeration) that “Rousseau produced more effect with his pen than Aristotle, or Cicero, or Saint Augustine, or Saint Thomas Aquinas, or any other man who ever lived.” One must not forget, however, that Rousseau is merely the most gifted representative of a great international movement that was already under way before he began to write. As Madame de Staël puts it, Rousseau “invented nothing but set everything on fire.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 39
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n39/mode/1up
+        source_sequence: 127
+        printed_page: '35'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-rousseau-influence
+    translation_ja: ルソー。同時代の私たちの人生観を、ディドロはヴォルテールよりもはるかに先取りしているように思える。しかしこの点でどれほど重要でも、近代の運動全体に及ぼした影響の広さでは、ジャン＝ジャック・ルソー（1712～1778）に比べることはできない。ゲーテの言葉を借りれば、ヴォルテールが古い世界の終わりを、ルソーが新しい世界の始まりを画する。ルソーの影響は文学に限らず、政治、教育、哲学、宗教にまで広く浸透してきた。故アクトン卿は、多少誇張して、「ルソーは一本の筆で、アリストテレス、キケロ、聖アウグスティヌス、聖トマス・アクィナス、あるいは古来のいかなる人よりも大きな作用を及ぼした」と語ったと伝えられる。ただし忘れてはならないのは、ルソーは、彼が書き始める以前にすでに動き出していた国際的な大運動の、最も才能に恵まれた代表者にほかならないということだ。スタール夫人の言葉どおり、ルソーは「何ひとつ発明しなかったが、あらゆるものに火をつけた」のである。
+    translation_status: reviewed
+  - id: rousseau-heart
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: 'One’s attitude towards Rousseau will be found to involve most of the main issues we are still debating. The best service one can render the reader is to make clear to him what these issues are and help him to build up a background that will enable him to form an independent judgment. I have said that the earlier part of the eighteenth century is rationalistic. Rousseau also has his rationalistic side, but his significance is elsewhere: it is in the primacy that he gives to sentiment. He may indeed be defined as the arch-sentimentalist. He is ready to base the proof of his existence not, like Descartes, on thought, but on emotion. Faust speaks as a true Rousseauist when he exclaims: “Feeling is all.” Pascal, likewise, as I have pointed out, had opposed to abstract reason an intuition which he calls variously “heart,” “sentiment,” “instinct,” at bottom all of them synonyms of the super-rational illumination of grace. Is the “heart” of Rousseau really the same as the “heart” of Pascal, or is it rather a subrational parody of it and of authentic Christianity in general? One’s reply to this question will probably determine one’s final attitude towards the whole Rousseauistic tendency.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 39
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n39/mode/1up
+        source_sequence: 128
+        pdf_page_end: 40
+        printed_page: '35'
+        printed_page_end: '36'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-rousseau-heart
+    translation_ja: ルソーに対してどういう態度を取るかという問いには、私たちが今なお論じている主要な問題の大部分がかかわってくる。読者に対して最も役立つことをするには、これらの争点が何であるかを明らかにし、読者が自ら判断を下すための背景を築く手助けをすればよい。私は十八世紀の前半は合理主義的だといった。ルソーにも合理主義的な一面はあるが、彼の重要さはほかにある。彼は感情を第一に据えたのである。実際、彼を感情主義者の最たるものと定義してよい。デカルトのように思考にではなく、感情に自己の存在の証明を置こうとするのだ。「感情がすべてだ」と叫ぶとき、ファウストはまことにルソーの徒として語っている。同じようにパスカルも、先に述べたとおり、抽象的理性に対して直観を立てて、「心」「感情」「本能」などとさまざまに呼んだが、これはもとをただせばいずれも、理性を超えた恩寵の照明の別名である。ルソーの「心」は本当にパスカルの「心」と同じなのだろうか。それともむしろ、その心を、ひいては真正なキリスト教全体を、理性に達しない水準でまねたものなのだろうか。この問いにどう答えるかで、ルソー的傾向全体に対する人の最終的な態度も、おそらく決まるであろう。
+    translation_status: reviewed
+  - id: rousseau-pity
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: Rousseau may be defined in a word as a primitivist; he inclines, that is, to look on the simple life that man led in the early stages, especially the pastoral stage of his development, as more felicitous than his present civilized state with its train of arts and sciences and luxuries. The “return to nature” that Rousseau proclaims encourages a lapse to the level of animal instinct. This lapse is made plausible by Rousseau’s assertion of the existence in primitive man of an instinctive pity, an unwillingness to see others suffer. From this pity, Rousseau declares in his Discourse on the origin of inequality, one may derive all the other virtues. The notion that man is naturally pitiful is closely related to Rousseau’s famous conviction that man is naturally good.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 40
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n40/mode/1up
+        source_sequence: 129
+        pdf_page_end: 41
+        printed_page: '36'
+        printed_page_end: '37'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-rousseau-pity
+    translation_ja: ルソーは一言でいえば原始主義者と呼べる。すなわち、人類が発達の初期、とくに牧畜の段階で営んでいた素朴な生活のほうが、技芸と科学と贅沢を引き連れた現在の文明状態よりも恵まれていたと見がちである。ルソーが唱える「自然に帰れ」は、人間が動物的本能の水準へ後退するのを促す道を開く。この後退がもっともらしく見えるのは、原始の人間には、他者の苦しみを目にしたくないという本能的な憐れみが存在する、とルソーが説くからである。『人間不平等起源論』でルソーは、この憐れみから他のすべての徳を導くことができると宣言する。人間は生まれつき憐れみ深いという考えは、人間は生まれつき善であるというルソーの名高い確信と、密接に結びついている。
+    translation_status: reviewed
+  - id: rousseau-ego
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: How then are we to explain the presence of evil? It has its source, Rousseau replies, not in man himself but in his institutions. The older religious dualism, the conflict between good and evil in the heart of the individual, is thus discredited. Man no longer needs to look up to a higher will, as in Pascal—to be humble, in short—nor does he need, as the humanist had maintained, to discipline his temperamental self to a law of decorum. In opposition to decorum and the conformity it enforces, Rousseau places self-expression, the uttering of one’s uniqueness. “If not better than other men, at least I am different,” he declares at the beginning of his Confessions, a work that continues to exercise a strong fascination upon the modern reader and that has inspired an immense literature of passionate self-portrayal. According to Pascal, the “ego is hateful”; whereas one may associate with the influence of Rousseau not only much direct flaunting of the ego, but innumerable works which, like his own novel, The new Heloise, are largely veiled self-expression.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 41
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n41/mode/1up
+        source_sequence: 130
+        printed_page: '37'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-rousseau-ego
+    translation_ja: では悪が存在するのをどう説明すべきか。その源は人間自身ではなく人間のつくった制度にある、とルソーは答える。こうして古い宗教的二元論、つまり一人ひとりの心のなかに善と悪の闘いを見る考えは信用を失う。人間にはもはやパスカルのように高次の意志を仰ぐこと、要するに謙虚であることは必要ない。また人文主義者が主張したように、生まれつきの気質に従う自分をふさわしさの法に沿って律する必要もない。ふさわしさの規矩と、それが求める同調に対して、ルソーは自己表現、すなわち自分ならではのものを言い表すことを置く。「たとえほかの人より優れていなくても、少なくとも私は違っている」と『告白』の冒頭で宣言するのである。この作品はいまなお現代の読者に抗しがたい魅力を及ぼし、情熱的な自己描写の文学をおびただしく生んできた。パスカルによれば「自我は憎むべきもの」だが、ルソーの影響と結びつけうるものには、自我をむき出しに誇示する数々の例ばかりでなく、彼自身の小説『新エロイーズ』のように、大部分は姿を隠した自己表現である無数の作品もある。
+    translation_status: reviewed
+  - id: rousseau-politics
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: For the political influence of Rousseau we need to turn to the Social contract. The essential idea here is that the goodness of the individual in the state of nature may be transferred by a compact to the “general will,” which means practically the unlimited sovereignty of the people, and its corollary, the most radical type of democracy. One must have some knowledge of this work if one is to trace political developments from the French Revolution to the present day.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 42
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n42/mode/1up
+        source_sequence: 131
+        printed_page: '38'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-rousseau-politics
+    translation_ja: ルソーの政治的影響については『社会契約論』に目を向ける必要がある。根本の考えは、自然状態における個人の善性は契約を通して「一般意志」に移しうる、ということだ。これは実際には制限のない人民主権と、その帰結である最も急進的な民主制とを意味する。フランス革命から今日に至る政治の展開をたどるには、この作品についていくらか知っていなければならない。
+    translation_status: reviewed
+  - id: rousseau-education
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: 'Rousseau sets forth his views on education in Emile. Older European education had been concerned primarily with making Christians and gentlemen. Rousseau, on the contrary, would, so far as possible, turn his ideal pupil over to “nature.” One must recognize that there are many excellent ideas in Emile, for example, most of the ideas on the hygiene of infancy. One should also admit the excessive formalism of the older discipline that Rousseau attacks. His constructive program, which is passing over more and more into modern education, may be summed up in the words: self-expression, vocational training, service. One’s doubts about this program converge upon the idea of service. Is there a spontaneous overflow of altruistic impulse in the natural man sufficiently strong to serve as a counterpoise to his egoism? We may grant that it is impossible to return to the theology of a Pascal and yet surmise that some vital factor in human nature has been lost in the passage from Pascal’s scheme of salvation by the grace of God to Rousseau’s scheme of salvation by the grace of nature. One should keep questions of this sort in mind, especially in reading the portion of Emile known as “The profession of faith of the Savoyard Vicar.”'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 42
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n42/mode/1up
+        source_sequence: 132
+        pdf_page_end: 43
+        printed_page: '38'
+        printed_page_end: '39'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-rousseau-education
+    translation_ja: ルソーが教育についての見解を述べたのは『エミール』である。ヨーロッパの従来の教育は、まずキリスト教徒と紳士を育てることに意を注いできた。それとは逆に、ルソーは自分が理想とする生徒をできるかぎり「自然」に委ねようとする。『エミール』に優れた考えが数多くあることは認めなければならない。たとえば乳幼児の健康についての意見の大半がそうである。ルソーが攻撃した旧来の訓育の形式主義が行きすぎていたことも、認めてよい。その積極的な教育計画は、近代の教育にますます取り入れられつつあるが、自己表現、職業訓練、奉仕という言葉にまとめられる。この計画をめぐる疑念は、奉仕という考えに集まる。生来の人間には、利己心に釣り合うだけの強さを備えた利他の衝動が、おのずからあふれ出るものだろうか。パスカルの神学へ戻るのは不可能だと認めても、神の恩寵による救いというパスカルの構想から、自然の恩恵による救いというルソーの構想へ移る間に、人間の本性に不可欠な何かが失われたのではないかと推し量ることはできる。『エミール』のなかでも、とりわけ「サヴォワの助任司祭の信仰告白」として知られる部分を読む際には、こうした問いを心に置いてほしい。
+    translation_status: reviewed
+  - id: box-emile
+    section_id: enlightenment
+    kind: paragraph
+    origin: source
+    source_text: 'Emile
+
+      By Jean Jacques Rousseau'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 42
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n42/mode/1up
+        source_sequence: 133
+        printed_page: '38'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-box-emile
+    translation_ja: '『エミール』
+
+      ジャン＝ジャック・ルソー著'
+    translation_status: reviewed
+  - id: modern-head
+    section_id: modern
+    kind: heading
+    origin: source
+    source_text: THE MODERN PERIOD
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 43
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n43/mode/1up
+        source_sequence: 134
+        printed_page: '39'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-modern-head
+    translation_ja: 近代
+    translation_status: reviewed
+  - id: romantic-feelings
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: Exotic play of the imagination. I have said that the influential side of Rousseau is his exaggerated emphasis on sentiment. This sentimentalism becomes, by stages which it is possible to trace, the emotional romanticism that, in one form or another, has prevailed down to the present day. However dubious emotional romanticism may be in its religious pretensions, it is, at its best, richly poetical. Rousseau anticipates in his prose much that was later to be known as lyricism, a form of poetry which may be defined in Wordsworthian phrase as a “spontaneous overflow of powerful feelings.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 43
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n43/mode/1up
+        source_sequence: 135
+        printed_page: '39'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-romantic-feelings
+    translation_ja: 異国に遊ぶ想像力。ルソーの影響力を生んだ一面は、彼が感情を過度に重視したことだと先に述べた。この感情主義は、いくつもの段階をたどってその変化を追うことができるのだが、やがて感情を旨とするロマン主義となり、それが形を変えながら今日まで幅をきかせてきた。この種のロマン主義が宗教として主張するところはいかに疑わしくとも、最も優れた例には豊かな詩情がある。ルソーの散文は、後に抒情性という名で知られるようになるものの多くを先取りした。それはワーズワスの言葉に倣って、「力強い感情がひとりでにあふれ出ること」と定義できる詩のあり方である。
+    translation_status: reviewed
+  - id: romantic-longing
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: Another aspect of romanticism which, without being wise, is often poetical, is nostalgic longing—the reaching out of the imagination for some more or less paradisiacal state which is at bottom only an idyllic dream. The Rousseauist frequently chooses outer nature as the setting for his dream and succeeds in describing it with magic suggestiveness. This may be termed the imagistic side of the movement. Nostalgia fosters a desire to escape from the here and now into regions that are remote either in time or space. The latter form of remoteness gave rise to so-called exoticism, which can be traced from Bernardin de Saint-Pierre (1737-1814), whose idyllic love story, Paul and Virginia, is placed on the Island of Mauritius in the Indian Ocean, to Pierre Loti and other recent writers. The imagistic and exotic trends, as well as nostalgic brooding, are all present in a superlative degree in Chateaubriand (1768—1848). Rousseau, it has been said, is the grandfather of the French romantic school, Chateaubriand its father and Bernardin its rich Indian uncle.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 43
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n43/mode/1up
+        source_sequence: 136
+        pdf_page_end: 44
+        printed_page: '39'
+        printed_page_end: '40'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-romantic-longing
+    translation_ja: ロマン主義のもう一つの面で、賢明ではないにせよしばしば詩的なものに、郷愁に似た憧れがある。どこか楽園めいた、実は牧歌的な夢にすぎない境地へと想像力が手を伸ばすのである。ルソーの流れをくむ人は、しばしば夢の舞台として外界の自然を選び、それを魔法のような暗示力で描いてみせる。運動のうち、これを映像的な側面と呼んでよいだろう。郷愁は、今ここにあるものから、時間か空間において遠く隔たった世界へ逃れたいという願いを育てる。後者、すなわち空間的な隔たりから生まれたものが、いわゆる異国趣味である。インド洋のモーリシャス島を牧歌的な恋物語『ポールとヴィルジニー』の舞台としたベルナルダン・ド・サン＝ピエール（1737～1814）から、ピエール・ロチその他の近年の作家たちに至るまで、その跡をたどることができる。映像と異国に惹かれる傾向も、郷愁に沈んだ物思いも、シャトーブリアン（1768～1848）にはこの上なく強くそなわっている。ルソーがフランス・ロマン派の祖父、シャトーブリアンがその父、ベルナルダンはインド帰りの金持ちのおじだ、といった人がある。
+    translation_status: reviewed
+  - id: chateaubriand
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: Chateaubriand. A work of Chateaubriand’s which enjoyed an enormous immediate popularity but which has largely lost its interest for us is his Genius of Christianity (1802). In his defense of religion he seeks to show not that it is true but that it is beautiful and useful. In his demonstration of the beauty of religion he leans heavily not merely on the poetic charm of Catholic ritual but on the “wonders” of nature. If one compare the Genius of Christianity with the Thoughts of Pascal one becomes aware of a substitution of esthetic for spiritual perception; the mere religiosity that results assumes manifold forms in our whole modern period.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 44
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n44/mode/1up
+        source_sequence: 137
+        printed_page: '40'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-chateaubriand
+    translation_ja: シャトーブリアン。刊行直後に破格の人気を博しながら、今日の私たちにとっては魅力が大きく薄れたシャトーブリアンの作品が『キリスト教精髄』（1802年）である。彼が宗教を擁護して示そうとするのは、その宗教が真理であることではなく、美しく、有用だということである。宗教の美しさを立証するに当たって彼が大いに頼るのは、カトリックの儀式がもつ詩的な魅力だけでなく、自然の「驚異」である。『キリスト教精髄』をパスカルの『パンセ』と比べれば、霊的な洞察が美的な感受性に取って代わられたことに気づく。その結果生まれた、信仰らしい情緒でしかないものは、近代の全時期を通じて実に多くの形を取る。
+    translation_status: reviewed
+  - id: lamartine
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: Lamartine. Rousseau and Chateaubriand are in no small degree poets in prose. The lyricism and spontaneity of the new movement did not find adequate utterance in verse until Lamartine (1790-1869). In poems like “The lake” he has rendered with perfect success the mood of impassioned recollection. His verse, musically nostalgic rather than imagistic, anticipates in some respects Paul Verlaine and the symbolistic group of the late nineteenth century.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 45
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n45/mode/1up
+        source_sequence: 138
+        printed_page: '41'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-lamartine
+    translation_ja: ラマルティーヌ。ルソーとシャトーブリアンは、散文を書いていてもかなりの程度まで詩人だった。新しい運動の抒情性と自発性が韻文でふさわしい表現を得たのは、ラマルティーヌ（1790～1869）に至ってのことである。「湖」のような詩で、彼は情熱を帯びた追憶の心持ちを申し分なくとらえている。彼の詩は、映像に富むというより、音楽の調べに郷愁を宿す。その点で、十九世紀後半のポール・ヴェルレーヌや象徴派の一群をいくぶん先取りしている。
+    translation_status: reviewed
+  - id: musset
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: Musset. Alfred de Musset (1810-1857) is pre-eminently the poet of romantic love. His best known poems are those that are reminiscent of his affair with George Sand. They show sheer emotional intensity and are at the same time free from the pose that one finds in Chateaubriand. Musset is in short “sincere” in the sense that the word has come to have in our modern movement.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 45
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n45/mode/1up
+        source_sequence: 139
+        printed_page: '41'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-musset
+    translation_ja: ミュッセ。アルフレッド・ド・ミュッセ（1810～1857）は、何よりもロマン的な恋愛の詩人である。よく知られた詩は、ジョルジュ・サンドとの恋を回想した作品である。そこには感情の強さが直に表れていると同時に、シャトーブリアンに見られるような気取りがない。要するにミュッセは、近代の運動のなかでこの言葉が帯びてきた意味において「誠実」なのである。
+    translation_status: reviewed
+  - id: vigny
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: Alfred de Vigny. Instead of indulging in the effusions of Musset and other romanticists, Alfred de Vigny (1797-1863) hid his melancholy under a haughty reserve. He bodies forth in striking symbols the final forlornness of the romantic superman. “You have made me powerful and solitary,” he makes Moses say to the Almighty, “let me sleep the sleep of the earth.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 45
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n45/mode/1up
+        source_sequence: 140
+        printed_page: '41'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-vigny
+    translation_ja: アルフレッド・ド・ヴィニー。ミュッセをはじめとするロマン派のように感情を思うまま流露させることなく、アルフレッド・ド・ヴィニー（1797～1863）は誇り高い慎みの下に憂鬱を隠した。鮮烈な象徴をもって彼が形にするのは、ロマン的超人が最後に行き着く寄る辺のなさである。「あなたは私を強い者に、そして独りきりの者になさいました」と彼はモーセに全能の神へ語らせる。「どうか私を大地の眠りに就かせてください。」
+    translation_status: reviewed
+  - id: hugo-drama
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: Victor Hugo. The most famous of all the French romantic poets is, however, Victor Hugo (1802-1885). His Hernani, performed in 1830, shattered the three unities and other conventions that had dominated the French stage from about the time of the Cid. Hernani abounds in lyrical passion and local color; the total impression it produces is that of a parvenu melodrama. Hugo is perhaps best known in America by his prose fiction, notably Les Misérables. This novel, with its Rousseauistic attempt to shift the burden of blame for misconduct from the individual to society, is rather remote in its motivation from normal human experience. Here and elsewhere we are reminded of Tennyson’s description of Hugo in the sonnet he addressed to him—“Weird Titan” and “Cloud-weaver of phantasmal hopes and fears.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 45
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n45/mode/1up
+        source_sequence: 141
+        pdf_page_end: 46
+        printed_page: '41'
+        printed_page_end: '42'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-hugo-drama
+    translation_ja: ヴィクトル・ユゴー。しかしフランスのロマン派詩人のなかで最も名高いのはヴィクトル・ユゴー（1802～1885）である。1830年上演の『エルナニ』は、『ル・シッド』のころからフランスの舞台を支配してきた三一致その他の約束事を打ち砕いた。『エルナニ』には抒情的な激情と土地固有の色彩がみなぎっている。全体から受ける印象は、成り上がり者めいたメロドラマというものである。アメリカでユゴーはおそらく散文の小説、とりわけ『レ・ミゼラブル』によって最もよく知られている。この小説は、人の不行跡の責任を個人から社会へと移そうとするルソー流の試みであり、そこで示される人間の行動の理由は、ふつうの人間の経験からいささかかけ離れている。ここでも、またほかでも、テニスンがユゴーに贈ったソネットで彼に与えた呼び名を思い出す。「妖しき巨神」、そして「幻の希望と恐怖を雲に織る者」。
+    translation_status: reviewed
+  - id: hugo-poetry
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: In France itself Hugo’s fame rests primarily not upon his plays or prose fiction but upon his numerous volumes of verse. He displays in these volumes an amazing command of the French language. The question may be asked, however, whether his unlimited verbal resources are subordinated to any adequate end. The tendency to divorce language from thought, already manifest in Chateaubriand, has plainly gone much further in Hugo. According to his latest and most severe critic, Professor W. F. Giese, Hugo “can do anything with words—except express ideas.” The imagistic trend leads finally to poets like Théophile Gautier and Leconte de Lisle, who are skilled in “transpositions of art,” that is, in so using words as to rival the effects of painting.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 46
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n46/mode/1up
+        source_sequence: 142
+        pdf_page_end: 47
+        printed_page: '42'
+        printed_page_end: '43'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-hugo-poetry
+    translation_ja: フランス本国でユゴーの名声を支えるのは、まず戯曲や小説ではなく、数多くの詩集である。それらの詩集で彼は、フランス語を驚くほど自在に操ってみせる。しかしその無限の言葉の資源が、それにふさわしい目的のもとに用いられているかは、問われてよい。言語を思想から離れさせる傾向は、すでにシャトーブリアンにも明らかだが、ユゴーでははるかに先まで進んでいる。彼を論じた最も新しく最も手厳しい批評家、W・F・ギーゼ教授によると、ユゴーは「言葉で何でもできる。思想を表現することだけは別だが」。映像を求める傾向がついに行き着くのは、テオフィル・ゴーティエやルコント・ド・リールのような、「芸術の移し換え」、すなわち言葉を使って絵画の効果に比肩する技の達人たちである。
+    translation_status: reviewed
+  - id: critics
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: The critical spirit. Now there is no lack of ideas in modern French literature. For these ideas we need to turn from the romantic poets and their successors to the critics. In fact there is no better initiation into the intellectual life of the past hundred years than a course of reading in these critics, above all in Sainte-Beuve, and to a lesser degree in Madame de Staël, Taine, Renan, Scherer and Brunetière. The escape from the older formalism was marked in the critical field by an important gain on the side of comprehension and sympathy. The offsetting danger has been the undermining of standards and the decay of judgment. Anatole France’s remark that his chief aim as a critic is “to narrate the adventures of his soul among masterpieces” plainly encourages an irresponsible impressionism.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 47
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n47/mode/1up
+        source_sequence: 143
+        printed_page: '43'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-critics
+    translation_ja: 批評の精神。とはいえ、近代フランス文学に思想が不足しているわけではない。それを見いだすには、ロマン派の詩人と後継者たちから、批評家たちへ目を転じる必要がある。事実、過去百年の知的な生活への入門として、これら批評家を順に読むことに勝るものはない。何よりもサント＝ブーヴ、それに次いでスタール夫人、テーヌ、ルナン、シェレール、ブリュンティエールである。旧来の形式主義から自由になったことで、批評の領域では理解と共感の面に大きな前進があった。その反面の危険は、基準が掘り崩され、判断する力が衰えたことにある。自分の批評家としての第一の目的は「傑作のあいだをめぐる自分の魂の冒険を語ること」だ、というアナトール・フランスの言葉は、明らかに無責任な印象批評を促すものである。
+    translation_status: reviewed
+  - id: balzac
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: Balzac. Another disquieting aspect of the modern movement has been its drift towards a naturalistic fatalism or determinism. This drift is already marked in the novels of Balzac (1799-1850). The nineteenth century witnessed a weakening of the traditional controls in favor of a vast and confused expansion—which meant, in the case of the individual, a free unfolding of his temperamental proclivities. According to Balzac, the result of emancipation of this type is not an overflow of pity or sympathy but a triumph of cunning and force. Man’s egoism appears above all in his efforts to satisfy some master faculty or ruling passion. Balzac has portrayed with consummate skill the ravages of a passion of this kind in his miser, Grandet, a passion that tends to devour his humanity and is, in Pope’s phrase, “strong in death.” Balzac’s style has a taint of commonness, a taint that is closely related to a lack of elevation in his total outlook on life.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 47
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n47/mode/1up
+        source_sequence: 144
+        pdf_page_end: 48
+        printed_page: '43'
+        printed_page_end: '44'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-balzac
+    translation_ja: バルザック。近代の運動に不安を覚えさせるもう一つの面は、それが自然主義的な宿命論ないし決定論へと流れていったことだ。この流れは、すでにバルザック（1799～1850）の小説に明らかである。十九世紀には伝統の歯止めが弱まり、それに代わって広大で錯綜した膨張が起こった。個人についていえば、それは気質に根ざす諸傾向が自由に伸びることを意味した。バルザックによれば、そのような解放の結果は憐れみや共感があふれ出ることではなく、狡知と力の勝利である。人間の利己心はとりわけ、自らのうちで支配的な能力や情念を満たそうとする努力に現れる。守銭奴グランデを通じて、バルザックはそういう情念の引き起こす荒廃をこの上ない巧みさで描き出した。その情念は彼の人間性をも食い尽くし、ポープのいうように「死に際してなお強い」。バルザックの文体にはどこか卑俗な感じがつきまとうが、それは全体としての人生観に気高さが欠けていることと深く結びついている。
+    translation_status: reviewed
+  - id: box-grandet
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: 'Eugénie Grandet
+
+      By Honoré de Balzac'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 48
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n48/mode/1up
+        source_sequence: 145
+        printed_page: '44'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-box-grandet
+    translation_ja: '『ウジェニー・グランデ』
+
+      オノレ・ド・バルザック著'
+    translation_status: reviewed
+  - id: sand
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: George Sand. In contrast with Balzac, George Sand (1804-1876), his chief rival in the field of fiction during the first half of the nineteenth century, is idealistic. It has been said that she views the world through a golden mist. She is at her best in her tales of country life, especially in her native province of Berry. In her picture of the peasants in such stories as The devil’s pool and François the waif, there is not only great charm of presentation but an element of sane human realism.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 48
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n48/mode/1up
+        source_sequence: 146
+        printed_page: '44'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-sand
+    translation_ja: ジョルジュ・サンド。十九世紀前半の小説の分野でバルザックの最大の競争相手だったジョルジュ・サンド（1804～1876）は、彼とは対照的に理想主義的である。彼女は金色の霞を通して世を眺めている、と評されたこともある。とりわけ郷里ベリー地方の田園生活を語るとき、彼女は本領を発揮する。『魔の沼』や『捨て子フランソワ』などの物語で彼女が描いた農民には、語り口の大きな魅力ばかりでなく、人間を健全な目で見つめるリアリズムの要素もある。
+    translation_status: reviewed
+  - id: box-sand
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: 'The Devil’s Pool and François the Waif
+
+      By George Sand'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 48
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n48/mode/1up
+        source_sequence: 147
+        printed_page: '44'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-box-sand
+    translation_ja: '『魔の沼・捨て子フランソワ』
+
+      ジョルジュ・サンド著'
+    translation_status: reviewed
+  - id: taine
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: The second half of the nineteenth century in France was increasingly realistic in the naturalistic sense. This triumph of realism was aided by the collapse of romantic illusions in the Revolution of 1848, and also by the growing prestige of physical science. Under the scientific influence man came to be looked upon more and more as entirely subject, in Emerson’s phrase, to the “law for thing.” He is, according to Taine, the typical thinker of this era, to be explained entirely in terms of environment, heredity, climate and similar factors. Moral responsibility in the humanistic or religious sense is eliminated. “Virtue and vice,” says Taine in a sentence that supplied Zola with the epigraph of his series of novels, “are products like sugar and vitriol.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 48
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n48/mode/1up
+        source_sequence: 148
+        pdf_page_end: 49
+        printed_page: '44'
+        printed_page_end: '45'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-taine
+    translation_ja: 十九世紀後半のフランスでは、自然主義的な意味でのリアリズムが勢いを増していった。1848年の革命でロマン派の幻想が崩れたこと、また物理科学の威信が高まっていったことが、このリアリズムの勝利を助けた。科学の影響を受け、人間も、エマソンのいう「物に働く法則」に余すところなく従うのだと、次第に考えられるようになった。この時代を代表する思想家テーヌによれば、人間はすべて環境、遺伝、気候などの要因によって説明されるべきである。人文主義的な意味でも宗教的な意味でも、道徳的責任は消え去る。ゾラが連作小説の題辞に採った一節で、テーヌは「徳と悪徳とは、砂糖や硫酸と同じく、生成物である」と述べている。
+    translation_status: reviewed
+  - id: nature-transformed
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: One should note a transformation in the meaning of the word “nature.” Nature is felt as a force opposed to reason and decorum instead of being, as it is in Boileau, identical with them. “What we call nature,” says Taine, “is this brood of secret impulses, often maleficent, generally vulgar, always blind, which tremble and fret within us, ill-covered by the cloak of decency and reason under which we try to disguise them; we think we lead them and they lead us; we think our actions our own, they are theirs.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 49
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n49/mode/1up
+        source_sequence: 149
+        printed_page: '45'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-nature-transformed
+    translation_ja: 「自然」という語の意味が変わったことに注意しよう。ボワローにあっては理性やふさわしさの規矩と一つであった自然は、今やそれらに対立する力として感じられている。テーヌはいう。「われわれが自然と呼んでいるのは、内奥にひそむこうした衝動の群れである。それらはしばしば有害で、概して卑俗で、常に盲目であり、われわれの内でうごめき、いらだっている。われわれは品位と理性の外套をかぶせてそれらを隠そうとするが、とても隠しおおせない。こちらが衝動を導いていると思うが、われわれを導くのはあちらだ。われわれは自分の行為を自分のものだと思っているが、それは衝動のものなのである。」
+    translation_status: reviewed
+  - id: nature-romantics
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: This is the “nature” that appears in innumerable French novels of the past sixty or seventy years and also in certain recent attempts at realistic fiction in this country. It is important to understand in what sense realism and naturalism, terms that tend to overlap, are only, as has been remarked, romanticism on all fours. The romantics set up an idyllic “nature” that tended to discredit control in favor of free temperamental overflow. The actual outcome of this overflow would seem to lend some support to the “nature” of Taine.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 49
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n49/mode/1up
+        source_sequence: 150
+        pdf_page_end: 50
+        printed_page: '45'
+        printed_page_end: '46'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-nature-romantics
+    translation_ja: これが、この六、七十年間に数えきれないほどのフランス小説に、また近ごろではわが国の写実小説のいくつかの試みにも現れている「自然」である。意味の重なりがちなリアリズムと自然主義について、それらはしょせん「四つんばいになったロマン主義」だという評がどういう意味で当たっているかを理解することは大切である。ロマン派は牧歌的な「自然」を掲げ、おのれを律することの価値を低めて、気質の自由な発露を重んじる傾向があった。その自由な発露の実際の結果は、テーヌのいう「自然」をいくらか裏づけるようにも見える。
+    translation_status: reviewed
+  - id: flaubert
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: Flaubert, Maupassant. One can trace with special clearness the passage from the older romanticism to naturalistic realism in Flaubert. His Madame Bovary (1857) is indeed often regarded as the masterpiece of realistic fiction. He is one of the most painstaking of literary craftsmen, far surpassing in his artistry a naturalist like Zola. His friend and disciple, Guy de Maupassant (1850-1893), not only writes excellent prose, but prose that is nearer to the classical tradition than that of Flaubert. This perfection of form is pressed into the service of a view of life that is essentially sordid. Fine literary technique is likewise combined with an underlying naturalistic, and, one is tempted to add, decadent philosophy in the prose of Anatole France.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 50
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n50/mode/1up
+        source_sequence: 151
+        printed_page: '46'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-flaubert
+    translation_ja: フロベール、モーパッサン。一時代前のロマン主義から自然主義的なリアリズムへの移行は、フロベールにおいて格別はっきりとたどることができる。事実、彼の『ボヴァリー夫人』（1857年）はしばしば写実小説の最高傑作とされる。彼は文章を作るに当たって最も労を惜しまぬ作家の一人で、その芸術性はゾラのような自然主義者をはるかにしのぐ。彼の友人で弟子でもあったギ・ド・モーパッサン（1850～1893）の散文は、優れているばかりか、フロベールのそれ以上に古典の伝統に近い。このように完成された形式が、本質的には卑しむべき人生観のために用いられている。アナトール・フランスの散文でも、みごとな文学的技巧が、その底を流れる自然主義的な、さらには退廃的とさえいいたい哲学と結びついている。
+    translation_status: reviewed
+  - id: bergson
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: Bergson. A specifically modern problem is that of mechanism. The mechanizing of mind by the determinist has coincided with a formidable multiplication of machines in the outer world. The attempt of a philosopher like Bergson to escape from mechanism by surrender to the “vital urge” in the hope of thus partaking of the “creative evolution” of nature with its “constant gushing forth of novelties” merely continues the older romantic program.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 50
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n50/mode/1up
+        source_sequence: 152
+        printed_page: '46'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-bergson
+    translation_ja: ベルクソン。ひときわ近代特有の問題に、機械論がある。決定論者が精神を機械的なものに還元した時代は、外界で機械がおびただしく増えた時代でもあった。ベルクソンのような哲学者は、「生命の衝動」に身を委ね、そうすれば「絶えず新しいものが湧き出る」自然の「創造的進化」にあずかれると期待して、機械論を逃れようとする。しかしこれは以前のロマン主義の企てを続けるだけである。
+    translation_status: reviewed
+  - id: modern-today
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: The present situation in French literature is confused. It is not easy to discern as yet any radical reversal of what has been the main movement since the eighteenth century. Certain contemporary writers are, however, beginning to have doubts about the basic postulates of this movement. Some of the younger men, indeed, are so convinced of the need of reaffirming once more the supernatural and religious element in man, the something that lifts him above the phenomenal flux, that they are returning to Saint Thomas Aquinas and scholastic philosophy. The question may be raised whether it is not possible to react from the naturalistic excess along humanistic as well as religious lines and whether, in recovering humanistic truth in particular, one may not proceed more critically, in other words, in a fashion more in accord with the modern spirit. Even in one’s dealings with religion it would seem desirable to reduce to a minimum mere dogma and traditionalist assumption.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 50
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n50/mode/1up
+        source_sequence: 153
+        pdf_page_end: 51
+        printed_page: '46'
+        printed_page_end: '47'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-modern-today
+    translation_ja: フランス文学の現状は錯綜している。十八世紀以来の主潮を根底から逆転させるような動きを、今のところ見定めるのは容易でない。しかし同時代の作家のなかには、この運動の根本的な前提を疑い始めた者もいる。若い世代の一部は、人を現象の果てなき流転の上に引き上げるもの、つまり人間のうちなる超自然的で宗教的な要素を改めて肯定する必要を深く確信し、聖トマス・アクィナスとスコラ哲学に戻りつつある。だが自然主義の行きすぎに対しては、宗教の立場からだけでなく、人文主義の立場からも異を唱えることができるのではないか。とくに人文主義の真理を取り戻すには、もっと批判的に、言い換えれば近代精神にもっとかなった仕方で進めるのではないか、と問うことができる。宗教に向き合う場合にさえ、単なる教条と伝統主義の思い込みは最小限に抑えるのが望ましいように思われる。
+    translation_status: reviewed
+  - id: more-books
+    section_id: modern
+    kind: paragraph
+    origin: source
+    source_text: In a sketch so summary as the foregoing I have of course been unable even to mention many important French writers and literary tendencies. Fuller information will be found in Lytton Strachey’s Landmarks in French literature. The editors of this series have requested that, for a study of the modern trend in French literature, I include my The masters of modern French criticism. This is made up largely of translations of the critics whose importance is pointed out in the latter part of this sketch. The reader who desires anything like a complete survey should turn to works like C. H. C. Wright’s History of French literature or to the History of French literature by W. A. Nitze and E. P. Dargan.*
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 51
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n51/mode/1up
+        source_sequence: 154
+        pdf_page_end: 52
+        printed_page: '47'
+        printed_page_end: '48'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-more-books
+    translation_ja: 以上のように手短な素描では、フランスの重要な作家や文学上の傾向でも、むろん名前さえ挙げられなかったものが多い。さらに詳しい案内としては、リットン・ストレイチーの『フランス文学の道標』を参照されたい。本シリーズの編集者からは、フランス文学の近代的な傾向を学ぶために、拙著『近代フランス批評の大家たち』を挙げてほしいとの求めがあった。この本の大半は、本稿後半でその重要性を指摘した批評家たちの文章の翻訳である。網羅的と呼べるほどの概観を求める読者は、C・H・C・ライトの『フランス文学史』や、W・A・ニッツェとE・P・ダーガンの『フランス文学史』のような著作に当たるとよい。*
+    translation_status: reviewed
+  - id: supplement-note
+    section_id: modern
+    kind: note_body
+    origin: source
+    source_text: '*Note—For those who wish to supplement their reading in French literature, the following are suggested: Harper’s anthology of prose (Harper, 1926, $3.50). This contains two essays of Montaigne, a selection of Pascal’s Thoughts, Sainte-Beuve’s essay on Madame Recamier and shorter passages from La Rochefoucauld, La Bruyère, Boileau, Taine, Chateaubriand, etc. Harvard classics, Volume 26, contains Polyeucte by Corneille, Phædra by Racine and Tartuffe by Molière. See Volume 34 in this collection for Descartes’ Discourse on method, Voltaire’s Letters on the English and Rousseau’s Discourse on inequality. Volume 32 of the same collection contains essays by Montaigne, Renan and Sainte-Beuve.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 52
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n52/mode/1up
+        source_sequence: 155
+        printed_page: '48'
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-supplement-note
+    translation_ja: '*注　フランス文学の読書を補いたい方には次の本を勧める。『ハーパー散文選集』（ハーパー社、1926年、3ドル50セント）には、モンテーニュの随筆二篇、パスカル『パンセ』からの抜粋、サント＝ブーヴのレカミエ夫人論のほか、ラ・ロシュフコー、ラ・ブリュイエール、ボワロー、テーヌ、シャトーブリアンらの短い抜粋が入っている。『ハーヴァード・クラシックス』第26巻にはコルネイユの『ポリュークト』、ラシーヌの『フェードル』、モリエールの『タルチュフ』が収められている。同叢書の第34巻にはデカルト『方法序説』、ヴォルテール『イギリス書簡』、ルソー『人間不平等起源論』がある。第32巻にはモンテーニュ、ルナン、サント＝ブーヴの随筆が入っている。'
+    translation_status: reviewed
+  - id: books-head
+    section_id: books
+    kind: heading
+    origin: source
+    source_text: Books Recommended in This Course¹
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 53
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n53/mode/1up
+        source_sequence: 156
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-books-head
+    translation_ja: 本講座の推薦図書¹
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: books-crusades
+    section_id: books
+    kind: list_item
+    origin: source
+    source_text: 'Memoirs of the Crusades — Villehardouin and Joinville
+
+      Dutton (Everyman’s) 1908. $.80'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 53
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n53/mode/1up
+        source_sequence: 157
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-books-crusades
+    translation_ja: '『十字軍回想録』ヴィルアルドゥアン、ジョワンヴィル著。
+
+      ダットン社（エヴリマン叢書）、1908年、80セント。'
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: books-aucassin
+    section_id: books
+    kind: list_item
+    origin: source
+    source_text: 'Aucassin and Nicolette
+
+      Dutton (Everyman’s) 1910. $.80'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 53
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n53/mode/1up
+        source_sequence: 158
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-books-aucassin
+    translation_ja: '『オーカッサンとニコレット』
+
+      ダットン社（エヴリマン叢書）、1910年、80セント。'
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: books-essays
+    section_id: books
+    kind: list_item
+    origin: source
+    source_text: 'Essays — Michel de Montaigne
+
+      Oxford Press, 1927. 2 v. $3.00 (1 v. edition, $5.00)'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 53
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n53/mode/1up
+        source_sequence: 159
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-books-essays
+    translation_ja: '『エセー』ミシェル・ド・モンテーニュ著。
+
+      オックスフォード・プレス、1927年、全2巻3ドル（全1巻版は5ドル）。'
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: books-misanthrope
+    section_id: books
+    kind: list_item
+    origin: source
+    source_text: 'The Misanthrope — Molière
+
+      Houghton (ready in Sept., 1928)²
+
+      Putnam. $1.25'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 53
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n53/mode/1up
+        source_sequence: 160
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-books-misanthrope
+    translation_ja: '『人間嫌い』モリエール著。
+
+      ホートン社（1928年9月刊行予定）²。
+
+      パトナム社、1ドル25セント。'
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: books-zadig
+    section_id: books
+    kind: list_item
+    origin: source
+    source_text: 'Zadig and Other Tales — Voltaire
+
+      Harcourt (Bohn’s Pop. Lib.) 1923. $.85'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 53
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n53/mode/1up
+        source_sequence: 161
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-books-zadig
+    translation_ja: '『ザディーグほか物語集』ヴォルテール著。
+
+      ハーコート社（ボーン大衆文庫）、1923年、85セント。'
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: books-gil
+    section_id: books
+    kind: list_item
+    origin: source
+    source_text: 'The Adventures of Gil Blas of Santillane — Alaine-René Lesage
+
+      Oxford Univ. Press (World’s Classics) 1907. 2 v. $1.60'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 53
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n53/mode/1up
+        source_sequence: 162
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-books-gil
+    translation_ja: '『サンティリャーナのジル・ブラースの冒険』アラン＝ルネ・ルサージュ著。
+
+      オックスフォード大学出版局（ワールズ・クラシックス）、1907年、全2巻1ドル60セント。'
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: books-emile
+    section_id: books
+    kind: list_item
+    origin: source
+    source_text: 'Emile — Jean Jacques Rousseau
+
+      Dutton (Everyman’s) 1911. $.80'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 53
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n53/mode/1up
+        source_sequence: 163
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-books-emile
+    translation_ja: '『エミール』ジャン＝ジャック・ルソー著。
+
+      ダットン社（エヴリマン叢書）、1911年、80セント。'
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: books-grandet
+    section_id: books
+    kind: list_item
+    origin: source
+    source_text: 'Eugénie Grandet — Honoré de Balzac
+
+      Dutton (Everyman’s) 1907. $.80'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 53
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n53/mode/1up
+        source_sequence: 164
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-books-grandet
+    translation_ja: '『ウジェニー・グランデ』オノレ・ド・バルザック著。
+
+      ダットン社（エヴリマン叢書）、1907年、80セント。'
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: books-sand
+    section_id: books
+    kind: list_item
+    origin: source
+    source_text: 'The Devil’s Pool and François the Waif — George Sand
+
+      Dutton (Everyman’s) 1911. $.80'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 53
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n53/mode/1up
+        source_sequence: 165
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-books-sand
+    translation_ja: '『魔の沼・捨て子フランソワ』ジョルジュ・サンド著。
+
+      ダットン社（エヴリマン叢書）、1911年、80セント。'
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: edition-note
+    section_id: books
+    kind: note_body
+    origin: source
+    source_text: ¹Several of these books may be obtained in other reasonably priced editions.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 53
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n53/mode/1up
+        source_sequence: 166
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-edition-note
+    translation_ja: ¹ここに挙げた本のいくつかには、ほかにも手頃な価格で入手できる版がある。
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+  - id: recommend-note
+    section_id: books
+    kind: note_body
+    origin: source
+    source_text: ²Translation recommended by the author, though not available until Sept., 1928.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 53
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n53/mode/1up
+        source_sequence: 167
+    source_alignment:
+      - source_id: ala-1928
+        original_unit_id: ala-1928-recommend-note
+    translation_ja: ²著者推薦の英訳。ただし入手できるのは1928年9月以降となる。
+    translation_status: reviewed
+    attributions:
+      - voice: editor
+        name_ja: アメリカ図書館協会
+notes:
+  - id: pensees-note
+    origin: unknown
+    form: footnote
+    label: '*'
+    body:
+      - segment_id: pensees-note-body
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 30
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n30/mode/1up
+        source_sequence: 105
+        printed_page: '26'
+    description_ja: 刊本の無署名脚注。本文とは異なる読書案内だが、執筆者は明記されていない。
+  - id: supplement
+    origin: unknown
+    form: footnote
+    label: '*'
+    body:
+      - segment_id: supplement-note
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 52
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n52/mode/1up
+        source_sequence: 155
+        printed_page: '48'
+    description_ja: 刊本の無署名脚注。本文とは異なる読書案内だが、執筆者は明記されていない。
+  - id: editions
+    origin: editor
+    form: footnote
+    label: ¹
+    body:
+      - segment_id: edition-note
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 53
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n53/mode/1up
+        source_sequence: 166
+  - id: recommended-edition
+    origin: editor
+    form: footnote
+    label: ²
+    body:
+      - segment_id: recommend-note
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 53
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n53/mode/1up
+        source_sequence: 167
+references:
+  - id: ref-pensees-note
+    kind: note
+    origin: source
+    from:
+      segment_id: pensees
+      source_span:
+        start: 379
+        end: 380
+        exact: '*'
+      translation_span:
+        start: 144
+        end: 145
+        exact: '*'
+    to:
+      type: note
+      id: pensees-note
+    status: verified
+    label: '*'
+  - id: ref-supplement
+    kind: note
+    origin: source
+    from:
+      segment_id: more-books
+      source_span:
+        start: 702
+        end: 703
+        exact: '*'
+      translation_span:
+        start: 285
+        end: 286
+        exact: '*'
+    to:
+      type: note
+      id: supplement
+    status: verified
+    label: '*'
+  - id: ref-editions
+    kind: note
+    origin: source
+    from:
+      segment_id: books-head
+      source_span:
+        start: 32
+        end: 33
+        exact: ¹
+      translation_span:
+        start: 8
+        end: 9
+        exact: ¹
+    to:
+      type: note
+      id: editions
+    status: verified
+    label: ¹
+  - id: ref-recommended-edition
+    kind: note
+    origin: source
+    from:
+      segment_id: books-misanthrope
+      source_span:
+        start: 57
+        end: 58
+        exact: ²
+      translation_span:
+        start: 32
+        end: 33
+        exact: ²
+    to:
+      type: note
+      id: recommended-edition
+    status: verified
+    label: ²
+workflow:
+  stage: ready
+  full_review:
+    status: complete
+    completed_at: '2026-11-29T00:30:05Z'
+    reviewed_by: Dot Astra 6.2 Ultra（校閲担当、翻訳担当者と独立）
+    content_sha256: 56f5bccfce5b64585d020dc00f5670f88446c0ba26227ed8f5ddb7043fafed75
+provenance:
+  normalization_ja: 紙面の段落に合わせて行末折返しをつなぎ、OCRの順序が錯綜した枠内推薦書名は本文と別単位にして対応する段落の直後に置いた。原書刊行時の叙述、価格・版情報、抜粋引用を保持した。原刊頁とPDF頁を区別した。
+assets:
+  - id: portrait-bull
+    status: available
+    path: assets/babbitt-french-literature/irving-babbitt-johan-bull.jpg
+    media_type: image/jpeg
+    rights:
+      status: public_domain
+      jurisdiction: 米国・日本
+      evidence_url: https://snl.no/Johan_Bull
+      attribution: Johan Bull; courtesy of The Forum. Reproduced in French Literature, American Library Association, 1928.
+      note_ja: 1928年米国刊本の口絵。原画の画家ヨハン・ブルは1945年没。原刊の提供表示を口絵キャプションに保存。
+    source_locations:
+      - source_id: ala-1928
+        precision: page
+        pdf_page: 8
+        url: https://archive.org/details/frenchliterature0000unse_u2d3/page/n8/mode/1up
+    sha256: 20b991b46285d551fa47c372ab7ff81d983aec9bd3767f854ee63c800eb4ba58
+    bytes: 272998
+    width: 1286
+    height: 1670
+    processing:
+      - kind: crop
+        description_ja: Internet Archiveの原スキャン（画像0008）の肖像画領域を切り出した。右端は底本の画像端。欄外のクレジットは対訳のキャプションに分離。
+        crop:
+          unit: pixel
+          x: 166
+          y: 172
+          width: 1286
+          height: 1670
+        coordinate_image_width: 1452
+        coordinate_image_height: 2312
+      - kind: compress
+        description_ja: RGBのJPEGとして保存。
+figures:
+  - id: frontispiece
+    asset_id: portrait-bull
+    caption_ja: null
+    caption_segment_ids:
+      - portrait-caption
+    alt_ja: 暗い背景の前で顔をやや横に向けたアーヴィング・バビットの肖像画。
+    placement:
+      anchor_type: section
+      anchor_id: portrait
+      position: start
+    required: true
+    description_ja: 著者の肖像。原画はヨハン・ブル、提供は『フォーラム』誌。
