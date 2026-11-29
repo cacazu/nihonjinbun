@@ -1,0 +1,2053 @@
+schema_version: '2.0'
+work_id: babbitt-humanism-at-definition
+metadata:
+  title_ja: 人文主義とは何か、その定義の試み
+  title_original: 'Humanism: An Essay at Definition'
+  original_languages:
+    - en
+  target_language: ja
+  contributors:
+    - id: irving-babbitt
+      name_original: Irving Babbitt
+      name_ja: アーヴィング・バビット
+      roles:
+        - author
+    - id: norman-foerster
+      name_original: Norman Foerster
+      name_ja: ノーマン・フォースター
+      roles:
+        - editor
+    - id: chatgpt
+      name_original: ChatGPT
+      name_ja: ChatGPT
+      roles:
+        - translator
+      url: https://chatgpt.com/
+  translation_rights:
+    status: licensed
+    license_id: CC0-1.0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: ChatGPT
+  genres:
+    - 哲学
+    - 思想
+    - 文学批評
+  reader_notes_ja:
+    - 注は原刊では論文内の1–16で各頁の下に置かれる。電子版は巻の通し番号2–17で論文末に集めており、この版ではその番号と配列に従う。巻の編者ノーマン・フォースターが論文に添えた書誌案内は本文に含めない。
+    - '教育に関する参考書誌（原刊51頁の編者注に挙がる文献の書誌事項を抜き出し、刊行順に整理）: Irving Babbitt, Literature and the American College: Essays in Defence of the Humanities (Houghton Mifflin Co., 1908); Irving Babbitt, “President Eliot and American Education,” Forum (January 1929); Norman Foerster, The American Scholar: A Study in Litteræ Inhumaniores (University of North Carolina Press, 1929).'
+    - 原注8（原刊注7）の書名は、原刊30頁の版面によりL’Inde et le Mondeと校訂した。
+sources:
+  - id: pg78119
+    role: primary
+    title: 'Humanism and America: Essays on the Outlook of Modern Civilisation'
+    languages:
+      - en
+    url: https://gutenberg.pglaf.org/7/8/1/1/78119/78119-h/78119-h.htm#Humanism_An_Essay_at_Definition
+    edition: 'ノーマン・フォースター編『Humanism and America: Essays on the Outlook of Modern Civilisation』、ニューヨーク、Farrar and Rinehart、1930年、25–51頁。 Project Gutenberg 第78119号、2026年3月5日公開の電子翻刻。'
+    sha256: 5e43b1bf3d76aaa3048d861147b40ada5b4cb4f7d3530e9c006c6380c6cf5f64
+    work_rights:
+      status: public_domain
+      jurisdiction: 米国（1930年刊。一九三三年没のバビット執筆部分は日本でも保護期間満了）
+      evidence_url: https://www.gutenberg.org/ebooks/78119
+      note_ja: 本巻全体についての米国外での権利を示すものではない。編者の末尾注は教育に関する参考書誌案内。
+    transcription_rights:
+      status: public_domain
+      jurisdiction: 米国
+      evidence_url: https://www.gutenberg.org/ebooks/78119
+      attribution: Project Gutenberg; Sean – @parchmentglow
+      note_ja: 原著の機械可読本文を使用。Project Gutenbergの商標やライセンス文は転載しない。
+  - id: print1930
+    role: comparison
+    title: 'Humanism and America: Essays on the Outlook of Modern Civilisation'
+    languages:
+      - en
+    url: https://archive.org/details/humanismamericae0000foer
+    edition: 'ノーマン・フォースター編『Humanism and America: Essays on the Outlook of Modern Civilisation』、ニューヨーク、Farrar and Rinehart、1930年、25–51頁。 見開きではなく各頁を画像として収めたInternet Archiveの複製。'
+    sha256: 4db79a7eebcd539b4e97ea5655a8bd626fc61fdfb77d74e1d2d2bdabdba69501
+    work_rights:
+      status: public_domain
+      jurisdiction: 米国（1930年刊。一九三三年没のバビット執筆部分は日本でも保護期間満了）
+      evidence_url: https://www.gutenberg.org/ebooks/78119
+      note_ja: 本巻全体についての米国外での権利を示すものではない。編者の末尾注は教育に関する参考書誌案内。
+    transcription_rights:
+      status: unknown
+      note_ja: 紙面の頁位置、脚注番号および異読の照合用。原資料の画像は本文に転載しない。
+scope:
+  included:
+    - source_id: pg78119
+      section_ids:
+        - essay
+        - one
+        - two
+        - three
+        - four
+        - original-notes
+      description_ja: バビット論文の題・署名、全四節（ポープの二行詩引用を含む）、全十六の原注。
+  excluded:
+    - source_id: pg78119
+      description_ja: 原刊51頁末の編者による書誌案内はバビットの著作ではないため、英文・対訳を収録しない。挙げられた文献の書誌事項だけを読者向け注記に別記した。本巻の序文、目次、他の寄稿者の論文、巻末一覧、電子版の付加資料は収録しない。
+  known_gaps: []
+sections:
+  - id: essay
+    parent_id: null
+    kind: chapter
+    heading_segment_ids:
+      - title
+    origin: source
+  - id: one
+    parent_id: essay
+    kind: section
+    heading_segment_ids:
+      - u01
+    origin: source
+  - id: two
+    parent_id: essay
+    kind: section
+    heading_segment_ids:
+      - u08
+    origin: source
+  - id: three
+    parent_id: essay
+    kind: section
+    heading_segment_ids:
+      - u18
+    origin: source
+  - id: four
+    parent_id: essay
+    kind: section
+    heading_segment_ids:
+      - u29
+    origin: source
+  - id: original-notes
+    parent_id: essay
+    kind: section
+    heading_segment_ids:
+      - u42
+    origin: source
+segments:
+  - id: title
+    section_id: essay
+    kind: heading
+    origin: source
+    source_text: 'Humanism: An Essay at Definition'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '25'
+        xpath: /html/body/div[8]/h2/i
+      - source_id: print1930
+        precision: page
+        printed_page: '25'
+        pdf_page: 51
+    translation_ja: 人文主義とは何か、その定義の試み
+    translation_status: reviewed
+  - id: u00
+    section_id: essay
+    kind: paragraph
+    origin: source
+    source_text: IRVING BABBITT
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '25'
+        xpath: /html/body/div[8]/h2
+      - source_id: print1930
+        precision: page
+        printed_page: '25'
+        pdf_page: 51
+    translation_ja: アーヴィング・バビット
+    translation_status: reviewed
+  - id: u01
+    section_id: one
+    kind: heading
+    origin: source
+    source_text: I
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '25'
+        xpath: /html/body/h3[5]
+      - source_id: print1930
+        precision: page
+        printed_page: '25'
+        pdf_page: 51
+    translation_ja: 一
+    translation_status: reviewed
+  - id: u02
+    section_id: one
+    kind: paragraph
+    origin: source
+    source_text: The art of defining is so indispensable that one needs to define the limits of definition itself. A very eminent humanist, Erasmus, showed his awareness of these limits when he complained of the attempts of the theologians of the Reformation to formulate deity that every definition was a disaster. Though the humanist does not seek to define God and is in general chary of ultimates, he is wont in more mundane matters to put the utmost emphasis on definition. This Socratic emphasis would seem especially needed at a time like the present which has probably surpassed all previous epochs in its loose and irresponsible use of general terms. Unless this tendency is corrected, the day may come when, outside of words that stand for the measurements of science or the objects of sense, communication between men will be well-nigh impossible. The exchange of ideas regarding those aspects of life that fall outside the merely quantitative and material may become as difficult as economic exchanges would be with coins that have no definite value.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '25'
+        xpath: /html/body/p[70]
+      - source_id: print1930
+        precision: page
+        printed_page: '25'
+        pdf_page: 51
+    translation_ja: 定義する技術は欠かせない。だからこそ、定義そのものの限界を定義する必要もある。高名な人文主義者エラスムスは、宗教改革期の神学者たちが神を言葉で規定しようとするさまを見て、定義を一つ下すごとに災いが一つ生じると嘆いた。その限界を心得ていたのである。人文主義者は神を定義しようとはせず、およそ究極の事柄を語ることには慎重だが、もっと世俗的な事柄となると、定義をこの上なく重んじるのが常である。このソクラテス流のこだわりは、一般的な概念を表す言葉を、おそらく過去のいかなる時代にもまして不用意に、無責任に使う今日のような時代にこそ必要であろう。この傾向を正さなければ、科学で測った量や感覚に捉えられる物を指す言葉のほかは、人と人との意思疎通にほとんど使えなくなる日が来るかもしれない。数量と物質だけでは尽くせない人生の側面について考えを交わすことは、値打ちの定まらない貨幣で取引するのと同じくらい難しくなりかねない。
+    translation_status: reviewed
+  - id: u03
+    section_id: one
+    kind: paragraph
+    origin: source
+    source_text: This growing debasement of the intellectual coinage may be illustrated from the word humanism itself. The boundaries of a genuine humanism are broad and flexible. It is plain, however, that the word is being appropriated for points of view that cannot be brought within these boundaries, however generously extended. As a preliminary to pointing out some of the more serious of the resulting confusions it would seem desirable to build up the historical background. For what a word actually has meant should surely throw light on what it ought to mean.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '25'
+        printed_page_end: '26'
+        xpath: /html/body/p[71]
+      - source_id: print1930
+        precision: page
+        printed_page: '25'
+        printed_page_end: '26'
+        pdf_page: 51
+        pdf_page_end: 52
+    translation_ja: 知の世界に流通する貨幣のこうした目減りは、「人文主義」という語そのものによく表れている。真の人文主義の間口は広く、その境界も融通が利く。だが、いくら広く取ってもそのなかに収まりようのない立場が、この言葉をわがものとしているのは明らかである。そこから生じる混同のうち、とくに重大なものをいくつか指摘する前に、歴史的な背景を描いておくのがよかろう。ある言葉が実際に何を意味してきたかは、それが何を意味すべきかをきっと照らし出すからである。
+    translation_status: reviewed
+  - id: u04
+    section_id: one
+    kind: paragraph
+    origin: source
+    source_text: As is well known, the word humanist was applied, first in the Italy of the fifteenth century, and later in other European countries, to the type of scholar who was not only proficient in Greek and Latin, but who at the same time inclined to prefer the humanity of the great classical writers to what seemed to him the excess of divinity in the mediævals. This contrast between humanity and divinity was often conceived very superficially. However, the best of the humanists were not content with opposing a somewhat external imitation of the Ciceronian or Virgilian elegance to the scholastic carelessness of form. They actually caught a glimpse of the fine proportionateness of the ancients at their best. They were thus encouraged to aim at a harmonious development of their faculties in this world rather than at an other-worldly felicity. Each faculty, they held, should be cultivated in due measure without one-sidedness or over-emphasis, whether that of the ascetic or that of the specialist. “Nothing too much” is indeed the central maxim of all genuine humanists, ancient and modern.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '26'
+        xpath: /html/body/p[72]
+      - source_id: print1930
+        precision: page
+        printed_page: '26'
+        pdf_page: 52
+    translation_ja: 周知のように、人文主義者という言葉は、まず十五世紀のイタリアで、のちにヨーロッパの他の国々で、ギリシア語とラテン語に通じているばかりでなく、中世の著作家が神に向けた関心は行き過ぎだと考え、むしろ古典の大作家が人間に向けた関心を好む学者を指して用いられた。人間的なものと神的なものとのこの対比は、往々にしてひどく浅薄に理解された。しかし人文主義者のうちすぐれた人々は、形式に無頓着なスコラ学者に対抗して、キケロやウェルギリウスの典雅な文体をいささか外面的にまねるだけでは満足しなかった。彼らは古代の人々がその最良のときに示した見事な均衡を、実際にかいま見たのである。そのため、来世の至福を望むよりも、この世で自分のさまざまな能力を調和のうちに育てようとした。禁欲家のそれであれ専門家のそれであれ、偏りや行き過ぎを避け、それぞれの能力をしかるべく節度をもって養うべきだと彼らは考えた。「何事も度を過ごすな」。これは実に、古今のあらゆる真の人文主義者を貫く格言である。
+    translation_status: reviewed
+  - id: u05
+    section_id: one
+    kind: paragraph
+    origin: source
+    source_text: In a world of ever-shifting circumstance, this maxim is not always of easy application. Whoever has succeeded in bridging the gap between the general precept and some particular emergency has to that extent achieved the fitting and the decorous. Decorum is simply the law of measure in its more concrete aspects. For every type of humanist decorum is, in Milton’s phrase, the “grand masterpiece to observe.” Actually this observation may rest on deep insight, as it did in the case of Milton himself, or it may degenerate into empty formalism. The adjustment of which I have spoken between the variable and the permanent elements in human experience requires spiritual effort and most men are spiritually indolent. For genuine adjustment they tend to substitute outer conformity so that decorum itself finally comes to seem a mere veneer, something that has no deep root in the nature of things. Moreover the notions of decent behaviour to which men have conformed at any particular period have always been more or less local and relative. It is easy to take the next step and assume that they have been only local and relative, an assumption subversive not merely of decorum but of humanism itself. Humanism, one of our modernists has argued, may have done very well for other times and places, but under existing circumstances, it is at best likely to prove only a “noble anachronism.” A similar objection to humanism is that it has its source in a psychology of “escape,” that it is an attempt to take flight from the present into a past that has for the modern man become impossible. But humanism is not to be identified with this or that body of traditional precepts. The law of measure on which it depends becomes meaningless unless it can be shown to be one of the “laws unwritten in the heavens” of which Antigone had the immediate perception, laws that are “not of to-day or yesterday,” that transcend in short the temporal process. The final appeal of the humanist is not to any historical convention but to intuition.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '26'
+        printed_page_end: '27'
+        xpath: /html/body/p[73]
+      - source_id: print1930
+        precision: page
+        printed_page: '26'
+        printed_page_end: '27'
+        pdf_page: 52
+        pdf_page_end: 53
+    translation_ja: 事情が絶えず移り変わる世の中では、この格言を実行するのは必ずしも容易ではない。一般的な戒めと、いま目の前にある個別の難局との隔たりを埋めえた人は、それだけ、その場にふさわしく振る舞えたことになる。ふさわしさとは、節度の法則をその具体的な相から見たものにほかならない。どのような人文主義者にとっても、ミルトンの言葉を借りれば、ふさわしさを守ることこそ「何よりの大わざ」なのだ。実際にそれを守ることは、ミルトン自身の場合のように深い洞察に根ざすこともあれば、空疎な形式主義に堕することもある。先に述べた、人間の経験のうち変化するものと変わらぬものとを釣り合わせる仕事には、精神の努力がいる。しかるにたいていの人は精神の働きにおいて怠惰である。ほんとうに釣り合いを取るかわりに、うわべだけ周囲に合わせがちなので、しまいには、ふさわしさというもの自体が単なる上塗りで、物事の本性になんの深い根ももたないように見えてくる。しかも、ある時代に人が従ってきた行儀作法の観念には、いつでも多かれ少なかれ、その土地に限られた相対的なところがあった。そこからもう一歩進んで、そうした観念は土地次第の相対的なものでしかなかったと考えるのは容易である。これは、ふさわしさのみならず人文主義そのものの根を断つ仮定だ。現代派のある論者に言わせれば、人文主義はよその時代、よその土地では大いに役に立ったのかもしれないが、今日の状況ではせいぜい「気高い時代錯誤」に終わる公算が大きい。それと似た反論に、人文主義の根には「逃避」の心理があり、それは現在を逃れて、現代人にはもはや生きることのできない過去へ飛び去ろうとする試みなのだ、というものがある。しかし人文主義は、これこれの伝統的な戒めの集まりと同一視すべきものではない。人文主義がよりどころとする節度の法則も、アンティゴネーがじかに感じ取った「天の不文の掟」の一つであることが示せなければ、意味をなさない。その掟は「今日や昨日のものではない」。要するに、時間の移り変わりを超えている。人文主義者が最後に頼るのは、歴史上のいかなる慣習でもなく、直観である。
+    translation_status: reviewed
+  - id: u06
+    section_id: one
+    kind: paragraph
+    origin: source
+    source_text: It does not follow that the humanist is ready to abandon history to the relativist. The main conventions that have prevailed in the past reveal important identities as well as differences. These identities cannot be explained as due to their common derivation from some previous convention. The Chinese made an independent discovery of the law of measure.[2] An important task, indeed, that awaits some properly qualified scholar, preferably a Chinese, is a comparison of Confucian humanism with occidental humanism as it appears, for example, in the Ethics of Aristotle. The announcement was made recently in the press that a Harvard astronomer had discovered the “centre of the universe” (more strictly the centre of our galactic system). In the meanwhile the far more important question is being neglected whether human nature itself has any centre. One’s faith in the existence of such a centre increases when one finds the best commentary on Pascal’s dictum that the great man is he who combines in himself opposite virtues and occupies all the space between them, in a Confucian book the very title of which, literally rendered, means the “universal norm” or “centre.”[3] Here and elsewhere the Confucian books reveal a deep and direct insight into the law of measure. Legge’s translation of the Chinese word for decorum (li) as “the rules of propriety” has been rightly censured as unduly prim and formalistic; though it must be admitted that a formalistic element is very marked at times even in the older Confucian writings.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '27'
+        printed_page_end: '28'
+        xpath: /html/body/p[74]
+      - source_id: print1930
+        precision: page
+        printed_page: '27'
+        printed_page_end: '28'
+        pdf_page: 53
+        pdf_page_end: 54
+    translation_ja: だからといって、人文主義者が歴史をそっくり相対主義者に明け渡すわけではない。かつて行われた主要な慣習を見ると、違いばかりでなく重要な一致もある。その一致を、もともと同じ先行の慣習に由来するためだとして説明することはできない。中国の人々は節度の法則を独自に発見したのである。[2] 儒家の人文主義と、たとえばアリストテレスの『倫理学』に見られる西洋の人文主義とを比較するのは、まさに適任の学者、できれば中国人の学者の出現を待つ重要な仕事である。近ごろ新聞が、ハーヴァードのある天文学者が「宇宙の中心」（正確にはわれわれの銀河系の中心）を発見したと報じた。ところがその間にも、人間の本性そのものに何か中心があるのかという、はるかに重要な問いはなおざりにされている。偉大な人とは相反する徳を一身に兼ね、その両極のあいだを余すところなく占める人だ、というパスカルの言葉が、ある儒家の書物によって何よりもよく解き明かされ、しかもその書名が文字どおりには「普遍的な規範」または「中心」を意味すると知ると、そのような中心の存在に対する確信はいっそう深まる。[3] この箇所でもほかでも、儒家の書物は節度の法則を深くじかに見通している。ふさわしさを指す中国語「礼」をジェームズ・レッグが「行儀作法の諸規則」と訳したのは、生真面目にすぎ、あまりにも形式にとらわれた訳だという批判は正しい。もっとも古い儒家の書物にさえ、ときとして形式主義の色がきわめて濃いことは認めねばならない。
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 551
+          end: 557
+          exact: Ethics
+      - side: source
+        kind: emphasis
+        span:
+          start: 415
+          end: 417
+          exact: li
+  - id: u07
+    section_id: one
+    kind: paragraph
+    origin: source
+    source_text: 'Practically the assertion of a “universal centre” means the setting up of some pattern or model for imitation. The idea of imitation goes even deeper than that of decorum, but is an idea that humanism shares with religion. Humanism, however, differs from religion in putting at the basis of the pattern it sets up, not man’s divinity, but the something in his nature that sets him apart simply as man from other animals and that Cicero defines as a “sense of order and decorum and measure in deeds and words.”[4] It dwells on the danger of any attempt to pass too abruptly to the religious level; it holds, if I may be pardoned for quoting myself, that the world would have been a better place if more persons had made sure they were human before setting out to be superhuman. The virtue that results from a right cultivation of one’s humanity, in other words from moderate and decorous living, is poise. Perfect poise is no doubt impossible: not even Sophocles succeeded in seeing life steadily and seeing it whole. The difference is none the less marked between the man who is moving towards poise and the man who is moving away from it. Since the break with the somewhat artificial decorum of the eighteenth century most men have been moving away from it. It would not be easy to argue with any plausibility that the typical modernist is greatly concerned with the law of measure; his interest, as a glance at our newspapers should suffice to show, is rather in the doing of stunts and the breaking of records, in “prodigies, feats of strength and crime,”[5] the very topics that, according to the traditional report, Confucius banished from his conversation. “Let us confess it,” says Nietzsche, speaking not merely for the rank and file but for the leaders, “proportionateness is foreign to us.” It is foreign to us because we no longer refer our experience to any centre. With the growth of the naturalistic temper, the normal has come to have less appeal than the novel. The pursuit of poise has tended to give way to that of uniqueness, spontaneity, and above all intensity. “The last remnant of God on earth,” says Nietzsche himself, “are the men of great longing, of great loathing, of great satiety.” Once grant that there is no constant element in life and one might agree with Walter Pater that a man’s highest ambition should be “to burn with a hard gem-like flame,” to get “as many pulsations as possible into the given time.”[6] Æsthetic perceptiveness is an excellent thing, but thus to set it up as an end in itself is almost at the opposite pole from humanism. Yet Pater has been called a humanist. One might so regard him if one accepted his view that the distinctive humanistic trait is an all-embracing curiosity.[7] Humanism appears primarily, not in the enlargement of comprehension and sympathy, desirable though this enlargement may be, but in the act of selection, in the final imposition on mere multiplicity of a scale of values. Matthew Arnold, with his striving for centrality, has far better claims to be regarded as a humanist than Pater—and that in spite of his inadequacy on the side of religion. The model that Arnold sets up for imitation in the name of culture is a constant corrective of everything that is one-sided and out of proportion. “I hate,” he says, speaking not only for himself but for all true humanists, “all over-preponderance of single elements.”'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '28'
+        printed_page_end: '30'
+        xpath: /html/body/p[75]
+      - source_id: print1930
+        precision: page
+        printed_page: '28'
+        printed_page_end: '30'
+        pdf_page: 54
+        pdf_page_end: 56
+    translation_ja: 「普遍的な中心」を認めるとは、実際には、何らかの手本、見ならうべき模範を立てることである。見ならうという考えは、ふさわしさの観念よりもなお根が深く、人文主義が宗教と分かちもつ考えでもある。ただし、人文主義が自ら立てる模範の基礎に置くのは、人間の神性ではない。その本性のうちで、人間をほかの動物から区別し、まさに人間たらしめるもの、キケロが「言行における秩序とふさわしさと節度を感じ取る力」と呼んだものなのである。[4] ここで人文主義は宗教と異なる。人文主義者は、性急に宗教の境地に移ろうとする試みの危険を強調する。自分の言葉を引くことを許してもらえば、人間を超えるものになろうと乗り出す前に、まず自分が人間らしくあることを確かめる人がもっと多かったら、世界は今よりよい場所になっていたはずだ、と考えるのだ。人間性を正しく養うこと、言い換えれば、節度を守り、折々にふさわしく生きることから生じる徳が、心の均衡である。完全な均衡はむろん望めまい。ソポクレスでさえ、人生をつねに揺るがぬ目で見、かつその全体を見ることに成功したわけではない。それでも、均衡に近づきつつある人と、そこから遠ざかりつつある人の違いは歴然としている。いささか人為的であった十八世紀の礼節と袂を分かって以来、たいていの人は均衡から遠ざかってきた。典型的な現代派の人間が節度の法則をいたく気にかけているなどと、もっともらしく論じるのは難しかろう。新聞をひと目見ればわかるように、彼の関心はむしろ離れわざを演じ、記録を破ることにある。「怪異、力わざ、乱行」[5]、伝えられるところによれば、まさに孔子が口にしなかった話柄である。「認めようではないか」と、ニーチェは並みの人々のみならず指導的な人々をも代弁していう。「均衡というものはわれわれには縁がない」。縁がないのは、自らの経験をいかなる中心にも照らさなくなったからである。自然主義的な気風が強まるにつれ、常道にかなうものより、目新しいもののほうが人を引くようになった。均衡を求める心は、独自性、自発性、そして何よりも強烈さを求める心に席を譲ってきた。「地上に残された神の最後の名残は」とニーチェ自身がいう、「大いに渇望し、大いに嫌悪し、大いに飽き果てた者たちである」。人生に何一つ恒常のものはないと認めてしまえば、人間の最高の望みは「宝石を思わせる硬質の炎となって燃え」、また「与えられた時間に、できるかぎり多くの鼓動を打つ」ことでなければならないというウォルター・ペイターに、同意することもできよう。[6] 美を感じる鋭さはすぐれたものだが、こうしてそれ自体を目的に仕立てるのは、人文主義とほとんど正反対の極に立つことである。にもかかわらず、ペイターは人文主義者と呼ばれてきた。万物を包み込む好奇心こそ人文主義者を人文主義者たらしめるという彼の見解を受け入れれば、そう呼ぶこともできよう。[7] だが人文主義が何よりも先に現れるのは、理解と共感を押し広げるところではない。それはそれでどれだけ望ましいことであろうと、まずは選び取る行為に、ただ雑多に並ぶものに最後には価値の序列を与えるところにこそ、人文主義は現れる。中心を求めたマシュー・アーノルドのほうが、宗教の面では不十分であったにもかかわらず、人文主義者と呼ばれるにふさわしいところが、ペイターよりはるかに多い。教養の名のもとにアーノルドが見ならうべきものとして立てた模範は、一面的なもの、釣り合いを欠くものすべてに対する、たゆまぬ矯正となる。「私は嫌う」と彼は、自分一人のみならずすべての真の人文主義者を代弁していう。「どんな要素であれ、それ一つがあまりに幅を利かせることを」。
+    translation_status: reviewed
+  - id: u08
+    section_id: two
+    kind: heading
+    origin: source
+    source_text: II
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '30'
+        xpath: /html/body/h3[6]
+      - source_id: print1930
+        precision: page
+        printed_page: '30'
+        pdf_page: 56
+    translation_ja: 二
+    translation_status: reviewed
+  - id: u09
+    section_id: two
+    kind: paragraph
+    origin: source
+    source_text: 'We have seen thus far that the word humanist has two main meanings—an historical meaning in its application to the scholars who turned away from the Middle Ages to the Greeks and Romans, and a psychological meaning, as one may say, that derives directly from the historical one: humanists in this latter sense are those who, in any age, aim at proportionateness through a cultivation of the law of measure. Keeping this definition in mind, we should now be prepared to deal with the confusions in the use of the word of which I spoke at the beginning. These confusions have arisen from its misapplication to various types of naturalists and supernaturalists, especially the former.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '30'
+        xpath: /html/body/p[76]
+      - source_id: print1930
+        precision: page
+        printed_page: '30'
+        pdf_page: 56
+    translation_ja: ここまでに見たように、人文主義者という語には二つの主要な意味がある。一つは、中世に背を向けてギリシア人、ローマ人のほうを向いた学者を指す歴史上の意味である。もう一つはその歴史上の意味から直接生じた、いわば心理上の意味であって、どの時代であれ、節度の法則をわがものにすることで均衡を得ようとする人々を指す。この定義を心に留めておけば、冒頭で述べた、この語の用法をめぐる混同をいまや検討できるだろう。さまざまな自然主義者や超自然主義者、とりわけ前者にこの語を誤って当てはめたことから生じた混同である。
+    translation_status: reviewed
+  - id: u10
+    section_id: two
+    kind: paragraph
+    origin: source
+    source_text: 'For example, the eminent orientalist, M. Sylvain Lévi, has in a recent book used the term humanism in speaking of persons as far apart as Buddha and Rousseau.[8] Buddha, it is true, had his humanistic side: he recommended that one follow a via media between asceticism and self-indulgence. But, unlike Confucius, he is in his primary emphasis not humanistic, but religious. The association of humanism with Rousseau is especially unjustifiable. Rousseau was, in the current sense of the word, a highly vital individual, but he cannot be properly regarded as either religious or humanistic. He attacked both humanism and religion in their traditional forms, and instead of working out some modern equivalent for these forms, helped to usher in the era of free naturalistic expansion in the midst of which we are still living. He was above all for free temperamental expansion. He was himself emotionally expansive to a degree that was incompatible not only with artificial but with real decorum. He encouraged the humanitarian hope that brotherhood among men may be based on emotional overflow. In general the most serious confusion in the use of the word humanist has arisen from its appropriation by the humanitarians. Walt Whitman was, for instance, highly Rousseauistic in his notion of brotherhood. We should therefore know what to think of the assertion of Mr. Lewis Mumford that Walt Whitman was a true humanist; also of the assumption of the term by the left-wing Unitarians and other Protestants who have been moving towards humanitarianism.[9]'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '30'
+        printed_page_end: '31'
+        xpath: /html/body/p[77]
+      - source_id: print1930
+        precision: page
+        printed_page: '30'
+        printed_page_end: '31'
+        pdf_page: 56
+        pdf_page_end: 57
+    translation_ja: たとえば高名な東洋学者シルヴァン・レヴィ氏は近著で、釈迦とルソーという、およそかけ離れた二人を語るのに、人文主義という語を用いた。[8] なるほど釈迦にも人文主義的な一面はあった。苦行と放縦のあいだに中道を歩めと勧めたからである。しかし孔子と異なり、釈迦が第一に力を置いたのは人文主義ではなく宗教であった。とりわけ正当化しがたいのは、人文主義とルソーとを結びつけることである。世間の言い方に従えば、ルソーはきわめて生命力に富む人間だったが、宗教的とも人文主義的とも、正しくは呼べない。彼は伝統的な形をとっていた人文主義と宗教の双方を攻撃したうえ、その現代的な等価物を何か練り上げるかわりに、人に備わる自然なものを自由に伸張させる時代の到来に手を貸した。われわれはいまなおそのただなかに生きている。何よりも彼が支持したのは、持って生まれた気質を自由に伸ばすことだった。彼自身、あまりにはばかりなく感情を発散させたため、うわべの作法ばかりか、真のふさわしさとも相いれなかった。あふれ出る感情の上に人間同士の兄弟愛を築けるという、人道主義者の希望を彼は助長した。総じて、人文主義者という語の用法における最大の混乱は、人道主義者たちがその名をわがものとしたことから生まれた。たとえばウォルト・ホイットマンの兄弟愛の観念は、まことにルソー流のものであった。ならば、ウォルト・ホイットマンこそ真の人文主義者だったというルイス・マンフォード氏の主張をどう受け止めるべきか、おのずと明らかであろう。ユニテリアンの左派をはじめ、人道主義へと歩み寄ったプロテスタントたちがこの名を自称することについても、同じことがいえる。[9]
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 240
+          end: 249
+          exact: via media
+  - id: u11
+    section_id: two
+    kind: paragraph
+    origin: source
+    source_text: The humanitarian has favoured not only temperamental expansion; he has also, as a rule, favoured the utmost expansion of scientific knowledge with a view to realising the Baconian ideal. Perhaps indeed the chief driving power behind the humanitarian movement has been the confidence inspired in man by the progressive control physical science has enabled him to acquire over the forces of nature. It goes without saying that the humanist is not hostile to science as such but only to a science that has overstepped its due bounds, and in general to every form of naturalism, whether rationalistic or emotional, that sets up as a substitute for humanism or religion. In the case of such encroachments there is not only a quarrel between the naturalist and the humanist, but a quarrel of first principles. When first principles are involved the law of measure is no longer applicable. One should not be moderate in dealing with error. I have pointed out elsewhere the danger of confounding the humanistic attitude with that of the Laodicean.[10]
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '31'
+        printed_page_end: '32'
+        xpath: /html/body/p[78]
+      - source_id: print1930
+        precision: page
+        printed_page: '31'
+        printed_page_end: '32'
+        pdf_page: 57
+        pdf_page_end: 58
+    translation_ja: 人道主義者は、生来の気質を自由に伸ばすことだけをよしとしたのではない。ベーコンの理想を実現するため、科学的知識を最大限に押し広げることをも、通例よしとしてきた。じっさい、人道主義運動を背後から動かした最大の力は、物理科学によって自然の諸力をしだいに制御できるようになった人間が、そこから得た自信であったかもしれない。いうまでもなく、人文主義者は科学そのものに敵対するのではない。みずからの領分を越えた科学に、そして広くいえば、理性を頼みにするものであれ感情を頼みにするものであれ、人文主義や宗教に取って代わろうと名乗りを上げる一切の自然主義に異を唱えるのである。このような越権に際して自然主義者と人文主義者とのあいだに起こるのは、ただの争いではない。根本原理をめぐる争いである。根本原理が問われるときには、節度の法則はもはや適用されない。誤りに対してまでほどほどであってはならない。人文主義者の態度と、あのラオディキアの教会のなまぬるい態度とを混同する危険は、かつて別のところで指摘しておいた。[10]
+    translation_status: reviewed
+  - id: u12
+    section_id: two
+    kind: paragraph
+    origin: source
+    source_text: The reason for the radical clash between the humanist and the purely naturalistic philosopher is that the humanist requires a centre to which he may refer the manifold of experience; and this the phenomenal world does not supply. In getting his centre the humanist may appeal primarily to tradition, or as I have said, to intuition. In the latter case he will need to submit to a searching Socratic dialectic the word intuition itself—to distinguish between intuitions of the One and intuitions of the Many. Otherwise he will run the risk of not being a modern but only a modernist. The contrast between modern and modernist is not unlike that between Socrates and the sophists. Both modern and modernist are under compulsion to accept in some form the ancient maxim that man is the measure of all things.[11] Only, the measure of the modern is based on a perception of the something in himself that is set above the flux and that he possesses in common with other men; whereas the perception with which the modernist is chiefly concerned, to the subversion of any true measure whatsoever, is of the divergent and the changeful both within and without himself. The present menace to humanism, it has been said, is less from its enemies than from those who profess to be its friends. Thus Mr. F. C. S. Schiller of Oxford proclaims himself a humanist, and at the same time seeks to show that the true humanist was not Socrates but that precursor of recent “flowing” philosophers, Protagoras.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '32'
+        printed_page_end: '33'
+        xpath: /html/body/p[79]
+      - source_id: print1930
+        precision: page
+        printed_page: '32'
+        printed_page_end: '33'
+        pdf_page: 58
+        pdf_page_end: 59
+    translation_ja: 人文主義者と純然たる自然主義の哲学者が根本から衝突するのは、人文主義者が、多岐にわたる経験をそれに照らして判断できる中心を必要とし、その中心を現象界は与えないからである。人文主義者はこの中心を求めるにあたって、伝統を主なよりどころとすることもあれば、先に述べたとおり、直観を頼りにすることもある。後者の場合、「直観」という言葉そのものを、ソクラテス流の徹底した問答に付さなければならない。一なるものの直観と、多なるものの直観を見分けるためである。それをしなければ、現代に生きる人になるどころか、ただの現代派になってしまいかねない。現代に生きる人と現代派との対照は、ソクラテスとソフィストたちとの対照に似ている。両者とも、「人間は万物の尺度である」という古代の格言を、何らかの形で受け入れざるをえない。[11] ただし、前者の尺度のもとにあるのは、自分のなかにありながら流転を超え、ほかの人とも共有している何ものかを感じ取ることだ。これに対して後者がおもに感じ取ろうとするのは、自分の内にも外にもある、ばらばらで移ろいやすいもので、これでは、およそ真の尺度というものは崩れてしまう。今日、人文主義にとって脅威なのは、敵よりも、むしろ味方を名乗る人々だといわれる。たとえばオックスフォードのF・C・S・シラー氏は人文主義者を自称しながら、真の人文主義者はソクラテスではなく、近来の「流転」の哲学者たちの先駆プロタゴラスだったと立証しようとする。
+    translation_status: reviewed
+  - id: u13
+    section_id: two
+    kind: paragraph
+    origin: source
+    source_text: It should be noted that many of our votaries of change and mobility are more emotional than Protagoras or any other Greek sophist. They tend to make, not their own thoughts, but their own feelings the measure of all things. This indulgence in feeling has been encouraged by the sentimentalists who have discovered in feeling not only the quintessentially human element, but, as I said in speaking of Rousseau, the ultimate ground of fraternal union. In our own time, partly perhaps as a result of the psycho-analytical probing of the sources of the emotional life in the subconscious, there is a growing distrust of the sentimentalist. To be sure, one may, according to the psycho-analyst, turn the emotions to good account by a process of “sublimation.” Why not escape still more completely from one’s complexes and infantile survivals by adjusting oneself to the cosmic order that is revealed to the scientific investigator in his laboratory? One may thus cease to be ego-centric and become truly mature and disinterested. This is the attitude that Mr. Walter Lippmann recommends in A Preface to Morals, and it is this attitude that, by a flagrant misuse of the word, he terms “humanism.” It is well that a man should adjust himself to the reality of the natural order and, as a preliminary, should strive to be objective in the scientific sense; but humanism calls for an adjustment to a very different order that is also “real” and “objective” in its own way. It insists in short that there is a “law for man” as well as a “law for thing,” and is in this sense dualistic. Mr. Lippmann’s attempt to base ethics on monistic postulates is, from either a religious or humanistic point of view, a revival of the stoical error. Yet he would have us believe that any one who has become disinterested after the scientific fashion has got the equivalent not only of humanism but of “high religion.” By thus dissimulating the gap between the wisdom of the ages and the wisdom of the laboratory, he is flattering some of the most dangerous illusions of the present time. He escapes from the main humanitarian tendency to give to feeling a primacy that does not belong to it, only to encourage its other main tendency to accord to physical science a hegemony to which it is not entitled.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '33'
+        printed_page_end: '34'
+        xpath: /html/body/p[80]
+      - source_id: print1930
+        precision: page
+        printed_page: '33'
+        printed_page_end: '34'
+        pdf_page: 59
+        pdf_page_end: 60
+    translation_ja: 今日、変化と流動を信奉する人の多くは、プロタゴラスやほかのどのギリシアのソフィストよりも感情に傾きやすいことに注意しなければならない。万物の尺度を自分の考えにではなく、自分の気持ちに求めがちなのだ。このように感情を甘やかすのを後押ししてきたのが、感情のうちに人間らしさの精髄ばかりか、ルソーについて述べたように、兄弟のごとき結びつきの究極の根拠まで見出した感傷主義者たちである。われわれの時代には、感傷主義者に対する不信が次第に強まっている。おそらく一つには、精神分析が感情生活の源を潜在意識に探った結果であろう。もっとも精神分析家によれば、「昇華」という過程によって感情を有益なものに転じることはできる。それならば、科学者が実験室で発見する宇宙の秩序に身を合わせることで、コンプレックスや幼児期の名残からもっと完全に抜け出してはどうか。そうすれば自己中心性を脱し、真に成熟して私心のない人になれるというのだ。ウォルター・リップマン氏が『道徳序説』で勧めるのはこの態度であり、この態度に彼は「人文主義」という、はなはだしく見当違いな名を与える。自然界の秩序という現実に人が身を合わせ、その前提として科学的な意味で客観的であろうと努めるのはよいことだ。だが人文主義が求めるのは、それとはまるで異なりながら、それなりにやはり「現実」であり「客観的」でもある秩序に身を合わせることである。要するに、「物を律する法則」のほかに「人を律する法則」もあると主張するのであり、その意味で人文主義は二元論である。一元論の前提から倫理を打ち立てようとするリップマン氏の試みは、宗教の側から見ても、人文主義の側から見ても、ストア派の誤りを繰り返すものだ。ところが氏は、科学者流の無私の態度を身につけた者は、人文主義のみならず「高等宗教」にも劣らぬものを手に入れたと信じさせようとする。幾世代もが培った知恵と実験室の知恵との隔たりをそうやって覆い隠すことで、氏は現代のことさら危険な思い込みに迎合している。本来その資格のない感情に首位を与えるという、人道主義の一つの大きな傾向を免れたかと思えば、今度は物理科学にその資格のない支配権を授けるという、もう一方の大きな傾向を助長するにすぎない。
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 1085
+          end: 1104
+          exact: A Preface to Morals
+  - id: u14
+    section_id: two
+    kind: paragraph
+    origin: source
+    source_text: It is self-evident that humanitarianism of the scientific or utilitarian type, with its glorification of the specialist who is ready to sacrifice his rounded development, if only he can contribute his mite to “progress,” is at odds with the humanistic ideal of poise and proportion. The religious pretensions of humanitarianism of this type are even more inacceptable, at least if one understands by religion anything resembling the great traditional faiths. The Baconian has inclined from the outset to substitute an outer for an inner working—the effort of the individual upon himself—that religion has, in some form or other, always required. The result has been to encourage the acquisitive life and also the pursuit of material instead of spiritual “comfort.” A typical example of this utilitarian trend is Professor T. N. Carver’s Religion Worth Having, in which he so exalts the “productive life” that religion is all but identified with thrift. At this rate it may soon be possible to get one’s religion securely tucked away in a safe-deposit drawer! One should, however, be grateful to Professor Carver for not having called himself a humanist.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '34'
+        xpath: /html/body/p[81]
+      - source_id: print1930
+        precision: page
+        printed_page: '34'
+        pdf_page: 60
+    translation_ja: 「進歩」にささやかなりとも貢献できさえすれば、自分の円満な成長など犠牲にしてかまわないという専門家を礼賛する、科学的あるいは功利的な型の人道主義が、人文主義の理想とする心の均衡や釣り合いと衝突することは自明である。この型の人道主義が宗教の名において掲げる主張は、いっそう受け入れがたい。少なくとも、宗教という語で、偉大な伝統的信仰のいずれかに似たものを考えているかぎりはそうである。宗教はどんな形をとろうとも、つねに内へ向かう働き、個人が自分自身に働きかける努力を求めてきたが、ベーコンの徒は当初からそれを外へ向かう働きで置き換えがちであった。その結果、物を手に入れることに追われる生き方を奨励し、精神上の「慰め」に代えて物質上の「安楽」を追求させるにいたった。この功利的傾向の典型が、T・N・カーヴァー教授の『信奉するに足る宗教』である。「生産的な生活」をあまりにも持ち上げるので、宗教の中身はほとんど倹約の心得と変わらなくなる。この調子では遠からず、信仰も銀行の貸金庫にきちんとしまって安心していられるようになるだろう！　しかし、自分を人文主義者とは呼ばなかったことについては、カーヴァー教授に感謝しなければなるまい。
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 837
+          end: 858
+          exact: Religion Worth Having
+  - id: u15
+    section_id: two
+    kind: paragraph
+    origin: source
+    source_text: It does not seem possible to supply from the sentimental or Rousseauistic side of the humanitarian movement the elements that are, religiously speaking, absent from its utilitarian side. The nature to which the Rousseauist invites one to return, is, as I have sought to show elsewhere, only a projection of the idyllic imagination. In the state of nature or some similar state thus projected, in other words in Arcadia, man is “good.” Practically this has meant that there is in the natural man an altruistic impulse that may prevail over his egoism. The upshot of this myth of man’s natural goodness has been to discredit the traditional controls, both humanistic and religious. Humility, conversion, decorum, all go by the board in favour of unrestricted temperamental overflow. The crucial question is whether the immense machinery of power that has resulted from the efforts of the utilitarians can be made, on this basis of unlimited expansion, to serve disinterested ends. Everything converges indeed on both sides of the humanitarian movement upon the idea of service. If it can be shown that there has been no vital omission in the passage from the service of God to the service of man, one may safely side with all the altruists from the third Earl of Shaftesbury to John Dewey. Unfortunately a formidable mass of evidence has been accumulating (the Great War was for many a convincing demonstration) that, in the natural man as he exists in the real world and not in some romantic dreamland, the will to power is more than a match for the will to service.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '34'
+        printed_page_end: '35'
+        xpath: /html/body/p[82]
+      - source_id: print1930
+        precision: page
+        printed_page: '34'
+        printed_page_end: '35'
+        pdf_page: 60
+        pdf_page_end: 61
+    translation_ja: 宗教という見地からすると、人道主義運動の功利的な側面に欠けているものを、その感傷的な、あるいはルソー流の側面から補うことはできそうにない。ルソーの徒がわれわれに帰れと呼びかける自然とは、別のところで示そうとしたように、牧歌を夢見る想像力の投影にすぎない。こうして投影された自然状態なり、それに似た何らかの状態なり、言い換えればアルカディアにおいて、人間は「善い」。これは実際上、いわゆる自然人には、利己心に打ち勝つこともできる利他的な衝動が備わる、ということを意味してきた。人間は生まれながらに善いというこの神話は、人文主義と宗教の双方が受け継いできた抑制に対する信頼を失わせる結果となった。謙遜も、回心も、ふさわしさもすべてかなぐり捨てて、生来の気質を無制限にあふれ出させるのである。肝心なのは、功利主義者たちの努力の結果生まれた、力をふるうための巨大な仕組みを、この無制限の拡張という土台の上で、私利を離れた目的に役立てることができるかどうかである。人道主義運動の両面において、何もかもが結局は奉仕という考えに行き着く。神への奉仕から人への奉仕に移るあいだに何一つ肝心なものを置き忘れなかったと示せるなら、第三代シャフツベリ伯爵からジョン・デューイにいたるまで、あらゆる利他主義者たちに安心してくみすることができるだろう。あいにく、ロマン派が夢に描く楽土ではなく現実の世界に生きる生身の人間にあっては、力を振るおうとする意志が、奉仕しようとする意志を圧倒するという証拠が、脅威を感じさせるほど積み上がってきた。多くの人にとっては、あの大戦が何よりの証明であった。
+    translation_status: reviewed
+  - id: u16
+    section_id: two
+    kind: paragraph
+    origin: source
+    source_text: The benefits that have ensued from the major concentration upon the natural order that has been under way since the Renaissance have been numerous and dazzling. We are still celebrating these benefits under the name of progress. It is no longer possible, however, to allay the suspicion that the price which has been paid for progress of this type has been a growing superficiality in dealing with the still more important problems of the human order. “Nothing is more certain,” says Burke in a well-known passage, “than that our manners, our civilisation, and all the good things which are connected with manners and with civilisation, have, in this European world of ours, depended for ages upon two principles; and were indeed the result of both combined; I mean the spirit of a gentleman and the spirit of religion.” The whole debate would seem to narrow down to the question whether it is possible to secure on utilitarian-sentimental lines a valid equivalent for Burke’s two principles. As for the “spirit of a gentleman,” its decline is so obvious as scarcely to admit of argument. It has even been maintained that in America, the country in which the collapse of traditional standards has been most complete, the gentleman is at a positive disadvantage in the world of practical affairs; he is likely to get on more quickly if he assumes the “mucker pose.”[12] According to William James, usually taken to be the representative American philosopher, the very idea of the gentleman has about it something slightly satanic. “The prince of darkness,” says James, “may be a gentleman, as we are told he is, but, whatever the God of earth and heaven is, he can surely be no gentleman.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '35'
+        printed_page_end: '36'
+        xpath: /html/body/p[83]
+      - source_id: print1930
+        precision: page
+        printed_page: '35'
+        printed_page_end: '36'
+        pdf_page: 61
+        pdf_page_end: 62
+    translation_ja: ルネサンス以来、自然の秩序に精力の大半を注いできたことから得られた恩恵は、数も多く、目をみはらせるものがあった。われわれはいまなお、こうした恩恵を進歩の名でたたえている。だが、この種の進歩の代価として、人間の秩序に属する、なおいっそう重要な諸問題の取り扱いがしだいに浅薄になってきたのではないかという疑いは、もはや打ち消せない。バークはよく知られた一節にこう書いている。「これほど確かなことはない。われわれヨーロッパの世界において、われわれの作法も、文明も、また作法や文明に結びつくあらゆる善きものも、幾世紀ものあいだ、二つの原理に依拠してきた。いや、それらは実に、その二つが結びついて生まれたのである。私がいうのは、紳士の精神と宗教の精神である」。議論全体は、功利と感傷を頼みにして、バークのいう二つの原理にほんとうに代わりうるものを得られるか、という問いに帰着するように思われる。「紳士の精神」についていえば、その衰退は議論の余地がほとんどないほど明らかだ。伝統的な基準の崩壊が最も徹底している国アメリカでは、実務の世界において紳士であることはむしろ損であり、「がさつ者を気取る」ほうが早く世に出られそうだとさえいわれる。[12] 通常アメリカを代表する哲学者と目されるウィリアム・ジェイムズによれば、紳士という観念そのものにさえ、どことなく悪魔めいたところがある。「闇の君主は」とジェイムズはいう、「伝え聞くとおり、紳士なのかもしれない。だが天地の神は何者であるにせよ、たしかに紳士ではありえない」。
+    translation_status: reviewed
+  - id: u17
+    section_id: two
+    kind: paragraph
+    origin: source
+    source_text: As for the “spirit of religion,” I have already glanced at its humanitarian substitute. The humanitarian maintains that the spirit that appears in Christianity will, if disengaged from mere dogma, be found to be something very similar to his own spirit of service. One should at least be able to understand the position of the person who has become convinced that there is a supernatural element in genuine Christianity, lost in the passage from the old dispensation to the new, for which mere altruism is no substitute, and who therefore takes his stand on the side of tradition. Dogmatic and revealed religion, he argues, was alone capable of rescuing the ancient world from a decadent naturalism. It alone affords an avenue of escape from the analogous situation that confronts the world to-day.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '36'
+        printed_page_end: '37'
+        xpath: /html/body/p[84]
+      - source_id: print1930
+        precision: page
+        printed_page: '36'
+        printed_page_end: '37'
+        pdf_page: 62
+        pdf_page_end: 63
+    translation_ja: 「宗教の精神」に人道主義が何を代えようとするかについては、すでに一瞥した。人道主義者がいうには、キリスト教に認められる精神も、たんなる教義から切り離せば、自分たちが抱く奉仕の精神とたいそうよく似たものと判明するであろう。しかし、真のキリスト教には超自然的な要素があり、それは古い宗教のあり方から新しいあり方へと移るうちに失われ、たんなる利他主義では代えられないと確信するにいたり、ゆえに伝統の側に立つ人の立場も、少なくとも理解はできるはずだ。その人はこう主張する。古代世界を頽廃した自然主義から救い出せたのは、教義と啓示に立つ宗教だけであった。今日の世界が直面している、これとよく似た窮境から抜け出す道を用意するのも、それだけである、と。
+    translation_status: reviewed
+  - id: u18
+    section_id: three
+    kind: heading
+    origin: source
+    source_text: III
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '37'
+        xpath: /html/body/h3[7]
+      - source_id: print1930
+        precision: page
+        printed_page: '37'
+        pdf_page: 63
+    translation_ja: 三
+    translation_status: reviewed
+  - id: u19
+    section_id: three
+    kind: paragraph
+    origin: source
+    source_text: 'The relation of the humanist to this religious traditionalist can scarcely be defined too carefully. Between the humanist and the humanitarian, I have said, there is a clash of first principles. Between the humanist and the authentic Christian, on the other hand, there is room for important co-operation. To be sure, many of the leaders of the early Church were satisfied with nothing short of a stark supernaturalism and inclined to reject the genuinely humanistic elements of the ancient civilisation along with its naturalistic errors. But the orthodox attitude has, in spite of the difficulties of reconciling otherworldliness with a merely secular wisdom, come to be one of friendliness to the classical humanities.[13] Mr. T. S. Eliot is probably close to this attitude when he maintains that humanism is of very great value, but only in subordination to the historical Church. As an independent doctrine, at least in any large way, it is, he maintains, ineffective. A broad survey of the past does not, however, confirm the view that humanism is thus either precarious or parasitical. The two most notable manifestations of the humanistic spirit that the world has seen, that in ancient Greece and that in Confucian China, did not have the support of Christianity or any other form of revealed religion. Take again the humanism of seventeenth-century France: the ideal of the finely poised gentleman who “does not plume himself on anything” was often allied with Christianity (“devout humanism”), but it was also found among the free-thinkers (“libertines”) who were hostile to every form of belief in the supernatural.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '37'
+        printed_page_end: '38'
+        xpath: /html/body/p[85]
+      - source_id: print1930
+        precision: page
+        printed_page: '37'
+        printed_page_end: '38'
+        pdf_page: 63
+        pdf_page_end: 64
+    translation_ja: 人文主義者と、このような宗教上の伝統主義者との関係は、いくら慎重に定義しても慎重にすぎることはない。人文主義者と人道主義者とのあいだには根本原理の衝突があると私は述べた。他方、人文主義者と真のキリスト者とのあいだには、重要な協力の余地がある。なるほど初期教会の指導者たちの多くは、いっさいの混じり気のない超自然主義でなければ満足せず、古代文明の自然主義的な誤りとともに、そのなかの真に人文主義的な要素までも退けようとした。しかし彼岸をめざす心と、この世かぎりの知恵とを和解させるのは難しいにもかかわらず、正統派の態度はやがて古典の人文学に好意的なものとなった。[13] 人文主義には非常に大きな価値があるが、それも歴史を通じて存続してきた教会に従属する場合にかぎる、と主張するT・S・エリオット氏は、おそらくこの立場に近い。独立した教えとしては、人文主義には、少なくとも大きな規模での効力はない、というのである。しかし過去を広く見渡しても、人文主義はこのように、おぼつかない存在であるか、他に寄りかかって生きる存在であるかのいずれかだという見方は裏づけられない。人文主義の精神がかつて世界に見せた最もめざましい二つの現れ、すなわち古代ギリシアと儒家の中国におけるそれは、キリスト教にも、ほかのいかなる啓示宗教にも支えられていなかった。また十七世紀フランスの人文主義を考えてみよう。「何一つ自慢の種にしない」、釣り合いのとれた紳士という理想は、しばしばキリスト教と結びついたが（「敬虔な人文主義」）、超自然的なものに対するあらゆる信仰に敵対した自由思想家たち（「リベルタン」）のあいだにも見られたのである。
+    translation_status: reviewed
+  - id: u20
+    section_id: three
+    kind: paragraph
+    origin: source
+    source_text: 'In general, why should not the humanist, it may be asked, devote himself quietly to his own task—that of effecting an adjustment between the law of measure and the ever-novel emergencies of actual living, and at the same time refuse to take sides too decisively in the great debate between the naturalists and the supernaturalists? If pressed too hard by the supernaturalists in particular, why should he not reply in the words of Pope:'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '38'
+        xpath: /html/body/p[86]
+      - source_id: print1930
+        precision: page
+        printed_page: '38'
+        pdf_page: 64
+    translation_ja: そもそも人文主義者は、節度の法則と、実生活でそのつど新しく生じる事態とを釣り合わせるという自分の仕事に静かに専念しながら、自然主義者と超自然主義者との大論争では、あまりきっぱりとどちらかにくみするのを避けてよいのではないか、と問う人もあろう。とりわけ超自然主義者にしつこく詰め寄られたときは、ポープの言葉でこう答えてよいのではないか。
+    translation_status: reviewed
+  - id: u21
+    section_id: three
+    kind: verse
+    origin: source
+    source_text: '“Presume not God to scan;
+
+      The proper study of mankind is man”?'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '38'
+        xpath: /html/body/div[9]
+      - source_id: print1930
+        precision: page
+        printed_page: '38'
+        pdf_page: 64
+    translation_ja: '「おこがましくも神を究めようとするな。
+
+      人類が究めるにふさわしいのは、人間である」と。'
+    translation_status: reviewed
+  - id: u22
+    section_id: three
+    kind: paragraph
+    origin: source
+    source_text: 'One must, however, admit an element of truth in the assertion of Plato that things human cannot be properly known without a previous insight into things divine. Another thinker, Pascal, who had this religious insight in a high degree, though combined with a form of dogma peculiarly alien to most modern men, declared that unless man has the support of the supernatural, unless in short he attains to true humility, he will fall fatally either into the stoic pride or else, through the intermediary stage of scepticism, into the epicurean relaxation. The whole question bristles with difficulties: one thinks of the immense and, on the whole, salutary influence that two Roman humanists, Cicero and Horace, have exercised on occidental culture, though, to adopt Pascal’s classification, the humanism of Cicero leaned unduly to the stoical side, that of Horace to the epicurean. Yet I believe that the humanist will finally be forced to recognise that there is truth in Pascal’s contention, that he will have to take sides in the debate between naturalists and supernaturalists, however much he may deplore the frequent failure of both of these fell antagonists to do justice to the immense range of human experience that is subject primarily to the law of measure.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '38'
+        printed_page_end: '39'
+        xpath: /html/body/p[87]
+      - source_id: print1930
+        precision: page
+        printed_page: '38'
+        printed_page_end: '39'
+        pdf_page: 64
+        pdf_page_end: 65
+    translation_ja: しかし、人間に属する事柄を正しく知るには、まず神に属する事柄を見通していなければならないというプラトンの主張にも、いくらかの真理があることを認めねばならない。パスカルというもう一人の思想家は、大方の現代人にはとりわけなじみの薄い形の教義と結びついていたとはいえ、この宗教的な洞察を高度に備えていた。人間が超自然的なものに支えられなければ、要するに真の謙遜に達しなければ、必ずストア派の高慢に陥るか、さもなくば懐疑という中間の段階を経て、エピクロス派流に心の手綱を緩めてしまう、と彼は断言した。この問題はどこを取っても難点だらけである。たとえば、ローマの人文主義者キケロとホラティウスの二人が西洋文化に及ぼした、計り知れない、しかも概して有益な影響を思い浮かべればよい。パスカルの分類に従えば、キケロの人文主義はストア派の側に、ホラティウスのそれはエピクロス派の側に傾きすぎていたのに、そうなのである。それでも私は、人文主義者はついにはパスカルの言い分に真理があると認めざるをえず、自然主義者と超自然主義者との論争でも、どちらかに味方しなければならなくなると考える。この恐るべき仇敵同士がともに、まずは節度の法則の支配下にある人間の経験の広大な領域をきちんと認めようとしないことが実に多いと、人文主義者がいかに嘆こうとも、である。
+    translation_status: reviewed
+  - id: u23
+    section_id: three
+    kind: paragraph
+    origin: source
+    source_text: For my own part, I range myself unhesitatingly on the side of the supernaturalists. Though I see no evidence that humanism is necessarily ineffective apart from dogmatic and revealed religion, there is, as it seems to me, evidence that it gains immensely in effectiveness when it has a background of religious insight. One is conscious of such a background, for example, in Sophocles, who ranks high among occidental humanists, as well as in Confucius, the chief exponent of the humanistic idea in the Orient. The phrase religious insight is in itself vague. Is it not possible to give the phrase a definite content without departing from the critical attitude? One may be helped to such a definition by asking oneself what element has tended to fall out of the life of the modern man with the decline of the traditional disciplines. According to Mr. Walter Lippmann, the conviction the modern man has lost is that “there is an immortal essence presiding like a king over his appetites.” But why abandon the affirmation of such an “essence” or higher will, to the mere traditionalist? Why not affirm it first of all as a psychological fact, one of the immediate data of consciousness, a perception so primordial that, compared with it, the deterministic denials of man’s moral freedom are only a metaphysical dream? One would thus be in a position to perform a swift flanking movement on the behaviourists and other naturalistic psychologists who are to be regarded at present as among the chief enemies of human nature. One might at the same time be in a fair way to escape from the modernist dilemma and become a thoroughgoing and complete modern.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '39'
+        xpath: /html/body/p[88]
+      - source_id: print1930
+        precision: page
+        printed_page: '39'
+        pdf_page: 65
+    translation_ja: 私自身は、ためらわず超自然主義者の側に立つ。教義と啓示に立つ宗教から切り離されれば人文主義が必ず力を失うという証拠は見当たらないが、その背後に宗教的な洞察があるとき、その力が格段に増す証拠はあるように思う。そのような背景は、たとえば西洋を代表する人文主義者の一人ソポクレスにも、また東洋で人文主義の理念を何よりもよく体現した孔子にも感じられる。「宗教的な洞察」という言い方は、それだけでは漠然としている。批判的な態度を崩すことなく、この表現に明確な内容を与えることはできないだろうか。伝統的な修練が衰えるにつれて、現代人の生から脱落しがちになったのは何かと自問すれば、そのような定義に近づけるかもしれない。ウォルター・リップマン氏によると、現代人が失ったのは、「さまざまな欲望の上に王のように君臨する不滅の本質がある」という確信である。だが、そのような「本質」、すなわち高次の意志の存在を肯定することを、なぜたんなる伝統主義者に明け渡すのか。なによりもまずこれを心理上の事実、意識にじかに与えられたものの一つとして認めてよいではないか。この知覚はあまりに根源的であって、それにひきくらべれば人間の道徳的自由を否定する決定論の説など形而上学の夢にすぎない、と。そうすれば、人間の本性の目下の大敵に数えるべき行動主義者その他の自然主義的な心理学者たちに対して、機を逃さず側面から攻め入ることもできよう。同時にまた、現代派の陥る二者択一の苦境から抜け出し、徹頭徹尾、現代に生きる人になる道も開けるだろう。
+    translation_status: reviewed
+  - id: u24
+    section_id: three
+    kind: paragraph
+    origin: source
+    source_text: The philosophers have often debated the question of the priority of will or intellect in man. The quality of will that I am discussing and that rightly deserves to be accounted superrational, has, however, been associated in traditional Christianity not primarily with man’s will, but with God’s will in the form of grace. The theologians have indulged in many unprofitable subtleties apropos of grace. One cannot afford, however, as has been the modern tendency, to discard the psychological truth of the doctrine along with these subtleties. The higher will must simply be accepted as a mystery that may be studied in its practical effects, but that, in its ultimate nature, is incapable of formulation. Herein the higher will is not peculiar. “All things,” according to the scholastic maxim, “end in a mystery” (Omnia exeunt in mysterium). The man of science is increasingly willing to grant that the reality behind the phenomena he is studying not only eludes him, but must in the nature of the case ever elude him. He no longer holds, for example, as his more dogmatic forebears of the nineteenth century inclined to do, that the mechanistic hypothesis, valuable as it has proved itself to be as a laboratory technique, is absolutely true; its truth is, he admits, relative and provisional.
+    source_languages:
+      - en
+      - la
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '39'
+        printed_page_end: '40'
+        xpath: /html/body/p[89]
+      - source_id: print1930
+        precision: page
+        printed_page: '39'
+        printed_page_end: '40'
+        pdf_page: 65
+        pdf_page_end: 66
+    translation_ja: 哲学者たちは、人間において意志と知性のいずれが先に立つか、しばしば論じてきた。しかし私がここで論じており、理性を超えると呼ぶに足るこの意志の質は、伝統的なキリスト教では、人の意志よりもまず、恩寵という形をとる神の意志と結びつけられてきた。恩寵をめぐって神学者たちは、実りのない細論をいくつも弄した。だからといって、近代の風潮がそうしてきたように、そうした細論とともに、この教えのもつ心理上の真理まで捨てるわけにはいかない。高次の意志はただ、一つの神秘として受け入れねばならない。実際に何をもたらすかは研究できるが、その究極の本性は言葉で規定しえない神秘である。この点で高次の意志だけが特別なわけではない。スコラ学の格言にいわく、「万物は神秘に帰する」（Omnia exeunt in mysterium）。科学者も、自分の研究する現象の背後にある実在は捉えがたいばかりでなく、事の性質上いつまでも捉ええないのだと、ますます進んで認めるようになっている。たとえば機械論の仮説が実験室の手法としていかに有用であることを示したにせよ、その仮説こそ絶対の真理だなどと、十九世紀のいっそう独断的な先人たちが考えがちであったようには、もはや考えない。それが真であるのは相対的、暫定的な意味においてだと認めるのである。
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 815
+          end: 840
+          exact: Omnia exeunt in mysterium
+  - id: u25
+    section_id: three
+    kind: paragraph
+    origin: source
+    source_text: The person who declines to turn the higher will to account until he is sure he has grasped its ultimate nature is very much on a level with the man who should refuse to make practical use of electrical energy until he is certain he has an impeccable theory of electricity. Negatively one may say of the higher will, without overstepping the critical attitude, that it is not the absolute, nor again the categorical imperative; not the organic and still less the mechanical; finally, not the “ideal” in the current sense of that term. Positively one may define it as the higher immediacy that is known in its relation to the lower immediacy—the merely temperamental man with his impressions and emotions and expansive desires—as a power of vital control (frein vital). Failure to exercise this control is the spiritual indolence that is for both Christian and Buddhist a chief source, if not the chief source, of evil. Though Aristotle, after the Greek fashion, gives the primacy not to will but to mind, the power of which I have been speaking is surely related to his “energy of soul,” the form of activity distinct from a mere outer working, deemed by him appropriate for the life of leisure that he proposes as the goal of a liberal education. Happiness, which is for him the end of ends, is itself, he tells us, “a kind of working.” Here is a difference, one may note in passing, between a true humanist like Aristotle and the epicurean who also has his doctrine of moderation and so often sets up as a humanist. It is no doubt well, as the epicurean urges, so to indulge in present pleasures that they may not be injurious to future ones. To employ the trivial illustration, it is well to avoid overeating at dinner lest one impair one’s appetite for supper. But the meaning of the Aristotelian working is that one should not be content with transitory pleasure at all, but should be striving constantly to rise from a lower to a higher range of satisfactions. The energy of soul that has served on the humanistic level for mediation appears on the religious level in the form of meditation. Religion may of course mean a great deal more than meditation. At the same time humanistic mediation that has the support of meditation may correctly be said to have a religious background. Mediation and meditation are after all only different stages in the same ascending “path” and should not be arbitrarily separated.
+    source_languages:
+      - en
+      - fr
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '40'
+        printed_page_end: '41'
+        xpath: /html/body/p[90]
+      - source_id: print1930
+        precision: page
+        printed_page: '40'
+        printed_page_end: '41'
+        pdf_page: 66
+        pdf_page_end: 67
+    translation_ja: 高次の意志の究極の本性を把握したと確信できるまで、その意志を働かせることを拒む人は、電気について非の打ちどころのない理論を手にしたと確信するまで電気エネルギーの利用を拒む人と、大同小異である。何でないかをいうなら、批判的態度の域を超えずに、高次の意志は絶対者ではなく、定言命法でもなく、有機的なものでも、まして機械的なものでもなく、最後に、この語の今日ふつうの意味での「理想」でもないといえる。何であるかをいえば、それは高次の直接経験である。その高次の経験は、低次の直接経験、すなわち印象や情動やみずからを押し広げようとする欲望に動かされ、ただ気質のおもむくままである人間との関係において、生命を内から制する力（frein vital）として知られる。この抑えを働かせないことこそ、キリスト者にとっても仏教徒にとっても、悪の根源とまではいわずとも、その主要な源の一つたる精神の怠惰である。アリストテレスはギリシア流に、意志ではなく知性に首位を与える。それでも私が述べてきたこの力は、たしかに彼のいう「魂の活動」にかかわる。これはたんなる外向きの働きとは異なる活動の形で、自由な人を育てる教育の目標として彼が掲げる閑暇の生活にふさわしいと見なされたものである。あらゆる目的の究極の目的とされる幸福そのものが、「一種の働き」であると彼はいう。ついでにいっておけば、ここに、アリストテレスのような真の人文主義者と、自分なりの節制の教えをもち、とかく人文主義者をもって任じるエピクロス派との違いがある。エピクロス派が勧めるように、先々の快楽を損なわないほどに目下の快楽を享受するのは、確かによいことであろう。卑近な例を挙げれば、あとの軽い夕食をおいしく食べられるよう、正餐では食べすぎないのがよいということだ。しかしアリストテレスのいう働きの意味は、およそ束の間の快楽で満足してはならず、低い次元の充足から高い次元のそれへと、絶えず上ろうと努めねばならないということにある。人文主義の次元で相反するものの調停に役立った魂の活動は、宗教の次元では瞑想という形で現れる。むろん宗教が意味するものは、瞑想をはるかに超えるかもしれない。同時に、瞑想に支えられた人文主義の調停は、宗教的な背景をもつといって正しい。調停と瞑想は結局、同じ上りの「道」の異なる段階にすぎず、勝手に切り離すべきではない。
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 754
+          end: 765
+          exact: frein vital
+  - id: u26
+    section_id: three
+    kind: paragraph
+    origin: source
+    source_text: This question comes up especially in connection with the rôle of enthusiasm. Humanism is not primarily enthusiastic, whereas religion is. There is a touch of enthusiasm even in Aristotle, in general one of the coolest and most detached of thinkers, when he comes to the passage from the humanistic to the religious level. “We should not,” he says, “pay heed to those who bid us think as mortals, but should, as far as may be, seek to make ourselves immortal.” At the same time it must be admitted that even a true religious enthusiasm is hard to combine with poise and that this true enthusiasm has many counterfeits. “For one inspired, ten thousand are possessed,” wrote the Earl of Roscommon, having in mind the religious zealots of the English seventeenth century. The neo-classic gentleman was therefore as a rule distinctly unfriendly to the enthusiast. The humanist, however, should not deny enthusiasm but merely insist on defining it. He cannot afford to be an enthusiast in Rousseau’s sense; on the other hand, he should not neglect the truth of Rousseau’s saying that “cold reason has never done anything illustrious.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '41'
+        printed_page_end: '42'
+        xpath: /html/body/p[91]
+      - source_id: print1930
+        precision: page
+        printed_page: '41'
+        printed_page_end: '42'
+        pdf_page: 67
+        pdf_page_end: 68
+    translation_ja: この問題は、とくに熱情の果たす役割をめぐって生じる。人文主義は第一義的に熱情を旨とするのではないが、宗教はそうである。ふだん最も冷静で距離を置いた思想家の一人であるアリストテレスにさえ、人文主義の次元から宗教の次元に移るところでは熱情のきざしがある。「われわれは」と彼はいう、「死すべき人間らしいことだけを考えよと命じる者たちに耳を貸さず、できるかぎり、自らを不死なるものとしようと努めねばならない」。もっとも、宗教上の真の熱情でさえ心の均衡と両立させにくく、その真の熱情には数々のまがいものがあることをも認めねばならない。「霊感を受けた者が一人いるとすれば、何かに取り憑かれた者は万といる」とロスコモン伯爵は、十七世紀イングランドの宗教的狂信者たちを念頭に書いた。そこで新古典主義の紳士は通例、熱狂する人に対してあからさまに冷淡だった。しかし人文主義者は、熱情を否定するのではなく、それを定義することを求めるにとどめるべきである。ルソーのいう意味で熱狂家になるわけにはいかないが、さりとて「冷ややかな理性が何か輝かしいことをなし遂げたためしはない」というルソーの言葉の真理を見過ごしてもならない。
+    translation_status: reviewed
+  - id: u27
+    section_id: three
+    kind: paragraph
+    origin: source
+    source_text: 'Though one should, in my judgment, side with the oriental as against Aristotle and the Greeks in giving priority to the higher will over mind,[14] especially if one attaches importance to the supreme religious virtue, humility, it yet remains true that this will must be exercised intelligently. Granted that the existence in man of a power of control may be affirmed, quite apart from any dogma, as a psychological fact, the individual must nevertheless go beyond this fact if he is to decide rightly how far he needs to exercise control in any particular instance: in short, he needs standards. In getting his standards the humanist of the best type is not content to acquiesce inertly in tradition. He is aware that there is always entering into life an element of vital novelty and that the wisdom of the past, invaluable though it is, cannot therefore be brought to bear too literally on the present. He knows that, though standards are necessary, they should be held flexibly and that, to accomplish this feat, he must make the most difficult of all mediations, that between the One and the Many. The chief enemies of the humanist are the pragmatists and other philosophers of the flux who simplify this problem for themselves by dismissing the One, which is actually a living intuition, as a metaphysical abstraction.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '42'
+        printed_page_end: '43'
+        xpath: /html/body/p[92]
+      - source_id: print1930
+        precision: page
+        printed_page: '42'
+        printed_page_end: '43'
+        pdf_page: 68
+        pdf_page_end: 69
+    translation_ja: 私の考えでは、ことに宗教上の最高の徳である謙遜を重んじるなら、アリストテレスらギリシアの人々に対して東洋の人々の側に立ち、知性よりも高次の意志に優位を認めるべきである。[14] とはいえ、この意志を賢明に働かせなければならないということに変わりはない。いかなる教義とも切り離して、人間のうちに抑制する力があることを心理上の事実として認められるとしても、個々の場面で、その力をどこまで働かせる必要があるかを正しく決めるためには、各人はこの事実より先に進まなければならない。要するに、判断の基準を必要とするのである。その基準を得ようとする際、最良の人文主義者は、惰性で伝統に従うだけでは満足しない。人生には絶えず生きた新しい何かが入り込んでくること、それゆえ、過去の知恵がいくら貴重であっても、それを現在に一字一句そのまま適用するわけにはいかないことを知っている。基準は必要だが、融通をもって守らねばならず、その難事をなし遂げるためには、あらゆる調停のうち最も難しい、一なるものと多なるものとの調停を行わねばならないと知っているのである。人文主義者の主な敵は、プラグマティストをはじめとする流転の哲学者たちである。実は生きた直観である一なるものを形而上学の抽象物だとして片づけ、自分たちにとってこの問題を簡単なものにしてしまうからである。
+    translation_status: reviewed
+  - id: u28
+    section_id: three
+    kind: paragraph
+    origin: source
+    source_text: Whatever reality man achieves in his dealings with either the human or the natural order, is dependent, I have tried to show elsewhere, on the degree to which he establishes a correct relationship between the part of himself that perceives, the part that conceives, and the part that discriminates. The part that conceives, that reaches out and seizes likenesses and analogies, may be defined as imagination; the part that discriminates and tests the unity thus apprehended from the point of view of its truth may be defined as analytical reason; the part that perceives is, in the case of the humanist, primarily concerned with the something in man that is set above the phenomenal order and that I have already defined as a power of control. One may say therefore that standards result from a co-operation between imagination and reason, dealing with the more specifically human aspects of experience, and that these standards should be pressed into the service of the higher will with a view to imposing a right direction on the emotions and expansive desires of the natural man. The supreme goal of ethical endeavour, as Plato pointed out long ago, is that one should come to like and dislike the right things.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '43'
+        xpath: /html/body/p[93]
+      - source_id: print1930
+        precision: page
+        printed_page: '43'
+        pdf_page: 69
+    translation_ja: 人間が、人間の秩序を相手にしようと、自然の秩序を相手にしようと、事の実相にどれほど達しうるかは、自らのうちで知覚する部分、思い描く部分、識別する部分のあいだにどれだけ正しい関係を立てるかにかかっている。このことを私は、別のところで示そうとした。思い描く部分、すなわち外に向かって手を伸ばし、似かよりと類比をつかむ部分は、想像力と定義できよう。そうして捉えた統一を識別し、それが真であるかを検証する部分は、分析的理性と定義できよう。知覚する部分は、人文主義者の場合、主として、人のうちにありながら現象の秩序を超えて立つもの、すでに私が抑制する力と定義したものに向けられる。したがって、人間にいっそう固有な経験の諸相を相手に想像力と理性が協働することで基準が生まれ、その基準を高次の意志に役立てることによって、自然人の情動や拡張しようとする欲望に正しい方向を与えねばならない、といってよかろう。はるか昔にプラトンが指摘したとおり、倫理的な努力の最高の目標は、好きであるべきものを好み、嫌うべきものを嫌えるようになることである。
+    translation_status: reviewed
+  - id: u29
+    section_id: four
+    kind: heading
+    origin: source
+    source_text: IV
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '43'
+        xpath: /html/body/h3[8]
+      - source_id: print1930
+        precision: page
+        printed_page: '43'
+        pdf_page: 69
+    translation_ja: 四
+    translation_status: reviewed
+  - id: u30
+    section_id: four
+    kind: paragraph
+    origin: source
+    source_text: Humanism, even humanism of the distinctly individualistic type I have been outlining, may, as I have already suggested, work in harmony with traditional religion. In that case there must be a careful determination of boundaries. Though humanism and religion both lie on the same ascending path from the naturalistic flux, one must insist that each has its separate domain. It is an error to hold that humanism can take the place of religion. Religion indeed may more readily dispense with humanism than humanism with religion. Humanism gains greatly by having a religious background in the sense I have indicated; whereas religion, for the man who has actually renounced the world, may very conceivably be all in all. On the other hand, the man who sets out to live religiously in the secular order without having recourse to the wisdom of the humanist is likely to fall into vicious confusions—notably, into a confusion between the things of God and the things of Cæsar. The Catholic Church has therefore been well inspired in rounding out its religious doctrine with the teaching of Aristotle and other masters of the law of measure. It can scarcely fail to recognise that the position of the positive and critical humanist is sound as far as it goes. It follows that the Catholic and the non-Catholic should be able to co-operate on the humanistic level. A like co-operation should be possible between the humanist and the members of other Christian communions who have not as yet succumbed entirely to humanitarianism.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '43'
+        printed_page_end: '44'
+        xpath: /html/body/p[94]
+      - source_id: print1930
+        precision: page
+        printed_page: '43'
+        printed_page_end: '44'
+        pdf_page: 69
+        pdf_page_end: 70
+    translation_ja: すでに示唆したように、人文主義は、私があらましを述べてきたような、はっきりと個人に立脚する型の人文主義でさえも、伝統的な宗教と調和して働くことができる。その場合、境界は注意深く定めねばならない。人文主義と宗教は、自然主義の流転を離れて上に向かう同じ道の上にあるとはいえ、それぞれに固有の領域があることは強調せねばならない。人文主義が宗教に取って代われると考えるのは誤りである。むしろ、人文主義が宗教なしですませるより、宗教が人文主義なしですませるほうが容易であろう。先に示した意味における宗教的な背景をもつことで、人文主義は大いに得るところがある。これに対して、実際に世を捨てた人にとっては、宗教がすべてであってもふしぎはない。他方、世俗の秩序のなかで、人文主義者の知恵を借りずに宗教的に生きようとする人は、害のある混同、とくに神に属するものとカエサルに属するものとの混同に陥りやすい。であるから、カトリック教会がアリストテレスをはじめ節度の法則に通じた人々の教えによって、自らの宗教的教説を補い整えたのは、きわめて賢明であった。実証的で批判的な人文主義者の立場は、それが及ぶ範囲では健全であると、教会も認めないわけにはいくまい。したがって人文主義の次元では、カトリックと非カトリックとが協力できてよいはずである。人文主義者と、人道主義になお全面的に屈してはいない他のキリスト教諸派の信徒とのあいだでも、同じような協力ができてよい。
+    translation_status: reviewed
+  - id: u31
+    section_id: four
+    kind: paragraph
+    origin: source
+    source_text: I have tried to show that the weakness of humanitarianism from both the humanistic and the religious point of view is that it holds out the hope of securing certain spiritual benefits—for example, peace and brotherhood—without any ascent from the naturalistic level. The positive and critical humanist would seem to have a certain tactical superiority over the religious traditionalist in dealing with the defects of the humanitarian programme. In the battle of ideas, as in other forms of warfare, the advantage is on the side of those who take the offensive. The modernists have broken with tradition partly because it is not sufficiently immediate, partly because it is not sufficiently experimental. Why not meet them on their own ground and, having got rid of every ounce of unnecessary metaphysical and theological baggage, oppose to them something that is both immediate and experimental—namely the presence in man of a higher will or power of control? I use the word experimental deliberately by way of protest against the undue narrowing of this word by the scientific naturalists to observation of the phenomenal order and of man only in so far as he comes under this order. One should also protest against the restriction of the term reality to observation of this type. Some of the most monstrous mutilations of reality that the world has ever seen are being perpetrated at this moment—for example, by the behaviouristic psychologists—in the name of the “real.” At all events everything in the modernist movement will be found to converge either upon the rôle of feeling or upon the rôle of experiment, and the final question raised in either case is that of the will. As a result of the combined influence of the various types of naturalists, the present age is at once more emotional and more mechanical than any other of which we have historical record. By mechanical I refer primarily not to the multiplication of machines in the outer world but to the mechanising of mind itself. An effective procedure is, as I have said, to meet the mechanist on his own ground and point out to him that he is unduly dogmatic, if he holds that his hypothesis is absolutely valid even for the natural order, and that, if he goes further and seeks to make it cover the whole of experience, to impose a deterministic nightmare on the human spirit itself, he is abandoning the experimental attitude for an even more objectionable form of dogmatism.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '44'
+        printed_page_end: '45'
+        xpath: /html/body/p[95]
+      - source_id: print1930
+        precision: page
+        printed_page: '44'
+        printed_page_end: '45'
+        pdf_page: 70
+        pdf_page_end: 71
+    translation_ja: 人文主義と宗教のいずれの立場から見ても、人道主義の弱みは、自然主義の次元を一歩も上に出ずに、平和や兄弟愛のような精神上の恩恵が得られるという期待を抱かせるところにある、と私は示そうとしてきた。人道主義者の構想の欠陥に対処するうえで、実証的で批判的な人文主義者は、宗教上の伝統主義者に比べて、戦術上いくらか有利な立場にいるように思われる。思想の戦いにおいても、ほかの戦いと同じく、攻勢に出る側に分がある。現代派の人々が伝統と袂を分かったのは、一つには伝統がじかに経験されるものとして不十分であり、一つには経験に即して試すことが足りないからだった。それならば相手の土俵に上がり、不必要な形而上学と神学の荷物を一切合切振り落としてから、じかに経験でき、かつ経験によって試せるもの、すなわち人間のうちに高次の意志、あるいは抑えを働かせる力があるという事実を対置してはどうか。私がことさら「経験によって試せる」という言葉を用いるのは、科学的な自然主義者がこの言葉を現象界の観察と、もっぱら現象界に属するものとしての人間の観察とに不当に狭めてしまうことに抗議するためである。「現実」という言葉をもこの種の観察に限ることには、同じく抗議すべきだ。まさに今この時にも、たとえば行動主義の心理学者たちが、「現実」の名のもとに、世界の歴史にもまれなほど、無残に現実を切り刻んでいる。いずれにしても、現代派の運動に含まれるものは、すべて感情の役割か実験の役割のいずれかに向かって収斂し、そのいずれの場合にも最後に問われるのは意志である。さまざまな型の自然主義者の影響が重なった結果、現代は、歴史に記録された他のどの時代よりも感情的であり、同時に機械的でもある。機械的ということで私がまず指しているのは、外の世界に機械が増えたことではなく、精神そのものが機械化されることである。すでに述べたとおり、機械論者にはその土俵で応じて、こう指摘するのが有効なやり方だ。自説を自然の秩序に限ってさえ絶対に妥当すると思っているのなら、君は度を越して独断的だ。さらに進んでその仮説に経験の全域を覆わせ、人間の精神そのものに決定論の悪夢まで押しつけようというのなら、君は実験的な態度を捨て、さらに始末の悪い独断論に乗り換えているのだ、と。
+    translation_status: reviewed
+  - id: u32
+    section_id: four
+    kind: paragraph
+    origin: source
+    source_text: Similarly one should meet the emotionalist on his favourite ground of immediacy. Inasmuch as the higher immediacy has been largely associated in the Christian occident with the operation of God’s will, the substitution for it of the lower immediacy has meant practically the setting up of a subrational parody of grace. In order to make this parody plausible, the emotionalist has had recourse to the usual arts of the sophist, chief among which are a juggling with half-truths and a tampering with general terms. I have commented elsewhere on the way in which words like “virtue” and “conscience” have been so twisted from their traditional meaning as to eliminate the dualistic element that both humanism and religion require. If there is to be any recovery of the truths of dualism, at least along critical lines, a battle royal will need to be fought over the word “nature” itself; here, if anywhere, one needs to practise a Socratic dichotomy.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '45'
+        printed_page_end: '46'
+        xpath: /html/body/p[96]
+      - source_id: print1930
+        precision: page
+        printed_page: '45'
+        printed_page_end: '46'
+        pdf_page: 71
+        pdf_page_end: 72
+    translation_ja: 同じように、感情主義者にはその得意とする直接経験の場で応じるべきだ。キリスト教の西洋では、高次の直接経験はおおむね神の意志の働きと結びつけて理解されてきたため、これを低次の直接経験で置き換えることは実質上、理性にも届かぬ恩寵の戯画を打ち立てることを意味した。この戯画をもっともらしく見せるため、感情主義者はソフィスト常套の手練手管に訴えた。その筆頭が、半面の真理を手玉に取ることと、一般的な概念を表す語に細工をすることである。「徳」や「良心」といった言葉が、いかに伝統的な意味からねじ曲げられ、人文主義も宗教も必要とする二元的な要素を取り除かれてしまったかについては、別のところで論じた。二元論のもつ真理を、少なくとも批判的な方法で取り戻そうとするなら、「自然」という言葉そのものをめぐって、一大決戦に挑まねばならない。とりわけこの「自然」という語にこそ、ソクラテス流の二分法を用いねばならない。
+    translation_status: reviewed
+  - id: u33
+    section_id: four
+    kind: paragraph
+    origin: source
+    source_text: The half-truth that has been used to compromise religion in particular is that, though religion is in itself something quite distinct from emotion, it is in its ordinary manifestations very much mixed up with emotion. I give an example of this error in its latest and fashionable form. In a very learned and, in some respects, able book,[15] the Rev. N. P. Williams seeks to show that St. Augustine’s experience of grace or, what amounts to the same thing, his love of God, was only a “sublimation” of his “lust.” St. Augustine was a very passionate man and his passionateness no doubt enters into his love of God. But if it could be shown that the love of God was in St. Augustine or any other of the major saints merely emotion, sublimated or unsublimated, religion would be only the “illusion” that Freud himself has declared it to be. The psycho-analytical divine, who is, I am told, a fairly frequent type in England, is about the worst mélange des genres that has appeared even in the present age of confusion.
+    source_languages:
+      - en
+      - fr
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '46'
+        xpath: /html/body/p[97]
+      - source_id: print1930
+        precision: page
+        printed_page: '46'
+        pdf_page: 72
+    translation_ja: とりわけ宗教の立場を危うくするのに使われてきた半面の真理は、宗教はそれ自体としては感情とはまるで別物であるにもかかわらず、ふつうに姿を現す際には感情とひどく混じり合っている、というものである。この誤りが最新流行の形を取った一例を挙げよう。N・P・ウィリアムズ師は、きわめて博学で、ある面では力量のある著書[15]において、聖アウグスティヌスによる恩寵の経験、つまりは同じことだが、神への愛が、彼の「肉欲」の「昇華」にすぎなかったことを示そうとする。聖アウグスティヌスは非常に情熱的な人で、その情熱が神への愛にも入り込んでいることは疑えない。しかし聖アウグスティヌスであれ、他のいずれの大聖者であれ、神への愛が、昇華されていようといまいと、たんなる感情にすぎなかったと立証できるなら、宗教は、フロイト自身が断定したとおりの「幻想」でしかあるまい。精神分析を振りかざす神学者というのは、聞くところではイングランドにかなり多いそうだが、この混乱の時代にさえ例を見つけるのが難しいほど始末の悪い、別種のものの取り混ぜである。
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 942
+          end: 960
+          exact: mélange des genres
+  - id: u34
+    section_id: four
+    kind: paragraph
+    origin: source
+    source_text: 'One may be helped in escaping from this confusion by considering, so far as possible from a strictly psychological point of view, what the exercise of the higher will has actually meant in genuine religion. One must admit at the outset the difficulty of determining what is genuine religion. Religion, not merely to-day but always, has been subject to extraordinary perversions. It has ever been the chosen domain of self-deception and “wishful” thinking. When one reflects on the fanaticism, casuistry, obscurantism, and hypocrisy that have defaced the history of Christianity itself, one is tempted at times to acquiesce in the famous exclamation of Lucretius.[16] Yet one must insist that religion is in its purity the very height of man. As to where this pure religion is to be found, we should keep in mind the saying of Joubert that in matters religious it is a bad sign when one differs from the saints. Let us then turn to the saints in whom there is some authentic survival of the spirit of the Founder. This spirit surely appears in the author of the Imitation when he writes: “Know for certain that thou must lead a dying life; and the more a man dies to himself the more he begins to live in God.” Moreover the author of the Imitation is at one here not only with Christ but with Buddha, the chief source of sanctity in the Far East.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '46'
+        printed_page_end: '47'
+        xpath: /html/body/p[98]
+      - source_id: print1930
+        precision: page
+        printed_page: '46'
+        printed_page_end: '47'
+        pdf_page: 72
+        pdf_page_end: 73
+    translation_ja: この混乱を抜け出す手がかりになるのは、できるかぎり厳密な心理上の観点から、高次の意志を働かせることが真の宗教で実際に何を意味してきたのかを考察することだろう。何が真の宗教かを決めるのが難しいことは、はじめに認めておかなければならない。宗教は今日にかぎらず、いつの世にも甚だしく歪められてきた。それはつねに自己欺瞞と「こうあってほしい」という願望に引きずられた思考との格好のすみかであった。キリスト教そのものの歴史を汚してきた狂信、詭弁めいた決疑論、蒙昧主義、偽善を思うと、ときとしてルクレティウスのあの有名な叫びにうなずきかける。[16] だが、純粋な姿における宗教こそ人間の到達しうる頂点だということは、断固として主張せねばならない。そのような純粋な宗教がどこに見出されるのかについては、宗教の事で聖者たちと意見が違うのはよい徴候ではない、というジューベールの言葉を心にとどめておこう。では、開祖の精神がいくらかなりともまことの姿で生き残っている聖者たちに目を向けよう。『キリストにならいて』の著者が次のように書くとき、その精神はたしかに現れている。「お前は死につつある生を生きねばならぬと、しかと心得よ。人がおのれに死ぬほどに、その人は神のうちに生き始めるのだ」。しかもここで『キリストにならいて』の著者と心を一つにするのは、キリストばかりではない。極東における聖性の第一の源、釈迦もそうである。
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 1061
+          end: 1070
+          exact: Imitation
+      - side: source
+        kind: emphasis
+        span:
+          start: 1061
+          end: 1070
+          exact: Imitation
+  - id: u35
+    section_id: four
+    kind: paragraph
+    origin: source
+    source_text: The point on which Christ and Buddha are in accord is the need of renunciation. It should be abundantly plain from all I have said that the higher will is felt in its relation to the expansive desires as a will to refrain. The humanist does not carry the exercise of this will beyond a subduing of his desires to the law of measure; but it may be carried much further until it amounts to a turning away from the desires of the natural man altogether—the “dying to the world” of the Christian.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '47'
+        xpath: /html/body/p[99]
+      - source_id: print1930
+        precision: page
+        printed_page: '47'
+        pdf_page: 73
+    translation_ja: キリストと釈迦が一致するのは、欲を捨てることが必要だという点である。これまで述べてきたことからすでに十分明らかなとおり、高次の意志は、広がろうとする欲望との関係において、みずからをとどめる意志として感じられる。人文主義者がこの意志を働かせるのは、自分の欲望を節度の法則に従わせるところまでである。しかしこの働きをさらに遠くまで進めて、自然人の欲望にすっかり背を向けるにいたることもできる。キリスト者のいう「世に対して死ぬ」ことである。
+    translation_status: reviewed
+  - id: u36
+    section_id: four
+    kind: paragraph
+    origin: source
+    source_text: With this background in mind, we should know what to think of the humanistic and religious claims of the modernist movement. This movement has, from the eighteenth century and in some respects from the Renaissance, been marked by a growing discredit of the will to refrain. The very word renunciation has been rarely pronounced by those who have entered into the movement. The chief exception that occurs to one is Goethe (echoed at times by Carlyle). Any one who thinks of the series of Goethe’s love affairs prolonged into the seventies, is scarcely likely to maintain that his Entsagung was of a very austere character even for the man of the world, not to speak of the saint. The humanitarians in particular, whether of the utilitarian or of the sentimental type, have put slight emphasis on the inner control of appetite. They have encouraged, either directly or through the ineffectiveness of the substitutes they have offered for this control, a multiplication and complication of desires that is in flat contradiction with the wisdom of the ages. Judged by the standards of the great traditional faiths, the religion of “progress” or “service” or “humanity” merely illustrates on a vast scale the truth of the old Latin adage that “the world wishes to be deceived.” The various naturalistic philosophies that have been built up on the ruins of tradition should, at all events, whatever their merits or demerits, be made to stand on their own feet. It should be one’s ambition to develop so keen a Socratic dialectic, supported by such a wealth of historical illustration, that it will not be easy for the Walter Lippmanns of the future to propose some form of naturalism as the equivalent of “humanism” and “high religion.”
+    source_languages:
+      - en
+      - de
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '47'
+        printed_page_end: '48'
+        xpath: /html/body/p[100]
+      - source_id: print1930
+        precision: page
+        printed_page: '47'
+        printed_page_end: '48'
+        pdf_page: 73
+        pdf_page_end: 74
+    translation_ja: この背景を踏まえれば、現代派の運動が人文主義と宗教の名において申し立てることをどう見るべきか、わかるはずである。この運動を十八世紀から、またある面ではルネサンス以来、特徴づけてきたのは、みずからをとどめる意志に対する信頼のますますの失墜であった。この運動に加わってきた人々は、欲を捨てるという言葉さえめったに口にしなかった。主な例外として思い浮かぶのはゲーテである（カーライルもときおりこれに呼応した）。七十代に入ってなお続いたゲーテの数々の恋愛を思い出せば、聖者はおくとしても、世間に生きる人のものとしてさえ、彼のいう「諦念」（Entsagung）がたいそう厳格な性質のものであったなどと主張する気にはなるまい。とりわけ人道主義者は、功利主義の系統でも感傷主義の系統でも、欲望を内から抑えることをあまり重視してこなかった。直接にせよ、抑制のかわりとして差し出したものが役に立たなかったためにせよ、諸時代の知恵に真っ向から反して、欲望の数を増やし、その絡み合いを複雑にすることを助けてきた。偉大な伝統的信仰の基準で測れば、「進歩」の宗教、「奉仕」の宗教、あるいは「人類」の宗教は、「世は欺かれることを欲する」という古いラテンの諺の真実を、とほうもない規模で実証しているにすぎない。いずれにせよ、伝統の廃墟の上に築かれたさまざまな自然主義哲学は、良かれ悪しかれ、自分の足で立たせるべきである。歴史上の事例をこれ以上ないほど豊富に備えた、これ以上ないほど鋭いソクラテス流の問答の術を鍛えることをわれわれは志すべきだ。そうすれば、未来のウォルター・リップマンたちが、どれか一つの自然主義を「人文主義」や「高等宗教」に代わるものとして差し出すのも、一筋縄ではいかなくなるであろう。
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 580
+          end: 589
+          exact: Entsagung
+  - id: u37
+    section_id: four
+    kind: paragraph
+    origin: source
+    source_text: 'In his attempt to show the inadequacy of humanism apart from dogmatic and revealed religion, Mr. T. S. Eliot has painted a picture of the humanist exercising in a sort of psychic solitude self-control purely for the sake of control. It is evident however that the real humanist consents, like Aristotle, to limit his desires only in so far as this limitation can be shown to make for his own happiness. This primary reference to the individual and his happiness is something with which we are nowadays rather unfamiliar. Our preoccupation, one is almost tempted to say our obsession, is, at least in our official philosophy, with society and its supposed interests. A study of humanism from the sociological point of view would call for a separate essay. I may, however, indicate briefly the main issue: the individual who is practising humanistic control is really subordinating to the part of himself which he possesses in common with other men, that part of himself which is driving him apart from them. If several individuals submit to the same or a similar humanistic discipline, they will become psychically less separate, will, in short, move towards a communion. A group that is thus getting together on a sound ethical basis will be felt at once as an element of social order and stability.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '48'
+        printed_page_end: '49'
+        xpath: /html/body/p[101]
+      - source_id: print1930
+        precision: page
+        printed_page: '48'
+        printed_page_end: '49'
+        pdf_page: 74
+        pdf_page_end: 75
+    translation_ja: T・S・エリオット氏は、教義と啓示に立つ宗教から切り離された人文主義がいかに不十分かを示そうとするなかで、一種の精神的な孤独のうちに、ただ抑制そのもののために自分を抑えている人文主義者の姿を描き出した。だが真の人文主義者が、アリストテレスと同じく、みずから欲望を抑えるのは、それが自分の幸福に役立つと示せるかぎりでしかない。この点は明らかだ。個人とその幸福をまず拠り所にするこの考え方は、今日のわれわれにはかなりなじみの薄いものだ。少なくとも公式に掲げる哲学では、われわれの関心は、執念とでもいいたくなるほど、社会と、その利益とされるものに集中している。社会学の観点から人文主義を研究するには、別の論文を要しよう。しかし要点だけは簡単に示せる。人文主義的な抑制を実践する個人は、実は、自分を他人から引き離すおのれのうちの一部分を、他人と共有しているおのれの部分に従わせているのである。何人かの個人が同じ、あるいは似通った人文主義の修練に服すれば、精神のうえでの隔たりは小さくなり、要するに交わりへと近づく。こうして健全な倫理の基礎の上に結ばれつつある集団は、社会の秩序と安定を支える一つの力として、ただちにそれと感じ取られるであろう。
+    translation_status: reviewed
+  - id: u38
+    section_id: four
+    kind: paragraph
+    origin: source
+    source_text: No doubt a still more perfect communion may be achieved on the religious level. There are however differences of dogma and ecclesiastical discipline that make a meeting on this plane difficult even for the various denominations of Christians. If one’s survey is extended, as it should be in these days of universal and facile material communication, to include Mahometans and Hindus and Chinese, the obstacles in the way of a union among men that is primarily religious are seen to be well-nigh insuperable. It might, for example, be conducive to the peace of the world if everybody, East and West, accepted the authority of the Pope. The chances of such universal acceptance are, however, short of some very “visible upset of grace,” practically negligible. One can scarcely remind oneself too often that the great traditional faiths, notably Christianity and Buddhism,[17] have their humanistic side where closer agreement may be possible. If the leaders of the various national and cultural groups could bring themselves to display in their dealings with one another moderation, common sense and common decency, they would accomplish a great deal—vastly more than they have been accomplishing of late. The difficulties in the way of an understanding, even on this humanistic basis, not to speak of any deeper religious understanding, have been augmented by the fact that large numbers in the Christian occident as well as in the orient, especially in China, are falling away from their traditional disciplines into spiritual anarchy. The dangers of this anarchy, combined, as it is, with the accumulation of a formidable mass of machinery that, in the abeyance of any higher will, is likely to be pressed into the service of the will to power, are appalling.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '49'
+        printed_page_end: '50'
+        xpath: /html/body/p[102]
+      - source_id: print1930
+        precision: page
+        printed_page: '49'
+        printed_page_end: '50'
+        pdf_page: 75
+        pdf_page_end: 76
+    translation_ja: 疑いもなく、宗教の次元では、さらに完全な交わりが実現するかもしれない。だが教義と教会の規律には相違があり、キリスト教の諸宗派のあいだでさえ、この次元で一致を見ることは難しい。物の行き来が世界の隅々に及び、それも容易になった今日にふさわしく、イスラム教徒、ヒンドゥー教徒、中国の人々まで視野を広げれば、宗教を第一として人間同士が一つになろうとする道には、ほとんど乗り越えがたい障害があることがわかる。たとえば東西を問わずだれもが教皇の権威を認めれば、世界の平和の助けになるかもしれない。しかし、よほど「目に見える恩寵の大逆転」でも起きないかぎり、そのような普遍的な承認が実現する見込みは、実際には無視してよいほど小さい。偉大な伝統的信仰、とくにキリスト教と仏教[17]には人文主義的な側面があり、そこならもっと緊密な一致が可能かもしれない。このことは、いくら自分にいい聞かせてもいいすぎではない。諸国の、またさまざまな文化集団の指導者が、互いに相手に向き合うときに節度と良識と人として当たり前の礼節とを示す気になれれば、じつに多くのことをなしとげるだろう。近ごろ彼らがなしとげてきたことなど、遠く及ばぬほどに。しかし、もっと深い宗教的な了解はいうに及ばず、この人文主義的な基礎の上でさえ、了解への道はさらに険しくなっている。キリスト教の西洋でも、東洋でも、とりわけ中国でも、大勢の人々が伝統的な修練を離れ、精神の無秩序に落ち込んでいるからである。この無秩序と結びついて、恐るべきほど大量の機械が蓄積されている。どんな高次の意志も働かなくなれば、この機械が力を振るおうとする意志の用に供されかねないことを思うと、その危険は戦慄に値する。
+    translation_status: reviewed
+  - id: u39
+    section_id: four
+    kind: paragraph
+    origin: source
+    source_text: The first step, if there is to be an effective opposition to spiritual anarchy of the current type, must be, as I remarked at the outset, right definition. The idea is becoming fairly widespread that there is needed at present a reaction from the romantic movement and that this reaction should assume a religious or a humanistic character. This idea will not in itself take us very far. Even Benedetto Croce, whose philosophy would seem to be in its underlying postulates almost at the opposite pole from a genuinely religious or humanistic position, has declared that we need a “new Christianity” or a “new humanism,” if we are to escape “from intellectual anarchy, from unbridled individualism, from sensualism, from scepticism, from pessimism, from every aberration which for a century and a half has been harassing the soul of man and the society of mankind under the name of Romanticism.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '50'
+        xpath: /html/body/p[103]
+      - source_id: print1930
+        precision: page
+        printed_page: '50'
+        pdf_page: 76
+    translation_ja: 今日のような精神の無秩序に有効に対抗しようとするなら、その第一歩は、冒頭でも述べたように、正しく定義することにある。いま必要なのはロマン主義運動への反動であり、その反動は宗教的ないし人文主義的な性格を帯びるべきだという考えは、相当に行き渡りつつある。その考えだけではたいして先へは進めない。哲学の根底に置く前提において、真に宗教的または人文主義的な立場とはほとんど対極にあると思われるベネデット・クローチェさえ、次のように宣言した。「知の無秩序から、野放図な個人主義から、感覚主義から、懐疑主義から、悲観主義から、つまるところロマン主義の名のもとに一世紀半ものあいだ人間の魂と人類の社会とを悩ませてきたあらゆる逸脱から」逃れようとするなら、「新しいキリスト教」か「新しい人文主義」が必要である、と。
+    translation_status: reviewed
+  - id: u40
+    section_id: four
+    kind: paragraph
+    origin: source
+    source_text: Occasional humanists may appear under existing conditions, but if there is to be anything deserving to be called a humanistic movement, it will be necessary that a considerable number of persons get at least within hailing distance of one another as to the definition of the word humanism itself and the nature of the discipline that this definition entails. This preliminary understanding once established, they could then proceed, in the literal sense of that unjustly discredited term, to work out a convention. Their next concern would almost inevitably be with education. Education is, as Professor Gass has remarked, the one altruistic activity of the humanist. The reason is that if the humanistic goal is to be achieved, if the adult is to like and dislike the right things, he must be trained in the appropriate habits almost from infancy. The whole question should be of special interest to Americans. Economic and other conditions are more favourable in this country than elsewhere for the achievement of a truly liberal conception of education with the idea of leisure enshrined at its very centre. In the meanwhile, our educational policies, from the elementary grades to the university, are being controlled by humanitarians. They are busy at this very moment, almost to a man, proclaiming the gospel of service. It will be strange indeed if dissatisfaction with this situation is not felt by a growing minority, if a demand does not arise for at least a few institutions of learning that are humanistic rather than humanitarian in their aims. One is at all events safe in affirming that the battle that is to determine the fate of American civilisation will be fought out first of all in the field of education.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '50'
+        printed_page_end: '51'
+        xpath: /html/body/p[104]
+      - source_id: print1930
+        precision: page
+        printed_page: '50'
+        printed_page_end: '51'
+        pdf_page: 76
+        pdf_page_end: 77
+    translation_ja: 現状でも人文主義者は折にふれて現れよう。しかし、人文主義の運動という名に値する何かが生じるためには、相当の数の人々が、人文主義という語それ自体の定義と、その定義が求める修練の性質とについて、少なくとも互いに声の届く距離までは近づかなければなるまい。この予備的な了解がいったん成立すれば、彼らは、不当にも評判を落としている「取り決め」という語の本来の意味どおりに、合意を練り上げる仕事に進むことができよう。その次に関心が向かうのは、ほとんど必然的に教育である。ガス教授がいったように、教育こそ人文主義者のただ一つの利他的な活動である。そのわけは、人文主義の目的を達し、おとなになって好むべきものを好み、嫌うべきものを嫌えるようになるためには、ほとんど乳児のころからそれにふさわしい習慣を身につける訓練を受けねばならないからである。この問題全体がアメリカ人にとってはとくに切実なはずだ。閑暇という考えをまさに中心に据えた、真に自由な人のための教育という構想を実現するには、経済上その他の条件が、どこよりもこの国でよく整っている。一方で、初等教育から大学にいたるまで、わが国の教育政策を握っているのは人道主義者たちである。今のこの瞬間にも、彼らはほとんど一人残らず、奉仕の福音を説き広めるのに忙しい。この状態に不満を抱く少数派の輪が広がらず、人道主義的というよりは人文主義的な目的を掲げる教育機関がせめていくつかほしい、という要求が起こってこないとすれば、実にふしぎであろう。いずれにしても、アメリカ文明の運命を決める戦いは、何よりもまず教育の場で戦われることになる。そう断言して差し支えあるまい。
+    translation_status: reviewed
+  - id: u42
+    section_id: original-notes
+    kind: heading
+    origin: source
+    source_text: FOOTNOTES
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        xpath: /html/body/h3[9]
+    translation_ja: 原注
+    translation_status: reviewed
+    attributions:
+      - voice: digital_editor
+        evidence_ja: 電子版における各論文末尾の注の見出し。刊本での脚注は各頁の下にある。
+  - id: u43
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[2] For an outline of Chinese humanism, see the article by Chang Hsin-Hai in the Hibbert Journal for April, 1928 (“The Essentials of Confucian Wisdom”).'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '27'
+        xpath: /html/body/div[10]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '27'
+        pdf_page: 53
+    translation_ja: '[2] 中国の人文主義のあらましについては、張歆海の論文「儒家の知恵の要諦」（『ヒバート・ジャーナル』一九二八年四月号）を参照。'
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 81
+          end: 96
+          exact: Hibbert Journal
+  - id: u44
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[3] See The Conduct of Life, translation of the Tsung Yung by Ku Hung Ming (Wisdom of the East series), p. 55.'
+    source_languages:
+      - en
+      - zh-Latn
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '28'
+        xpath: /html/body/div[11]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '28'
+        pdf_page: 54
+    translation_ja: '[3] 辜鴻銘の『中庸』英訳『生の指針』（「東洋の知恵」叢書）、五五頁を参照。'
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 8
+          end: 27
+          exact: The Conduct of Life
+      - side: source
+        kind: emphasis
+        span:
+          start: 48
+          end: 58
+          exact: Tsung Yung
+  - id: u45
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[4] “Unum hoc animal sentit quid sit ordo, quid sit quod deceat, in factis dictisque qui modus.” De Officiis, Lib. I.'
+    source_languages:
+      - la
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '28'
+        xpath: /html/body/div[12]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '28'
+        pdf_page: 54
+    translation_ja: '[4] 「この動物だけが、秩序とは何か、何がふさわしいか、言行における節度とは何かを感じ取る」。キケロ『義務について』第一巻。'
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 97
+          end: 108
+          exact: De Officiis
+  - id: u46
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[5] See Analects (Wisdom of the East series), p. 109.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '29'
+        xpath: /html/body/div[13]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '29'
+        pdf_page: 55
+    translation_ja: '[5] 『論語』（「東洋の知恵」叢書）、一〇九頁を参照。'
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 8
+          end: 16
+          exact: Analects
+  - id: u47
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[6] “Conclusion” to his volume The Renaissance.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '29'
+        xpath: /html/body/div[14]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '29'
+        pdf_page: 55
+    translation_ja: '[6] ペイターの著書『ルネサンス』の「結び」。'
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 31
+          end: 46
+          exact: The Renaissance
+  - id: u48
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[7] For Pater’s definition of humanism see the end of his essay on Pico della Mirandola (The Renaissance).'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '30'
+        xpath: /html/body/div[15]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '30'
+        pdf_page: 56
+    translation_ja: '[7] ペイターが人文主義をどう定義しているかについては、そのピコ・デッラ・ミランドラ論の末尾を参照（『ルネサンス』所収）。'
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 89
+          end: 104
+          exact: The Renaissance
+  - id: u49
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[8] See L’Inde et le Monde, pp. 32, 165.'
+    source_languages:
+      - en
+      - fr
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '30'
+        xpath: /html/body/div[16]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '30'
+        pdf_page: 56
+    translation_ja: '[8] 『インドと世界』三二、一六五頁を参照。'
+    translation_status: reviewed
+    source_variants:
+      - kind: diplomatic
+        text: '[8] See L’Inde el le Monde, pp. 32, 165.'
+        source_locations:
+          - source_id: pg78119
+            precision: block
+            printed_page: '30'
+            xpath: /html/body/div[16]/p
+        description_ja: Project Gutenbergの翻刻は「el」。原刊30頁の注7の書名に従い「et」と校訂した。
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 8
+          end: 26
+          exact: L’Inde et le Monde
+  - id: u50
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[9] See, for example, the symposium entitled Humanist Sermons edited by C. W. Reese (1927). On page 60 of this volume one encounters the statement that “all Americans are humanists”! For a fuller elucidation of the distinction between the humanist and the humanitarian see the opening chapters of my book Literature and the American College (1908).'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '31'
+        xpath: /html/body/div[17]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '31'
+        pdf_page: 57
+    translation_ja: '[9] たとえばC・W・リース編の論集『人文主義者の説教』（一九二七年）を参照。同書六〇頁には、「アメリカ人はみな人文主義者だ」という言葉まで出てくる！　人文主義者と人道主義者との区別についてさらに詳しくは、拙著『文学とアメリカの大学』（一九〇八年）の冒頭の諸章を参照。'
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 45
+          end: 61
+          exact: Humanist Sermons
+      - side: source
+        kind: emphasis
+        span:
+          start: 305
+          end: 340
+          exact: Literature and the American College
+  - id: u51
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[10] See my book Democracy and Leadership, p. 25.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '32'
+        xpath: /html/body/div[18]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '32'
+        pdf_page: 58
+    translation_ja: '[10] 拙著『民主主義と指導力』二五頁を参照。'
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 17
+          end: 41
+          exact: Democracy and Leadership
+  - id: u52
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[11] For the different meanings that this maxim may have see the last chapter of my book The Masters of Modern French Criticism.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '32'
+        xpath: /html/body/div[19]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '32'
+        pdf_page: 58
+    translation_ja: '[11] この格言がもちうるいくつかの異なる意味については、拙著『近代フランス批評の巨匠たち』最終章を参照。'
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 89
+          end: 127
+          exact: The Masters of Modern French Criticism
+  - id: u53
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[12] See “The Mucker Pose” by James Truslow Adams, Harper’s Magazine, November, 1928; reprinted in Our Business Civilisation (1929).'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '36'
+        xpath: /html/body/div[20]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '36'
+        pdf_page: 62
+    translation_ja: '[12] ジェームズ・トラスロー・アダムズ「がさつ者を気取る」（『ハーパーズ・マガジン』一九二八年十一月号）を参照。『わが実業文明』（一九二九年）に再録。'
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 51
+          end: 68
+          exact: Harper’s Magazine
+      - side: source
+        kind: emphasis
+        span:
+          start: 99
+          end: 124
+          exact: Our Business Civilisation
+  - id: u54
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[13] For the early hostility of certain Christians to Graeco-Roman culture and the final reconciliation between this culture and the Church, see E. K. Rand’s Founders of the Middle Ages, passim. Cf. also P. E. More’s “Paradox of Oxford” (Shelburne Essays, Vol. IX).'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '37'
+        xpath: /html/body/div[21]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '37'
+        pdf_page: 63
+    translation_ja: '[13] 初期の一部のキリスト者がギリシア・ローマ文化に敵意を示したこと、およびこの文化と教会がついに和解したことについては、E・K・ランド『中世の創始者たち』各所を参照。P・E・モア「オックスフォードの逆説」（『シェルバーン随筆集』第九巻）も参照。'
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 158
+          end: 185
+          exact: Founders of the Middle Ages
+      - side: source
+        kind: emphasis
+        span:
+          start: 187
+          end: 193
+          exact: passim
+      - side: source
+        kind: emphasis
+        span:
+          start: 195
+          end: 198
+          exact: Cf.
+      - side: source
+        kind: emphasis
+        span:
+          start: 238
+          end: 254
+          exact: Shelburne Essays
+  - id: u55
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[14] See Ch. V of Democracy and Leadership (“Europe and Asia”); also Appendix A (“Theories of the Will”).'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '42'
+        xpath: /html/body/div[22]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '42'
+        pdf_page: 68
+    translation_ja: '[14] 『民主主義と指導力』第五章「ヨーロッパとアジア」、併せて付録A「意志をめぐる諸学説」を参照。'
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 18
+          end: 42
+          exact: Democracy and Leadership
+  - id: u56
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[15] The Ideas of the Fall and of Original Sin (Bampton Lectures for 1924). See p. 331.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '46'
+        xpath: /html/body/div[23]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '46'
+        pdf_page: 72
+    translation_ja: '[15] 『堕落と原罪の観念』（一九二四年バンプトン講義）。三三一頁を参照。'
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 5
+          end: 46
+          exact: The Ideas of the Fall and of Original Sin
+  - id: u57
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[16] “Tantum religio potuit suadere malorum.”'
+    source_languages:
+      - la
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '47'
+        xpath: /html/body/div[24]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '47'
+        pdf_page: 73
+    translation_ja: '[16] 「信仰が人にこれほどの悪事をさえ勧めえたのだ」。'
+    translation_status: reviewed
+  - id: u58
+    section_id: original-notes
+    kind: note_body
+    origin: source
+    source_text: '[17] Confucianism is of course primarily humanistic.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '49'
+        xpath: /html/body/div[25]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '49'
+        pdf_page: 75
+    translation_ja: '[17] 儒教はもちろん、第一義的には人文主義である。'
+    translation_status: reviewed
+notes:
+  - id: fn02
+    origin: author
+    body:
+      - segment_id: u43
+    label: '2'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '27'
+        xpath: /html/body/div[10]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '27'
+        pdf_page: 53
+  - id: fn03
+    origin: author
+    body:
+      - segment_id: u44
+    label: '3'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '28'
+        xpath: /html/body/div[11]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '28'
+        pdf_page: 54
+  - id: fn04
+    origin: author
+    body:
+      - segment_id: u45
+    label: '4'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '28'
+        xpath: /html/body/div[12]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '28'
+        pdf_page: 54
+  - id: fn05
+    origin: author
+    body:
+      - segment_id: u46
+    label: '5'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '29'
+        xpath: /html/body/div[13]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '29'
+        pdf_page: 55
+  - id: fn06
+    origin: author
+    body:
+      - segment_id: u47
+    label: '6'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '29'
+        xpath: /html/body/div[14]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '29'
+        pdf_page: 55
+  - id: fn07
+    origin: author
+    body:
+      - segment_id: u48
+    label: '7'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '30'
+        xpath: /html/body/div[15]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '30'
+        pdf_page: 56
+  - id: fn08
+    origin: author
+    body:
+      - segment_id: u49
+    label: '8'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '30'
+        xpath: /html/body/div[16]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '30'
+        pdf_page: 56
+  - id: fn09
+    origin: author
+    body:
+      - segment_id: u50
+    label: '9'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '31'
+        xpath: /html/body/div[17]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '31'
+        pdf_page: 57
+  - id: fn10
+    origin: author
+    body:
+      - segment_id: u51
+    label: '10'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '32'
+        xpath: /html/body/div[18]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '32'
+        pdf_page: 58
+  - id: fn11
+    origin: author
+    body:
+      - segment_id: u52
+    label: '11'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '32'
+        xpath: /html/body/div[19]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '32'
+        pdf_page: 58
+  - id: fn12
+    origin: author
+    body:
+      - segment_id: u53
+    label: '12'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '36'
+        xpath: /html/body/div[20]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '36'
+        pdf_page: 62
+  - id: fn13
+    origin: author
+    body:
+      - segment_id: u54
+    label: '13'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '37'
+        xpath: /html/body/div[21]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '37'
+        pdf_page: 63
+  - id: fn14
+    origin: author
+    body:
+      - segment_id: u55
+    label: '14'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '42'
+        xpath: /html/body/div[22]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '42'
+        pdf_page: 68
+  - id: fn15
+    origin: author
+    body:
+      - segment_id: u56
+    label: '15'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '46'
+        xpath: /html/body/div[23]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '46'
+        pdf_page: 72
+  - id: fn16
+    origin: author
+    body:
+      - segment_id: u57
+    label: '16'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '47'
+        xpath: /html/body/div[24]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '47'
+        pdf_page: 73
+  - id: fn17
+    origin: author
+    body:
+      - segment_id: u58
+    label: '17'
+    contributor_id: irving-babbitt
+    form: footnote
+    source_locations:
+      - source_id: pg78119
+        precision: block
+        printed_page: '49'
+        xpath: /html/body/div[25]/p
+      - source_id: print1930
+        precision: page
+        printed_page: '49'
+        pdf_page: 75
+references:
+  - id: call02
+    kind: note
+    origin: source
+    from:
+      segment_id: u06
+      source_span:
+        start: 355
+        end: 358
+        exact: '[2]'
+      translation_span:
+        start: 136
+        end: 139
+        exact: '[2]'
+    to:
+      type: note
+      id: fn02
+    label: '[2]'
+    status: verified
+  - id: call03
+    kind: note
+    origin: source
+    from:
+      segment_id: u06
+      source_span:
+        start: 1174
+        end: 1177
+        exact: '[3]'
+      translation_span:
+        start: 471
+        end: 474
+        exact: '[3]'
+    to:
+      type: note
+      id: fn03
+    label: '[3]'
+    status: verified
+  - id: call04
+    kind: note
+    origin: source
+    from:
+      segment_id: u07
+      source_span:
+        start: 509
+        end: 512
+        exact: '[4]'
+      translation_span:
+        start: 206
+        end: 209
+        exact: '[4]'
+    to:
+      type: note
+      id: fn04
+    label: '[4]'
+    status: verified
+  - id: call05
+    kind: note
+    origin: source
+    from:
+      segment_id: u07
+      source_span:
+        start: 1558
+        end: 1561
+        exact: '[5]'
+      translation_span:
+        start: 661
+        end: 664
+        exact: '[5]'
+    to:
+      type: note
+      id: fn05
+    label: '[5]'
+    status: verified
+  - id: call06
+    kind: note
+    origin: source
+    from:
+      segment_id: u07
+      source_span:
+        start: 2441
+        end: 2444
+        exact: '[6]'
+      translation_span:
+        start: 1061
+        end: 1064
+        exact: '[6]'
+    to:
+      type: note
+      id: fn06
+    label: '[6]'
+    status: verified
+  - id: call07
+    kind: note
+    origin: source
+    from:
+      segment_id: u07
+      source_span:
+        start: 2735
+        end: 2738
+        exact: '[7]'
+      translation_span:
+        start: 1205
+        end: 1208
+        exact: '[7]'
+    to:
+      type: note
+      id: fn07
+    label: '[7]'
+    status: verified
+  - id: call08
+    kind: note
+    origin: source
+    from:
+      segment_id: u10
+      source_span:
+        start: 158
+        end: 161
+        exact: '[8]'
+      translation_span:
+        start: 65
+        end: 68
+        exact: '[8]'
+    to:
+      type: note
+      id: fn08
+    label: '[8]'
+    status: verified
+  - id: call09
+    kind: note
+    origin: source
+    from:
+      segment_id: u10
+      source_span:
+        start: 1549
+        end: 1552
+        exact: '[9]'
+      translation_span:
+        start: 701
+        end: 704
+        exact: '[9]'
+    to:
+      type: note
+      id: fn09
+    label: '[9]'
+    status: verified
+  - id: call10
+    kind: note
+    origin: source
+    from:
+      segment_id: u11
+      source_span:
+        start: 1039
+        end: 1043
+        exact: '[10]'
+      translation_span:
+        start: 447
+        end: 451
+        exact: '[10]'
+    to:
+      type: note
+      id: fn10
+    label: '[10]'
+    status: verified
+  - id: call11
+    kind: note
+    origin: source
+    from:
+      segment_id: u12
+      source_span:
+        start: 805
+        end: 809
+        exact: '[11]'
+      translation_span:
+        start: 350
+        end: 354
+        exact: '[11]'
+    to:
+      type: note
+      id: fn11
+    label: '[11]'
+    status: verified
+  - id: call12
+    kind: note
+    origin: source
+    from:
+      segment_id: u16
+      source_span:
+        start: 1364
+        end: 1368
+        exact: '[12]'
+      translation_span:
+        start: 513
+        end: 517
+        exact: '[12]'
+    to:
+      type: note
+      id: fn12
+    label: '[12]'
+    status: verified
+  - id: call13
+    kind: note
+    origin: source
+    from:
+      segment_id: u19
+      source_span:
+        start: 721
+        end: 725
+        exact: '[13]'
+      translation_span:
+        start: 280
+        end: 284
+        exact: '[13]'
+    to:
+      type: note
+      id: fn13
+    label: '[13]'
+    status: verified
+  - id: call14
+    kind: note
+    origin: source
+    from:
+      segment_id: u27
+      source_span:
+        start: 142
+        end: 146
+        exact: '[14]'
+      translation_span:
+        start: 84
+        end: 88
+        exact: '[14]'
+    to:
+      type: note
+      id: fn14
+    label: '[14]'
+    status: verified
+  - id: call15
+    kind: note
+    origin: source
+    from:
+      segment_id: u33
+      source_span:
+        start: 337
+        end: 341
+        exact: '[15]'
+      translation_span:
+        start: 152
+        end: 156
+        exact: '[15]'
+    to:
+      type: note
+      id: fn15
+    label: '[15]'
+    status: verified
+  - id: call16
+    kind: note
+    origin: source
+    from:
+      segment_id: u34
+      source_span:
+        start: 662
+        end: 666
+        exact: '[16]'
+      translation_span:
+        start: 265
+        end: 269
+        exact: '[16]'
+    to:
+      type: note
+      id: fn16
+    label: '[16]'
+    status: verified
+  - id: call17
+    kind: note
+    origin: source
+    from:
+      segment_id: u38
+      source_span:
+        start: 870
+        end: 874
+        exact: '[17]'
+      translation_span:
+        start: 329
+        end: 333
+        exact: '[17]'
+    to:
+      type: note
+      id: fn17
+    label: '[17]'
+    status: verified
+groups:
+  - id: pope-quotation
+    kind: poem
+    members:
+      - segment_id: u21
+    separator: '
+
+      '
+    description_ja: ポープの二行詩。改行は原刊の引用に従った。
+workflow:
+  stage: ready
+  full_review:
+    status: complete
+    completed_at: '2026-11-29T00:28:04Z'
+    reviewed_by: Dot Astra 6.2 Ultra（校閲担当、翻訳担当者と独立）
+    content_sha256: 3d34bb72a83c803593de8344c9aef7e1bb2abf98ce2b2505a456d1960d203cfc
