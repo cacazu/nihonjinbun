@@ -1,0 +1,1433 @@
+schema_version: '2.0'
+work_id: babbitt-genius-and-taste
+metadata:
+  title_ja: 天才と趣味
+  title_original: Genius and Taste
+  original_languages:
+    - en
+  target_language: ja
+  contributors:
+    - id: irving-babbitt
+      name_ja: アーヴィング・バビット
+      name_original: Irving Babbitt
+      roles:
+        - author
+    - id: chatgpt
+      name_ja: ChatGPT
+      name_original: ChatGPT
+      roles:
+        - translator
+      url: https://chatgpt.com/
+  translation_rights:
+    status: licensed
+    license_id: CC0-1.0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: ChatGPT
+  genres:
+    - 文芸批評
+    - 評論
+  reader_notes_ja:
+    - 「趣味」は個人的な好みというより、芸術を見分け評価する力を指す。バビットは、Ｊ・Ｅ・スピンガーンの『創造的批評』を取り上げ、芸術の作り手と批評家とがどこで出会うかを問う。
+    - 初出は1918年2月7日の『ネイション』誌。訳は1924年の再録に従った。翌週の同誌の正誤欄で著者が補った一文（規準の中心を捉える想像力を持つ人こそ「常識の天才」だという趣旨）は、再録版の173頁にもないため、本文には挿入していない。結びの文は正誤の指示どおりの形で再録されている。
+sources:
+  - id: criticism-in-america-1924
+    role: primary
+    title: 'Criticism in America: Its Function and Status'
+    languages:
+      - en
+    url: https://archive.org/download/criticisminameri0000irvi/criticisminameri0000irvi.pdf
+    edition: 'New York: Harcourt, Brace and Company, 1924. “Genius and Taste,” pp. 152–175.'
+    contributor_ids:
+      - irving-babbitt
+    work_rights:
+      status: public_domain
+      jurisdiction: 日本・米国
+      note_ja: 1918年初出。著者は1933年没。ここでは1918年および1924年刊の原資料を使用した。
+      evidence_url: https://archive.org/details/criticisminameri0000irvi
+    transcription_rights:
+      status: public_domain
+      jurisdiction: 日本・米国
+      note_ja: 当時刊行された原資料の公有の本文を、原版の画像から確認した翻刻。近現代の解説や校訂の創作的な箇所は用いない。
+      evidence_url: https://archive.org/details/criticisminameri0000irvi
+    sha256: d6b05964f489c32519e9c2a3b1d0001e7d953ab6d1f1c897abd7737a31bfc8ce
+    description_ja: 本書の論考の再録を底本とする。冊子の標題紙はPDF第7頁、論考は第158–181頁。柱・ノンブル・蔵書者の書き入れは翻刻しない。語の途中の行切れをつなぎ、原注の番号は上付き数字で表した。
+    page_inventory:
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '152'
+          pdf_page: 158
+          url: https://archive.org/details/criticisminameri0000irvi/page/152/mode/1up
+        role: essay
+        segment_ids:
+          - title
+          - byline
+          - title-note
+          - part-i-heading
+          - body-01
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '153'
+          pdf_page: 159
+          url: https://archive.org/details/criticisminameri0000irvi/page/153/mode/1up
+        role: essay
+        segment_ids:
+          - body-01
+          - body-02
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '154'
+          pdf_page: 160
+          url: https://archive.org/details/criticisminameri0000irvi/page/154/mode/1up
+        role: essay
+        segment_ids:
+          - body-03
+          - body-04
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '155'
+          pdf_page: 161
+          url: https://archive.org/details/criticisminameri0000irvi/page/155/mode/1up
+        role: essay
+        segment_ids:
+          - body-04
+          - body-05
+          - body-06
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '156'
+          pdf_page: 162
+          url: https://archive.org/details/criticisminameri0000irvi/page/156/mode/1up
+        role: essay
+        segment_ids:
+          - body-06
+          - body-07
+          - body-08
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '157'
+          pdf_page: 163
+          url: https://archive.org/details/criticisminameri0000irvi/page/157/mode/1up
+        role: essay
+        segment_ids:
+          - body-08
+          - body-09
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '158'
+          pdf_page: 164
+          url: https://archive.org/details/criticisminameri0000irvi/page/158/mode/1up
+        role: essay
+        segment_ids:
+          - body-09
+          - part-ii-heading
+          - body-10
+          - body-11
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '159'
+          pdf_page: 165
+          url: https://archive.org/details/criticisminameri0000irvi/page/159/mode/1up
+        role: essay
+        segment_ids:
+          - body-11
+          - body-12
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '160'
+          pdf_page: 166
+          url: https://archive.org/details/criticisminameri0000irvi/page/160/mode/1up
+        role: essay
+        segment_ids:
+          - body-12
+          - body-13
+          - body-14
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '161'
+          pdf_page: 167
+          url: https://archive.org/details/criticisminameri0000irvi/page/161/mode/1up
+        role: essay
+        segment_ids:
+          - body-14
+          - body-15
+          - body-16
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '162'
+          pdf_page: 168
+          url: https://archive.org/details/criticisminameri0000irvi/page/162/mode/1up
+        role: essay
+        segment_ids:
+          - body-16
+          - body-17
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '163'
+          pdf_page: 169
+          url: https://archive.org/details/criticisminameri0000irvi/page/163/mode/1up
+        role: essay
+        segment_ids:
+          - body-17
+          - body-18
+          - body-19
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '164'
+          pdf_page: 170
+          url: https://archive.org/details/criticisminameri0000irvi/page/164/mode/1up
+        role: essay
+        segment_ids:
+          - body-19
+          - body-20
+          - body-21
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '165'
+          pdf_page: 171
+          url: https://archive.org/details/criticisminameri0000irvi/page/165/mode/1up
+        role: essay
+        segment_ids:
+          - body-21
+          - body-22
+          - spirit-note
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '166'
+          pdf_page: 172
+          url: https://archive.org/details/criticisminameri0000irvi/page/166/mode/1up
+        role: essay
+        segment_ids:
+          - body-22
+          - body-23
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '167'
+          pdf_page: 173
+          url: https://archive.org/details/criticisminameri0000irvi/page/167/mode/1up
+        role: essay
+        segment_ids:
+          - body-23
+          - part-iii-heading
+          - body-24
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '168'
+          pdf_page: 174
+          url: https://archive.org/details/criticisminameri0000irvi/page/168/mode/1up
+        role: essay
+        segment_ids:
+          - body-24
+          - body-25
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '169'
+          pdf_page: 175
+          url: https://archive.org/details/criticisminameri0000irvi/page/169/mode/1up
+        role: essay
+        segment_ids:
+          - body-25
+          - body-26
+          - body-27
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '170'
+          pdf_page: 176
+          url: https://archive.org/details/criticisminameri0000irvi/page/170/mode/1up
+        role: essay
+        segment_ids:
+          - body-27
+          - body-28
+          - body-29
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '171'
+          pdf_page: 177
+          url: https://archive.org/details/criticisminameri0000irvi/page/171/mode/1up
+        role: essay
+        segment_ids:
+          - body-29
+          - body-30
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '172'
+          pdf_page: 178
+          url: https://archive.org/details/criticisminameri0000irvi/page/172/mode/1up
+        role: essay
+        segment_ids:
+          - body-30
+          - body-31
+          - body-32
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '173'
+          pdf_page: 179
+          url: https://archive.org/details/criticisminameri0000irvi/page/173/mode/1up
+        role: essay
+        segment_ids:
+          - body-32
+          - body-33
+          - body-34
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '174'
+          pdf_page: 180
+          url: https://archive.org/details/criticisminameri0000irvi/page/174/mode/1up
+        role: essay
+        segment_ids:
+          - body-34
+          - body-35
+          - body-36
+      - location:
+          source_id: criticism-in-america-1924
+          precision: page
+          printed_page: '175'
+          pdf_page: 181
+          url: https://archive.org/details/criticisminameri0000irvi/page/175/mode/1up
+        role: essay
+        segment_ids:
+          - body-36
+  - id: criticism-in-america-copy-b
+    role: comparison
+    title: 'Criticism in America: Its Function and Status'
+    languages:
+      - en
+    url: https://archive.org/download/criticisminameri0000unse/criticisminameri0000unse.pdf
+    edition: 'New York: Harcourt, Brace and Company, 1924. 同じ版の別個体。'
+    contributor_ids:
+      - irving-babbitt
+    work_rights:
+      status: public_domain
+      jurisdiction: 日本・米国
+      note_ja: 1918年初出。著者は1933年没。ここでは1918年および1924年刊の原資料を使用した。
+      evidence_url: https://archive.org/details/criticisminameri0000unse
+    transcription_rights:
+      status: public_domain
+      jurisdiction: 日本・米国
+      note_ja: 当時刊行された原資料の公有の本文を、原版の画像から確認した翻刻。近現代の解説や校訂の創作的な箇所は用いない。
+      evidence_url: https://archive.org/details/criticisminameri0000unse
+    sha256: 8769c9febe2d3a88a4d7ccb79d1b8380682f94fc741bf6a4bdc647974c2f018b
+    description_ja: 同版の別のスキャン。文字の判読と段落の境を照合した。
+  - id: nation-1918
+    role: comparison
+    title: 'The Nation: Genius and Taste'
+    languages:
+      - en
+    url: https://archive.org/download/sim_nation_1918-02-07_106_2745/sim_nation_1918-02-07_106_2745.pdf
+    edition: Vol. 106, no. 2745, February 7, 1918, pp. 138–141.
+    contributor_ids:
+      - irving-babbitt
+    work_rights:
+      status: public_domain
+      jurisdiction: 日本・米国
+      note_ja: 1918年初出。著者は1933年没。ここでは1918年および1924年刊の原資料を使用した。
+      evidence_url: https://archive.org/details/sim_nation_1918-02-07_106_2745
+    transcription_rights:
+      status: public_domain
+      jurisdiction: 日本・米国
+      note_ja: 当時刊行された原資料の公有の本文を、原版の画像から確認した翻刻。近現代の解説や校訂の創作的な箇所は用いない。
+      evidence_url: https://archive.org/details/sim_nation_1918-02-07_106_2745
+    sha256: e6b62eed91b15636dec05838efdb3b231b139f51abefade97a2c3eae0f0e7bb4
+    description_ja: 論考初出。初出独自の書誌注記や表記は、再録版の読書本文には補わない。
+  - id: nation-errata
+    role: comparison
+    title: 'The Nation: Errata'
+    languages:
+      - en
+    url: https://archive.org/download/sim_nation_1918-02-14_106_2746/sim_nation_1918-02-14_106_2746.pdf
+    edition: Vol. 106, no. 2746, February 14, 1918, p. 182.
+    contributor_ids:
+      - irving-babbitt
+    work_rights:
+      status: public_domain
+      jurisdiction: 日本・米国
+      note_ja: 1918年初出。著者は1933年没。ここでは1918年および1924年刊の原資料を使用した。
+      evidence_url: https://archive.org/details/sim_nation_1918-02-14_106_2746
+    transcription_rights:
+      status: public_domain
+      jurisdiction: 日本・米国
+      note_ja: 当時刊行された原資料の公有の本文を、原版の画像から確認した翻刻。近現代の解説や校訂の創作的な箇所は用いない。
+      evidence_url: https://archive.org/details/sim_nation_1918-02-14_106_2746
+    sha256: abc2fc744fbc3be7ff998a74c7af4ddf34eb9a0159a3e3bfcc95ac714da8dc74
+    description_ja: バビット署名の初出正誤。1918年2月10日付。二箇所を照合した。
+scope:
+  included:
+    - source_id: criticism-in-america-1924
+      section_ids:
+        - essay
+        - part-i
+        - part-ii
+        - part-iii
+      description_ja: 原刊152–175頁。論題・署名、全三節（十三段落）、再録時の出典注一件、著者の原注一件を含む論考全文。
+  excluded:
+    - source_id: criticism-in-america-1924
+      description_ja: アンソロジーの標題紙・目次・他の寄稿者の論考・付録、版面の柱とノンブル、所蔵者の筆記。
+  known_gaps: []
+sections:
+  - id: essay
+    parent_id: null
+    kind: section
+    origin: source
+    heading_segment_ids:
+      - title
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '152'
+        pdf_page: 158
+        url: https://archive.org/details/criticisminameri0000irvi/page/152/mode/1up
+        printed_page_end: '175'
+        pdf_page_end: 181
+  - id: part-i
+    parent_id: essay
+    kind: section
+    origin: source
+    heading_segment_ids:
+      - part-i-heading
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '152'
+        pdf_page: 158
+        url: https://archive.org/details/criticisminameri0000irvi/page/152/mode/1up
+        printed_page_end: '158'
+        pdf_page_end: 164
+  - id: part-ii
+    parent_id: essay
+    kind: section
+    origin: source
+    heading_segment_ids:
+      - part-ii-heading
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '158'
+        pdf_page: 164
+        url: https://archive.org/details/criticisminameri0000irvi/page/158/mode/1up
+        printed_page_end: '167'
+        pdf_page_end: 173
+  - id: part-iii
+    parent_id: essay
+    kind: section
+    origin: source
+    heading_segment_ids:
+      - part-iii-heading
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '167'
+        pdf_page: 173
+        url: https://archive.org/details/criticisminameri0000irvi/page/167/mode/1up
+        printed_page_end: '175'
+        pdf_page_end: 181
+segments:
+  - id: title
+    section_id: essay
+    kind: heading
+    origin: source
+    source_text: Genius and Taste¹
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '152'
+        pdf_page: 158
+        url: https://archive.org/details/criticisminameri0000irvi/page/152/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-title
+    translation_ja: 天才と趣味¹
+    translation_status: reviewed
+  - id: byline
+    section_id: essay
+    kind: paragraph
+    origin: source
+    source_text: By IRVING BABBITT
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '152'
+        pdf_page: 158
+        url: https://archive.org/details/criticisminameri0000irvi/page/152/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-byline
+    translation_ja: アーヴィング・バビット 著
+    translation_status: reviewed
+  - id: title-note
+    section_id: essay
+    kind: note_body
+    origin: source
+    source_text: ¹ Reprinted from The Nation of February 7, 1918.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '152'
+        pdf_page: 158
+        url: https://archive.org/details/criticisminameri0000irvi/page/152/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-title-note
+    translation_ja: ¹ 一九一八年二月七日付『ネイション』より再録。
+    translation_status: reviewed
+  - id: part-i-heading
+    section_id: part-i
+    kind: heading
+    origin: source
+    source_text: I
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '152'
+        pdf_page: 158
+        url: https://archive.org/details/criticisminameri0000irvi/page/152/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-part-i-heading
+    translation_ja: I
+    translation_status: reviewed
+  - id: body-01
+    section_id: part-i
+    kind: paragraph
+    origin: source
+    source_text: In Roderick Random (1748), the poet Melopoyn, confined in the Marshalsea for debt, stalks forth “wrapped in a dirty rug tied about his loins with two pieces of list of different colors,” and, making a profound bow to the assembled prisoners, pronounces before them “with great significance of voice and gesture a very elegant and ingenious discourse upon the difference between genius and taste.” Mr. Spingarn’s views on genius and taste, in his Creative Criticism, like so many other views that are being put forth as ultra-modern, take us back to this period in the eighteenth century. A new movement began to gain head about that time, a movement in the midst of which we are still living, and the opposition between this movement and traditional conceptions appears nowhere more clearly, perhaps, than in its reinterpretation of such words as genius and taste.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '152'
+        pdf_page: 158
+        url: https://archive.org/details/criticisminameri0000irvi/page/152/mode/1up
+        printed_page_end: '153'
+        pdf_page_end: 159
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-01
+    translation_ja: 『ロデリック・ランダム』（一七四八年）に、借金のためマーシャルシー監獄につながれた詩人メロポインが登場する。「汚い敷物を身にまとい、色違いの二本の布の耳で腰のところを結わえて」大股で進み出ると、居合わせた囚人たちに深々とお辞儀をし、一同を前に「声も身振りもいかにも意味ありげに、天才と趣味の違いを説く、まことに優雅で才気あふれる弁をふるう」のである。スピンガーン氏が『創造的批評』で述べる天才と趣味についての見解も、超現代的と銘打って世に出る数多くの意見と同じく、われわれを十八世紀のこの時期へと引き戻す。そのころ、新しい運動が勢いを得はじめた。われわれは今なおそのさなかにいる。この運動と伝統的なものの考え方との対立は、おそらく「天才」「趣味」といった言葉の意味を新たに解し直したところに、何よりもはっきり現れている。
+    translation_status: reviewed
+  - id: body-02
+    section_id: part-i
+    kind: paragraph
+    origin: source
+    source_text: In one of his most conservative moods Voltaire defined genius as only “judicious imitation”; which meant in practice the imitation of the approved models according to certain rules and conventions. But to imitate thus is to be merely orthodox, and Voltaire maintains that after all mere orthodoxy, though necessary, does not suffice. In any one who hopes to achieve literary salvation good works must be supplemented by grace, and grace is accorded to but few. If Voltaire is to the last degree astringent and restrictive in his attitude towards literary genius, he is hardly less so in his attitude towards taste. The critic, too, he holds, must have a special tact and intuition that cannot be acquired. Voltaire estimates that in the whole world there are only a few thousand men of taste—mainly settled about Paris. In short, genius and taste as Voltaire views them are very vivid and vital things, but operate within the limits imposed by the neo-classic doctrine of imitation, a doctrine that suffered from the start from a taint of formalism.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '153'
+        pdf_page: 159
+        url: https://archive.org/details/criticisminameri0000irvi/page/153/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-02
+    translation_ja: ヴォルテールは、とりわけ保守的な気分のときには、天才を「分別ある模倣」にすぎないと定義した。実際には、一定の規則と約束事に従い、定評ある手本をまねることを言ったのである。だが、それだけなら正統を守ったにすぎない。正統であることは必要だが、それだけでは足りないと、ヴォルテール自身も認めている。文学の道で救いにあずかろうと願うなら、善行のほかになお恩寵がなくてはならず、しかも恩寵を授かるのはごく少数の者だけだというのだ。文学の天才を認めるにあたって極端なまでに厳しく門を狭くしたヴォルテールは、趣味についてもほとんど同じ態度を取った。批評家にも、習っては得られない特別な機微を察する力と直観とが必要だというのである。ヴォルテールの見積もりでは、趣味のある人は全世界に数千人しかいない。しかも大半はパリの近辺に住んでいる。要するに、ヴォルテールにとって天才も趣味も実に生き生きとした力なのだが、その働く範囲は新古典主義の模倣説によって限られていた。そしてこの学説には、初めから形式主義の弊がつきまとっていた。
+    translation_status: reviewed
+  - id: body-03
+    section_id: part-i
+    kind: paragraph
+    origin: source
+    source_text: Those who sought to purge literature of this taint began towards the middle of the eighteenth century to oppose to the neo-classical harping on judgment and imitation a plea for imagination and originality. The enthusiast and original genius who emerged at this time and arrayed himself against the wit and man of the world had from the outset a strong leaning towards primitivism. For example, Edward Young’s Conjectures on Original Composition (1759) will be found in its attacks on imitation, and its exaltation of spontaneity and free expression, to anticipate surprisingly the gospel of recent primitivists like Mr. Spingarn and his master, Benedetto Croce.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '154'
+        pdf_page: 160
+        url: https://archive.org/details/criticisminameri0000irvi/page/154/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-03
+    translation_ja: 文学からこの弊を除こうとした人々は、十八世紀のなかばごろ、判断と模倣を繰り返し説く新古典主義に対し、想像力と独創性を擁護するようになった。このとき登場して、機知に富む社交人に戦いを挑んだ熱狂の人、独創の天才には、最初から強い原始主義への傾きがあった。たとえばエドワード・ヤングの『独創的創作についての考察』（一七五九年）を見ればよい。模倣を責め、自発性と自由な表現をたたえるところなど、スピンガーン氏やその師ベネデット・クローチェといった今日の原始主義者の福音を、驚くほどよく先取りしている。
+    translation_status: reviewed
+  - id: body-04
+    section_id: part-i
+    kind: paragraph
+    origin: source
+    source_text: According to the older school, art aims not at the expression of the individual, but at the universal—the “grandeur of generality.” On the contrary, says Young, genius resides in one’s ultimate idiosyncrasy, that ineffable something that makes every man different from his fellows. If one wishes to be a creator and not a mechanical imitator, one should simply be one’s temperamental self, and above all submit to no constraint upon one’s imagination. “In the fairyland of fancy genius may wander wild; there it has a creative power and may reign arbitrarily over its own empire of chimeras.” (The empire of chimeras was later to become the tower of ivory.) If one is not to be contaminated by imitation, it is an advantage, Young insinuates, to be ignorant and brainless. “Many a genius probably there has been which could neither write nor read.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '154'
+        pdf_page: 160
+        url: https://archive.org/details/criticisminameri0000irvi/page/154/mode/1up
+        printed_page_end: '155'
+        pdf_page_end: 161
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-04
+    translation_ja: 旧派の説では、芸術がめざすのは個人の表現ではなく、普遍的なもの、すなわち「一般性のもたらす壮大さ」であった。これに反してヤングは、天才は人の個性の最も深いところ、つまり人を一人ひとり、ほかの誰とも違った者にする、言いようのない何かに宿ると説く。機械的な模倣者ではなく創作者たらんとする者は、ただ持って生まれた気質のままに振る舞えばよい。なにより、想像力に加えられるいかなる制約にも服してはならない。「空想の妖精郷で、天才は気ままにさまよってよい。そこでは天才は創造の力をもち、幻のものどもから成るわが帝国を、意のままに統べることができる」。（この幻の帝国は、のちに象牙の塔となる。）模倣に毒されずにすむには、無学で頭の空っぽなほうが有利だと、ヤングはほのめかす。「読み書きのいずれもできなかった天才は、これまでおそらく幾人もいたことだろう」。
+    translation_status: reviewed
+  - id: body-05
+    section_id: part-i
+    kind: paragraph
+    origin: source
+    source_text: This advantage, the primitivist soon came to argue, was enjoyed especially in the early stages of society before originality had been crushed beneath a superincumbent weight of artificial culture, and before critics had begun their pernicious activities. This primitivistic view of genius received a great stimulus from the publication of the Ossianic poems. “Genius,” says Diderot, summing up a whole movement, “calls for something enormous, primitive and barbaric.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '155'
+        pdf_page: 161
+        url: https://archive.org/details/criticisminameri0000irvi/page/155/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-05
+    translation_ja: この利点にひときわ恵まれていたのは、社会の発達の初期であった、と原始主義者はじきに論ずるようになった。つくりものの教養がのしかかって独創性を押しつぶす前、批評家がその有害な活動を始める前のことである。こうした原始主義的な天才観は、オシアン詩集の刊行から大きな刺激を受けた。「天才が必要とするのは」と、ディドロは運動全体を一言にして言う。「何か途方もなく大きな、原始的で野蛮なものなのだ」。
+    translation_status: reviewed
+  - id: body-06
+    section_id: part-i
+    kind: paragraph
+    origin: source
+    source_text: If genius, according to the primitivist, is something purely expressive, a spontaneous temperamental overflow, taste, as he views it, is likewise at the opposite pole from the taste of the neo-classicist. Voltaire failed to do justice to certain writers—Shakespeare, for example—who were outside the strict neo-classical convention. According to the new doctrine, the critic should cease to be thus exclusive and become comprehensive and sympathetic. This is an important half-truth, though perhaps no half-truth since the beginning of the world has ever been so overworked.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '155'
+        pdf_page: 161
+        url: https://archive.org/details/criticisminameri0000irvi/page/155/mode/1up
+        printed_page_end: '156'
+        pdf_page_end: 162
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-06
+    translation_ja: 原始主義者にとって、天才とはひたすら表現するもの、気質がひとりでにあふれ出すことだとすれば、その人のいう趣味もまた、新古典主義者の趣味とは正反対に位置する。ヴォルテールは、新古典主義の厳しい約束事には収まらない作家、たとえばシェイクスピアを正当に評価できなかった。新説によれば、批評家はこのような排他性を捨て、幅広くものを受け入れ、作家の身になって理解すべきだという。これは半面の真理として重要である。ただし開闢以来、これほど使い倒された半面の真理もないだろう。
+    translation_status: reviewed
+  - id: body-07
+    section_id: part-i
+    kind: paragraph
+    origin: source
+    source_text: For it is not enough, as Mr. Spingarn would have us believe, that the critic should ask what the creator aimed to do and whether he has fulfilled his aim; he must also ask whether the aim is intrinsically worth while. He must, in other words, rate creation with reference to some standard set both above his own temperament and that of the creator. According to the primitivist, on the contrary, the genius has simply to let himself go both imaginatively and emotionally, and the whole business of the critic is to receive so keen an impression from the resulting expression that when passed through his temperament it issues forth as a fresh expression. By thus participating in the creative thrill of genius, the critic becomes creative in turn, and in so far genius and taste are one.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '156'
+        pdf_page: 162
+        url: https://archive.org/details/criticisminameri0000irvi/page/156/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-07
+    translation_ja: というのも、スピンガーン氏がわれわれに信じさせようとするように、作り手は何をめざしたか、そのねらいを達し得たか、と問うだけでは足りないからだ。批評家は、ねらいそのものに果たして価値があるかをも問わなければならない。言い換えれば、自分の気質をも作り手の気質をも超えた何らかの規準に照らして、作品を評価しなければならない。ところが原始主義者によれば、天才はただ想像にも感情にも歯止めをかけず、自分を解き放てばよい。批評家の仕事といえば、その結果生まれた表現から鮮烈な印象を受け、それを自身の気質にくぐらせて、また新しい表現として送り出すこと、それがすべてだという。こうして天才が創作するときの感動をともにすることで、今度は批評家が創造的になる。そのかぎりで天才と趣味は一つだというわけだ。
+    translation_status: reviewed
+  - id: body-08
+    section_id: part-i
+    kind: paragraph
+    origin: source
+    source_text: Now taste has been defined as a man’s literary conscience. The transformation of the literary conscience that took place in the eighteenth century is only one aspect of the transformation that took place during that period in the conscience in general. Instead of being looked upon, as it always had been traditionally, as an inner check upon impulse and emotion, the conscience came to be regarded as itself an expansive emotion. Once discredit the veto power in human nature, once identify the spirit that says no with the devil, and the rest—for example, the tendency of genius and taste to run together in a common expansiveness, a common eagerness for expression—follows quickly.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '156'
+        pdf_page: 162
+        url: https://archive.org/details/criticisminameri0000irvi/page/156/mode/1up
+        printed_page_end: '157'
+        pdf_page_end: 163
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-08
+    translation_ja: さて、趣味は人の文学上の良心である、とも定義されてきた。十八世紀に文学上の良心に起こった変化は、同じ時代に良心そのものに起こった変化の、ほんの一面にすぎない。伝統的に、良心は衝動や感情に内から歯止めをかけるものと見られてきたのに、今度は良心そのものが、おのずと外に広がってゆく一種の感情と見なされるようになった。人間の本性に備わる拒否の力の信用を一度失わせてみるがよい。「否」と言う精神を悪魔と同一視してみるがよい。あとはたちまちついてくる。たとえば天才と趣味とは、同じように際限なく広がろうとし、同じように表現したいと切望するなかで、ひとつに溶け合ってゆくのである。
+    translation_status: reviewed
+  - id: body-09
+    section_id: part-i
+    kind: paragraph
+    origin: source
+    source_text: “The identity of genius and taste,” says Mr. Spingarn, “is the final achievement of modern thought on the subject of art; and it means that fundamentally the creative and critical instincts are one and the same.” In that case the credit of this discovery belongs to critics who antedate by at least a century Signor Croce. For example, A. W. Schlegel protests in his Berlin lectures (1803) against a “fault-finding criticism that looked upon what is truly positive in poetry—genius—as the evil principle, and wished to subordinate it to the negative principle—so-called good taste; an unreal and purely fanciful contrast. These two things (i.e., genius and taste) are indivisibly one.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '157'
+        pdf_page: 163
+        url: https://archive.org/details/criticisminameri0000irvi/page/157/mode/1up
+        printed_page_end: '158'
+        pdf_page_end: 164
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-09
+    translation_ja: 「天才と趣味とは同一であるという認識は」とスピンガーン氏は言う。「芸術に関する近代思想の究極の成果である。その意味するところは、創造の本能と批評の本能とは、根本においてまったく同じものだということだ」。であれば、この発見の功績はクローチェ氏より少なくとも一世紀前にこの問題を論じた批評家たちのものである。たとえばＡ・Ｗ・シュレーゲルはベルリン講義（一八〇三年）で、こんな抗議をしている。「あら探しの批評は、詩における真に積極的なもの、すなわち天才を悪の原理と見なし、これを消極的な原理、いわゆる良き趣味のもとに従わせようとした。こんな対立は実在せず、まったくの想像の産物である。両者（すなわち天才と趣味）は分かつことのできない一つのものなのだ」。
+    translation_status: reviewed
+  - id: part-ii-heading
+    section_id: part-ii
+    kind: heading
+    origin: source
+    source_text: II
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '158'
+        pdf_page: 164
+        url: https://archive.org/details/criticisminameri0000irvi/page/158/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-part-ii-heading
+    translation_ja: II
+    translation_status: reviewed
+  - id: body-10
+    section_id: part-ii
+    kind: paragraph
+    origin: source
+    source_text: If the creator has merely to get his own genius, i.e., his own uniqueness, expressed, it is hard to see why the critic should be more disinterested, why he should not be less concerned with the faithfulness of the impression he receives from the work of the creator than with the temperamental modifications he gives this impression, with his remolding of it into a fresh creation so that it may become expressive of his genius. These ultimate implications of the expressionistic-impressionistic view have been worked out by no one more consistently, perhaps, than by Oscar Wilde in his dialogue The Critic as Artist. “Criticism,” Wilde concludes, “is the only civilized form of autobiography.” Except that he falls somewhat short of this last affirmation, Mr. Spingarn runs very closely parallel to Wilde, to whom indeed he makes due acknowledgment.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '158'
+        pdf_page: 164
+        url: https://archive.org/details/criticisminameri0000irvi/page/158/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-10
+    translation_ja: 創作者は自分の天才、すなわちほかならぬ自分の独自性を表現しさえすればよいのだとしたら、どうして批評家のほうが、それ以上に私心を離れなくてはならないのか。作品から受けた印象がその作品に忠実かどうかより、自分の気質によってその印象にどんな変化を加え、それを新しい創作へと鋳直して、今度は自分の天才を表現するものにするかに関心を持って、なぜいけないのか。この表現主義と印象主義の抱き合わせを、行き着くところまで首尾一貫して突き詰めた者といえば、おそらく対話篇『芸術家としての批評家』のオスカー・ワイルドにまさる人はあるまい。「批評こそ、自伝の唯一の文明的な形式である」とワイルドは結論する。スピンガーン氏はこの最後の断言の少し手前で立ち止まるものの、その歩みはほとんどワイルドと軌を一にする。実際、ワイルドに負うところは、氏もきちんと認めている。
+    translation_status: reviewed
+  - id: body-11
+    section_id: part-ii
+    kind: paragraph
+    origin: source
+    source_text: What underlies this whole movement from the original genius of the eighteenth century down to Wilde and Mr. Spingarn is the craving for an indeterminate vagabondage of imagination and emotion; and far more significant than the emotional emancipation is the emancipation of the imagination from any allegiance to standards, from any central control. The neo-classicists had forgotten in their devotion to what they conceived to be truth and nature, by which they meant normal human nature, the supreme role of the imagination, or, if one prefers, of illusion in both art and life. They hoped, as we have seen, to achieve their grandeur of generality by a merely judicious imitation. Yet Voltaire himself had declared that “illusion is the queen of the human heart.” The original genius opposed to the unimaginative neo-classic notion of normality an imagination that is subject to no norm whatsoever, that is, in Young’s phrase, free to wander wild in its own empire of chimeras.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '158'
+        pdf_page: 164
+        url: https://archive.org/details/criticisminameri0000irvi/page/158/mode/1up
+        printed_page_end: '159'
+        pdf_page_end: 165
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-11
+    translation_ja: 十八世紀の独創の天才からワイルド、スピンガーン氏に至るまで、この運動全体の根底には、想像力と感情をどこへともなくさすらわせたいという願いがある。感情を解放したことよりはるかに意味深いのは、想像力を、どのような規準への忠誠からも、中心でそれを律するいかなる力からも解放したことだ。新古典主義者は、自分たちが真理と呼び自然と呼んだもの、すなわち正常な人間本性にひたむきなあまり、芸術においても人生においても想像力が、あるいは仮象と言ってもよいが、それが至上の役割を果たすことを忘れていた。すでに見たように、彼らはただ分別ある模倣によって、あの一般性の壮大さを達成しようとした。しかしヴォルテール自身でさえ「仮象は人の心の女王である」と言い切っていたのである。独創の天才は、新古典主義の想像力を欠いた正常さの観念に対抗して、いかなる規範にも服さない想像力、ヤングの言葉を借りれば、おのが幻の帝国を気ままにさまよえる想像力を打ち立てた。
+    translation_status: reviewed
+  - id: body-12
+    section_id: part-ii
+    kind: paragraph
+    origin: source
+    source_text: Wilde has the supreme effrontery to put this cult of pure illusion under the patronage of Aristotle. But this should at least serve to remind us that Aristotle, unlike the neo-classicists, recognizes the all-important role of illusion. The poet, he says, gives us a truth superior to that of the historian—superior because it is more representative. But in order to give us this representative truth, he goes on to say, the poet must be a master of illusion. In Goethe’s phrase, the best art gives us “the illusion of a higher reality”; and this has the advantage of being strictly experimental, of being only a statement of what one actually experiences on reading a great poem or seeing a great picture.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '159'
+        pdf_page: 165
+        url: https://archive.org/details/criticisminameri0000irvi/page/159/mode/1up
+        printed_page_end: '160'
+        pdf_page_end: 166
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-12
+    translation_ja: ワイルドはずいぶん厚かましくも、この純粋な仮象への崇拝をアリストテレスの庇護のもとに置こうとする。だがこれを機に、少なくとも一つ思い出してよいことがある。新古典主義者と違って、アリストテレスは仮象の決定的な役割を認めていたのだ。詩人は歴史家にまさる真実をわれわれに与える、と彼は言う。それだけ事物の姿をよく代表しているからこそ、まさるのである。だが、そのように典型を示す真実を与えるためには、詩人は仮象を生み出す名手でなければならない、と彼は続ける。ゲーテの言葉を借りれば、最良の芸術は「より高い現実の仮象」をわれわれに与える。この言い方のよいところは、厳密に経験に即していること、すなわち偉大な詩を読み、名画を見るときにわれわれが実際に経験することだけを言い表していることだ。
+    translation_status: reviewed
+  - id: body-13
+    section_id: part-ii
+    kind: paragraph
+    origin: source
+    source_text: Imitation, in the theory of an Aristotle and the practice of a Sophocles or a Phidias, is not merely judicious, but creative, and creative because it is imaginative. For the Greek, genius consists not in getting one’s uniqueness uttered, but in the imaginative perception of the universal. Homer, says Aristotle, is the greatest of poets because he never entertains us with his own person, but is the most constantly an imitator. Homer still remains the greatest of poets for this very reason. He paints with his eye on the object, and that object is human nature.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '160'
+        pdf_page: 166
+        url: https://archive.org/details/criticisminameri0000irvi/page/160/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-13
+    translation_ja: アリストテレスの理論においても、ソポクレスやフェイディアスの実作においても、模倣は単に分別にかなっているだけでなく、創造的である。想像力が働くからこそ、創造的なのだ。ギリシア人にとって天才とは、自分の独自性を言い表すことではなく、普遍的なものを想像力によって捉えることにある。アリストテレスによれば、ホメロスが詩人のうちで最も偉大なのは、自分自身を持ち出してわれわれを楽しませるようなことはせず、誰よりも一貫して模倣する人だからである。今日なおホメロスが最大の詩人であり続けているのも、まさにそのためだ。彼は対象から目を離さずに描く。そしてその対象とは、人間の本性である。
+    translation_status: reviewed
+  - id: body-14
+    section_id: part-ii
+    kind: paragraph
+    origin: source
+    source_text: The opposite pole is reached when Lamartine tells us that he wrote solely for “the relief of his heart.” The fact that the poet who overflows in this way is widely acclaimed is no sure proof that he has attained the universal. Many men may become abnormal at the same time and in the same way. A whole generation saw itself reflected in René. René is already more remote from us than Homer; and that is because the quality of the imagination displayed is, from the point of view of normal human experience, highly eccentric. It has been said, on the other hand, that Shakespeare dwells at the very centre of human nature.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '160'
+        pdf_page: 166
+        url: https://archive.org/details/criticisminameri0000irvi/page/160/mode/1up
+        printed_page_end: '161'
+        pdf_page_end: 167
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-14
+    translation_ja: これと反対の極に立つのがラマルティーヌである。自分が書いたのはもっぱら「わが胸のつかえを下ろすため」だったと言うのだ。このように胸のうちをあふれさせる詩人が大勢の喝采を浴びたとしても、それはその人が普遍性に達した確たる証拠ではない。多くの人間が、同じ時に同じ仕方で正常さを失うこともある。かつてひとつの世代がそろって『ルネ』に自分の姿を見た。ところが『ルネ』は、われわれにとってもうホメロスよりも遠い。そこに現れる想像力の質が、人間の正常な経験を基準にすれば、甚だしく中心を外れているからだ。一方シェイクスピアは、人間本性のまさに中心に住んでいると言われてきた。
+    translation_status: reviewed
+  - id: body-15
+    section_id: part-ii
+    kind: paragraph
+    origin: source
+    source_text: This is only another way of saying that Shakespeare is one of the most imaginative of men. His imagination, however, is not irresponsible like that of the original genius, but is disciplined to reality. At his best he is ethical in the Greek sense. To be ethical in the Greek sense is not to preach or to agitate problems, but to see life with imaginative wholeness. It is only too plain that the original genius, in his break with the neo-classic formalist, did not rise to ethical standards—to do this he would have needed to work out a sound view of the imagination and of imaginative imitation—but merely fell from legalism into anarchy.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '161'
+        pdf_page: 167
+        url: https://archive.org/details/criticisminameri0000irvi/page/161/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-15
+    translation_ja: これはシェイクスピアが世に並ぶ者も少ないほど想像力豊かな人間であったことを、別の言葉で述べたにすぎない。ただし彼の想像力は、独創の天才のそれのように無責任なのではない。現実に即するよう鍛えられている。最良のときの彼は、ギリシア的な意味で倫理的である。ギリシア的な意味で倫理的であるとは、説教したり、さまざまな問題を取り上げて騒ぎ立てたりすることではない。想像力を働かせ、人生をひとつの全体として見ることだ。独創の天才が新古典主義の形式論者と手を切ったとき、倫理的な規準へと高まったのではないことは、あまりにも明らかである。そこまで行くには、想像力と、想像力による模倣について、筋の通った見方を練り上げる必要があった。実際には、戒律への盲従から無秩序に転落しただけなのだ。
+    translation_status: reviewed
+  - id: body-16
+    section_id: part-ii
+    kind: paragraph
+    origin: source
+    source_text: One should add—and this again is a fact that every one can verify for himself—that the highest type of creator gets his general truth without any sacrifice of his peculiar personal note; he is at once unique and universal. But the original genius tends to identify—here is his underlying error—the normal with the commonplace. What he sees at the centre is academic routine, and he gets as far away from this centre as he can by inbreeding idiosyncrasy. And then somebody finds that the eccentric position thus assumed is still too central and proceeds to fly off from it; whereupon still another comes along and secedes from this seceder from a secessionist, and so on indefinitely. The extremists in painting have got so far beyond Cézanne, who was regarded not long ago as one of the wildest of innovators, that Cézanne is in a fair way, we read, to “achieve the unhappy fate of becoming a classic.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '161'
+        pdf_page: 167
+        url: https://archive.org/details/criticisminameri0000irvi/page/161/mode/1up
+        printed_page_end: '162'
+        pdf_page_end: 168
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-16
+    translation_ja: ここでもう一点、付け加えておこう。これもまた、誰もが自分で確かめられる事実である。最も優れた作り手は、自分だけの声色をいささかも犠牲にせずに、万人に通じる真実をつかむ。その人は同時に唯一無二であり、普遍的でもあるのだ。ところが独創の天才は、正常なものを凡庸なものと取り違えがちである。そこに彼の根本の誤りがある。中心にあるのはアカデミーの型どおりのやり方だけだと思うから、自分の個癖を身のうちで掛け合わせ、できるだけその中心から遠ざかろうとする。すると今度は誰かが、そのように中心を外れた立場さえ、まだ中心に近すぎると見て、そこから飛び出してゆく。そうすればまた別の誰かがやってきて、離反者から離反したその人から、さらに離反する。これではどこまで行ってもきりがない。絵画の急進派はすでにセザンヌをはるかに追い越した。少し前まで最も型破りな革新者の一人と目されていたそのセザンヌも、いまやある評によれば、「古典になるという不幸な運命を遂げる」ところまで来ているそうだ。
+    translation_status: reviewed
+  - id: body-17
+    section_id: part-ii
+    kind: paragraph
+    origin: source
+    source_text: One should indeed not forget that in the house of art are many mansions. The imagination that is more or less free to wander wild in its own empire of chimeras has its place on the recreative side of life. The question of truth and reality is not in this sort of creation primary. But it is right here that the primitivist is guilty of the gravest confusions. Mr. Spingarn holds that the would-be creator should submit to no test of truth and reality, but should simply “let himself go” emotionally and imaginatively; should get rid of “inner or outer inhibitions,” and the result, one is to believe, will not be something more or less re-creative; on the contrary, one will presently find Mr. Spingarn crediting the creator of this type with a “vision of reality” and “spiritual exaltation.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '162'
+        pdf_page: 168
+        url: https://archive.org/details/criticisminameri0000irvi/page/162/mode/1up
+        printed_page_end: '163'
+        pdf_page_end: 169
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-17
+    translation_ja: もっとも、芸術の家には住まいが数多くあることを、忘れてはならない。おのれの幻の帝国をかなり自由にさまよい歩く想像力にも、人生のなかで、気晴らしや楽しみを求める場面には出番がある。そうした創作では、真実か、現実に即しているかという問いは第一の問題ではない。ところがまさにここで、原始主義者は甚だしい混同を犯す。スピンガーン氏によれば、創作者たらんとする者は真実や現実による吟味などいっさい受けず、感情においても想像においても、ただ「自分を解き放つ」べきなのだという。「内からの抑制も外からの抑制も」取り払うべきであり、そこから生まれるものは、多少とも気晴らしになるという程度のものではない、とわれわれは信じるよう求められる。それどころか、氏がじきにこの手の創作者に認めるのは「現実を見通す目」であり、「精神の高揚」なのである。
+    translation_status: reviewed
+  - id: body-18
+    section_id: part-ii
+    kind: paragraph
+    origin: source
+    source_text: Mr. Spingarn promises us that if we follow his prescription, we shall not only have genius—which will turn out to be identical with taste—but that we shall also go mad. One may agree with him that the man who puts no check on his imagination, and is at the same time convinced of his “spiritual exaltation,” is in a fair way to go mad, but one may disagree with him in deeming this madness a divine madness. In its mildest forms this whole theory of genius and taste encourages conceit; in its more advanced forms megalomania.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '163'
+        pdf_page: 169
+        url: https://archive.org/details/criticisminameri0000irvi/page/163/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-18
+    translation_ja: 自分の処方に従えば、われわれは天才を持つ（しかもそれは趣味と同じものだとわかる）ばかりか、気が狂うことにもなる、とスピンガーン氏は請け合ってくれる。想像力には少しも歯止めをかけず、同時に、自分の「精神の高揚」を信じて疑わない人間は、いずれ気が狂う公算が大きい。この点は氏に同意してもよい。だが、この狂気を神授の狂気と見る点には、同意する必要はない。天才と趣味に関するこの説をひとまとめにして言えば、軽症ならばうぬぼれを、症状が進めば誇大妄想を助長するのである。
+    translation_status: reviewed
+  - id: body-19
+    section_id: part-ii
+    kind: paragraph
+    origin: source
+    source_text: Once eliminate the high impersonal standard, the ethical norm that sets bounds to the eagerness of the creator to express himself, and the eagerness of the creator to thrill to this expression, and it is hard to see what measure of a man’s merit is left save his intoxication with himself; and this measure would scarcely seem to be trustworthy. Virgil, we are told, wished to burn the Æneid. The undergraduate, on the other hand, often has a considerable conceit of his own genius in writing his daily theme. “Every ass that’s romantic,” says Wolseley in his preface to Valentinian (1685), “believes he’s inspired.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '163'
+        pdf_page: 169
+        url: https://archive.org/details/criticisminameri0000irvi/page/163/mode/1up
+        printed_page_end: '164'
+        pdf_page_end: 170
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-19
+    translation_ja: 個人の好みを超えた高い規準、つまり作り手が自分を表現したがる気持ちにも、作り手がその表現に胸を躍らせたがる気持ちにも限度を設ける倫理的な規範を、一度取り払ってみるがよい。その人の値打ちを測るものとして、どれほど自分に酔っているかのほかに何が残るのか、見当もつかない。しかもこれは、とても当てになりそうにない物差しである。ウェルギリウスは『アエネーイス』を焼こうとしたという。ところが大学生は、その日の課題作文を書きながら、わが天才なかなかのものと自負していることが珍しくない。ウルズリーは『ウァレンティニアヌス』（一六八五年）の序文で言う。「とんまでも、ロマンチックなやつなら誰でも、自分には霊感が降りたと思い込む」。
+    translation_status: reviewed
+  - id: body-20
+    section_id: part-ii
+    kind: paragraph
+    origin: source
+    source_text: After all, the doctrine of imitation merely means that one needs to look up to some standard set above one’s ordinary self. Any one who looked up to the standards established by the two great traditions, the classical and the Christian, tended to acquire in some measure the supreme Christian virtue, humility, and the supreme classical virtue, decorum, or, if one prefers, a sense of proportion. To repudiate the traditional Christian and classical checks and at the same time fail to work out some new and more vital control upon impulse and temperament is to be guilty of high treason to civilization.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '164'
+        pdf_page: 170
+        url: https://archive.org/details/criticisminameri0000irvi/page/164/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-20
+    translation_ja: そもそも模倣説が言っているのは、人は日ごろの自分より高いところにある何らかの規準を仰がなければならない、ということにすぎない。二つの偉大な伝統、すなわち古典とキリスト教が打ち立てた規準を仰いだ人は、誰しも程度の差こそあれ、キリスト教の至高の徳である謙遜と、古典の至高の徳である節度、別の言い方をすれば釣り合いを知る感覚とを身につけるものだった。キリスト教と古典の伝統が与えてきた歯止めを退けておいて、衝動と気質をそれに代わって律する、もっと生きた力を新しく生み出そうとしないのは、文明に対する大逆である。
+    translation_status: reviewed
+  - id: body-21
+    section_id: part-ii
+    kind: paragraph
+    origin: source
+    source_text: 'If, on the one hand, the “spiritual exaltation” of the primitivist makes against the two virtues that sum up in a way all civilization, humility, and decorum, on the other hand it encourages the two root diseases of human nature, conceit and laziness. Mr. Spingarn’s exhortation to get rid of both inner and outer inhibitions and let ourselves go amounts in effect to this: follow the line of least resistance—and be a genius. It is easy to be an unchained temperament, difficult to attain to a proportionate and disciplined view of life. By preaching sheer imaginative and emotional unrestraint in the name of expression, Mr. Spingarn is tending to discredit that very modern spirit¹ for which he professes to stand. If to be modern means anything, it means to be positive and experimental in one’s attitude towards life.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '164'
+        pdf_page: 170
+        url: https://archive.org/details/criticisminameri0000irvi/page/164/mode/1up
+        printed_page_end: '165'
+        pdf_page_end: 171
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-21
+    translation_ja: 原始主義者のいう「精神の高揚」は、一方では、ある意味で文明のすべてを要約する二つの徳、謙遜と節度に逆らい、他方では、人間本性の二つの根深い病、うぬぼれと怠惰をはぐくむ。内外の抑制を取り払って自分を解き放て、というスピンガーン氏の勧めは、要するにこうだ。いちばん抵抗の少ない道を行け、そうすれば天才になれる。気質を野放しにすることはたやすい。釣り合いが取れ、鍛えの行き届いた人生の見方を得ることは難しい。スピンガーン氏は表現の名のもとに、想像力と感情になんの制限も設けないことを説き、自分こそがその代弁者だと称する当の近代精神¹の信用を、かえって損なう結果になっている。近代的であるという言葉に何か意味があるとすれば、それは人生に対して実証的であり、経験によって確かめようとする態度を取るということだ。
+    translation_status: reviewed
+  - id: body-22
+    section_id: part-ii
+    kind: paragraph
+    origin: source
+    source_text: If such a phrase as a “vision of reality” is to have any experimental content, if it is to be anything more than a mask for egotism, the reality of which one has a vision will serve to set bounds to the expansion of one’s ordinary self; will be known practically, in short, as an inner inhibition. It should be clear to any one who considers the case of those who have viewed life with some degree of centrality and wholeness that they have won their restraining ethical insight with the aid of the imagination. If a sound type of individualism is to be achieved, and this is the specifically modern problem, it is scarcely possible to stress too strongly the role of the ethical or generalizing imagination. Such vision of reality as is vouchsafed to finite man must ever come to him through a veil of illusion. This inseparableness of reality and illusion may embarrass the metaphysician, but not the positivist who discriminates between the sham vision and the true, not on metaphysical grounds, but by their fruits.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '165'
+        pdf_page: 171
+        url: https://archive.org/details/criticisminameri0000irvi/page/165/mode/1up
+        printed_page_end: '166'
+        pdf_page_end: 172
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-22
+    translation_ja: 「現実を見通す目」といった言葉に、経験によって確かめられる中身がいくらかでもあるなら、単に我執を覆う仮面ではないとすれば、そこに見えてくる現実は、日ごろの自分が際限なく広がろうとするのに一線を画するはずである。要するに、実際に身に知るかぎりでは、それは内からの抑制となって現れる。いくらかでも中心を見失わず、人生をひとつの全体として見た人々の例を考えてみれば、彼らがおのれを律する倫理的な洞察に達したのは、想像力の助けを得てのことだと、誰にもわかるはずだ。健全な個人主義を実現しようとするならば、まさしくこれこそ近代に固有の課題なのだが、倫理的な想像力、すなわち個別の事柄に通底するものを捉える想像力の役割は、いくら強調しても強調しすぎることはない。有限な人間に許されるだけの現実の洞察は、つねに仮象のヴェールを通して訪れるほかない。現実と仮象とが切り離せないのは、形而上学者には厄介かもしれない。だが実証を重んじる者は困らない。見せかけだけの洞察と本物とを見分けるのに、形而上の論拠によらず、それぞれの結ぶ実によるからである。
+    translation_status: reviewed
+  - id: spirit-note
+    section_id: part-ii
+    kind: note_body
+    origin: source
+    source_text: ¹ For my definition of the modern spirit see Nation, August 2, 1917 (article on “Matthew Arnold”). For my use of the word laziness see ibid., October 18, 1917 (“Interpreting India to the West”).
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '165'
+        pdf_page: 171
+        url: https://archive.org/details/criticisminameri0000irvi/page/165/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-spirit-note
+    translation_ja: ¹ 私が近代精神をどのように定義するかについては、『ネイション』一九一七年八月二日号（「マシュー・アーノルド」）を参照。「怠惰」という語を私がどういう意味で使うかについては、同誌一九一七年十月十八日号（「インドを西洋に説き明かす」）を参照。
+    translation_status: reviewed
+  - id: body-23
+    section_id: part-ii
+    kind: paragraph
+    origin: source
+    source_text: Now the fruits of the primitivistic theory of genius and originality have had time to become manifest. If this theory was incubated in eighteenth-century England, it received its chief developments in eighteenth-century Germany, where it was applied by Herder, Fichte, and others, not merely to individuals, but to nations. When an individual becomes unduly exalted over his own “genius,” there are various ways in which he may be relieved of his excess of conceit. But when a whole nation gets into a similar state of exaltation and is consumed by the ardor for self-expression, when instead of submission to genuine ethical standards there is a collective inbreeding of temperament and idiosyncrasy, then the case is well-nigh hopeless. One may then properly raise the question that Bishop Butler is said to have debated with himself, whether a whole nation may not go mad. National conceit runs into national megalomania, and the intoxication of a whole people with itself finally comes to be felt by it as an ecstatic “idealism.” A nation of this kind may count upon having its “creative” critics, who will hope to show their taste by simply sharing this intoxication and their genius by giving it fresh expression.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '166'
+        pdf_page: 172
+        url: https://archive.org/details/criticisminameri0000irvi/page/166/mode/1up
+        printed_page_end: '167'
+        pdf_page_end: 173
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-23
+    translation_ja: さて、天才と独創性をめぐる原始主義の学説も、どんな実を結ぶかが見えるまでに十分な時がたった。その説が十八世紀のイギリスで卵からかえったとすれば、それを大きく育てたのは同世紀のドイツである。そこでヘルダー、フィヒテらはこれを、個人だけでなく国民にも適用した。ひとりの人間が自分の「天才」に度を越して舞い上がったときには、うぬぼれを少し冷ましてやる方法がいろいろとある。だが国民全体が同じように舞い上がり、自己表現の熱に浮かされ、本物の倫理的規準に服する代わりに、気質と個癖とを集団で内輪に掛け合わせるようになると、ほとんど手の施しようがない。そのときこそ、バトラー主教が自問したという問いを持ち出してよいだろう。一国の民がそろって気が狂うということが、ありはしないか。国民的なうぬぼれは国民的な誇大妄想へと募り、一つの民がこぞって自分に酔うことが、しまいには当人たちにとって、恍惚とした「理想主義」と感じられるようになる。この種の国民には、きっとその国なりの「創造的」批評家ができるだろう。その陶酔をともにするだけで自分の趣味を示し、それを新しく言い表すことで自分の天才を示せると期待する人たちである。
+    translation_status: reviewed
+  - id: part-iii-heading
+    section_id: part-iii
+    kind: heading
+    origin: source
+    source_text: III
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '167'
+        pdf_page: 173
+        url: https://archive.org/details/criticisminameri0000irvi/page/167/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-part-iii-heading
+    translation_ja: III
+    translation_status: reviewed
+  - id: body-24
+    section_id: part-iii
+    kind: paragraph
+    origin: source
+    source_text: This whole conception of genius and taste has about it the flavor of a decadent estheticism. The term creative critic, in particular, seems destined to remain a noteworthy example of what Arnold calls the grand name without the grand thing; and this is a pity, for there is an important sense in which the critic should be creative, especially in an age like the present, which has cut loose from its traditional moorings. Before determining what this sense is, let us consider for a moment the true relation between creator and critic, between genius and taste. Not to speak of other and minor differences, the creator differs above all from the critic, not merely in having genius in general, but a mysterious and incommunicable gift. Dr. Johnson goes too far when he defines genius as “only a mind of large general powers accidentally determined to some particular direction.” The musical genius of a Mozart, for example, cannot be accounted for in any such fashion.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '167'
+        pdf_page: 173
+        url: https://archive.org/details/criticisminameri0000irvi/page/167/mode/1up
+        printed_page_end: '168'
+        pdf_page_end: 174
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-24
+    translation_ja: このように天才と趣味を捉える考え方には、どこか退廃した耽美主義のにおいがする。とりわけ「創造的批評家」という言葉は、アーノルドのいわゆる、名ばかりが立派でそれに見合う実のないものの好例として残りそうである。それは惜しい。というのも、ことに今日のように伝統の係留索を断ち切った時代には、ある重要な意味で、批評家には創造性が求められるからだ。それがどんな意味かを定める前に、作り手と批評家との、天才と趣味との、真の関係をしばらく考えてみよう。ほかの細かな違いには触れずにおくとして、作り手が批評家と何よりも異なる点は、一般的な意味で天分があるというだけでなく、人に伝え渡すことのできない不思議な賜物を持つことにある。ジョンソン博士は、天才とは「全般にわたって大いなる能力を持つ精神が、たまたま何か特定の方向に定まっただけのもの」と定義しているが、これは行きすぎである。たとえばモーツァルトの音楽の天才など、そのような説明で片がつくものではない。
+    translation_status: reviewed
+  - id: body-25
+    section_id: part-iii
+    kind: paragraph
+    origin: source
+    source_text: Dr. Johnson was nevertheless right in condemning the whole primitivistic notion of genius and the lazy drifting with temperament that it encouraged. As a seventeenth-century Frenchman put it, it is not enough to have great gifts, one must also know how to manage them. Though a man’s genius may not be in his power, the control of this genius to some human end largely is. To determine this end, he must look to standards, standards which, if he is not to be a mere traditionalist, he must create with the aid of the ethical imagination. If he does not seek to humanize his gift, if he is content to be a mere unchained force of nature, he may have genius, almost any amount of it, and yet remain, as Tennyson said of Hugo, only a “weird Titan.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '168'
+        pdf_page: 174
+        url: https://archive.org/details/criticisminameri0000irvi/page/168/mode/1up
+        printed_page_end: '169'
+        pdf_page_end: 175
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-25
+    translation_ja: しかしジョンソン博士が、原始主義の天才観をまるごと斥け、そこから助長される、気質に任せて怠惰に漂う生き方をとがめたのは正しい。十七世紀のあるフランス人が言ったように、優れた賜物を持つだけでは足りない。それをどう扱うかも心得ていなければならない。天才に恵まれるかどうかはその人の自由にならないかもしれないが、その天才をある人間的な目的に向けて律することは、おおかた自分にかかっている。その目的を定めるには、規準を仰がねばならない。しかも単なる伝統の墨守に終わらぬためには、その規準を、倫理的な想像力の助けを借りて自分で創らねばならないのである。天賦の力を人間的なものにしようと努めず、ただ鎖を解かれた自然の力であることに満足しているなら、いかにあり余るほどの天才を持っていようとも、テニソンがユゴーを評したように、一人の「異形の巨神」でしかないかもしれないのだ。
+    translation_status: reviewed
+  - id: body-26
+    section_id: part-iii
+    kind: paragraph
+    origin: source
+    source_text: The critic, for his part, cannot afford any more than the creator simply to let himself go. If he is merely content to partake of the creative thrill of genius, he may have gusto, zest, relish, what you will, but he will not have taste. He will begin to have taste only when he refers the creative expression and his impression of it to some standard that is set above both. And if this standard is to be purified of every taint of formalism, it must not be merely traditional or rationalistic, but must rest on an immediate perception of what is normal and human, a perception that the critic, like the creator, can win in its fullness only with the aid of the ethical or generalizing imagination.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '169'
+        pdf_page: 175
+        url: https://archive.org/details/criticisminameri0000irvi/page/169/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-26
+    translation_ja: 批評家のほうも、作り手と同じく、ただ自分の気の向くままにしてよいわけではない。天才が創作するときの感動を一緒に味わうだけで満足するなら、味わう喜びなり、熱中する楽しみなり、名はどうあれ、そうしたものなら手に入ろう。だが趣味は手に入らない。作り手の表現と、自分がそこから受けた印象とを、そのいずれよりも高く据えられた何らかの規準に照らすとき、批評家には初めて趣味が芽生える。しかもその規準から形式主義の弊をすっかり取り除くつもりなら、それは単に伝統的であったり、理詰めであったりするだけではいけない。何が正常で、人間にふさわしいかを直接に捉えるところに基礎を置かねばならない。こうした知覚を十全に働かせるには、批評家も作り手と同じく、倫理的な想像力、すなわち個別の事柄に通底するものを捉える想像力の助けを必要とする。
+    translation_status: reviewed
+  - id: body-27
+    section_id: part-iii
+    kind: paragraph
+    origin: source
+    source_text: The best type of critic may therefore be said to be creative in the sense that he creates standards. It is in their common allegiance to standards that critic and creator really come together. They ascend, and not, as in the primitivistic theory, descend, to meet. With the elimination of the restrictive and selective principle—and the presence of standards is always felt as such a principle—what is left is the most dangerous of all forms of anarchy—anarchy of the imagination. This is what Goethe meant when he said that “nothing is so horrible as imagination without taste.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '169'
+        pdf_page: 175
+        url: https://archive.org/details/criticisminameri0000irvi/page/169/mode/1up
+        printed_page_end: '170'
+        pdf_page_end: 176
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-27
+    translation_ja: それゆえ最良の批評家は、規準を創るという意味で創造的であると言ってよい。批評家と作り手が真に出会うのは、両者が同じく規準に服するところである。二人は高みにのぼって出会うのであって、原始主義の理論がいうように下へおりて出会うのではない。制限し、選り分ける原理を取り去ればどうなるか。規準があることは、いつでもそうした原理の働きとして感じられるものなのだが、それを取り去ってあとに残るのは、無秩序のうちでも最も危険なもの、想像力の無秩序である。ゲーテが「趣味を欠く想像力ほど恐ろしいものはない」と言ったのは、このことである。
+    translation_status: reviewed
+  - id: body-28
+    section_id: part-iii
+    kind: paragraph
+    origin: source
+    source_text: To acquire a true literary conscience, to mediate between the restrictive and selective principle and one’s vivid personal impression, to have standards and then to apply them flexibly and intuitively, is not easy. It is to be feared that Voltaire is nearer the truth when he discourses on the small number of the elect in matters of taste than Mr. Spingarn when he utters his facile assurance, so agreeable to democratic ears, that “we are all geniuses; we are all possessed of taste.” Mr. Spingarn’s message would seem to be the very opposite of what we need in America at the present time. For though we no doubt have “ideals”—at least we seem very certain on this point—we lack standards; and the pathway to standards would scarcely seem to lie through the glorification of impulse and unrestraint.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '170'
+        pdf_page: 176
+        url: https://archive.org/details/criticisminameri0000irvi/page/170/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-28
+    translation_ja: 真の文学上の良心を養うこと、制限し選り分ける原理と、自分の受けた生き生きとした印象との間に折り合いをつけること、規準を持ち、しかもそれをしなやかに、直観を働かせながら適用することは容易ではない。趣味にかけて選ばれる人のいかに少ないかを説くヴォルテールと、「われわれはみな天才だ。誰もが趣味を持っている」と、民主主義者の耳に何とも心地よい安請け合いを口にするスピンガーン氏とでは、残念ながら前者のほうが真実に近いらしい。スピンガーン氏の説くところは、今日われわれアメリカ人に必要なものと正反対に思える。「理想」なら、たしかにわれわれにもある。少なくともその点では、われわれ自身がいたく確信しているようだ。だが規準は欠けている。そして衝動と放縦をたたえた先に、規準へ通じる道があるとはとても思えない。
+    translation_status: reviewed
+  - id: body-29
+    section_id: part-iii
+    kind: paragraph
+    origin: source
+    source_text: Because certain barriers imposed by neo-classic good taste were found to be arbitrary and artificial, the primitivist assumes that all barriers are arbitrary and artificial; and the consequences of this assumption, if worked out consistently, should give us pause. Civilization, at bottom, rests on the recognition of the fact that man shows his true liberty by resisting impulse, and not by yielding to it, that he grows in the perfection proper to his own nature not by throwing off but by taking on limitations.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '170'
+        pdf_page: 176
+        url: https://archive.org/details/criticisminameri0000irvi/page/170/mode/1up
+        printed_page_end: '171'
+        pdf_page_end: 177
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-29
+    translation_ja: 新古典主義の良き趣味が設けた垣根のなかに、恣意的で人為的なものがあった。原始主義者はそれを根拠に、垣根はすべて恣意的で人為的だと決めてかかる。その前提を首尾一貫して押し通せばどんな結果になるか、立ち止まって考えてよい。文明の根底にあるのは、次の事実の承認だ。人がその真の自由を示すのは衝動に屈するときでなく、それに抵抗するときである。また自分の本性にふさわしい完成に近づくのは、制約を振り捨てることによってではなく、それをみずから引き受けることによってなのである。
+    translation_status: reviewed
+  - id: body-30
+    section_id: part-iii
+    kind: paragraph
+    origin: source
+    source_text: As a matter of fact, not much is left of the values of civilized life when Mr. Spingarn has finished enumerating the things that must be thrown overboard if the creator is to express himself adequately, and the “new” or “esthetic” critic is to partake of the creator’s thrill and reexpress it. Mr. Spingarn says that the opening night of the International Exhibition (1913) was one of the most “exciting adventures” that he had ever experienced. Many of the pictures that have been appearing in this and similar exhibitions of late years, far from being so excitingly novel, would suggest rather that our American partisans of pure expression are coming in at a late stage of a movement that from its rise in the eighteenth century was unable to distinguish between the original and the aboriginal.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '171'
+        pdf_page: 177
+        url: https://archive.org/details/criticisminameri0000irvi/page/171/mode/1up
+        printed_page_end: '172'
+        pdf_page_end: 178
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-30
+    translation_ja: 実際、作り手が自分を十二分に表現できるようにするには、「新しい」批評家なり「美学的な」批評家なりが作り手の感動を分かち持ち、それを改めて表現できるようにするには、これも捨てねば、あれも投げ出さねば、とスピンガーン氏がひととおり挙げ終えるころ、文明生活の価値として残るものはわずかしかない。国際美術展（一九一三年）の開幕の夜は、生涯でも数えるほどの「胸躍る冒険」だった、と氏は言う。だがその展覧会や近年の同種の展覧会に出た絵の多くを見ると、胸が躍るほど目新しいどころではない。むしろ、十八世紀に起こった当初から、独創的なものと原始のものとの区別もつかなかった運動に、わが国の純粋表現論の支持者たちが、ずいぶん遅くなって仲間入りしたことを思わせる。
+    translation_status: reviewed
+  - id: body-31
+    section_id: part-iii
+    kind: paragraph
+    origin: source
+    source_text: If Mr. Theodore Dreiser, author of The Genius, had set forth his views of originality in Germany about 1775 (die Geniezeit), they would have been wrong, but they would at least have had the semblance of novelty. As it is, it is hard for a person even moderately versed in literary history to read these views without yawning. Nothing is more tiresome than stale eccentricity. Is this country always to be the dumping ground of Europe? Americans who wish to display real virility and initiative will scarcely be content to fall in at the end of the procession, especially when the procession is moving, as in this case, towards the edge of a precipice. They will see that we must begin by creating standards, if our other attempts at creation are to have any meaning, and they will not underestimate the difficulty of the task.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '172'
+        pdf_page: 178
+        url: https://archive.org/details/criticisminameri0000irvi/page/172/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-31
+    translation_ja: 『天才』の著者セオドア・ドライサー氏が、仮に一七七五年ごろのドイツ、いわゆる「天才時代」（die Geniezeit）に、自分の独創性論を述べていたとしよう。それでもその説は誤っていたろうが、少なくとも目新しくは見えただろう。今となっては、文学史をいくらかでも知っていれば、あくびをせずに読み通すのは難しい。古びた奇抜さほど退屈なものはない。この国はいつまでもヨーロッパのごみ捨て場であり続けるつもりか。本当の気概と進取の精神を見せたいアメリカ人なら、行列のしんがりについて行くことで、よしとはすまい。まして今の場合のように、行列が崖っぷちに向かっているときはなおさらだ。ほかの創造の試みになにほどかの意味を持たせようとするなら、まず規準を創るところから始めねばならないと、彼らにはわかるはずだし、その仕事の難しさを軽く見ることもないはずである。
+    translation_status: reviewed
+  - id: body-32
+    section_id: part-iii
+    kind: paragraph
+    origin: source
+    source_text: Primitivism leads to affirmations that are repugnant to the most elementary common-sense—for example, to Mr. Spingarn’s affirmation that the “art of a child is art quite as much as that of Michelangelo.” But it is not enough to oppose to such aberrations mere common-sense or reason or judgment. The strength of the primitivist is that he recognizes in his own way the truth proclaimed by Napoleon—that imagination governs the world.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '172'
+        pdf_page: 178
+        url: https://archive.org/details/criticisminameri0000irvi/page/172/mode/1up
+        printed_page_end: '173'
+        pdf_page_end: 179
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-32
+    translation_ja: 原始主義からは、ごく初歩的な常識にも反する断言が出てくる。たとえば「子供の芸術も、ミケランジェロのそれとまったく同じだけ、芸術なのだ」というスピンガーン氏の断言がそうだ。だがそうした逸脱に対抗するのに、常識や理性や判断を持ち出すだけでは不十分である。原始主義者には一つ強みがある。ナポレオンが公言したあの真理、世界を支配するのは想像力であるという真理を、彼なりに認めていることだ。
+    translation_status: reviewed
+    source_variants:
+      - kind: comparison
+        text: The strength of the primitivist is that he recognizes in his own way the truth proclaimed by Napoleon—that imagination governs the world. The true opposite of the original genius is not the man who is merely sensible, but the man whose imagination is so concentric that he has, as one may say, the genius of common sense.
+        source_locations:
+          - source_id: nation-errata
+            precision: page
+            printed_page: '182'
+            pdf_page: 14
+            url: https://archive.org/details/sim_nation_1918-02-14_106_2746/page/182/mode/1up
+        description_ja: 初出翌週の正誤（第一の訂正）。本単位末尾のナポレオンの言葉に続くはずの第二文を含む訂正箇所のみを示す。1924年版に第二文はない。
+  - id: body-33
+    section_id: part-iii
+    kind: paragraph
+    origin: source
+    source_text: 'Those who believe in the need of a humanistic reaction at present should be careful not to renew the neo-classical error. Thus Dryden attributes the immortality of the Æneid to its being “a well-weighed, judicious poem. Whereas poems which are produced by the vigor of imagination only have a gloss upon them at the first which time wears off, the works of judgment are like the diamond: the more they are polished the more luster they receive.” But what is preeminent in Virgil, what gives the immortalizing touch to his work, is not the judgment he displays, but the quality of his imagination.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '173'
+        pdf_page: 179
+        url: https://archive.org/details/criticisminameri0000irvi/page/173/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-33
+    translation_ja: 今こそ人文主義の側からの反動が必要だと信じる人々は、新古典主義者の誤りを繰り返さぬよう心しなくてはならない。たとえばドライデンは、『アエネーイス』が不滅である理由を、それが「よく考え抜かれ、判断の行き届いた詩」であることに求め、こう言う。「想像力の勢いだけで生まれた詩には、初めこそ艶があるが、時がたてば擦り切れてしまう。それに比べ、判断力の生み出した作品はダイヤモンドに似ている。磨かれれば磨かれるほど、輝きを増す」。だがウェルギリウスにおいて抜きんでたもの、その作品に不朽の命を与えているものは、そこに示された判断力ではなく、その想像力の質である。
+    translation_status: reviewed
+  - id: body-34
+    section_id: part-iii
+    kind: paragraph
+    origin: source
+    source_text: It is no doubt inevitable, in speaking and writing, to divide man up into faculties and contrast judgment with imagination. At the same time one should recollect that this division of man into more or less water-tight compartments has about it nothing positive and experimental. What is positive and experimental, let me repeat, is that in creation of the first order, creation that has high seriousness in the Aristotelian sense, the imagination does not wander aimlessly, but is at work in the service of a super-sensuous truth that it is not given to man to seize directly; and that the result is “the illusion of a higher reality.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '173'
+        pdf_page: 179
+        url: https://archive.org/details/criticisminameri0000irvi/page/173/mode/1up
+        printed_page_end: '174'
+        pdf_page_end: 180
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-34
+    translation_ja: 話したり書いたりするうえで、人間をいくつかの能力に分け、判断力と想像力を対照させるのは、おそらく避けがたい。だがその一方で、人間をいわば互いに水も通さぬいくつかの区画に仕切ることが、少しも実証や経験に基づいていないことは、心得ておくべきである。何が実証と経験にかなっているか、もう一度言おう。第一級の創作、アリストテレスのいう意味での崇高な真剣さを備えた創作においては、想像力はあてもなくさまようのでなく、人には直接つかむことを許されていない、感覚を超えた真理に仕えて働く。そしてその結果生まれるのが「より高い現実の仮象」だということである。
+    translation_status: reviewed
+  - id: body-35
+    section_id: part-iii
+    kind: paragraph
+    origin: source
+    source_text: Creation of this order, one may report from actual observation, is something more than the intense expression of some expansive ego, whether individual or national; it has a restrained and humanized intensity—intensity on a background of calm. Our whole modern experiment, not only in art and literature, but in life, is threatened with breakdown, because of our failure to work out new standards with the aid of this type of imagination. And this breakdown of the modern experiment is due to its not having lived up to its own program.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '174'
+        pdf_page: 180
+        url: https://archive.org/details/criticisminameri0000irvi/page/174/mode/1up
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-35
+    translation_ja: この高みにある創作は、実際に観察したうえで言えることだが、個人のものであれ、国民のものであれ、膨張しようとする自我を激しく表現するだけのものとは違う。その激しさは抑制を受け、人間らしい姿を与えられている。静けさを背景とする激しさなのだ。こうした想像力の助けを借りて新たな規準を作り出せずにいるために、芸術と文学においてだけでなく、生活そのものにおいて、近代におけるわれわれの試みの全体が破綻に瀕している。しかも近代の試みがこのように破綻するのは、みずから掲げた方針に忠実でなかったためなのである。
+    translation_status: reviewed
+  - id: body-36
+    section_id: part-iii
+    kind: paragraph
+    origin: source
+    source_text: Those who have put aside the discipline of outer authority have professed to do so because of their thirst for immediacy, of their wish to face unflinchingly the facts of nature and of human nature. Yet the veto power in human nature is nothing abstract, nothing that one needs to take on hearsay, but a matter of immediate perception. It is this fact, the weightiest of all, that the corrupters of the literary conscience and of the conscience in general have failed to face in making of the imagination the irresponsible accomplice of the unchained emotions.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '174'
+        pdf_page: 180
+        url: https://archive.org/details/criticisminameri0000irvi/page/174/mode/1up
+        printed_page_end: '175'
+        pdf_page_end: 181
+    source_alignment:
+      - source_id: criticism-in-america-1924
+        original_unit_id: hb1924-body-36
+    translation_ja: 外にある権威の課す規律を捨て去った人々は、何ものも介さずにじかに確かめたい、自然の事実と人間本性の事実とにひるまず向き合いたい、その願いに駆られてそうしたのだと公言してきた。ところが人間の本性に備わるあの拒否の力は、抽象物でも、受け売りで信じなければならないものでもなく、じかに感じ取れる事実なのである。文学上の良心を、いや良心そのものをむしばんできた人々は、想像力を、鎖を解かれた感情に無責任に加担する共犯者にしてしまった。そうすることで彼らが目をそらしたのは、まさにこの、何よりも重い事実なのである。
+    translation_status: reviewed
+workflow:
+  stage: ready
+  full_review:
+    status: complete
+    completed_at: '2026-11-29T00:28:21Z'
+    reviewed_by: Dot Astra 6.2 Ultra（校閲担当、翻訳担当者と独立）
+    content_sha256: 8eeebbb84aafd9045a7c4387136d21de615034ff0c62c23f5069a628bf5f2b2a
+notes:
+  - id: title-footnote
+    origin: editor
+    body:
+      - segment_id: title-note
+    label: '1'
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '152'
+        pdf_page: 158
+        url: https://archive.org/details/criticisminameri0000irvi/page/152/mode/1up
+    form: footnote
+  - id: spirit-footnote
+    origin: author
+    body:
+      - segment_id: spirit-note
+    label: '1'
+    source_locations:
+      - source_id: criticism-in-america-1924
+        precision: page
+        printed_page: '165'
+        pdf_page: 171
+        url: https://archive.org/details/criticisminameri0000irvi/page/165/mode/1up
+    form: footnote
+    contributor_id: irving-babbitt
+references:
+  - id: ref-title
+    kind: note
+    origin: source
+    from:
+      segment_id: title
+      source_span:
+        start: 16
+        end: 17
+        exact: ¹
+      translation_span:
+        start: 5
+        end: 6
+        exact: ¹
+    to:
+      type: note
+      id: title-footnote
+    status: verified
+    label: '1'
+  - id: ref-spirit
+    kind: note
+    origin: source
+    from:
+      segment_id: body-21
+      source_span:
+        start: 683
+        end: 684
+        exact: ¹
+      translation_span:
+        start: 262
+        end: 263
+        exact: ¹
+    to:
+      type: note
+      id: spirit-footnote
+    status: verified
+    label: '1'
+groups:
+  - id: print-par-01
+    kind: paragraph
+    members:
+      - segment_id: body-01
+      - segment_id: body-02
+    separator: ' '
+    description_ja: 原刊の一段落。長い段落内では文の切れ目で対訳単位を設けた。
+  - id: print-par-02
+    kind: paragraph
+    members:
+      - segment_id: body-03
+      - segment_id: body-04
+      - segment_id: body-05
+    separator: ' '
+    description_ja: 原刊の一段落。長い段落内では文の切れ目で対訳単位を設けた。
+  - id: print-par-03
+    kind: paragraph
+    members:
+      - segment_id: body-06
+      - segment_id: body-07
+    separator: ' '
+    description_ja: 原刊の一段落。長い段落内では文の切れ目で対訳単位を設けた。
+  - id: print-par-04
+    kind: paragraph
+    members:
+      - segment_id: body-08
+      - segment_id: body-09
+    separator: ' '
+    description_ja: 原刊の一段落。長い段落内では文の切れ目で対訳単位を設けた。
+  - id: print-par-05
+    kind: paragraph
+    members:
+      - segment_id: body-10
+      - segment_id: body-11
+      - segment_id: body-12
+      - segment_id: body-13
+    separator: ' '
+    description_ja: 原刊の一段落。長い段落内では文の切れ目で対訳単位を設けた。
+  - id: print-par-06
+    kind: paragraph
+    members:
+      - segment_id: body-14
+      - segment_id: body-15
+      - segment_id: body-16
+    separator: ' '
+    description_ja: 原刊の一段落。長い段落内では文の切れ目で対訳単位を設けた。
+  - id: print-par-07
+    kind: paragraph
+    members:
+      - segment_id: body-17
+      - segment_id: body-18
+      - segment_id: body-19
+    separator: ' '
+    description_ja: 原刊の一段落。長い段落内では文の切れ目で対訳単位を設けた。
+  - id: print-par-09
+    kind: paragraph
+    members:
+      - segment_id: body-21
+      - segment_id: body-22
+    separator: ' '
+    description_ja: 原刊の一段落。長い段落内では文の切れ目で対訳単位を設けた。
+  - id: print-par-11
+    kind: paragraph
+    members:
+      - segment_id: body-24
+      - segment_id: body-25
+    separator: ' '
+    description_ja: 原刊の一段落。長い段落内では文の切れ目で対訳単位を設けた。
+  - id: print-par-12
+    kind: paragraph
+    members:
+      - segment_id: body-26
+      - segment_id: body-27
+    separator: ' '
+    description_ja: 原刊の一段落。長い段落内では文の切れ目で対訳単位を設けた。
+  - id: print-par-13
+    kind: paragraph
+    members:
+      - segment_id: body-28
+      - segment_id: body-29
+      - segment_id: body-30
+      - segment_id: body-31
+      - segment_id: body-32
+      - segment_id: body-33
+      - segment_id: body-34
+      - segment_id: body-35
+      - segment_id: body-36
+    separator: ' '
+    description_ja: 原刊の一段落。長い段落内では文の切れ目で対訳単位を設けた。
