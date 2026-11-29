@@ -1,0 +1,1268 @@
+schema_version: '2.0'
+work_id: babbitt-critic-and-american-life
+metadata:
+  title_ja: 批評家とアメリカの生活
+  title_original: The Critic and American Life
+  original_languages:
+    - en
+  target_language: ja
+  contributors:
+    - id: irving-babbitt
+      name_ja: アーヴィング・バビット
+      name_original: Irving Babbitt
+      roles:
+        - author
+    - id: chatgpt
+      name_ja: ChatGPT
+      name_original: ChatGPT
+      roles:
+        - translator
+      url: https://chatgpt.com/
+  translation_rights:
+    status: licensed
+    license_id: CC0-1.0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: ChatGPT
+  genres:
+    - 文芸批評
+    - 評論
+sources:
+  - id: forum-1928-02
+    role: primary
+    title: 'The Forum, vol. LXXIX, no. 2: The Critic and American Life'
+    languages:
+      - en
+    url: https://archive.org/download/sim_forum-and-century_1928-02_79_2/sim_forum-and-century_1928-02_79_2.pdf
+    edition: 米誌 The Forum、第79巻第2号、1928年2月、161–176頁。Internet Archive 所収のマイクロフィルム版（IA1631806-05）から全16頁を採録。PDF第1頁が記事冒頭、第16頁が末尾。
+    contributor_ids:
+      - irving-babbitt
+    work_rights:
+      status: public_domain
+      jurisdiction: 日本・米国
+      evidence_url: https://archive.org/details/sim_forum-and-century_1928-02_79_2
+      note_ja: 英語原著は1928年2月に米国で刊行。著者は1933年没。米国・日本で原文の保護期間は満了。
+    transcription_rights:
+      status: public_domain
+      jurisdiction: 日本・米国
+      evidence_url: https://archive.org/details/sim_forum-and-century_1928-02_79_2
+      note_ja: 同号の原本画像から本文を起こした翻刻。後年版の文章や現代の解説は用いていない。
+    sha256: 15f15739548b1f665fe8cf7c74a9939e898b12fa59c8804f69354c10171b2f30
+    page_inventory:
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '161'
+          pdf_page: 1
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n0/mode/1up
+        role: article
+        description_ja: 原刊161頁。
+        segment_ids:
+          - critic-001
+          - critic-002
+          - critic-003
+          - critic-004
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '162'
+          pdf_page: 2
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n1/mode/1up
+        role: article
+        description_ja: 原刊162頁。
+        segment_ids:
+          - critic-004
+          - critic-005
+          - critic-006
+          - critic-007
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '163'
+          pdf_page: 3
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n2/mode/1up
+        role: article
+        description_ja: 原刊163頁。
+        segment_ids:
+          - critic-007
+          - critic-008
+          - critic-009
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '164'
+          pdf_page: 4
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n3/mode/1up
+        role: article
+        description_ja: 原刊164頁。
+        segment_ids:
+          - critic-009
+          - critic-010
+          - critic-011
+          - critic-012
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '165'
+          pdf_page: 5
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n4/mode/1up
+        role: article
+        description_ja: 原刊165頁。
+        segment_ids:
+          - critic-012
+          - critic-013
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '166'
+          pdf_page: 6
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n5/mode/1up
+        role: article
+        description_ja: 原刊166頁。
+        segment_ids:
+          - critic-013
+          - critic-014
+          - critic-015
+          - critic-016
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '167'
+          pdf_page: 7
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n6/mode/1up
+        role: article
+        description_ja: 原刊167頁。
+        segment_ids:
+          - critic-016
+          - critic-017
+          - critic-018
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '168'
+          pdf_page: 8
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n7/mode/1up
+        role: article
+        description_ja: 原刊168頁。
+        segment_ids:
+          - critic-018
+          - critic-019
+          - critic-020
+          - critic-021
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '169'
+          pdf_page: 9
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n8/mode/1up
+        role: article
+        description_ja: 原刊169頁。
+        segment_ids:
+          - critic-021
+          - critic-022
+          - critic-023
+          - critic-024
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '170'
+          pdf_page: 10
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n9/mode/1up
+        role: article
+        description_ja: 原刊170頁。
+        segment_ids:
+          - critic-024
+          - critic-025
+          - critic-026
+          - critic-027
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '171'
+          pdf_page: 11
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n10/mode/1up
+        role: article
+        description_ja: 原刊171頁。
+        segment_ids:
+          - critic-027
+          - critic-028
+          - critic-029
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '172'
+          pdf_page: 12
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n11/mode/1up
+        role: article
+        description_ja: 原刊172頁。
+        segment_ids:
+          - critic-029
+          - critic-030
+          - critic-031
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '173'
+          pdf_page: 13
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n12/mode/1up
+        role: article
+        description_ja: 原刊173頁。
+        segment_ids:
+          - critic-031
+          - critic-032
+          - critic-033
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '174'
+          pdf_page: 14
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n13/mode/1up
+        role: article
+        description_ja: 原刊174頁。
+        segment_ids:
+          - critic-033
+          - critic-034
+          - critic-035
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '175'
+          pdf_page: 15
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n14/mode/1up
+        role: article
+        description_ja: 原刊175頁。
+        segment_ids:
+          - critic-035
+          - critic-036
+          - critic-037
+          - critic-038
+          - critic-041
+      - location:
+          source_id: forum-1928-02
+          precision: page
+          printed_page: '176'
+          pdf_page: 16
+          url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n15/mode/1up
+        role: article
+        description_ja: 原刊176頁。
+        segment_ids:
+          - critic-038
+          - critic-039
+          - critic-040
+scope:
+  included:
+    - source_id: forum-1928-02
+      description_ja: 初出誌161–176頁の題、著者名、論文全文。本文中の詩の引用、大学教授協会への報告からの引用、ジークフリードについての原脚注を含む。
+      section_ids:
+        - article
+  excluded:
+    - source_id: forum-1928-02
+      description_ja: 誌名・刊行情報・編集方針、各頁の柱・ノンブル・装飾、別記事など雑誌の共通部分は対象外。後年の改稿版は含まない。
+  known_gaps: []
+sections:
+  - id: article
+    parent_id: null
+    kind: section
+    origin: source
+    heading_segment_ids:
+      - critic-001
+segments:
+  - id: critic-001
+    section_id: article
+    kind: heading
+    origin: source
+    source_text: THE CRITIC AND AMERICAN LIFE
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '161'
+        pdf_page: 1
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n0/mode/1up
+        source_sequence: 1
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p161-u001
+    translation_ja: 批評家とアメリカの生活
+    translation_status: reviewed
+  - id: critic-002
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: IRVING BABBITT
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '161'
+        pdf_page: 1
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n0/mode/1up
+        source_sequence: 2
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p161-u002
+    translation_ja: アーヴィング・バビット
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: small_caps
+        span:
+          start: 0
+          end: 14
+          exact: IRVING BABBITT
+  - id: critic-003
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: 'A FREQUENT remark of the French about Americans is: “They’re children”; which, interpreted, means that from the French point of view Americans are childishly uncritical. The remark is relevant only in so far as it refers to general critical intelligence. In dealing with the special problems of a commercial and industrial society Americans have shown that they can be abundantly critical. Certain Americans, for example, have developed a critical keenness in estimating the value of stocks and bonds that is nothing short of uncanny. The very persons, however, who are thus keen in some particular field are, when confronted with questions that call for general critical intelligence, often puerile. Yet in an age like the present, which is being subjected to a constant stream of propaganda in everything from the choice of its religion to its cigarettes, general critical intelligence would seem desirable.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '161'
+        pdf_page: 1
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n0/mode/1up
+        source_sequence: 3
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p161-u003
+    translation_ja: フランス人がアメリカ人を評してよく言う。「あれは子供だ」。つまり、フランス人から見れば、アメリカ人には子供じみたところがあって、ものを吟味しない、というわけだ。もっとも、この評が当たっているのは、広く物事を見分ける知性について言う場合だけである。商工業社会に特有の問題を扱うとなれば、アメリカ人には十分すぎるほど批判力がある。たとえば、株や債券の値打ちを見極めるのに、ほとんど不気味なほどに鋭い眼を養った人たちがいる。ところが、ある分野でこれほど鋭い当人が、広い批判的知性を要する問題にぶつかると、しばしば子供じみた考え方をする。だが、どんな宗教を選ぶかからどんな煙草を選ぶかまで、何につけても宣伝が絶え間なく人に浴びせられる今日のような時代には、その種の知性があってよさそうなものだ。
+    translation_status: reviewed
+  - id: critic-004
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: As a matter of fact, most persons nowadays aspire to be not critical but creative. We have not merely creative poets and novelists, but creative readers and listeners and dancers. Lately a form of creativeness has appeared that may in time swallow up all the others — creative salesmanship. The critic himself has caught the contagion and also aspires to be creative. He is supposed to become so when he receives from the creation of another, conceived as pure temperamental overflow, so vivid an impression that, when passed through his temperament, it issues forth as a fresh creation. What is eliminated in both critic and creator is any standard that is set above temperament and that therefore might interfere with their eagerness to get themselves expressed.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '161'
+        pdf_page: 1
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n0/mode/1up
+        printed_page_end: '162'
+        pdf_page_end: 2
+        source_sequence: 4
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p161-u004
+    translation_ja: 事実を言えば、今日たいていの人がなりたいのは、批判的な人間ではなく創造的な人間である。創造的な詩人や小説家ばかりか、創造的な読者、聴き手、踊り手までがいる。近頃では、そのうちほかのすべてを呑み込んでしまいかねない創造性まで現れた。創造的な販売術である。批評家自身もこれに感染し、自分も創造的であろうとする。他人の創作はもっぱら気質のあふれ出たものだと考え、それを受けて鮮烈な印象を得る。その印象が自分の気質を通過して、新たな創作となって出てくれば、批評家も創造的になれたというわけである。批評する側でも創作する側でも、こうして取り除かれるのは、気質より上に立つ基準、したがって何とか自分を表現したいという熱望の邪魔になりかねない基準の一切である。
+    translation_status: reviewed
+  - id: critic-005
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: 'This notion of criticism as self-expression is important for our present subject, for it has been adopted by the writer who is, according to the last edition of the Encyclopædia Britannica, “the greatest critical force in America” — Mr. H. L. Mencken. “The critic is first and last,” says Mr. Mencken, “simply trying to express himself; he is trying to achieve thereby for his own inner ego the grateful feeling of a function performed, a tension relieved, a katharsis attained which Wagner achieved when he wrote Die Walküre, and a hen achieves every time she lays an egg.” This creative self-expression, as practiced by himself and others, has, according to Mr. Mencken, led to a salutary stirring up of the stagnant pool of American letters: “To-day for the first time in years there is strife in American criticism. . . . Heretics lay on boldly and the professors are forced to make some defence. Often going further they attempt counter-attacks. Ears are bitten off, noses are bloodied. There are wallops both above and below the belt.”'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '162'
+        pdf_page: 2
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n1/mode/1up
+        source_sequence: 5
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p162-u005
+    translation_ja: 批評を自己表現と見るこの考え方は、ここで論じる主題にとって重要である。『ブリタニカ百科事典』の最新版が「アメリカの批評界で最大の勢力」とする作家、Ｈ・Ｌ・メンケン氏が、これを採っているからだ。「批評家は、初めから終わりまで」とメンケン氏は言う。「ただ自分を表現しようとしている。そうすることで、自分の内なる自我にも、ひと仕事をなし終え、緊張がほぐれ、浄化を遂げたあの心地よさを味わわせたいのだ。ワーグナーが『ワルキューレ』を書いて味わい、めんどりが卵を一つ産むたびに味わう、あの感じを」。氏自身や仲間の実践するこの創造的自己表現が、氏によれば、アメリカ文壇の淀んだ池をかき回し、それがよい刺激になったという。「今日、何年ぶりかでアメリカの批評に喧嘩が起きている。……異端の連中が思い切り殴りかかり、教授諸氏も身を守らずにはいられない。守るだけでは足りずに逆襲することもしばしばだ。耳が食いちぎられ、鼻血が飛ぶ。ベルトの上にも下にも拳骨が入る」。
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 165
+          end: 188
+          exact: Encyclopædia Britannica
+      - side: translation
+        kind: emphasis
+        span:
+          start: 36
+          end: 45
+          exact: ブリタニカ百科事典
+      - side: source
+        kind: emphasis
+        span:
+          start: 514
+          end: 525
+          exact: Die Walküre
+      - side: translation
+        kind: emphasis
+        span:
+          start: 204
+          end: 210
+          exact: ワルキューレ
+  - id: critic-006
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: But it may be that criticism is something more than Mr. Mencken would have us believe, more in short than a squabble between Bohemians, each eager to capture the attention of the public for his brand of self-expression. To reduce criticism indeed to the satisfaction of a temperamental urge, to the uttering of one’s gustos and disgustos (in Mr. Mencken’s case chiefly the latter) is to run counter to the very etymology of the word which implies discrimination and judgment. The best one would anticipate from a writer like Mr. Mencken, possessing an unusual verbal virtuosity and at the same time temperamentally irresponsible, is superior intellectual vaudeville. One must grant him, however, certain genuine critical virtues — for example, a power of shrewd observation within rather narrow limits. Yet the total effect of his writing is nearer to intellectual vaudeville than to serious criticism.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '162'
+        pdf_page: 2
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n1/mode/1up
+        source_sequence: 6
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p162-u006
+    translation_ja: だが、批評とはメンケン氏の言うようなものに尽きるのだろうか。思い思いの自己表現を売り物にして世間の目を奪おうとするボヘミアンたちの仲間喧嘩より、もう少し先にあるものではないか。実際、批評を気質の衝動の満足に還元し、好きだ嫌いだ（メンケン氏の場合はおもに嫌いだ）と声に出すことにしてしまうのは、「批評」という語の、見分けて判断するという語源そのものに反する。メンケン氏のように並外れた言葉の芸をもちながら、その気性は無責任ときている作家に期待できるのは、せいぜい上出来の知的寄席芸である。むろん氏にも、たとえばかなり狭い範囲になら利く鋭い観察眼など、本物の批評家の長所をいくつか認めなくてはならない。しかし、氏の文章の全体としての効き目は、本格的な批評よりもやはり知的な寄席芸に近い。
+    translation_status: reviewed
+  - id: critic-007
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: The serious critic is more concerned with achieving a correct scale of values and so seeing things proportionately than with self-expression. His essential virtue is poise. The specific benefit he confers is to act as a moderating influence on the opposite insanities between which mankind in the lump is constantly tending to oscillate — oscillations that Luther compares to the reelings of a drunken peasant on horseback. The critic’s survey of any particular situation may very well seem satirical. The complaint that Mr. Mencken is too uniformly disgruntled in his survey of the American situation rather misses the point. Behind the pleas for more constructiveness it is usually easy to detect the voice of the booster. A critic who did not get beyond a correct diagnosis of existing evils might be very helpful. If Mr. Mencken has fallen short of being such a diagnostician, the failure is due not to his excess of severity but to his lack of discrimination.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '162'
+        pdf_page: 2
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n1/mode/1up
+        printed_page_end: '163'
+        pdf_page_end: 3
+        source_sequence: 7
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p162-u007
+    translation_ja: 真剣な批評家が気にかけるのは、自己表現よりも、価値を正しく順序づけ、物事を相応の重みにおいて見ることである。その根本の美徳は平衡を保つことにある。人類という集団は、正反対の二つの狂気のあいだを絶えず往復しがちだ。その揺れ方をルターは、馬上で右へ左へよろめく酔った百姓にたとえた。この振れを抑えるのが、批評家ならではの貢献である。個々の事態に対する批評家の見立てが風刺に聞こえることは十分ありうる。アメリカの現状を見るメンケン氏の眼には何もかも気に入らぬらしいと文句を言うのは、いささか見当違いだ。もっと建設的であれという注文の裏には、たいていお国自慢の宣伝屋の声がすぐに聞き取れる。現にある弊害に正しい診断を下す以上は何もしない批評家でも、大いに役に立とう。氏がそういう診断家たりえていないとすれば、それは厳しすぎるからではなく、見分ける力が足りないからだ。
+    translation_status: reviewed
+  - id: critic-008
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: The standards with reference to which men have discriminated in the past have been largely traditional. The outstanding fact of the present period, on the other hand, has been the weakening of traditional standards. An emergency has arisen not unlike that with which Socrates sought to cope in ancient Athens. Anyone who is untraditional and seeks at the same time to be discriminating must almost necessarily own Socrates as his master. As is well known, Socrates sought above all to be discriminating in his use of general terms. The importance of the art of inductive defining that he devised may perhaps best be made clear by bringing together two sayings, one of Napoleon — “Imagination governs mankind” — and one of John Selden — “Syllables govern mankind.” Before allowing one’s imagination and finally one’s conduct to be controlled by a general term, it would seem wise to submit it to a Socratic scrutiny.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '163'
+        pdf_page: 3
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n2/mode/1up
+        source_sequence: 8
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p163-u008
+    translation_ja: 人々がこれまで物事を見分けるよりどころとしてきた基準は、大部分が伝統から受け継いだものだった。一方、いまの時代を何よりも特徴づける事実は、伝統的な基準が力を失ったことである。古代アテナイでソクラテスが立ち向かおうとしたものによく似た危機が起きている。伝統にはよらず、しかも物事をよく見分けたいと望む者は、ほとんど必然的に、ソクラテスを師と認めるほかない。よく知られるように、ソクラテスは、何よりもまず一般的な概念を表す語の用い方において、区別をつけようとした。彼の案出した、個々の例から定義に至る技術の重要さは、二つの言葉を並べるといちばんよく伝わるかもしれない。一つはナポレオンの「人類を支配するのは想像力だ」、もう一つはジョン・セルデンの「人類を支配するのは音節だ」である。一つの語に自分の想像力を、ひいては行動を支配させる前に、その語をソクラテス流の吟味にかけてみるのが賢明だろう。
+    translation_status: reviewed
+  - id: critic-009
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: It is, therefore, unfortunate that at a time like the present, which plainly calls for a Socrates, we should instead have got a Mencken. One may take as an example of Mr. Mencken’s failure to discriminate adequately, his attitude toward the term that for several generations past has been governing the imagination of multitudes — democracy. His view of democracy is simply that of Rousseau turned upside down, and nothing, as has been remarked, resembles a hollow so much as a swelling. A distinction of which he has failed to recognize the importance is that between a direct or unlimited and a constitutional democracy. In the latter we probably have the best thing in the world. The former, on the other hand, as all thinkers of any penetration from Plato and Aristotle down have perceived, leads to the loss of liberty and finally to the rise of some form of despotism. The two conceptions of democracy involve not merely incompatible views of government but ultimately of human nature. The desire of the constitutional democrat for institutions that act as checks on the immediate will of the people implies a similar dualism in the individual — a higher self that acts restrictively on his ordinary and impulsive self. The partisan of unlimited democracy on the other hand is an idealist in the sense of that the term assumed in connection with the so-called romantic movement. His faith in the people is closely related to the doctrine of natural goodness proclaimed by the sentimentalists of the eighteenth century and itself marking an extreme recoil from the dogma of total depravity. The doctrine of natural goodness favors the free temperamental expansion that I have already noticed in speaking of the creative critic.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '163'
+        pdf_page: 3
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n2/mode/1up
+        printed_page_end: '164'
+        pdf_page_end: 4
+        source_sequence: 9
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p163-u009
+    translation_ja: だから、明らかにソクラテスを必要としている今日のような時に、代わりにメンケンを授かったのは不運である。メンケン氏が十分に区別をつけていない一例として、ここ数世代にわたって無数の人々の想像力を支配してきた言葉、「民主主義」に対する氏の態度を取ってみよう。氏の民主主義観は単にルソーのそれを裏返しただけである。そして、誰かが言ったように、膨らみほど窪みによく似たものはない。氏が重要さを見落とした一つの区別は、直接民主政、すなわち無制限の民主政と、立憲民主政との違いである。後者はおそらく、この世で最善の政体だ。これに反して前者は、プラトンとアリストテレス以来、多少とも洞察力のある思想家なら皆が見抜いたように、自由の喪失をもたらし、ついには何らかの専制を招く。二つの民主主義観のあいだで相いれないのは、単に統治の見方だけではない。突き詰めれば人間本性の見方もそうである。立憲民主主義者が、人民の時々の意志に歯止めをかける制度を望むことは、個人の内にも同様の二重性があることを含意する。ふだんの衝動的な自己に抑制を加える、より高い自己があるということだ。他方、無制限の民主政を支持する者は、いわゆるロマン主義運動に伴ってその語が帯びるようになった意味での理想主義者である。その人民に対する信頼は、十八世紀の感傷主義者の唱えた人間の生来の善という教説と密接につながっている。この教説自体が、人間の全面的堕落という教義に対する極端な反動であった。生来の善という教説は、創造的批評家を論じたときすでに触れた、気質のおもむくままの拡張に味方する。
+    translation_status: reviewed
+  - id: critic-010
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: It is of the utmost importance, however, if one is to understand Mr. Mencken, to discriminate between two types of temperamentalist — the soft and sentimental type, who cherishes various “ideals,” and the hard, or Nietzschean type, who piques himself on being realistic. As a matter of fact, if one sees in the escape from traditional controls merely an opportunity to live temperamentally, it would seem advantageous to pass promptly from the idealistic to the Nietzschean phase, sparing oneself as many as possible of the intermediary disillusions. It is at all events undeniable that the rise of Menckenism has been marked by a certain collapse of romantic idealism in the political field and elsewhere. The numerous disillusions that have supervened upon the War have provided a favoring atmosphere.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '164'
+        pdf_page: 4
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n3/mode/1up
+        source_sequence: 10
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p164-u010
+    translation_ja: しかし、メンケン氏を理解するためには、気質を本位とする人間を二種に分けることがきわめて重要だ。さまざまな「理想」を胸にしまっている柔弱で感傷的な型と、現実を直視するのが自慢の硬派、つまりニーチェ流の型である。伝統が課した制約からの解放を、ただ気質のままに生きる機会としか取らぬのならば、実際、理想主義の段階からさっさとニーチェ流の段階へ移って、その途中の幻滅をできるだけ味わわずにすませた方が得だろう。ともあれ、メンケン主義の台頭とともに、政治その他の分野でロマン主義的理想主義がかなり崩れたことは否定できない。大戦を経て相次いだ幻滅が、その追い風となったのである。
+    translation_status: reviewed
+  - id: critic-011
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: 'The symptoms of Menckenism are familiar: a certain hardness and smartness and disposition to rail at everything that, rightly or wrongly, is established and respected; a tendency to identify the real with what Mr. Mencken terms “the cold and clammy facts” and to assume that the only alternative to facing these facts is to fade away into sheer romantic unreality. These and similar traits are becoming so widely diffused that, whatever one’s opinion of Mr. Mencken as a writer and thinker, one must grant him representativeness. He is a chief prophet at present of those who deem themselves emancipated but who are, according to Mr. Brownell, merely unbuttoned.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '164'
+        pdf_page: 4
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n3/mode/1up
+        source_sequence: 11
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p164-u011
+    translation_ja: メンケン主義の徴候はおなじみだ。どこか硬く小ざかしいところがあり、当否はどうあれ世間に根づき敬われているものは何でも罵りたがる。氏が「ひやりとして、じっとり湿った事実」と呼ぶものと現実とを同一視し、そうした事実を直視するのでなければ、ロマン主義のまったく非現実な世界へ溶け去るしかないと思い込む。こうした特徴があまりにも広まってきたからには、作家・思想家としての氏をどう思おうと、氏が一つの時流を代表することは認めねばならない。氏はいま、自分たちは解放されたと思っているが、ブラウネル氏に言わせればただ服のボタンを外しただけだという人々の、代表的な預言者である。
+    translation_status: reviewed
+  - id: critic-012
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: The crucial point in any case is one’s attitude toward the principle of control. Those who stand for this principle in any form or degree are dismissed by the emancipated as reactionaries or, still graver reproach, as Puritans. Mr. Mencken would have us believe that the historical Puritan was not even sincere in his moral rigorism, but was given to “lamentable transactions with loose women and fiery jugs.” This may serve as a sample of the assertions, picturesquely indiscriminate, by which a writer wins immediate notoriety at the expense of his permanent reputation. The facts about the Puritan happen to be complex and need to be dealt with very Socratically. It has been affirmed that the point of view of the Puritan was Stoical rather than truly Christian, and the affirmation is not wholly false. The present discussion of the relationship between Puritanism and the rise of capitalism with its glorification of the acquisitive life also has its justification. It is likewise a fact that the Puritan was from the outset unduly concerned with reforming others as well as himself, and this trait relates him to the humanitarian meddler or “wowser” of the present day, who is Mr. Mencken’s pet aversion.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '164'
+        pdf_page: 4
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n3/mode/1up
+        printed_page_end: '165'
+        pdf_page_end: 5
+        source_sequence: 12
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p164-u012
+    translation_ja: いずれにせよ、分かれ目となるのは抑制の原理に対する態度だ。どんな形で、どんな程度にでもこの原理を擁護する者は、解放された人々から反動家と決めつけられる。もっとひどい侮辱を浴びせるなら、清教徒と呼ばれる。メンケン氏によれば、歴史上の清教徒は、道徳に厳格だったのさえ口先ばかりで、「身持ちの悪い女と付き合ったり、壺に入ったきつい酒をあおったりする嘆かわしい振る舞い」をしていたそうだ。こうした断言は、絵にはなるが見境はなく、その場で悪名を売れるかわりに、後世に残る名声を損なう。これはその見本としてよかろう。じつのところ清教徒をめぐる事実は入り組んでおり、よほどソクラテスに倣って扱う必要がある。清教徒の立場は真にキリスト教的というよりもストア派的であったという説があり、まるきり間違いというわけではない。清教徒主義と、富の獲得をたたえる資本主義の興隆との関係が目下論じられているのも、もっともである。また、清教徒が初めから、自分を改めるだけでなく他人を改めることにも熱を入れすぎたのは事実だ。この特徴によって清教徒は、今日の人道主義のおせっかい屋、つまりメンケン氏が目の敵にする風紀取締り屋につながっている。
+    translation_status: reviewed
+  - id: critic-013
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: Yet it remains true that awe and reverence and humility are Christian virtues and that there was some survival of these virtues in the Puritan. For a representative Puritan like Jonathan Edwards they were inseparable from the illumination of grace, from what he terms “a divine and supernatural light.” In the passage from the love and fear of God of an Edwards to the love and service of man professed by the humanitarian, something has plainly dropped out, something that is very near the centre. What has tended to disappear is the inner life with the special type of control it imposes. With the decline of this inner control there has been an increasing resort to outer control. Instead of the genuine Puritan we then have the humanitarian legalist who passes innumerable laws for the control of people who refuse to control themselves. The activity of our uplifters is scarcely suggestive of any “divine and supernatural light.” Here is a discrimination of the first importance that has been obscured by the muddy thinking of our half-baked intelligentsia. One is thus kept from perceiving the real problem, which is to retain the inner life, even though one refuse to accept the theological nightmare with which the Puritan associated it. More is involved in the failure to solve this problem than the Puritan tradition. It is the failure of our contemporary life in general. Yet, unless some solution is reached by a full and free exercise of the critical spirit, one remains a mere modernist and not a thoroughgoing and complete modern; for the modern spirit and the critical spirit are in their essence one.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '165'
+        pdf_page: 5
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n4/mode/1up
+        printed_page_end: '166'
+        pdf_page_end: 6
+        source_sequence: 13
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p165-u013
+    translation_ja: とはいえ、畏れ、敬い、へりくだる心がキリスト教の徳であり、清教徒のうちにその徳がいくらか生き残っていたことに変わりはない。ジョナサン・エドワーズのような代表的な清教徒にとって、この徳は、恩寵による照明、彼の言う「神から来る超自然の光」と切り離せなかった。エドワーズのような人の抱いた神への愛と畏れから、人道主義者の標榜する人間への愛と奉仕へと移るあいだに、明らかに何かが抜け落ちた。しかもそれは肝心かなめに近い何かである。消えかけているのは、内面の生活と、それが人に課す独特な抑制だ。内からの抑制が衰えるにつれて、外からの抑制に頼ることが増えた。本来の清教徒にとって代わるのは、進んで自分を律しようとしない人々を統制するため、数えきれないほどの法律を通す、人道主義の律法家である。わが社会改良家たちの活動からは「神から来る超自然の光」などまず思い浮かばない。この何より大切な区別を見えなくしたのが、半可通の知識層の濁った思考だ。そのせいで本当の問題が見えなくなる。それは、清教徒が内面の生活に結びつけていた悪夢のような神学は拒むとしても、内面の生活そのものをどう守るか、という問題である。この問題を解けずにいるのは、清教徒の伝統に限った話ではない。現代生活全般がここでつまずいているのだ。ところが、批判精神を余すところなく自由に働かせて何らかの解決に至らなければ、人はただの近代主義者にとどまり、徹頭徹尾、真に近代的な人間にはなれない。近代の精神と批判の精神とは、本質において一つだからである。
+    translation_status: reviewed
+  - id: critic-014
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: What happens, when one sets out to deal with questions of this order without sufficient depth of reflection and critical maturity, may be seen in Mr. Sinclair Lewis’s last novel. He has been lured from art into the writing of a wild diatribe which, considered even as such, is largely beside the mark. If the Protestant Church is at present threatened with bankruptcy, it is not because it has produced an occasional Elmer Gantry. The true reproach it has incurred is that, in its drift toward modernism, it has lost its grip not merely on certain dogmas but, simultaneously, on the facts of human nature. It has failed above all to carry over in some modern and critical form the truth of a dogma that unfortunately receives much support from these facts — the dogma of original sin. At first sight Mr. Mencken would appear to have a conviction of evil — when, for example, he reduces democracy in its essential aspect to a “combat between jackals and jackasses” — that establishes at least one bond between him and the austere Christian.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '166'
+        pdf_page: 6
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n5/mode/1up
+        source_sequence: 14
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p166-u014
+    translation_ja: これほどの問題に十分な思索の深さも成熟した批判力もなく取りかかるとどうなるかは、シンクレア・ルイス氏の新作小説を見ればよい。氏は芸術の道から誘い出され、荒れ狂う罵倒文を書いてしまった。それを罵倒文として読んでさえ、狙いはおおかた外れている。今日プロテスタント教会が破綻の危機にあるとして、それはたまに一人、エルマー・ガントリーのような男を生み出したからではない。本当に責められるべきなのは、近代主義の方に流れるうちに、いくつかの教義ばかりか、それと同時に人間性の事実までも見失ったことだ。とりわけ、残念ながらそうした事実が大いに裏づけている一つの教義、原罪の教義のうちの真実を、近代にふさわしい批判的な形で受け継ぐことに失敗した。一見したところ、メンケン氏にも、たとえば民主政の本質を「ジャッカルどもと間抜けな驢馬どもの争い」に帰してしまうときなど、悪の実在についての確信があり、そこに少なくとも一つ、峻厳なキリスト教徒との共通点があるように思える。
+    translation_status: reviewed
+  - id: critic-015
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: 'The appearance, however, is deceptive. The Christian is conscious above all of the “old Adam” in himself: hence his humility. The effect of Mr. Mencken’s writing, on the other hand, is to produce pride rather than humility, a pride ultimately based on flattery. The reader, especially the young and callow reader, identifies himself imaginatively with Mr. Mencken and conceives of himself as a sort of morose and sardonic divinity surveying from some superior altitude an immeasurable expanse of “boobs.” This attitude will not seem especially novel to anyone who has traced the modern movement. One is reminded in particular of Flaubert, who showed a diligence in collecting bourgeois imbecilities comparable to that displayed by Mr. Mencken in his Americana. Flaubert’s discovery that one does not add to one’s happiness in this way would no doubt be dismissed by Mr. Mencken as irrelevant, for he has told us that he does not believe in happiness. Another discovery of Flaubert’s may seem to him more worthy of consideration. “By dint of railing at idiots,” Flaubert reports, “one runs the risk of becoming idiotic oneself.”'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '166'
+        pdf_page: 6
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n5/mode/1up
+        source_sequence: 15
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p166-u015
+    translation_ja: しかし見かけに欺かれてはならない。キリスト教徒は何よりも、自分の内にいる「古きアダム」を意識する。それゆえ謙虚なのだ。これに反してメンケン氏の文章が生むのは、謙虚さよりもむしろ傲慢さであり、その傲慢さは結局、おだてに支えられている。読者、とりわけ若くて世慣れぬ読者は、想像のなかで自分をメンケン氏と一つにし、どこか一段高いところから見渡すかぎり広がる「まぬけども」を見下ろす、不機嫌で冷笑的な神にでもなった気でいる。近代の運動の跡をたどった人なら、この態度をとりたてて目新しいとは思わないだろう。思い出されるのはとくにフローベールである。彼がブルジョワの愚劣さの実例を集めるのに示した勤勉さは、メンケン氏が自分の「アメリカーナ」欄で示したそれに匹敵する。こんなことをしても少しも幸福は増さない、というフローベールの発見などは、メンケン氏には問題外として片づけられるにちがいない。自分は幸福など信じないと氏はすでに公言しているからだ。だがフローベールのもう一つの発見には、氏もいくらか耳を傾ける気になるかもしれない。「馬鹿を罵ってばかりいると」とフローベールは報告する。「自分の方も馬鹿になるおそれがある」。
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 750
+          end: 759
+          exact: Americana
+      - side: translation
+        kind: emphasis
+        span:
+          start: 307
+          end: 313
+          exact: アメリカーナ
+  - id: critic-016
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: It may be that the only way to escape from the unduly complacent cynicism of Mr. Mencken and his school is to reaffirm once more the truths of the inner life. In that case it would seem desirable to disengage, so far as possible, the principle of control on which the inner life finally depends from mere creeds and traditions and assert it as a psychological fact; a fact, moreover, that is neither “cold” nor “clammy.” The coldness and clamminess of much so called realism arises from its failure to give this fact due recognition. A chief task, indeed, of the Socratic critic would be to rescue the noble term “realist” from its present degradation. A view of reality that overlooks the element in man that moves in an opposite direction from mere temperament, the specifically human factor in short, may prove to be singularly one-sided. Is the Puritan, John Milton, when he declares that “he who reigns within himself and rules passions, desires, and fears is more than a king,” less real than Mr. Theodore Dreiser when he discourses in his peculiar dialect of “those rearranging chemisms upon which all the morality or immorality of the world is based”?
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '166'
+        pdf_page: 6
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n5/mode/1up
+        printed_page_end: '167'
+        pdf_page_end: 7
+        source_sequence: 16
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p166-u016
+    translation_ja: メンケン氏とその一派の、いささか自己満足の過ぎた冷笑主義から抜け出すには、内面の生活が教える真実をいま一度確かめるしかないのかもしれない。それなら、内面の生活がつまるところ頼みとする抑制の原理を、できるだけ単なる信条や伝統から切り離し、心理的な事実として認めるのがよいだろう。しかもその事実は「ひやり」とも「じっとり」ともしていない。いわゆるリアリズムの多くがひやりとしてじっとり湿っているのは、この事実をしかるべく認めていないためである。じっさい、ソクラテスに倣う批評家の大仕事の一つは、「リアリスト」という立派な言葉をいまの零落から救い出すことだろう。人間の内で素の気質とは逆の方向に働く要素、要するに人間に固有のものを見落とすような現実観は、驚くほど一面的なのではあるまいか。「自己の内に君臨して情念と欲望と恐れを治める者は、王にもまさる」と宣言するとき、清教徒ジョン・ミルトンは、セオドア・ドライサー氏が例の独特な言い回しで「世の道徳も不道徳もことごとくその上に成り立つ、あの再配列をもたらす化学作用」について論じるときほどには、現実を捉えていないのだろうか。
+    translation_status: reviewed
+  - id: critic-017
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: 'As a matter of fact, according to the degree and nature of the exercise of the principle of control, one may distinguish two main types of realism which may be denominated respectively religious and humanistic: as the principle of control falls into abeyance, a third type tends to emerge, which may be termed naturalistic realism. That the decline of the traditional controls has been followed by a lapse to the naturalistic level is indubitable. The characteristic evils of the present age arise from unrestraint and violation of the law of measure and not, as our modernists would have us believe, from the tyranny of taboos and traditional inhibitions. The facts cry to heaven. The delicate adjustment that is required between the craving for emancipation and the need of control has been pointed out once for all by Goethe, speaking not as a Puritan but as a clear-eyed man of the world. Everything, he says, that liberates the spirit without a corresponding growth in self-mastery is pernicious. This one sentence would seem to cover the case of our “flaming youth” rather completely.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '167'
+        pdf_page: 7
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n6/mode/1up
+        source_sequence: 17
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p167-u017
+    translation_ja: 事実、抑制の原理がどの程度、またどんな仕方で働くかによって、リアリズムを二つの大きな型に分けることができる。それぞれ宗教的リアリズム、人文主義的リアリズムと呼んでよいだろう。抑制の原理が働かなくなると、第三の型が現れやすい。これは自然主義的リアリズムと呼べる。伝統の抑制力が衰えるにつれて人がこの自然主義の水準にまで落ちたことには、疑う余地がない。今日の時代を特徴づける弊害は、わが近代主義者たちが信じさせたがっているように、禁忌や伝統的な抑圧が人を支配するために起こるのではない。抑制が利かず、節度の掟を破るために起こるのだ。そのことは事実が天に届く声で訴えている。解放への渇望と抑制の必要とのあいだで、いかに微妙に釣り合いを取らねばならないか。これを決定的な言葉で示したのがゲーテである。清教徒としてではなく、世間を知り、物事を冷静に見きわめる人間として語っているのだ。精神を解放しながら、それに見合うだけ自分を制する力を育てないものは、すべて有害だと彼は言う。この一言で、わが「燃えさかる若者」たちの件は、およそ言い尽くされているようだ。
+    translation_status: reviewed
+  - id: critic-018
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: The movement in the midst of which we are still living was from its inception unsound in its dealing with the principle of control. It is vain to expect from the dregs of this movement what its “first sprightly running failed to give.” Mr. Carl Sandburg speaks of the “marvelous rebellion of man at all signs reading ‘Keep off.’” An objection to this purely insurrectional attitude is that, as a result of its endless iteration during the past century and more, it has come to savor too strongly of what has been called “the humdrum of revolt.” A more serious objection to the attitude is that it encourages an unrestricted and merely temperamental liberty which, paradoxically enough at first sight, affords the modern man no avenue of escape from the web that is being woven about him by the scientific determinist.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '167'
+        pdf_page: 7
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n6/mode/1up
+        printed_page_end: '168'
+        pdf_page_end: 8
+        source_sequence: 18
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p167-u018
+    translation_ja: われわれがいまなおそのただ中にいるこの運動は、そもそもの初めから、抑制の原理の扱い方を誤っていた。その運動の「勢いよい一番搾りにも出せなかった」ものを、その搾りかすに期待してもむなしい。カール・サンドバーグ氏は、「『立入禁止』と書いてある看板すべてに人間が示す、あの驚くべき反抗」を語る。ただ反抗あるのみというこの態度に対する一つの異論は、過去一世紀あまり、あまりに際限なく繰り返されてきたために、いつぞや「反逆の退屈な日課」と呼ばれたものの臭いがきつくなりすぎたということである。もっと重大な異論がある。これでは、何の制限もなく、もっぱら気質のままに振る舞う自由をあおるだけだ。しかも一見逆説のようだが、その自由をもってしても、科学的決定論者が現代人のまわりに織りめぐらしている網からは抜け出せないのである。
+    translation_status: reviewed
+  - id: critic-019
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: Realists of the current type are in point of fact intimately allied with the psychologists, — glandular, behavioristic, and psychoanalytical, — who, whatever their divergences among themselves, unite in their deterministic trend and therefore clash fundamentally with both religious and humanistic realists. The proper method of procedure in defending the freedom of the will would seem to be to insist upon it as a fact of experience, a fact so primary that the position of the determinist involves an evasion of one of the immediate data of consciousness in favor of a metaphysical dream. What is genuinely experimental in naturalistic psychology should of course be received with respect; but the facts of which it takes account in its experiments are unimportant compared with the facts it either neglects or denies. Practically it is running into grotesque extremes of pseudo-science that make of it a shining mark for the Socratic critic.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '168'
+        pdf_page: 8
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n7/mode/1up
+        source_sequence: 19
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p168-u019
+    translation_ja: 現在通用している型のリアリストは、じつのところ、内分泌腺に注目するにせよ、行動主義を奉じるにせよ、精神分析を行うにせよ、心理学者たちときわめて近いところにいる。この心理学者たちは、仲間どうしの食い違いがどうあろうと、決定論に傾く点では一致し、そのため宗教的リアリストとも人文主義的リアリストとも根本から衝突する。意志の自由を擁護するには、それが経験の事実であると主張するのが正攻法だろう。しかもそれはあまりにも根本的な事実だから、決定論者の立場を採るには、一つの形而上学的な夢と引き換えに、意識に直接与えられているものの一つから目を背けなければならない。自然主義的な心理学のうち真に実験に基づくものは、むろん敬意をもって受け入れるべきだ。しかし、その実験で取り上げる事実は、この心理学が見過ごすか、あるいは否定する事実に比べれば、取るに足りない。実際には疑似科学の奇怪な極端に走り、ソクラテスに倣う批評家には格好の標的となっている。
+    translation_status: reviewed
+  - id: critic-020
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: Here at all events is the issue on which all other issues finally hinge; for until the question of moral freedom — the question whether man is a responsible agent or only the plaything of his impulses and impressions — is decided, nothing is decided; and to decide the question under existing circumstances calls for the keenest critical discrimination. Creation that is not sufficiently supported by such discrimination is likely to prove premature.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '168'
+        pdf_page: 8
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n7/mode/1up
+        source_sequence: 20
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p168-u020
+    translation_ja: ともあれ、ほかのあらゆる問題の決着も、突き詰めればこの一点にかかっている。道徳的自由の問題、すなわち、人間は責任を負う行為者なのか、それとも衝動と印象の単なる玩具なのかという問題に決着がつかなければ、何一つ決着はつかないからだ。そして現状のもとでこの問いを決するには、きわめて鋭く物事を見分ける批判力が要る。そうした判断に十分裏づけられていなければ、創造は先走りになりかねない。
+    translation_status: reviewed
+  - id: critic-021
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: One may illustrate from Mr. Dreiser’s American Tragedy, hailed in certain quarters as the “Mt. Everest” of recent fiction. He has succeeded in producing in this work something genuinely harrowing; but one is harrowed to no purpose. One has in more than full measure the tragic qualm but without the final relief and enlargement of spirit that true tragedy succeeds somehow in giving, and that without resort to explicit moralizing. It is hardly worth while to struggle through eight hundred and more very pedestrian pages to be left at the end with a feeling of sheer oppression. The explanation of this oppression is that Mr. Dreiser does not rise sufficiently above the level of “rearranging chemisms,” in other words, of animal behavior. Tragedy may admit fate — Greek tragedy admits it — but not of the naturalistic variety. Confusion on this point may compromise in the long run the reputation of writers more eminent than Mr. Dreiser — for example, of Thomas Hardy. Fatalism of the naturalistic type is responsible in large measure for the atmosphere of futility and frustration that hangs heavily over so much contemporary writing. One finally comes to feel with a recent poet that “dust” is the common source from which
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '168'
+        pdf_page: 8
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n7/mode/1up
+        printed_page_end: '169'
+        pdf_page_end: 9
+        source_sequence: 21
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p168-u021
+    translation_ja: 一例に、近作小説の「エヴェレスト山」と一部でたたえられたドライサー氏の『アメリカの悲劇』を挙げよう。この作品で氏は、真に胸をえぐるものを作り出すことに成功した。だが、そうして胸をえぐられても、そこから得るものは何もない。悲劇に伴う胸苦しさはあり余るほど味わうのに、本当の悲劇ならどういうわけか最後には与えてくれる、心の解放や広がりがない。しかも本当の悲劇は、あからさまな道徳訓などに頼らずにそれを与えるものだ。最後にただ重苦しさだけが残るのでは、何の変哲もない八百頁あまりを骨折って通読するかいがない。その重苦しさの理由は、ドライサー氏が「再配列をもたらす化学作用」の水準、言い換えれば動物の行動の水準を十分に超えていないことにある。悲劇は運命を容れてよい。ギリシア悲劇もそれを容れる。ただし自然主義の意味での運命ではない。この点が混同されると、長い目で見ればドライサー氏よりも傑出した作家、たとえばトマス・ハーディの名声にさえ傷がつきかねない。今日の文学の実に多くを重く覆う、徒労と挫折の空気は、その大半をこの自然主義流の宿命論に負っている。しまいには近年のある詩人のように、何もかも「塵」という同じ源から発するのだと思えてくる。そこから、
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 38
+          end: 54
+          exact: American Tragedy
+      - side: translation
+        kind: emphasis
+        span:
+          start: 36
+          end: 43
+          exact: アメリカの悲劇
+  - id: critic-022
+    section_id: article
+    kind: verse
+    origin: source
+    source_text: 'stream
+
+      The cricket’s cry and Dante’s dream.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '169'
+        pdf_page: 9
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n8/mode/1up
+        source_sequence: 22
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p169-u022
+    translation_ja: '流れ出るのだ、
+
+      こおろぎの声も、ダンテの夢も。'
+    translation_status: reviewed
+  - id: critic-023
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: Anyone who admits reality only in what derives from the dust, whether in a cricket or a Dante, must, from the point of view of the religious or the humanistic realist, be prepared to make substantial sacrifices. In the first place, he must sacrifice the depth and subtlety that arise from the recognition in some form of the duality of man’s nature. For the interest that may arise from the portrayal of the conflict between a law of the spirit and a law of the members, the inordinate interest in sex for its own sake promoted by most of the so-called realists is a rather shabby substitute. A merely naturalistic realism also involves the sacrifice of beauty in almost any sense of that elusive term. Closely related to this sacrifice is the sacrifice of delicacy, elevation, and distinction. The very word realism has come to connote the opposite of these qualities. When we learn, for example, that someone has written a realistic study of a great man, we are sure in advance that he has devoted his main effort to proving that “Plutarch lied.” The more the great man is reduced to the level of commonplace or worse, the more we feel he has been “humanized.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '169'
+        pdf_page: 9
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n8/mode/1up
+        source_sequence: 23
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p169-u023
+    translation_ja: こおろぎであれダンテであれ、塵に由来するものにしか現実を認めない人は、宗教的あるいは人文主義的リアリストの立場から見ると、大きな犠牲を払う覚悟が要る。第一に、人間性の二重性を何らかの形で認めることから生まれる深さと繊細さを捨てなければならない。精神の律法と手足に働く律法との葛藤を描くときに生じうるおもしろさの代わりに、いわゆるリアリストの大半が奨励するのは、性それ自体に向けた過度の興味だが、これはうらぶれた代用品である。単なる自然主義的リアリズムを取れば、あの捉えどころのない言葉「美」の、ほぼいかなる意味においても、美を犠牲にすることになる。この犠牲と密接に結びついているのが、繊細さ、高雅さ、品格の犠牲である。「リアリズム」という言葉そのものが、これらの資質とは正反対のものをほのめかすようになった。たとえば、誰それがある偉人を写実的に研究したと聞くと、私たちはもう、その人の主眼は「プルタルコスは嘘をついた」と証明することにあったと決めてしまう。偉人が凡人の水準、あるいはそれ以下に引き下ろされれば引き下ろされるほど、いよいよ「人間らしく」なったと思うのである。
+    translation_status: reviewed
+  - id: critic-024
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: Mr. Sherwood Anderson has argued ingeniously that, in as much as we ourselves are crude, our literature, if it is not to be unreal and factitious, should be crude likewise. But the writer who hopes to achieve work of importance cannot afford to be too deeply immersed in the atmosphere of the special place and passing moment. Still less can he afford to make us feel, as writers like Mr. Anderson and Mr. Dreiser and Mr. Sinclair Lewis do, that, if there were any lack of vulgarity in what they are depicting they would be capable of supplying the defect from their own abundance. More is involved here than mere loss of distinction. We have come, indeed, to the supreme sacrifice that every writer must make who does not transcend a naturalistic realism. He must forego the hope of the enduring appeal — the hope that every writer worthy of his salt cherishes in some degree. In the absence of humanistic or religious standards, he is prone to confound the real with the welter of the actual, and so to miss what Dr. Johnson terms the “grandeur of generality.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '169'
+        pdf_page: 9
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n8/mode/1up
+        printed_page_end: '170'
+        pdf_page_end: 10
+        source_sequence: 24
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p169-u024
+    translation_ja: シャーウッド・アンダーソン氏は、われわれ自身が粗野なのだから、われわれの文学も、虚飾や作り事にならぬためには同じく粗野でなくてはならないと、巧みに論じた。だが、ものになる仕事をしたい作家は、ある特定の場所、過ぎてゆく一瞬の空気のなかに、あまり深く浸ってはいられない。ましてや、アンダーソン氏やドライサー氏やシンクレア・ルイス氏といった作家のように、描いているものの俗悪さが万一足りないときには、ご自分がお持ちのあり余るほどの俗悪さで不足を補えます、と読者に思わせてはなるまい。ここで失われるのは単なる品格だけではない。自然主義的リアリズムを超えない作家なら誰もがしなくてはならない最大の犠牲に、いまや行き当たった。長く人の心に訴えるという望みを、断念しなければならないのだ。作家という名に値する者なら誰でも、いくらかは胸にしまっている望みである。人文主義的あるいは宗教的な基準がなければ、作家は現実そのものと、目の前の事象の雑然たる集積とを取り違えやすい。そうしてジョンソン博士の言う「普遍性の壮大さ」を逃してしまうのである。
+    translation_status: reviewed
+  - id: critic-025
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: Certain books in the current mode are so taken up with the evanescent surfaces of life that they will survive, if at all, not as literature but as sociological documents. The very language in which they are written will, in a generation or two, require a glossary. So far from imposing an orderly pattern on the raw material of experience, they rather emphasize the lack of pattern. The resulting effect, to borrow a phrase from the late Stephen Crane, who has had a marked influence on the recent movement, is that of a “cluttered incoherency.” As an extreme example of the tendency one may cite Manhattan Transfer by John Dos Passos. In the name of reality, Mr. Dos Passos has perpetrated a literary nightmare. Such a work would seem to have slight value even as a sociological document; unless, indeed, one is prepared to admit that contemporary Manhattan is inhabited chiefly by epileptic Bohemians.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '170'
+        pdf_page: 10
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n9/mode/1up
+        source_sequence: 25
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p170-u025
+    translation_ja: いま流行の本のなかには、移ろいやすい生の表面にばかりかまけて、将来たとえ残るにしても、文学としてではなく社会学の資料として残るしかないものがある。そこに使われている言葉自体、一、二世代もたてば用語集が必要になろう。経験の原材料に整然とした形を与えるどころか、形のないことをことさら強調する。こうして生まれる効果は、近年の運動に大きな影響を与えた故スティーヴン・クレインの表現を借りれば、「ごたごたしてつじつまが合わない」ことだ。ジョン・ドス・パソスの『マンハッタン乗換駅』は、その傾向の極端な一例である。現実の名において、ドス・パソス氏は文学上の悪夢をこしらえてしまった。このような作品は、社会学の資料としてさえ価値がわずかしかないようだ。むろん、今日のマンハッタンの住民の大半はてんかん持ちのボヘミアンだと認める用意があるなら、話は別である。
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 597
+          end: 615
+          exact: Manhattan Transfer
+      - side: translation
+        kind: emphasis
+        span:
+          start: 226
+          end: 235
+          exact: マンハッタン乗換駅
+  - id: critic-026
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: “It is as much a trade,” says La Bruyère, “to make a book as it is to make a clock”; in short, literature is largely a matter of technique. The technique of Manhattan Transfer is as dubious as its underlying philosophy. Neither can be justified save on the assumption that the aim of art is to exaggerate the clutter and incoherency of the mundane spectacle instead of eliciting its deeper meaning. Technique counts for even more in poetry than in prose. It would be possible to base on technical grounds alone a valid protest against the present preposterous overestimate of Walt Whitman. Fundamental questions need, in these very untraditional days, to be critically elucidated with a view to right definition if the poet is not to lack technique or still worse, if he is not, like certain recent practitioners of free verse, to be hagridden by a false technique. It evidently concerns both the form and substance of poetry, whether one define it with Aristotle as the portrayal of representative human action, or whether one define it with Mr. Carl Sandburg as a “mystic, sensuous mathematics of fire, smokestacks, waffles, pansies, people, and purple sunsets.”
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '170'
+        pdf_page: 10
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n9/mode/1up
+        source_sequence: 26
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p170-u026
+    translation_ja: 「本を作るのは」とラ・ブリュイエールは言う。「時計を作るのと同じく職人仕事だ」。要するに、文学の大部分は技法の問題である。『マンハッタン乗換駅』の技法は、その根底にある哲学と同じほど怪しい。どちらも正当化する道は一つだけだ。芸術の目的は、この世の光景から深い意味を引き出すことではなく、そのごたごたや脈絡のなさを誇張することなのだ、と前提するのである。散文にもまして、詩では技法がものをいう。今日ウォルト・ホイットマンに与えられている途方もない過大評価には、技法上の根拠だけからでも正当な異議を立てられるだろう。伝統の力がこれほど衰えた今日、詩人が技法を欠くことのないように、それよりなお悪いことに、最近の一部の自由詩人のように誤った技法に取りつかれないようにするには、何を詩と呼ぶべきかを正しく定めるために、根本の問いを批判的に解き明かす必要がある。アリストテレスとともに詩を、人間に典型的な行為を描くものと定義するか、それともカール・サンドバーグ氏とともに「火、煙突、ワッフル、パンジー、人々、紫の夕焼けをめぐる、神秘的で官能的な数学」と定義するか。どちらを採るかは明らかに、詩の形式にも内容にもかかわる。
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 157
+          end: 175
+          exact: Manhattan Transfer
+      - side: translation
+        kind: emphasis
+        span:
+          start: 62
+          end: 71
+          exact: マンハッタン乗換駅
+  - id: critic-027
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: 'There is no doubt much in the America of to-day that suggests a jazzy impressionism. Still our naturalistic deliquescence has probably not gone so far as one might infer from poetry like that of Mr. Sandburg or fiction like that of Mr. Dos Passos. The public response to some of the realistic novels has been considerable: allowance must be made however for the succès de scandale, also for the skill attained by the modern publisher in the art of merchandising. The reputation of certain books one might mention may be regarded as a triumph of “creative” advertising. What has been created is a mirage of masterpieces where no masterpieces are. It is well also to remember in regard to some of the works that have been most discussed that, so far from being an authentic reflection of the American scene, they are rather a belated echo of certain European movements. For it is as certain that in our literary and artistic modes we follow Europe — usually at an interval of from five to forty years — as it is that we lead Europe in our bathtubs and sanitary plumbing. Any one who resided in Paris in the nineties and later in America, will, as I can testify from personal experience, have the sense of having lived through the same literary fads twice. Mr. Dreiser reminds one of Zola and his school. The technique of Mr. Dos Passos recalls that of the Goncourts. Our experimenters in free verse have followed in the wake not merely of Walt Whitman but of the French symbolists, and so on.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '170'
+        pdf_page: 10
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n9/mode/1up
+        printed_page_end: '171'
+        pdf_page_end: 11
+        source_sequence: 27
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p170-u027
+    translation_ja: むろん今日のアメリカには、ジャズめいた印象主義を思わせるものが数多くある。それでも、サンドバーグ氏の詩やドス・パソス氏の小説から受ける印象ほどには、わが国はまだ自然主義のうちに溶け崩れてはいないだろう。一部の写実小説が世間にかなりの反響を呼んだのは確かだ。しかし、物議を醸したための人気は割り引かねばならないし、現代の出版社が商品を売る術に習熟したことも勘定に入れねばならない。名を挙げてもよい何冊かが名声を得たのは、「創造的」広告の勝利といってよい。それが創造したのは、傑作のないところに立った傑作の蜃気楼である。もっとも話題になった作品のいくつかについては、それがアメリカの光景を如実に映しているどころか、むしろヨーロッパのある種の運動が遅れてこだましたものだということも覚えておくとよい。われわれは浴槽や衛生配管設備ではヨーロッパの先を行くが、文学や芸術の流行では、ふつう五年から四十年遅れで、ヨーロッパのあとをついてゆく。それは同じくらい確かなことだ。一八九〇年代にパリに住み、その後アメリカで暮らした者なら、同じ文壇の流行を二度生きた気がするだろう。これは私自身の経験から証言できる。ドライサー氏といえばゾラとその一派を思い出す。ドス・パソス氏の手法はゴンクール兄弟を思わせる。わが自由詩の実験家があとを追ったのはホイットマンだけでなくフランス象徴派でもあった。以下同様である。
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 362
+          end: 380
+          exact: succès de scandale
+      - side: translation
+        kind: emphasis
+        span:
+          start: 132
+          end: 143
+          exact: 物議を醸したための人気
+  - id: critic-028
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: 'We shall presently begin to hear of certain new developments in French literature and critical thought that point, though indecisively as yet, to a radical departure from what has been the main current since the eighteenth century and in some respects since the Renaissance. It is well that we should become familiar with the writers who reveal in different ways this latest trend, — notably with Maritain, Maurras, Lasserre, Seillière, and Benda; for they give evidence of a quality of cerebration that is rare in our own literati. At the same time we should not adopt with our usual docility the total outlook of any of these writers: for no one of them has worked out a point of view exactly adapted to our requirements. In general, it is not fitting that a great nation at the very height of its power should go on indefinitely trailing after Europe. It is time for us to initiate something of our own. This does not mean that we should proceed forthwith to inbreed our own “originality.” It means almost the exact opposite. The most original thing one could do nowadays would be to question the whole theory of originality as mere temperamental overflow and self-expression that has prevailed from the “geniuses” of the eighteenth century down to one of our youthful and very minor bards who aspires to “spill his bright illimitable soul.”'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '171'
+        pdf_page: 11
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n10/mode/1up
+        source_sequence: 28
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p171-u028
+    translation_ja: じきにわれわれの耳にも、フランスの文学と批評思想に起きつつある新しい展開が聞こえ始めるだろう。まだはっきりとは定まっていないが、それは、十八世紀以来、ある点ではルネサンス以来の主流から根本的に離れる方向を指している。この新たな傾向をそれぞれ異なる仕方で示している作家たち、とくにマリタン、モーラス、ラセール、セイエール、バンダの著作には親しんでおくとよい。彼らはわれわれ自身の文人にはまれな思考の質を示しているからだ。だが同時に、その誰についても、その人のものの見方を丸ごと、いつものように素直にのみこんではいけない。誰一人として、われわれの必要にぴたりと合った立場を考え出したわけではないのだ。総じて、国力の絶頂にある大国が、いつまでもヨーロッパの後塵を拝しているのはふさわしくない。そろそろわれわれ自身が何かを始めてもよい時である。だからといって、いますぐ身内同士でわが国独自の「独創性」を繁殖させよう、というのではない。意味するところは、ほとんどその正反対だ。十八世紀の「天才」たち以来、「輝かしい、限りないわが魂をぶちまけ」たがっている、わが国の若くてごく末流の詩人にいたるまで、独創性とはただ気質があふれ出ることであり自己表現である、という学説が通用してきた。今日、人がなしうるもっとも独創的なことは、この学説を根こそぎ疑ってみることだろう。
+    translation_status: reviewed
+  - id: critic-029
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: 'A genuinely critical survey would make manifest that the unsatisfactoriness of our creative effort is due to a lack of the standards that culture alone can supply. Our cultural crudity and insignificance can be traced in turn to the inadequacy of our education, especially our higher education. Mr. Mencken’s attack on the “professors” is therefore largely justified; for if the professors were performing their function properly Mr. Mencken himself would not be possible. One must add in common justice that the professors themselves, or at least some of them, are becoming aware that all is not well with existing conditions. One could not ask anything more perspicacious than the following paragraph from a recent report of Committee G to the American Association of University Professors:'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '171'
+        pdf_page: 11
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n10/mode/1up
+        printed_page_end: '172'
+        pdf_page_end: 12
+        source_sequence: 29
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p171-u029
+    translation_ja: 真に批判的な眼で見渡せば、われわれの創作が物足りないのは、教養だけが与えうる基準が欠けているためだとはっきりわかるだろう。では、われわれの文化はなぜ粗削りで、さほどのものを生み出せずにいるのか。その原因をたどれば、教育、とりわけ高等教育の不備に行き着く。だからメンケン氏の「教授連」攻撃にはかなりの根拠がある。教授たちが本来の機能を果たしていれば、そもそもメンケン氏自身のような存在はありえなかっただろうからだ。もっとも、公平を期して言い添えれば、教授たち自身、少なくともそのうちの幾人かは、現状がすべてうまくいっているわけではないと気づき始めた。Ｇ委員会がアメリカ大学教授協会に提出した最近の報告から引く次の一節など、これ以上は求めようもないほど眼が利いている。
+    translation_status: reviewed
+  - id: critic-030
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: American education has suffered from the domination, conscious or unconscious, direct or indirect, of political and sentimental, as well as educational, theories that are demonstrably false. If the views of some men are to prevail the intellectual life of the country is doomed; everybody except the sheer idiot is to go to college and pursue chiefly sociology, nature study, child study, and community service — and we shall have a society unique only in its mediocrity, ignorance and vulgarity. It will not do to dismiss lightly even so extreme a view as this; it is too indicative. Such influences are very strong, their pressure is constant; and if education has largely failed in America it has been due primarily to them.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '172'
+        pdf_page: 12
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n11/mode/1up
+        source_sequence: 30
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p172-u030
+    translation_ja: アメリカの教育は、誤りであることを立証できる諸説に、意識するにせよしないにせよ、直接にも間接にも支配されてきたために損なわれてきた。教育上の説ばかりか、政治や感傷に発する説にも支配されてきたのである。一部の人々の見解が優勢になれば、この国の知的生活の命運は尽きる。まったくの愚か者でないかぎり誰もが大学に進み、おもに社会学、自然観察、児童研究、地域奉仕に取り組むことになり、われわれは凡庸、無知、俗悪の三つでだけ他に類を見ない社会をもつに至るだろう。これほど極端な考えでも軽々しく片づけるわけにはいかない。何が進行しているのか、あまりによく物語っているからである。こうした影響力はきわめて強く、その圧力は絶えない。アメリカの教育が大幅に失敗したとすれば、それはおもにこうした力のせいであった。
+    translation_status: reviewed
+    attributions:
+      - voice: quoted_person
+        name_ja: Ｇ委員会
+        name_original: Committee G
+        evidence_ja: 直前の段落に報告の引用であることが明記されている。
+  - id: critic-031
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: 'In short, as a result of the encroachments of an equalitarian democracy, the standards of our higher education have suffered in two distinct particulars: first, as regards the quality of students; second, as regards the quality of the studies these students pursue. The first of these evils is generally recognized. There is even some prospect of remedial measures. Certain institutions, Harvard, for example, without being as yet severely selective, are becoming more critical of the incompetent student. On the other hand, there seems to be less hope than ever of any righting of the second and more serious evil — the failure to distinguish qualitatively between studies. The main drift is still toward what one may term the blanket degree. (Dartmouth, for example, has just merged its bachelor of arts and bachelor of science.) Yet rather than blur certain distinctions it would have been better, one might suppose, to use up all the letters of the alphabet devising new degrees to meet the real or supposed educational needs of the modern man. To bestow the A.B. degree indiscriminately on a student for whom education has meant primarily a specialization in chemistry and on one for whom it has meant primarily an assimilation of the masterpieces of Greek literature is to empty it of any effective meaning. At the present rate, indeed, the time may come when the A.B. will not throw much more light on the cultural quality of its recipient than it would, if, as has been suggested, it were bestowed on every American child at birth.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '172'
+        pdf_page: 12
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n11/mode/1up
+        printed_page_end: '173'
+        pdf_page_end: 13
+        source_sequence: 31
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p172-u031
+    translation_ja: 要するに、平等を絶対視する民主主義が領分を広げた結果、われわれの高等教育の基準は二つの別々な点で損なわれた。第一に学生の質において、第二にその学生が学ぶ学問の質において、である。第一の弊害は広く認められている。いくらか是正の見込みさえある。たとえばハーヴァードなど一部の大学では、まだ厳しく選別するというほどではないにせよ、力の足りない学生を見る目が厳しくなりつつある。ところが第二の、しかもいっそう重大な弊害、すなわち学ぶ内容の質の違いを見分けないことが是正される見込みは、かつてなく薄いらしい。主流はやはり、いわば一律学位の方に向いている。（たとえばダートマスはこのほど、文学士と理学士を統合した。）しかし、ある種の区別をぼかすくらいなら、現代人に本当に必要な、あるいは必要だと思われている教育の数々に応じた新学位を考え、アルファベットを端から端まで使い切った方がよかったのではないか。ある学生にとって教育は何より化学を専攻することであり、別の学生にとっては何よりギリシア文学の傑作を自分のものとすることだった。その両者に区別なく文学士（Ａ・Ｂ）の学位を授けるのは、その学位から実質的な意味をことごとく奪うことだ。この調子では、今日すでに提案している人がいるように、アメリカに生まれた子供に一律、生まれたその場で文学士を授けたとしても、当人の教養のほどを知る手がかりとしては現実の学位と大差なし、という時代が来るかもしれない。
+    translation_status: reviewed
+  - id: critic-032
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: It goes without saying that those who have been lowering and confusing educational standards have been profuse in their professions of “service.” A critical examination, not merely of American education but of American life at the present time will almost necessarily hinge on this term. The attitude of the Socratic critic toward it is not to be confounded with that of Mr. Mencken and the “hard-boiled” contingent. “When a gang of real estate agents,” says Mr. Mencken, “bond salesmen, and automobile dealers gets together to sob for Service, it takes no Freudian to surmise that someone is about to be swindled.” But if one entertain doubts about this current American gospel, why waste one’s ammunition on any such small fry? Other and more exalted personages than the members of the Rotary Club at Zenith have, in Mr. Sinclair Lewis’s elegant phrase, been “yipping for Service.” If one is to deal with this idea of service Socratically, one needs to consider it in its relation to the two figures who have rightly been taken to be the most representative in our cultural background — Benjamin Franklin and Jonathan Edwards. Franklin’s idea of service is already humanitarian. Edward’s idea is still traditionally Christian — service not of man but of God. What Franklin stood for is flourishing prodigiously at the present moment, so much so that he may perhaps be defined in his chief line of influence as the great superrotarian. What Edwards stood for is, on the other hand, largely obsolete or survives only in the form of habits, which, lacking doctrinal support, are steadily declining along with the whole Puritan culture.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '173'
+        pdf_page: 13
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n12/mode/1up
+        source_sequence: 32
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p173-u032
+    translation_ja: 言うまでもなく、教育の基準を引き下げ、混乱させてきた人たちほど、惜しげもなく「奉仕」を口にしてきた。今日アメリカの教育を、そればかりかアメリカの生活を批判的に吟味しようとすれば、ほとんど必ずこの言葉が要になる。ソクラテスに倣う批評家がこれに向ける態度を、メンケン氏や「ハードボイルド」派の態度と混同してはならない。「一団の不動産屋が」と氏は言う。「債券のセールスマンや自動車屋と寄り集まって、涙声で〈奉仕〉を唱えだしたら、べつにフロイト派でなくたって、誰かがこれから騙されると察しはつく」。だが、この今日のアメリカの福音に疑念があるのなら、どうしてそんな小物を相手に弾を無駄にするのだ。ゼニス市のロータリークラブ会員ばかりではない、もっと偉い人々も、シンクレア・ルイス氏の雅語を拝借すれば、「奉仕、奉仕とキャンキャン吠え」てきたのだ。この奉仕の観念をソクラテス流に扱うのであれば、わが国の文化的な成り立ちをもっともよく代表する人物として、当然のことながら挙げられてきた二人、ベンジャミン・フランクリンとジョナサン・エドワーズとの関係において考える必要がある。フランクリンの奉仕の観念はすでに人道主義的である。エドワーズのそれはなお伝統的なキリスト教のもので、人間ではなく神への奉仕である。フランクリンが掲げたものはいま恐ろしく栄えていて、影響の及んだ主な方向から言えば、彼は偉大な「スーパー・ロータリアン」とでも定義してよいほどだ。一方、エドワーズが掲げたものは、大半はすでに廃れ、なお生きているとしても習慣としてだけで、その習慣も、教義の支えを失い、清教徒文化全体とともに衰え続けている。
+    translation_status: reviewed
+  - id: critic-033
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: Intermediary types are possible. One may in one’s character reflect the Puritan background and at the same time in one’s idea of service derive rather from Franklin. Precisely that combination is found in the most influential of our recent educational leaders — the late President Eliot. A legitimate admiration for his personal qualities should not interfere with the keenest critical scrutiny of his views about education, for the two things stand in no necessary connection. Practically this means to scrutinize the humanitarian idealism that he probably did more than any other man of his generation to promote. In this respect most of the heads of our institutions of learning have been and still are understudies of President Eliot.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '173'
+        pdf_page: 13
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n12/mode/1up
+        printed_page_end: '174'
+        pdf_page_end: 14
+        source_sequence: 33
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p173-u033
+    translation_ja: この二つの中間にも型はありうる。気質には清教徒の伝統が息づいていても、奉仕の考え方ではむしろフランクリンの流れをくむ人もいる。近年の教育界でもっとも影響力のあった指導者、故エリオット総長に見いだされるのが、まさにその取り合わせである。その人格にもっともな敬意を抱いているからといって、その教育観をこれ以上ないほど鋭く吟味するのを遠慮してはならない。この二つには必然的な関係がないからだ。実際に吟味するべきなのは、人道主義的理想主義である。同じ世代の誰にもましてその普及に力を尽くしたのは、おそらく彼だった。この点にかけては、わが国の教育機関の長の大半は、以前もいまも、エリオット総長の代役にすぎない。
+    translation_status: reviewed
+  - id: critic-034
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: In an address on the occasion of his ninetieth birthday President Eliot warned his hearers against introspection, lest it divert them from a whole-hearted devotion to service. Between this attitude and a religious or humanistic attitude there is a clash of first principles. Both humanism and religion require introspection as a prerequisite of the inner life and its appropriate activity. With the disappearance of this activity what is left is the outer activity of the utilitarian, and this leads straight to the one-sided cult of material efficiency and finally to the standardization that is, according to nearly all foreign critics and many of our own, a chief American danger. We cannot return to the introspection of the Puritan. We shudder at the theology an Edwards would impose as the condition of his “divine and supernatural light.” Yet it does not follow, as I have already suggested, that we should reject the inner life itself along with this theology. One may recognize innumerable incidental advantages in the gospel of service and yet harbor an uneasy suspicion withal that in the passage from the older religion to the modern humanitarian dispensation something vital has disappeared, something of which neither the outer working of the utilitarian nor again the expansive sympathy of the sentimentalist can offer an equivalent.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '174'
+        pdf_page: 14
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n13/mode/1up
+        source_sequence: 34
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p174-u034
+    translation_ja: 九十歳の誕生日を記念する演説で、エリオット総長は聴衆に内省を戒めた。ひたむきに奉仕に打ち込む妨げになりかねないからである。この態度と、宗教的あるいは人文主義的な態度とのあいだには、第一原理における衝突がある。人文主義も宗教も、内面の生活と、それにふさわしい活動の前提として内省を必要とする。この活動が消え去ってあとに残るのは、功利主義者の外に向かう活動である。そこからまっすぐに行き着く先は、物質的効率だけを尊ぶ信仰であり、ついには画一化である。外国の批評家のほとんどと、わが国の批評家の多くが、アメリカの主要な危険とみなすあの画一化だ。われわれは清教徒の内省に戻るわけにはいかない。エドワーズのような人が「神から来る超自然の光」の条件として課そうとする神学には身震いがする。しかし、すでに示唆したように、だからといってこの神学もろとも内面の生活そのものを退けるべきだということにはならない。奉仕の福音が副次的に生んだ数かぎりない利点を認め、なお同時に、一抹の不安を覚えてもよい。昔の宗教から人道主義の新しい秩序へ移ってくるあいだに、何か肝要なものが消えたのではないか。功利主義者の外に向けた働きも、感傷主義者のどこまでも広がる同情も、それに代わるものを差し出せはしないのではないか、と。
+    translation_status: reviewed
+  - id: critic-035
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: 'The problem of the inner life is very much bound up with two other problems that are now pressing for solution in our higher education and have as yet found none: the problem of the specialist and the problem of leisure. The man of leisure is engaged in an inner and specifically human form of activity, a form that is, according to Aristotle, needful if he is to compass the end of ends — his own happiness. The question is whether one should consent like the specialist to forego this activity and to live partially and as a mere instrument for the attainment of some outer end — even though this end be the progress of humanity. We are beginning to hear a great deal nowadays about the “menace” of leisure. It has been estimated that with the perfecting of mechanical devices the man of the future will be able to satisfy his material wants by working not more than four hours a day. It is vain to anticipate that the rank and file will use this release from outer activity intelligently unless the leaders, notably those in high academic station, show the way. The notion of true leisure is the ultimate source of the standards of any education that deserves to be called liberal. When even a few of our college and university presidents show that they are thinking to some purpose on the nature of leisure it will be time enough to talk of “America’s coming of age.”'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '174'
+        pdf_page: 14
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n13/mode/1up
+        printed_page_end: '175'
+        pdf_page_end: 15
+        source_sequence: 35
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p174-u035
+    translation_ja: 内面の生活の問題は、いま高等教育に解決を迫りながら、いまだ解決を見ない二つの問題と深く結びついている。専門家の問題と、余暇の問題だ。余暇をもつ人は、内に向かう、人間に固有の活動に従事する。アリストテレスによれば、究極の目的、つまり自らの幸福に達するのに必要なのは、この形の活動である。問題は、専門家のようにこの活動を断念し、人間としての可能性の一部だけを生き、外にある何らかの目的を達するための道具に甘んじることをよしとするかどうかだ。たとえその目的が人類の進歩であるとしても、である。近頃、余暇の「脅威」なるものが盛んに語られだした。機械の改良が進めば、未来の人間は一日四時間以内の労働で物質的欲求を満たせるという試算もある。だが指導する立場の人々、とくに学界の上に立つ人々が範を示さないかぎり、一般の人々が、外に向かう活動から解放された時間を賢く使うようになると期待してもむだだ。真の余暇とは何かという考えは、自由人のための教養教育と呼ぶに値するあらゆる教育が、その基準を汲み取る究極の源である。わが国のカレッジや大学の学長のほんの幾人かでも、余暇の本質について意味のある考えをめぐらせていると示すようになったときに初めて、「アメリカの成人」を語っても遅くはない。
+    translation_status: reviewed
+  - id: critic-036
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: As it is, our institutions of learning seem to be becoming more and more hotbeds of “idealism.” Their failure, on the whole, to achieve standards as something quite distinct from ideals on the one hand, and standardization on the other, may prove a fact of sinister import for the future of American civilization. The warfare that is being waged at the present time by Mr. Sinclair Lewis and others against a standardized Philistinism continues in the main the protest that has been made for several generations past by the temperamentalists, hard or soft, against the mechanizing of life by the utilitarian. This protest has been, and is likely to continue to be, ineffectual. The fruitful opposite of the standardized Philistine is not the Bohemian, nor again the hard temperamentalist or superman, as Mr. Mencken conceives him, but the man of leisure. Leisure involves an inner effort with reference to standards that is opposed to the sheer expansion of temperament, as it is to every other form of sheer expansion.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '175'
+        pdf_page: 15
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n14/mode/1up
+        source_sequence: 36
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p175-u036
+    translation_ja: 現状では、わが国の教育機関はますます「理想主義」の温床になっているようだ。総じてこうした教育機関は、理想を掲げることとも、何もかもを画一化することとも違う、価値判断の基準を打ち立てられずにいる。これはアメリカ文明の将来にとって不吉な意味を帯びる事実かもしれない。シンクレア・ルイス氏らが今日、型にはまった教養のなさを相手に繰り広げている戦いは、大筋では、功利主義者が生活を機械化するのに対して、硬派たると軟派たるとを問わず気質本位の人々が過去何世代にもわたって行ってきた抗議の続きである。その抗議はこれまでも空振りに終わり、おそらく今後も空振りだろう。画一化された俗物に対して実りある対極をなすのは、ボヘミアンではない。メンケン氏の思い描くような気質本位の硬骨漢、すなわち超人でもない。それは余暇をもつ人である。余暇には、基準を見すえて内面で努めることが伴う。その努力は、気質を野放図に膨らませることに反するのと同じく、どんな形であれ、ただ膨らむばかりのことすべてに反する。
+    translation_status: reviewed
+  - id: critic-037
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: Perhaps a reason why the standards of the humanist are less popular in this country than the ideals of the humanitarian is that these standards set bounds to the acquisitive life; whereas it seems possible to combine a perfect idealism with an orgy of unrestricted commercialism. It is well for us to try to realize how we appear to others in this matter. Our growing unpopularity abroad is due no doubt in part to envy of our material success, but it also arises from the proneness of the rest of the world to judge us, not by the way we feel about ourselves, but by our actual performance. If we are in our own eyes a nation of idealists, we are, according to our most recent French critic, M. André Siegfried,* a “nation of Pharisees.” The European, M. Siegfried would have us believe, still has a concern for the higher values of civilization, whereas the American is prepared to sacrifice these values ruthlessly to mass production and material efficiency.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '175'
+        pdf_page: 15
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n14/mode/1up
+        source_sequence: 37
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p175-u037
+    translation_ja: この国で人文主義者の基準が人道主義者の理想ほど人気がないのは、おそらく一つには、前者が富の獲得をめざす生き方に限界を設けるからだろう。ところが、申し分のない理想主義と、とどまるところを知らない商業主義の狂宴とは、どうやら両立できるらしい。この点でわれわれがよその国の人々の目にどう映るのか、考えてみるとよい。外国でのわれわれの評判が落ちてきたのは、たしかに一部には、われわれの物質的な成功への嫉妬のせいだろう。しかしまた、世界の他の人々には、われわれが自分たち自身についてどう感じているかではなく、現に何をしたかでわれわれを評価する傾きがあるからでもある。自分の目には理想主義者の国民と映るわれわれだが、最近フランスからわれわれを批評したアンドレ・ジークフリード氏*に言わせれば、「パリサイ人の国民」だという。同氏の言い分では、ヨーロッパ人は文明のより高い価値をなお気にかけているのに、アメリカ人は大量生産と物質的効率のためなら、それらの価値を容赦なく犠牲にする用意がある。
+    translation_status: reviewed
+  - id: critic-038
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: It is easy to detect under this assumption the latest form of a “certain condescension in foreigners.” The breakdown of cultural standards is European as well as American. It is not clear that M. Siegfried himself has an adequate notion of the form of effort that can alone serve as a counterpoise to the one-sided activity of the utilitarian. His assertion that Europe, appalled at the American excess of standardization, is inclined to turn from Henry Ford to Gandhi is more picturesque than convincing. At the same time his anatomy of our favorite ideal of service is not without interest. This ideal opposes no effective barrier to our expansiveness. An unchecked expansiveness on the national scale is always imperialistic. Among the ingredients of a possible American imperialism M. Siegfried enumerates the American’s “great self-satisfaction, his rather brutal sense of his own interests, and the consciousness, still more dangerous, of his ‘duties’ towards humanity.” M. Siegfried admits however that our imperialism is likely to be of a new and subtle essence, not concerned primarily with territorial aggrandizement.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '175'
+        pdf_page: 15
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n14/mode/1up
+        printed_page_end: '176'
+        pdf_page_end: 16
+        source_sequence: 39
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p175-u038
+    translation_ja: この前提の底に、あの「外国人のどことなく人を見下す態度」の最新版を見つけるのはたやすい。教養の基準が崩れたのはヨーロッパでもアメリカでも同じことだ。功利主義者の一面的な活動に対抗し、均衡を取り戻すにはどんな努力が要るのか。それをジークフリード氏自身が十分に理解しているかは、はっきりしない。アメリカの度を越した画一化におののいたヨーロッパは、ヘンリー・フォードからガンディーへと向き直ろうとしていると氏は言うが、なるほど絵にはなっても説得力は乏しい。しかし、われわれの好んで掲げる奉仕という理想を氏が腑分けしたくだりには、なお興味をそそるものがある。この理想は、われわれの膨張への欲求に有効な歯止めを何一つかけない。歯止めのない膨張が国家の規模で起これば、それはつねに帝国主義的である。やがて生じうるアメリカ帝国主義の構成要素として、ジークフリード氏はアメリカ人の「途方もない自己満足、自分の利益に対するいささか粗暴な感覚、そしていっそう危険な、人類に対して負っているというわが『義務』の自覚」を列挙している。もっとも氏も、わが国の帝国主義はおそらく新しい捉えにくい性質のもので、領土の拡張を第一に狙うものではなかろうと認めている。
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 901
+          end: 974
+          exact: the consciousness, still more dangerous, of his ‘duties’ towards humanity
+      - side: translation
+        kind: emphasis
+        span:
+          start: 415
+          end: 446
+          exact: いっそう危険な、人類に対して負っているというわが『義務』の自覚
+  - id: critic-039
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: A proper discussion of Mr. Siegfried’s position as well as of other issues I have been raising would transcend the limits of an article. My end has been accomplished if I have justified in some measure the statement with which I started as to the importance of cultivating a general critical intelligence. James Russell Lowell’s dictum that before having an American literature we must have an American criticism was never truer than it is to-day. The obvious reply to those who call for more creation and less criticism is that one needs to be critical above all in examining what now passes for creation. A scrutiny of this kind would, I have tried to show, extend beyond the bounds of literature to various aspects of our national life and would converge finally on our higher education.
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '176'
+        pdf_page: 16
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n15/mode/1up
+        source_sequence: 40
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p176-u039
+    translation_ja: ジークフリード氏の立場についても、これまで私が提起してきた他の諸問題についても、きちんと論じるには一篇の雑誌論文の枠を超える。出発点で述べた、広く物事を見分ける批判的知性を養うことの重要さに、いくらかでも根拠を与えられたなら、私の目的は果たされた。アメリカの文学をもつ前に、われわれはアメリカの批評をもたねばならない、というジェイムズ・ラッセル・ローウェルの言葉が、今日ほど真実であったことはない。もっと創作を、批評はほどほどに、という人々への答えは明白だ。何よりもまず、いま創作としてまかり通っているものを吟味するときこそ、批判的でなければならない。この種の吟味は文学の領域を越え、国民生活のさまざまな面に及び、最終的にはわれわれの高等教育に焦点を結ぶはずだ。そのことを私は示そうとしてきた。
+    translation_status: reviewed
+  - id: critic-040
+    section_id: article
+    kind: paragraph
+    origin: source
+    source_text: 'We cannot afford to accept as a substitute for this true criticism the self-expression of Mr. Mencken and his school, unless indeed we are to merit the comment that is, I am told, made on us by South Americans: “They are not a very serious people!” To be sure, the reader may reflect that I am myself a critic, or would-be critic. I can only express the hope that, in my magnifying of the critical function, I do not offer too close a parallel to the dancing-master in Molière who averred, it will be remembered, that “all the mistakes of men, the fatal reverses that fill the world’s annals, the shortcomings of statesmen, and the blunders of great captains arise from not knowing how to dance.”'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '176'
+        pdf_page: 16
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n15/mode/1up
+        source_sequence: 41
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p176-u040
+    translation_ja: この真の批評の代わりに、メンケン氏とその一派の自己表現を受け入れるわけにはいかない。そんな代用品でよしとすれば、南アメリカの人たちがわれわれを評して口にすると伝え聞く「あの連中はあまり物事をまじめに考える国民じゃないね！」という言葉が、本当に当たることになる。むろん読者は、お前自身が批評家、あるいは批評家になりたい人間ではないか、と思われるだろう。批評の役割をこれほど持ち上げた私としては、ただ、モリエールの芝居の舞踊の先生とあまりにそっくりなことをしていなければよいが、と願うしかない。ご記憶だろうが、あの先生はこう断言する。「人間のあらゆる過ち、世界の史書を埋める命取りの敗北、政治家の失策、名将のへま、そのすべては踊り方を知らぬことから起こるのです」。
+    translation_status: reviewed
+  - id: critic-041
+    section_id: article
+    kind: note_body
+    origin: source
+    source_text: '* See his volume Les États-Unis d’aujourd’hui (1927) translated under the title America Comes of Age.'
+    source_languages:
+      - en
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '175'
+        pdf_page: 15
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n14/mode/1up
+        source_sequence: 38
+    source_alignment:
+      - source_id: forum-1928-02
+        original_unit_id: forum-p175-u041
+    translation_ja: '* 氏の著書『今日のアメリカ合衆国』（Les États-Unis d’aujourd’hui、一九二七年）を参照。英訳の題は America Comes of Age（『アメリカの成人』）である。'
+    translation_status: reviewed
+    annotations:
+      - side: source
+        kind: emphasis
+        span:
+          start: 17
+          end: 45
+          exact: Les États-Unis d’aujourd’hui
+      - side: translation
+        kind: emphasis
+        span:
+          start: 7
+          end: 17
+          exact: 今日のアメリカ合衆国
+      - side: source
+        kind: emphasis
+        span:
+          start: 80
+          end: 100
+          exact: America Comes of Age
+      - side: translation
+        kind: emphasis
+        span:
+          start: 86
+          end: 93
+          exact: アメリカの成人
+notes:
+  - id: siegfried-note
+    origin: author
+    label: '*'
+    form: footnote
+    contributor_id: irving-babbitt
+    source_locations:
+      - source_id: forum-1928-02
+        precision: page
+        printed_page: '175'
+        pdf_page: 15
+        url: https://archive.org/details/sim_forum-and-century_1928-02_79_2/page/n14/mode/1up
+    body:
+      - segment_id: critic-041
+references:
+  - id: siegfried-reference
+    kind: note
+    origin: source
+    from:
+      segment_id: critic-037
+      source_span:
+        start: 712
+        end: 713
+        exact: '*'
+      translation_span:
+        start: 332
+        end: 333
+        exact: '*'
+    to:
+      type: note
+      id: siegfried-note
+    status: verified
+groups:
+  - id: committee-g-quotation
+    kind: quotation
+    members:
+      - segment_id: critic-030
+    separator: ''
+workflow:
+  stage: ready
+  full_review:
+    status: complete
+    completed_at: '2026-11-29T00:28:52Z'
+    reviewed_by: Dot Astra 6.2 Ultra（校閲担当、翻訳担当者と独立）
+    content_sha256: 4d9db24dd1541a7cf60101e4588b5d14124ee047d27a3717ebcd2fe1e06ba061
+provenance:
+  normalization_ja: 初出誌の頁画像をもとに、OCRの誤読と欄外の汚れを除去した。行末の分綴はつなぎ、段落は保存。詩の引用は二行のまま、誌面で字下げした報告書の引用は独立段落とする。原注は末尾にまとめ、本文のアステリスクから対応づけた。
