@@ -1,0 +1,724 @@
+{
+  "schema": "baker-figure-handoff/1",
+  "book": {
+    "author": "George Pierce Baker",
+    "title": "Dramatic Technique",
+    "published": 1919,
+    "publisher": "Houghton Mifflin Company",
+    "print_source": "Boston Public Library / Internet Archive",
+    "print_url": "https://archive.org/details/dramatictechniqu00bake",
+    "text_source": "Project Gutenberg #36580",
+    "text_url": "https://www.gutenberg.org/ebooks/36580"
+  },
+  "items": [
+    {
+      "figure_id": "dt-c09-figure-01",
+      "number": 1,
+      "section_id": "dt-c09",
+      "anchor_segment_id": "dt-c09-a-03-007",
+      "placement": "after_segment",
+      "placement_segment_id": "dt-c09-a-03-007",
+      "caption_ja": "『マレトロワ卿の扉』：通りまで描き込んだ最初の舞台配置",
+      "source_locus": {
+        "printed_page": 435,
+        "first_edition_page_url": "https://archive.org/details/dramatictechniqu00bake/page/435/mode/1up",
+        "project_gutenberg_line": 18027,
+        "project_gutenberg_xpath": "/html/body/div[211]/img",
+        "project_gutenberg_html_src": "images/img444.jpg",
+        "anchor_source_locations": [
+          {
+            "source_id": "pg-36580-2011",
+            "precision": "line",
+            "line_start": 18027,
+            "line_end": 18027
+          },
+          {
+            "source_id": "pg-36580-html",
+            "precision": "block",
+            "xpath": "/html/body/div[211]/img"
+          },
+          {
+            "source_id": "houghton-mifflin-1919",
+            "precision": "page",
+            "printed_page": "435",
+            "url": "https://archive.org/details/dramatictechniqu00bake/page/435/mode/1up"
+          }
+        ]
+      },
+      "media": {
+        "work_relative_path": "baker-c09-figure-witnesses/pg-img444.jpg",
+        "adopted_bytes_unchanged": true,
+        "mime_type": "image/jpeg",
+        "paper_witness_work_relative_path": "baker-c09-figure-witnesses/paper-435.jpg",
+        "width_px": 800,
+        "height_px": 457,
+        "sha256": "852de014e24bdedda096e091bcced5841b52718ea7241912af303f9751089f01",
+        "byte_count": 38044,
+        "paper_witness": {
+          "width_px": 2199,
+          "height_px": 3745,
+          "sha256": "5a8d7e8472a95444033b392ab163fcbd0a9baa5bbbeaae14b777382d42b79b69",
+          "byte_count": 455450
+        },
+        "paper_witness_image_url": "https://archive.org/download/dramatictechniqu00bake/page/435/scale/2"
+      },
+      "alt_ja": "平面図。広間の奥に礼拝堂と大暖炉、右手に兵士の控え場所。図の手前を横切る通りが、右側で奥へ延びて家並みと石畳に面する。",
+      "orientation_note_ja": "ベイカー初版では横向きに掲載。採用するPG画像は字が読める向きで、上が舞台奥、下が客席側。左右の反転はしていない。「図の左・右」は画像面の左右を指す。",
+      "diagram_explanation_ja": "黒い実線で壁、家並み、平面の輪郭を描き、線の切れ目に戸口・出入口を記す。矢印は時計や椅子などを指す。手前の弧状の破線は舞台前縁を表すように見えるが、図に脚光などの特定の設備名はない。",
+      "legend": [
+        {
+          "en": "Chapel",
+          "ja": "礼拝堂",
+          "position_ja": "図の左奥",
+          "count": 1
+        },
+        {
+          "en": "Altar",
+          "ja": "祭壇",
+          "position_ja": "礼拝堂の奥",
+          "count": 1
+        },
+        {
+          "en": "Door",
+          "ja": "扉",
+          "position_ja": "礼拝堂の左右の二口と広間左の壁",
+          "count": 3
+        },
+        {
+          "en": "Tall Clock",
+          "ja": "背の高い置き時計",
+          "position_ja": "礼拝堂の下方、矢印先",
+          "count": 1
+        },
+        {
+          "en": "Huge Fireplace",
+          "ja": "大暖炉",
+          "position_ja": "広間の奥壁",
+          "count": 1
+        },
+        {
+          "en": "Window",
+          "ja": "窓",
+          "position_ja": "大暖炉の少し右、奥壁の切れ目",
+          "count": 1
+        },
+        {
+          "en": "The Sire’s Chair. No1.",
+          "ja": "領主の椅子（1番）",
+          "position_ja": "大暖炉の右端の円形、矢印先",
+          "count": 1
+        },
+        {
+          "en": "Chair No.2.",
+          "ja": "椅子（2番）",
+          "position_ja": "卓のすぐ奥の円形",
+          "count": 1
+        },
+        {
+          "en": "Table",
+          "ja": "卓",
+          "position_ja": "広間中央より奥",
+          "count": 1
+        },
+        {
+          "en": "Hall",
+          "ja": "広間",
+          "position_ja": "図の左中央の大きな区画",
+          "count": 1
+        },
+        {
+          "en": "The Men-at-Arms",
+          "ja": "武装した兵士たち（控え場所）",
+          "position_ja": "広間の右隣",
+          "count": 1
+        },
+        {
+          "en": "Wall",
+          "ja": "壁",
+          "position_ja": "兵士の区画の左、小さな壁片、通りの左縁に並ぶ長い壁二つ",
+          "count": 4
+        },
+        {
+          "en": "DOOR",
+          "ja": "扉",
+          "position_ja": "兵士の区画の手前、小さな壁片の上",
+          "count": 1
+        },
+        {
+          "en": "DOORWAY",
+          "ja": "出入口",
+          "position_ja": "通りの左縁に並ぶ長い壁の間",
+          "count": 1
+        },
+        {
+          "en": "Doorway",
+          "ja": "出入口",
+          "position_ja": "左手前の戸口、右の縦の家並みに三つ、右手前の横の家並みに二つ",
+          "count": 6
+        },
+        {
+          "en": "Street",
+          "ja": "通り",
+          "position_ja": "手前の通りに二か所、右の縦に伸びる通りに二か所",
+          "count": 4
+        },
+        {
+          "en": "Stone Pavement",
+          "ja": "石畳",
+          "position_ja": "右奥の通りの先",
+          "count": 1
+        },
+        {
+          "en": "Row of Houses",
+          "ja": "家並み",
+          "position_ja": "図の右端、縦に延びる家並み",
+          "count": 1
+        },
+        {
+          "en": "Row Houses",
+          "ja": "家並み",
+          "position_ja": "図の右手前、横に延びる家並み",
+          "count": 1
+        }
+      ],
+      "rights": {
+        "status": "public_domain",
+        "territory": [
+          "JP",
+          "US"
+        ],
+        "laws": [
+          {
+            "label": "U.S. Copyright Office, 17 U.S.C. §§ 304–305",
+            "url": "https://www.copyright.gov/title17/92chap3.html"
+          },
+          {
+            "label": "e-Gov 法令検索：著作権法第51・52・57・58条",
+            "url": "https://laws.e-gov.go.jp/law/345AC0000000048"
+          },
+          {
+            "label": "文化庁：保護期間延長と戦時加算に関するQ&A",
+            "url": "https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html"
+          }
+        ],
+        "reproduction_note_ja": "画像はProject Gutenbergの旧刊線画のデジタル複製。新規作図・左右反転・切り抜きはしない。パブリックドメインの判断はこの旧刊線画自体についてで、Project Gutenbergの商標・配布条件や図版以外の資料に及ばない。",
+        "original_credit": "George Pierce Baker, Dramatic Technique (Houghton Mifflin Company, 1919), p. 435, unsigned diagram; image: Project Gutenberg #36580; checked against Boston Public Library first-edition copy.",
+        "attribution_note_ja": "1919年の米国初版の当該頁で無署名の線画を確認。ベイカーは所収書の著者で、線画の実作図者とは断定しない。",
+        "term_note_ja": "米国1919年刊の無署名図。米国の95年の上限を過ぎ、日本でも無名図の旧公表後50年に該当する戦時加算を考慮しても2018年の延長前に満了。所収著者ベイカーの作図と仮定しても1935年没であり同じ結論。"
+      }
+    },
+    {
+      "figure_id": "dt-c09-figure-02",
+      "number": 2,
+      "section_id": "dt-c09",
+      "anchor_segment_id": "dt-c09-a-03-009",
+      "placement": "after_segment",
+      "placement_segment_id": "dt-c09-a-03-009",
+      "caption_ja": "『マレトロワ卿の扉』：ゴシック風の石造室内",
+      "source_locus": {
+        "printed_page": 436,
+        "first_edition_page_url": "https://archive.org/details/dramatictechniqu00bake/page/436/mode/1up",
+        "project_gutenberg_line": 18047,
+        "project_gutenberg_xpath": "/html/body/div[212]/img",
+        "project_gutenberg_html_src": "images/img445.jpg",
+        "anchor_source_locations": [
+          {
+            "source_id": "pg-36580-2011",
+            "precision": "line",
+            "line_start": 18047,
+            "line_end": 18053
+          },
+          {
+            "source_id": "pg-36580-html",
+            "precision": "block",
+            "xpath": "/html/body/div[212]/img"
+          },
+          {
+            "source_id": "houghton-mifflin-1919",
+            "precision": "page",
+            "printed_page": "436",
+            "url": "https://archive.org/details/dramatictechniqu00bake/page/436/mode/1up"
+          }
+        ]
+      },
+      "media": {
+        "work_relative_path": "baker-c09-figure-witnesses/pg-img445.jpg",
+        "adopted_bytes_unchanged": true,
+        "mime_type": "image/jpeg",
+        "paper_witness_work_relative_path": "baker-c09-figure-witnesses/paper-436.jpg",
+        "width_px": 800,
+        "height_px": 416,
+        "sha256": "6f5ff9d62b4a89353b748d008641a721641461565705963bbbf2ab16618d45f5",
+        "byte_count": 26582,
+        "paper_witness": {
+          "width_px": 2199,
+          "height_px": 3745,
+          "sha256": "cbfc756e0f181b261aeed9fa88fae2cd69967dc0107d4396e49f1bfd00b1fd6f",
+          "byte_count": 662741
+        },
+        "paper_witness_image_url": "https://archive.org/download/dramatictechniqu00bake/page/436/scale/2"
+      },
+      "alt_ja": "平面図。中央奥の扉の向こうに礼拝堂と祭壇、図の左奥に風景の背景装置、右に暖炉、中央寄りに卓と椅子を配した室内。",
+      "orientation_note_ja": "初版とPGいずれも横長の正立図で、上が舞台奥、下が客席側。本文と紙面キャプションの左右は俳優が客席を向いたときの左右で、画像の左右と逆になる。",
+      "diagram_explanation_ja": "太い実線は室内の壁。奥中央、図の左上・左下・右上の点線は壁を連続させず、それぞれ礼拝堂の入口、外景の見える窓、廊下への扉二口の位置を示す。扉に古い綴織の幕という指定は紙面のキャプションによる。小さな四角の椅子記号は図全体で四つ。",
+      "existing_original_caption_segment_id": "dt-c09-a-03-009",
+      "existing_original_caption_preservation_ja": "この単位にはBPL p436の紙面で図に付く英文キャプション全段落と既存の和訳がある。短いタイトルで上書きせず一回だけ読書本文に残す。画像内文字の対訳は別に読める形で併記する。",
+      "legend": [
+        {
+          "en": "Chapel Backing",
+          "ja": "礼拝堂の背景装置",
+          "position_ja": "奥中央の開口の向こう",
+          "count": 1
+        },
+        {
+          "en": "Altar",
+          "ja": "祭壇",
+          "position_ja": "礼拝堂の背景装置の手前",
+          "count": 1
+        },
+        {
+          "en": "Landscape Backing",
+          "ja": "外の風景を見せる背景装置",
+          "position_ja": "図の左奥の窓の外側",
+          "count": 1
+        },
+        {
+          "en": "Corridor",
+          "ja": "廊下",
+          "position_ja": "図の左下の扉の外側",
+          "count": 1
+        },
+        {
+          "en": "Door",
+          "ja": "扉",
+          "position_ja": "図の左下と右上の開口",
+          "count": 2
+        },
+        {
+          "en": "Corridor Backing",
+          "ja": "廊下の背景装置",
+          "position_ja": "図の右上の扉の外側",
+          "count": 1
+        },
+        {
+          "en": "Ch.",
+          "ja": "椅子",
+          "position_ja": "図の左奥の四角",
+          "count": 1,
+          "expansion_en": "Chair"
+        },
+        {
+          "en": "Ch",
+          "ja": "椅子",
+          "position_ja": "卓の脇、暖炉の奥側、図の右手前",
+          "count": 3,
+          "expansion_en": "Chair"
+        },
+        {
+          "en": "Table",
+          "ja": "卓",
+          "position_ja": "室内中央よりやや左の四角",
+          "count": 1
+        },
+        {
+          "en": "Fireplace",
+          "ja": "暖炉",
+          "position_ja": "図の右壁のくぼみ、矢印先",
+          "count": 1
+        }
+      ],
+      "rights": {
+        "status": "public_domain",
+        "territory": [
+          "JP",
+          "US"
+        ],
+        "laws": [
+          {
+            "label": "U.S. Copyright Office, 17 U.S.C. §§ 304–305",
+            "url": "https://www.copyright.gov/title17/92chap3.html"
+          },
+          {
+            "label": "e-Gov 法令検索：著作権法第51・52・57・58条",
+            "url": "https://laws.e-gov.go.jp/law/345AC0000000048"
+          },
+          {
+            "label": "文化庁：保護期間延長と戦時加算に関するQ&A",
+            "url": "https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html"
+          }
+        ],
+        "reproduction_note_ja": "画像はProject Gutenbergの旧刊線画のデジタル複製。新規作図・左右反転・切り抜きはしない。パブリックドメインの判断はこの旧刊線画自体についてで、Project Gutenbergの商標・配布条件や図版以外の資料に及ばない。",
+        "original_credit": "George Pierce Baker, Dramatic Technique (Houghton Mifflin Company, 1919), p. 436, unsigned diagram; image: Project Gutenberg #36580; checked against Boston Public Library first-edition copy.",
+        "attribution_note_ja": "1919年の米国初版の当該頁で無署名の線画を確認。ベイカーは所収書の著者で、線画の実作図者とは断定しない。",
+        "term_note_ja": "米国1919年刊の無署名図。米国の95年の上限を過ぎ、日本でも無名図の旧公表後50年に該当する戦時加算を考慮しても2018年の延長前に満了。所収著者ベイカーの作図と仮定しても1935年没であり同じ結論。"
+      }
+    },
+    {
+      "figure_id": "dt-c09-figure-03",
+      "number": 3,
+      "section_id": "dt-c09",
+      "anchor_segment_id": "dt-c09-a-03-011",
+      "placement": "after_segment",
+      "placement_segment_id": "dt-c09-a-03-011",
+      "caption_ja": "旧来の舞台区分と登退場口",
+      "source_locus": {
+        "printed_page": 437,
+        "first_edition_page_url": "https://archive.org/details/dramatictechniqu00bake/page/437/mode/1up",
+        "project_gutenberg_line": 18061,
+        "project_gutenberg_xpath": "/html/body/div[214]/img",
+        "project_gutenberg_html_src": "images/img446.jpg",
+        "anchor_source_locations": [
+          {
+            "source_id": "pg-36580-2011",
+            "precision": "line",
+            "line_start": 18061,
+            "line_end": 18061
+          },
+          {
+            "source_id": "pg-36580-html",
+            "precision": "block",
+            "xpath": "/html/body/div[214]/img"
+          },
+          {
+            "source_id": "houghton-mifflin-1919",
+            "precision": "page",
+            "printed_page": "437",
+            "url": "https://archive.org/details/dramatictechniqu00bake/page/437/mode/1up"
+          }
+        ]
+      },
+      "media": {
+        "work_relative_path": "baker-c09-figure-witnesses/pg-img446.jpg",
+        "adopted_bytes_unchanged": true,
+        "mime_type": "image/jpeg",
+        "paper_witness_work_relative_path": "baker-c09-figure-witnesses/paper-437.jpg",
+        "width_px": 800,
+        "height_px": 415,
+        "sha256": "a8dafe3d41a57540eab18a11d5ce94abcc8bfb05b03d571244fbc11131eee03f",
+        "byte_count": 19108,
+        "paper_witness": {
+          "width_px": 2199,
+          "height_px": 3745,
+          "sha256": "ba57f44c2953fc969032f7b50fb188fc4719d42e7872822939e5abf7b63e1f57",
+          "byte_count": 513909
+        },
+        "paper_witness_image_url": "https://archive.org/download/dramatictechniqu00bake/page/437/scale/2"
+      },
+      "alt_ja": "舞台の位置と登退場口の略号図。奥壁に三つの戸口、両脇に四つずつの登退場口。手前は俳優から見て右、右寄り中央、中央、左寄り中央、左。",
+      "orientation_note_ja": "上は奥、下は客席側。図の左列は俳優から見た右（R）、図の右列は俳優から見た左（L）。Eは登退場口、Uは奥側、Cは中央。",
+      "diagram_explanation_ja": "左右と奥の途切れた実線は、間に登退場口や戸口を設けた舞台装置の並びを示す。左右それぞれの番号は客席に近い側から1、2、3と進み、最奥に番号なしのU.E.がある。図に破線の別凡例はない。",
+      "legend": [
+        {
+          "en": "D.R.C.",
+          "ja": "奥壁の右寄りの戸口",
+          "position_ja": "奥壁の図左",
+          "count": 1,
+          "expansion_en": "Door Right Centre"
+        },
+        {
+          "en": "C.D.",
+          "ja": "奥壁中央の戸口",
+          "position_ja": "奥壁中央",
+          "count": 1,
+          "expansion_en": "Centre Door"
+        },
+        {
+          "en": "D.L.C.",
+          "ja": "奥壁の左寄りの戸口",
+          "position_ja": "奥壁の図右",
+          "count": 1,
+          "expansion_en": "Door Left Centre"
+        },
+        {
+          "en": "R.U.E.",
+          "ja": "右の最奥の登退場口",
+          "position_ja": "図左の最奥",
+          "count": 1,
+          "expansion_en": "Right Upper Entrance"
+        },
+        {
+          "en": "R.3.E",
+          "ja": "右の第3登退場口",
+          "position_ja": "図左の奥から二つ目",
+          "count": 1,
+          "expansion_en": "Right Third Entrance"
+        },
+        {
+          "en": "R.2.E",
+          "ja": "右の第2登退場口",
+          "position_ja": "図左の奥から三つ目",
+          "count": 1,
+          "expansion_en": "Right Second Entrance"
+        },
+        {
+          "en": "R.1.E",
+          "ja": "右の第1登退場口",
+          "position_ja": "図左のいちばん手前",
+          "count": 1,
+          "expansion_en": "Right First Entrance"
+        },
+        {
+          "en": "L.U.E.",
+          "ja": "左の最奥の登退場口",
+          "position_ja": "図右の最奥",
+          "count": 1,
+          "expansion_en": "Left Upper Entrance"
+        },
+        {
+          "en": "L.3.E.",
+          "ja": "左の第3登退場口",
+          "position_ja": "図右の奥から二つ目",
+          "count": 1,
+          "expansion_en": "Left Third Entrance"
+        },
+        {
+          "en": "L.2.E.",
+          "ja": "左の第2登退場口",
+          "position_ja": "図右の奥から三つ目",
+          "count": 1,
+          "expansion_en": "Left Second Entrance"
+        },
+        {
+          "en": "L.1.E.",
+          "ja": "左の第1登退場口",
+          "position_ja": "図右のいちばん手前",
+          "count": 1,
+          "expansion_en": "Left First Entrance"
+        },
+        {
+          "en": "R",
+          "ja": "右",
+          "position_ja": "舞台手前の図左端",
+          "count": 1,
+          "expansion_en": "Right"
+        },
+        {
+          "en": "R.C",
+          "ja": "右寄り中央",
+          "position_ja": "舞台手前の図左寄り",
+          "count": 1,
+          "expansion_en": "Right Centre"
+        },
+        {
+          "en": "C",
+          "ja": "中央",
+          "position_ja": "舞台手前の中央",
+          "count": 1,
+          "expansion_en": "Centre"
+        },
+        {
+          "en": "L.C.",
+          "ja": "左寄り中央",
+          "position_ja": "舞台手前の図右寄り",
+          "count": 1,
+          "expansion_en": "Left Centre"
+        },
+        {
+          "en": "L.",
+          "ja": "左",
+          "position_ja": "舞台手前の図右端",
+          "count": 1,
+          "expansion_en": "Left"
+        }
+      ],
+      "rights": {
+        "status": "public_domain",
+        "territory": [
+          "JP",
+          "US"
+        ],
+        "laws": [
+          {
+            "label": "U.S. Copyright Office, 17 U.S.C. §§ 304–305",
+            "url": "https://www.copyright.gov/title17/92chap3.html"
+          },
+          {
+            "label": "e-Gov 法令検索：著作権法第51・52・57・58条",
+            "url": "https://laws.e-gov.go.jp/law/345AC0000000048"
+          },
+          {
+            "label": "文化庁：保護期間延長と戦時加算に関するQ&A",
+            "url": "https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html"
+          }
+        ],
+        "reproduction_note_ja": "画像はProject Gutenbergの旧刊線画のデジタル複製。新規作図・左右反転・切り抜きはしない。パブリックドメインの判断はこの旧刊線画自体についてで、Project Gutenbergの商標・配布条件や図版以外の資料に及ばない。",
+        "original_credit": "George Pierce Baker, Dramatic Technique (Houghton Mifflin Company, 1919), p. 437, unsigned diagram; image: Project Gutenberg #36580; checked against Boston Public Library first-edition copy.",
+        "attribution_note_ja": "1919年の米国初版の当該頁で無署名の線画を確認。ベイカーは所収書の著者で、線画の実作図者とは断定しない。",
+        "term_note_ja": "米国1919年刊の無署名図。米国の95年の上限を過ぎ、日本でも無名図の旧公表後50年に該当する戦時加算を考慮しても2018年の延長前に満了。所収著者ベイカーの作図と仮定しても1935年没であり同じ結論。"
+      }
+    },
+    {
+      "figure_id": "dt-c09-figure-04",
+      "number": 4,
+      "section_id": "dt-c09",
+      "anchor_segment_id": "dt-c09-a-03-015",
+      "placement": "after_segment",
+      "placement_segment_id": "dt-c09-a-03-015",
+      "caption_ja": "『踊り子』第2幕：ダイアナの私室の舞台配置",
+      "source_locus": {
+        "printed_page": 439,
+        "first_edition_page_url": "https://archive.org/details/dramatictechniqu00bake/page/439/mode/1up",
+        "project_gutenberg_line": 18082,
+        "project_gutenberg_xpath": "/html/body/div[216]/img",
+        "project_gutenberg_html_src": "images/img448.jpg",
+        "anchor_source_locations": [
+          {
+            "source_id": "pg-36580-2011",
+            "precision": "line",
+            "line_start": 18082,
+            "line_end": 18082
+          },
+          {
+            "source_id": "pg-36580-html",
+            "precision": "block",
+            "xpath": "/html/body/div[216]/img"
+          },
+          {
+            "source_id": "houghton-mifflin-1919",
+            "precision": "page",
+            "printed_page": "439",
+            "url": "https://archive.org/details/dramatictechniqu00bake/page/439/mode/1up"
+          }
+        ]
+      },
+      "media": {
+        "work_relative_path": "baker-c09-figure-witnesses/pg-img448.jpg",
+        "adopted_bytes_unchanged": true,
+        "mime_type": "image/jpeg",
+        "paper_witness_work_relative_path": "baker-c09-figure-witnesses/paper-439.jpg",
+        "width_px": 800,
+        "height_px": 587,
+        "sha256": "e4c9c66567e3efe22228891630c30860bd987c65b393ba30eff95f764cf8a7e5",
+        "byte_count": 32399,
+        "paper_witness": {
+          "width_px": 2199,
+          "height_px": 3745,
+          "sha256": "d95cc58e07d94f4cff5b9f475d92307e252a34e91f00319461fb3769f2a28675",
+          "byte_count": 405601
+        },
+        "paper_witness_image_url": "https://archive.org/download/dramatictechniqu00bake/page/439/scale/2"
+      },
+      "alt_ja": "平面図。奥のアーチと床までの開き窓の向こうに庭の背景幕。図の左に扉と暖炉、中央寄りに卓とソファ、右に丸椅子と斜め向きのピアノ。",
+      "orientation_note_ja": "ベイカー初版の図は横向き。採用するPG画像は字を読める向きで上が舞台奥、下が客席側。原戯曲版の図と線、文字、左右配置が一致する。",
+      "diagram_explanation_ja": "奥に三列の実線があり、最奥の一本が庭の背景幕、その手前の二列には床までの開き窓とアーチをそれぞれ表す中央の切れ目がある。家具は四角、円、曲線などで描かれる。図の右手前の線は無記名で、用途は断定しない。",
+      "editorial_note_ja": "ベイカーの直前の見出し（1919年版p.438、dt-c09-a-03-013）は「第1幕」だが、サミュエル・フレンチ版の同図には「ACT II.」と印刷され、その次のp.48にも第2幕「リッチモンドにあるダイアナ・ヴァルローズの私室」の幕開きが載る。本文の見出しは底本どおり、図の題は第2幕とする。",
+      "related_original": {
+        "creator": "Henry Arthur Jones",
+        "title": "The Dancing Girl: A Drama in Four Acts",
+        "publisher": "Samuel French (New York); Samuel French, Ltd. (London)",
+        "copyright_year_on_title_page": 1907,
+        "source_id": "cu31924013489301",
+        "source_url": "https://archive.org/details/cu31924013489301",
+        "title_page_url": "https://archive.org/details/cu31924013489301/page/n6/mode/1up",
+        "diagram_url": "https://archive.org/details/cu31924013489301/page/n54/mode/1up",
+        "diagram_image_url": "https://archive.org/download/cu31924013489301/page/n54/scale/2",
+        "diagram_image_sha256": "51aeb8507a0ffea16c49279002b4cd9f6a91a677c85575ef5b55e92ec72c3ac8",
+        "diagram_locus_ja": "p.46の直後の無ノンブル図（物理葉n54、印刷p.48の前）。柱題 ACT II. は戯曲版にのみ掲載され、ベイカーとPGの図版内にはない。",
+        "diagram_heading_en": "ACT II.",
+        "diagram_heading_ja": "第2幕",
+        "opening_url": "https://archive.org/details/cu31924013489301/page/n55/mode/1up",
+        "opening_page": 48
+      },
+      "legend": [
+        {
+          "en": "Garden Drop",
+          "ja": "庭を描いた吊り背景幕",
+          "position_ja": "奥の一番長い実線",
+          "count": 1
+        },
+        {
+          "en": "French Window",
+          "ja": "床まで届く開き窓",
+          "position_ja": "背景幕の手前の線の中央",
+          "count": 1
+        },
+        {
+          "en": "Arch",
+          "ja": "アーチ型の開口部",
+          "position_ja": "室内奥壁の中央の切れ目",
+          "count": 1
+        },
+        {
+          "en": "Door",
+          "ja": "扉",
+          "position_ja": "図の左奥から室内に通じる箇所",
+          "count": 1
+        },
+        {
+          "en": "What not",
+          "ja": "小物用の飾り棚",
+          "position_ja": "アーチの図左隣、奥壁に接する",
+          "count": 1
+        },
+        {
+          "en": "Table",
+          "ja": "卓",
+          "position_ja": "アーチの図右隣と室内中央の図左寄り",
+          "count": 2
+        },
+        {
+          "en": "Arm Chair",
+          "ja": "肘掛け椅子",
+          "position_ja": "図の左、暖炉のすぐそば",
+          "count": 1
+        },
+        {
+          "en": "Fire-Place",
+          "ja": "暖炉",
+          "position_ja": "図の左壁の出張り",
+          "count": 1
+        },
+        {
+          "en": "Piano",
+          "ja": "ピアノ",
+          "position_ja": "図の右奥、斜め向き",
+          "count": 1
+        },
+        {
+          "en": "Stool",
+          "ja": "丸椅子",
+          "position_ja": "ピアノより内側の小さな円",
+          "count": 1
+        },
+        {
+          "en": "Sofa",
+          "ja": "ソファ",
+          "position_ja": "図の手前寄りの短い曲線",
+          "count": 1
+        }
+      ],
+      "rights": {
+        "status": "public_domain",
+        "territory": [
+          "JP",
+          "US"
+        ],
+        "laws": [
+          {
+            "label": "U.S. Copyright Office, 17 U.S.C. §§ 304–305",
+            "url": "https://www.copyright.gov/title17/92chap3.html"
+          },
+          {
+            "label": "e-Gov 法令検索：著作権法第51・52・57・58条",
+            "url": "https://laws.e-gov.go.jp/law/345AC0000000048"
+          },
+          {
+            "label": "文化庁：保護期間延長と戦時加算に関するQ&A",
+            "url": "https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html"
+          }
+        ],
+        "reproduction_note_ja": "画像はProject Gutenbergの旧刊線画のデジタル複製。新規作図・左右反転・切り抜きはしない。パブリックドメインの判断はこの旧刊線画自体についてで、Project Gutenbergの商標・配布条件や図版以外の資料に及ばない。",
+        "original_credit": "Henry Arthur Jones, The Dancing Girl (Samuel French, ©1907), “ACT II.” plate; reproduced in George Pierce Baker, Dramatic Technique (1919), p. 439; image: Project Gutenberg #36580.",
+        "attribution_note_ja": "原戯曲版の扉で劇作者名と1907年の権利表示を確認。署名のない線画の実作図者は断定せず、図の出所を刊本に帰属させる。",
+        "term_note_ja": "サミュエル・フレンチの1907年表示の刊本で公開済みの図。米国では刊行後最長95年、日本ではこの無署名図の公表起算またはジョーンズ本人の作と仮定した死亡年1929年起算のいずれでも、2018年の延長以前に、該当する戦時加算まで含めて旧保護期間を満了している。"
+      }
+    }
+  ],
+  "provenance_checks": {
+    "gutenberg_html_sha256": "a9f11f2017a23c2f5b267f3743f549f8aee224383c473642e337f880fbbe4625",
+    "anchor_checked_against_central_draft_sha256": "0812a6b15111aa0f2e8776b04ae00ff917799143705dffe30e2a853281d1b42b",
+    "adopted_figures": 4,
+    "unchanged_jpeg_files": true,
+    "no_central_changes": true
+  }
+}

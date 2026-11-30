@@ -1,0 +1,633 @@
+{
+  "original_review_sha256": "14a3163c1323a0744dc95eff1eae4fceefd1013ddcf7e7770858f5c63fbc9e9a",
+  "snapshot_sha256": "afb9fd783e01e1d7585fef2fabecbcb321f69b999110f590b8beca539286c4f9",
+  "revalidated_current_sha256": "44ade72ba1c96589feedcd381ac37e20d605060acc86dec1a612deb0006fde9b",
+  "range_by_chapter": {
+    "11": 22,
+    "12": 41,
+    "13": 61,
+    "14": 46
+  },
+  "reviewed_segment_count": 170,
+  "pg_start_line": 4453,
+  "pg_end_line": 6503,
+  "pg_sha256": "8885b04b447710403dc53e4b6c7accce05b8270e485e14ddab6b1b420e2f66f8",
+  "cornell_pdf_sha256": "95122bfa13e26ae67c2c2eea4e505ddd983ce2cec3270371ffd85b6deece781c",
+  "pg_normalized_discrepancy_candidates": [],
+  "paper_pages_visually_reviewed": [
+    160,
+    163,
+    165,
+    166,
+    173,
+    177,
+    184,
+    208
+  ],
+  "non_actions_ja": [
+    "初版所蔵冊子の書き込みは印刷本文として採らない。",
+    "初版p150・161の自己参照2箇所は親担当の訂正と重複しないよう候補に入れていない。",
+    "p165の原刊紙面脚注標識は頁内1、PGは章通し6。現在の連動脚注はPGの章通しを使うため、紙面を根拠に番号だけ置換しない。",
+    "作品題のうち紙面のLes Trois Maupin（一致）、Hernani抜粋のAlbatéra、Monroy、De Gorも現物確認。Montaiglin、Tékli、André de Maurillac、Favrolles等は原稿の語形に根拠がない一律変更をしない。",
+    "異同注記のある提案はPGの読みを維持可能。固有名・フランス語の誤植は紙面側採用を推奨。"
+  ],
+  "edits": [
+    {
+      "id": "pm-c11-p002",
+      "field": "translation_ja",
+      "before": "荘重なり陽気なり、奇想に富むなり厳粛なり",
+      "after": "荘重なり陽気なり、奇想に富むなり簡素なり",
+      "match_count": 1,
+      "reason_ja": "austere はここでは fantastic と対比する「簡素な」。solemn と同じ「厳粛」にしない。"
+    },
+    {
+      "id": "pm-c11-p008",
+      "field": "translation_ja",
+      "before": "バーナード・ショーはさておいても",
+      "after": "バーナード・ショーは言うまでもなく",
+      "match_count": 1,
+      "reason_ja": "to say nothing of は、ショーは同じ型を用いる一層明白な例だと付言。"
+    },
+    {
+      "id": "pm-c11-p014",
+      "field": "translation_ja",
+      "before": "次に来るものに対する観客の食欲をかえって研ぐ",
+      "after": "観客が次に来るものをもっと待ち遠しく感じるようにする",
+      "match_count": 1,
+      "reason_ja": "whet the appetite は欲求をかき立てること。食欲を「研ぐ」は日本語の意味連関を損なう。"
+    },
+    {
+      "id": "pm-c12-p006",
+      "field": "translation_ja",
+      "before": "効果を先に仄めかしながら、その効き目を先に割り引いてしまわないこと。",
+      "after": "これから生まれる効果を仄めかしながら、先に明かしてその効き目を弱めないこと。",
+      "match_count": 1,
+      "reason_ja": "forecast without discounting は、効果を予感させても先取りして減殺しない、という作劇上の対比。"
+    },
+    {
+      "id": "pm-c12-p008",
+      "field": "translation_ja",
+      "before": "「まだ星々のあいだにかかる何かの成り行きが、\n恐ろしいその運命の時を、今夜の浮かれ騒ぎとともに\n苦々しく歩み始めるだろう」",
+      "after": "「まだ星々のあいだにかかる何かの成り行きが、\n今夜の浮かれ騒ぎをきっかけに、\n恐ろしい運命の時を苦く開くだろう」",
+      "match_count": 1,
+      "reason_ja": "Romeo and Juliet I.4: この夜の宴が、星に宿る将来の事態の恐ろしい時の始まりとなる。「時を歩み始める」では構文・像が不鮮明。"
+    },
+    {
+      "id": "pm-c12-p015",
+      "field": "translation_ja",
+      "before": "「よく見ておくことだ、ムーア人よ、見る目があるなら。",
+      "after": "「娘から目を離すな、ムーア人よ、見る目があるなら。",
+      "match_count": 1,
+      "reason_ja": "Look to her の目的語 her が要点。オセローに警戒を植え付ける台詞。"
+    },
+    {
+      "id": "pm-c12-p019",
+      "field": "source_text",
+      "before": "Scribe-Adrienne",
+      "after": "Scribe—Adrienne",
+      "match_count": 1,
+      "reason_ja": "1912年刊原頁163（PDF177）、フランス劇の例示を開始するダッシュ。PGの短いハイフンは著者名と作品名を結合したように読める。",
+      "printed_page": 163,
+      "pdf_page": 177,
+      "original_url": "https://archive.org/details/cu31924026078448/page/n176/mode/1up",
+      "keep_pg_as_variant": true,
+      "span_review": {
+        "reference_ids": [],
+        "note_ids": [],
+        "annotations": [
+          [
+            0,
+            "emphasis",
+            "Mademoiselle de Belle-Isle"
+          ],
+          [
+            1,
+            "emphasis",
+            "Adrienne Lecouvreur, Bertrand et Raton, Un Verre d'Eau, Les Trois Maupin,"
+          ]
+        ],
+        "warning_ja": "この側のspanは、文字数の差で位置がずれる場合やexactを置換した場合に、文字列を反映して再計算。"
+      }
+    },
+    {
+      "id": "pm-c12-p024",
+      "field": "translation_ja",
+      "before": "あの上手奥の戸",
+      "after": "あの下手奥の戸（俳優から見て右奥）",
+      "match_count": 1,
+      "reason_ja": "up R. は上演者から見た右奥。日本の上手は客席から見て右＝俳優から見て左。",
+      "evidence_urls": [
+        "https://deriv.nls.uk/dcn23/1201/0175/120101757.23.pdf",
+        "https://www.musiccenter.org/media/xabhrvnf/theatre-glossary-assessment.pdf"
+      ],
+      "printed_page": 165,
+      "pdf_page": 179,
+      "span_review": {
+        "reference_ids": [
+          "pm-c12-n06-ref"
+        ],
+        "note_ids": [],
+        "annotations": [],
+        "warning_ja": "この側のspanは、文字数の差で位置がずれる場合やexactを置換した場合に、文字列を反映して再計算。"
+      }
+    },
+    {
+      "id": "pm-c12-p028",
+      "field": "translation_ja",
+      "before": "機転の利く女友達",
+      "after": "機転の利く友人",
+      "match_count": 1,
+      "reason_ja": "her quick-witted friend に性別指定はない。'her' はヒロインにかかる。"
+    },
+    {
+      "id": "pm-c12-p028",
+      "field": "translation_ja",
+      "before": "傷は致命傷で命が惜しければ逃げるほかないと悪役に信じ込ませる",
+      "after": "弾が致命傷を与えた、悪役自身も命が惜しければ逃げるほかないと信じ込ませる",
+      "match_count": 1,
+      "reason_ja": "he must flee for his life の主語は犯人。ヒロインの命との混同を避ける。"
+    },
+    {
+      "id": "pm-c13-p001",
+      "field": "translation_ja",
+      "before": "「劇場らしい劇場」",
+      "after": "「芝居らしい芝居」",
+      "match_count": 2,
+      "reason_ja": "the theatrical theatre は建物・施設でなく演劇の作り方を指す。同一語句2箇所。"
+    },
+    {
+      "id": "pm-c13-p001",
+      "field": "translation_ja",
+      "before": "劇場らしくない劇場をサルセ氏が嫌悪することには",
+      "after": "芝居らしくない芝居をサルセ氏が嫌悪することには",
+      "match_count": 1,
+      "reason_ja": "untheatrical theatre も同じ語の反復にそろえる。"
+    },
+    {
+      "id": "pm-c13-p003",
+      "field": "translation_ja",
+      "before": "マリー・ルトリエ",
+      "after": "マリー・ルテリエ",
+      "match_count": 1,
+      "reason_ja": "Marie Letellier は Le Tellier と同系の綴り（le-tel-lier）。「ルテリエ」を三段落で統一。",
+      "evidence_urls": [
+        "https://fr.wikisource.org/wiki/Utilisateur:Acélan/Augier"
+      ]
+    },
+    {
+      "id": "pm-c13-p005",
+      "field": "source_text",
+      "before": "uncertainly",
+      "after": "uncertainty",
+      "match_count": 1,
+      "reason_ja": "1912年刊173頁（PDF187）の斜体は uncertainty、直後p006の再引用とも一致する。",
+      "printed_page": 173,
+      "pdf_page": 187,
+      "original_url": "https://archive.org/details/cu31924026078448/page/n186/mode/1up",
+      "keep_pg_as_variant": true,
+      "span_review": {
+        "reference_ids": [],
+        "note_ids": [],
+        "annotations": [
+          [
+            0,
+            "emphasis",
+            "scènes à faire"
+          ],
+          [
+            1,
+            "emphasis",
+            "faites"
+          ],
+          [
+            2,
+            "emphasis",
+            "expectation mingled with uncertainly"
+          ],
+          [
+            3,
+            "emphasis",
+            "scènes à faire"
+          ]
+        ],
+        "warning_ja": "この側のspanは、文字数の差で位置がずれる場合やexactを置換した場合に、文字列を反映して再計算。"
+      }
+    },
+    {
+      "id": "pm-c13-p005",
+      "field": "source_text",
+      "before": "two characters of the scènes à faire stand",
+      "after": "two characters of the scène à faire stand",
+      "match_count": 1,
+      "reason_ja": "1912年刊173頁（PDF187）。各場面にいる二人を指す総称単数。前段two scènes à faireは複数のまま。",
+      "printed_page": 173,
+      "pdf_page": 187,
+      "original_url": "https://archive.org/details/cu31924026078448/page/n186/mode/1up",
+      "keep_pg_as_variant": true,
+      "span_review": {
+        "reference_ids": [],
+        "note_ids": [],
+        "annotations": [
+          [
+            0,
+            "emphasis",
+            "scènes à faire"
+          ],
+          [
+            1,
+            "emphasis",
+            "faites"
+          ],
+          [
+            2,
+            "emphasis",
+            "expectation mingled with uncertainly"
+          ],
+          [
+            3,
+            "emphasis",
+            "scènes à faire"
+          ]
+        ],
+        "warning_ja": "この側のspanは、文字数の差で位置がずれる場合やexactを置換した場合に、文字列を反映して再計算。"
+      }
+    },
+    {
+      "id": "pm-c13-p017",
+      "field": "source_text",
+      "before": "John Gabriel Borhman",
+      "after": "John Gabriel Borkman",
+      "match_count": 1,
+      "reason_ja": "1912年刊177頁（PDF191）の題はイプセンのBorkman。和訳は現状で正しい。",
+      "printed_page": 177,
+      "pdf_page": 191,
+      "original_url": "https://archive.org/details/cu31924026078448/page/n190/mode/1up",
+      "keep_pg_as_variant": true,
+      "span_review": {
+        "reference_ids": [],
+        "note_ids": [],
+        "annotations": [
+          [
+            0,
+            "emphasis",
+            "A Doll's House"
+          ],
+          [
+            1,
+            "emphasis",
+            "scène à faire"
+          ],
+          [
+            2,
+            "emphasis",
+            "scène à faire"
+          ],
+          [
+            3,
+            "emphasis",
+            "The Wild Duck"
+          ],
+          [
+            4,
+            "emphasis",
+            "Rosmersholm"
+          ],
+          [
+            5,
+            "emphasis",
+            "à faire"
+          ],
+          [
+            6,
+            "emphasis",
+            "John Gabriel Borhman"
+          ]
+        ],
+        "warning_ja": "この側のspanは、文字数の差で位置がずれる場合やexactを置換した場合に、文字列を反映して再計算。"
+      }
+    },
+    {
+      "id": "pm-c13-p018",
+      "field": "source_text",
+      "before": "vital lampada",
+      "after": "vitaï lampada",
+      "match_count": 1,
+      "reason_ja": "1912年刊177頁（PDF191）は斜体 vitaï lampada。Lucretius II.79 の古形 vitai を写した句で、英語 vital ではない。",
+      "printed_page": 177,
+      "pdf_page": 191,
+      "original_url": "https://archive.org/details/cu31924026078448/page/n190/mode/1up",
+      "keep_pg_as_variant": true,
+      "span_review": {
+        "reference_ids": [],
+        "note_ids": [],
+        "annotations": [
+          [
+            0,
+            "emphasis",
+            "La Course du Flambeau"
+          ],
+          [
+            1,
+            "emphasis",
+            "vital lampada"
+          ],
+          [
+            2,
+            "emphasis",
+            "scènes à faire"
+          ]
+        ],
+        "warning_ja": "この側のspanは、文字数の差で位置がずれる場合やexactを置換した場合に、文字列を反映して再計算。"
+      }
+    },
+    {
+      "id": "pm-c13-p018",
+      "field": "translation_ja",
+      "before": "この「なかにも欠かせない」場面",
+      "after": "この「どうしても欠かせない」場面",
+      "match_count": 1,
+      "reason_ja": "ultra-obligatory の誇張。「なかにも」は日本語の語の脱落に見える。"
+    },
+    {
+      "id": "pm-c13-p019",
+      "field": "translation_ja",
+      "before": "エルヴュー氏に劣らず論理に乗りこなされている",
+      "after": "エルヴュー氏に劣らず論理に振り回されている",
+      "match_count": 1,
+      "reason_ja": "logic-ridden は論理に支配されているという皮肉。後続の三段論法と対称性の例が根拠。"
+    },
+    {
+      "id": "pm-c13-p025",
+      "field": "source_text",
+      "before": "Mile. Letellier",
+      "after": "Mlle. Letellier",
+      "match_count": 1,
+      "reason_ja": "1912年刊184頁（PDF198）本文はMlle.（Mademoiselle略）。紙面OCRも誤認する箇所。",
+      "printed_page": 184,
+      "pdf_page": 198,
+      "original_url": "https://archive.org/details/cu31924026078448/page/n197/mode/1up",
+      "keep_pg_as_variant": true,
+      "span_review": {
+        "reference_ids": [],
+        "note_ids": [],
+        "annotations": [
+          [
+            0,
+            "emphasis",
+            "scènes à faire"
+          ],
+          [
+            1,
+            "emphasis",
+            "Les Fourchambault"
+          ]
+        ],
+        "warning_ja": "この側のspanは、文字数の差で位置がずれる場合やexactを置換した場合に、文字列を反映して再計算。"
+      }
+    },
+    {
+      "id": "pm-c13-p025",
+      "field": "translation_ja",
+      "before": "マリー・ルトリエ",
+      "after": "マリー・ルテリエ",
+      "match_count": 1,
+      "reason_ja": "p003と統一。",
+      "evidence_urls": [
+        "https://fr.wikisource.org/wiki/Utilisateur:Acélan/Augier"
+      ]
+    },
+    {
+      "id": "pm-c13-p025",
+      "field": "translation_ja",
+      "before": "ルトリエ嬢",
+      "after": "ルテリエ嬢",
+      "match_count": 1,
+      "reason_ja": "p003と統一。",
+      "evidence_urls": [
+        "https://fr.wikisource.org/wiki/Utilisateur:Acélan/Augier"
+      ]
+    },
+    {
+      "id": "pm-c13-p025",
+      "field": "translation_ja",
+      "before": "目に見える間を置き",
+      "after": "はっきりわかるほどの間を置き",
+      "match_count": 1,
+      "reason_ja": "perceptible intervalは観客が長さを感じる時間的な間。目に見える物ではない。",
+      "evidence_urls": [
+        "https://fr.wikisource.org/wiki/Utilisateur:Acélan/Augier"
+      ]
+    },
+    {
+      "id": "pm-c13-p026",
+      "field": "source_text",
+      "before": "Mile. Letellier",
+      "after": "Mlle. Letellier",
+      "match_count": 1,
+      "reason_ja": "1912年刊184頁（PDF198）本文はMlle.（Mademoiselle略）。",
+      "printed_page": 184,
+      "pdf_page": 198,
+      "original_url": "https://archive.org/details/cu31924026078448/page/n197/mode/1up",
+      "keep_pg_as_variant": true
+    },
+    {
+      "id": "pm-c13-p026",
+      "field": "translation_ja",
+      "before": "ルトリエ嬢",
+      "after": "ルテリエ嬢",
+      "match_count": 1,
+      "reason_ja": "p003と統一。",
+      "evidence_urls": [
+        "https://fr.wikisource.org/wiki/Utilisateur:Acélan/Augier"
+      ]
+    },
+    {
+      "id": "pm-c13-p029",
+      "field": "translation_ja",
+      "before": "テンプル法学院でディックと部屋を共にしている",
+      "after": "法曹街テンプルでディックと同じ弁護士事務所を使っている",
+      "match_count": 1,
+      "reason_ja": "barristerのchambers in the Temple。学習場所・同居という誤認を避ける。"
+    },
+    {
+      "id": "pm-c13-p037",
+      "field": "translation_ja",
+      "before": "自らの聖職身分の、そしてローマの権利",
+      "after": "聖職者層の、そしてローマ教会の権利",
+      "match_count": 1,
+      "reason_ja": "his orderはベケット個人の身分だけでなく聖職者全体を指す。Romeも都市の権利ではなく教会。"
+    },
+    {
+      "id": "pm-c13-p038",
+      "field": "translation_ja",
+      "before": "わたしのビショップが",
+      "after": "わたしのビショップ（僧正の駒）が",
+      "match_count": 1,
+      "reason_ja": "王と大司教になる人物の権力関係を掛けるので、日本語でも同じ語が持つ語義を残す。"
+    },
+    {
+      "id": "pm-c13-p047",
+      "field": "translation_ja",
+      "before": "『ベン・ハー』の細工は粗く平凡だが",
+      "after": "『ベン・ハー』の舞台での仕上がりは粗削りで平凡だが",
+      "match_count": 1,
+      "reason_ja": "executionは着想（conception）と対比される舞台での出来栄え。"
+    },
+    {
+      "id": "pm-c13-p049",
+      "field": "translation_ja",
+      "before": "女は意図を見破り、船まで後を追う。",
+      "after": "女は意図を見破り、後を追って船に乗り込む。",
+      "match_count": 1,
+      "reason_ja": "follows him on boardは船までついて行くだけでなく乗り込む。続く、船上の場面を置くかが論点。"
+    },
+    {
+      "id": "pm-c13-p050",
+      "field": "translation_ja",
+      "before": "その姻戚の女ヒルダ・マレー",
+      "after": "その義理の姉妹ヒルダ・マレー",
+      "match_count": 1,
+      "reason_ja": "直前のsister-in-lawを、姻戚一般の「女」にせず、年長・年少を足さない。"
+    },
+    {
+      "id": "pm-c13-p051",
+      "field": "translation_ja",
+      "before": "ロベールの父と妻と妹が",
+      "after": "ロベールの父と妻、それにきょうだいのクレールが",
+      "match_count": 1,
+      "reason_ja": "sisterに年長・年少の指定なし。当該段落冒頭で公爵の娘クレールと明示。"
+    },
+    {
+      "id": "pm-c14-p004",
+      "field": "translation_ja",
+      "before": "身を砕く同じ認識",
+      "after": "本人を打ちのめす同じ認識",
+      "match_count": 1,
+      "reason_ja": "crushing realizationは認識された真実の精神的打撃。",
+      "span_review": {
+        "reference_ids": [
+          "pm-c14-n01-ref"
+        ],
+        "note_ids": [],
+        "annotations": [],
+        "warning_ja": "この側のspanは、文字数の差で位置がずれる場合やexactを置換した場合に、文字列を反映して再計算。"
+      }
+    },
+    {
+      "id": "pm-c14-p005",
+      "field": "translation_ja",
+      "before": "心の内か外から来る運命の上に、くっきりした反転を経験する",
+      "after": "内面の状態か身の上の運命に、はっきりとした逆転を経験する",
+      "match_count": 1,
+      "reason_ja": "対比は inward soul-state と outward fortune。「心の内から来る運命」と読まれない形にする。"
+    },
+    {
+      "id": "pm-c14-p006",
+      "field": "translation_ja",
+      "before": "舞台に一人の男か女、あるいは男と女の二人が、晴れ晴れと、自信に満ち、こう確信して現れるのを見ることほど劇で強い印象を与えるものは、そうたくさんはない。",
+      "after": "一人の男か女、あるいは男と女の二人が、晴れ晴れと自信に満ちて舞台に現れ、こう確信している。",
+      "match_count": 1,
+      "reason_ja": "p006–008はsame sentence。感銘を与えるのは登場だけでなく、引用を挟んだ両端の落差。結語をp008に移す。p006の原注[2]より後のため脚注アンカーはそのまま。",
+      "span_review": {
+        "reference_ids": [
+          "pm-c14-n02-ref"
+        ],
+        "note_ids": [],
+        "annotations": [],
+        "warning_ja": "この側のspanは、文字数の差で位置がずれる場合やexactを置換した場合に、文字列を反映して再計算。"
+      }
+    },
+    {
+      "id": "pm-c14-p008",
+      "field": "translation_ja",
+      "before": "そしてしだいに、しかしまたたく間に黄泉の国へ落ちてゆき、打ち砕かれ絶望して舞台を去る。",
+      "after": "そうした人物がしだいに、しかしまたたく間に黄泉の国へ落ちてゆき、打ち砕かれ絶望して舞台を去る。その変化を見ることほど、劇で強い印象を与えるものはそう多くない。",
+      "match_count": 1,
+      "reason_ja": "p006と対に修正。引用p007は変更なし。"
+    },
+    {
+      "id": "pm-c14-p009",
+      "field": "translation_ja",
+      "before": "イアーゴーが毒を塗った針で一刺しずつ突くのに",
+      "after": "イアーゴーの毒を含んだ小さな当てこすりに",
+      "match_count": 1,
+      "reason_ja": "poisoned pin-pricks はイアーゴーが言葉で猜疑心を植える比喩。実物の毒針は登場しない。"
+    },
+    {
+      "id": "pm-c14-p010",
+      "field": "translation_ja",
+      "before": "危険な女冒険家",
+      "after": "危険な野心家の女",
+      "match_count": 1,
+      "reason_ja": "adventuressはここでは人の弱みにつけ込んで出世を図る女。冒険旅行者ではない。"
+    },
+    {
+      "id": "pm-c14-p014",
+      "field": "translation_ja",
+      "before": "そんな従姉妹の話",
+      "after": "そのいとこの話",
+      "match_count": 1,
+      "reason_ja": "その時点の発言は cousin のみで、フェリシアと判明していない。"
+    },
+    {
+      "id": "pm-c14-p014",
+      "field": "translation_ja",
+      "before": "この教区の聖職禄は牧師のもの、年の純収入三百七十六ポンド、一八七五年以来これに任じるのは",
+      "after": "この教区の俸禄を伴う職は教区牧師職（ヴィカー）、年間純収入は三百七十六ポンド、一八七五年以来の在職者は",
+      "match_count": 1,
+      "reason_ja": "livingは俸禄付き聖職、a Vicarageはこの文脈では牧師館でなくヴィカーの職。後続の職保有者名に繋ぐ。"
+    },
+    {
+      "id": "pm-c14-p031",
+      "field": "translation_ja",
+      "before": "モンロワ侯",
+      "after": "モンロイ侯",
+      "match_count": 1,
+      "reason_ja": "スペインの地名 Monroy をフランス語読みでなく、この引用中のスペイン諸爵号の音写にそろえる。"
+    },
+    {
+      "id": "pm-c14-p031",
+      "field": "translation_ja",
+      "before": "ゴールの子爵",
+      "after": "ゴル子爵",
+      "match_count": 1,
+      "reason_ja": "スペインの地名 Gor。フランス語の長音を付けない。"
+    },
+    {
+      "id": "pm-c14-p031",
+      "field": "translation_ja",
+      "before": "亡命の地に生まれた、禁令を受けた息子だ。父は",
+      "after": "亡命の地に生まれ、祖国から追放された息子だ。父は",
+      "match_count": 1,
+      "reason_ja": "fils proscritは禁令一般ではなく追放された息子。"
+    },
+    {
+      "id": "pm-c14-p032",
+      "field": "source_text",
+      "before": "*       *       *       *       *",
+      "after": "*       *       *",
+      "match_count": 1,
+      "reason_ja": "1912年刊208頁（PDF222）のHernani引用内部の省略記号は3個。和訳（3個）はそのまま。他の章のPG区切りを一律に変えない。",
+      "printed_page": 208,
+      "pdf_page": 222,
+      "original_url": "https://archive.org/details/cu31924026078448/page/n221/mode/1up",
+      "keep_pg_as_variant": true
+    },
+    {
+      "id": "pm-c14-p034",
+      "field": "source_text",
+      "before": "Couvrons nous, grands d'Espagnol",
+      "after": "Couvrons nous, grands d'Espagne !—",
+      "match_count": 1,
+      "reason_ja": "1912年刊208頁（PDF222）実見。人々が帽子をかぶる呼びかけ。Hugo Hetzel版Acte IVもd’Espagne。和訳は既に回復している。",
+      "printed_page": 208,
+      "pdf_page": 222,
+      "original_url": "https://archive.org/details/cu31924026078448/page/n221/mode/1up",
+      "keep_pg_as_variant": true,
+      "evidence_urls": [
+        "https://fr.wikisource.org/wiki/Hernani_(Hetzel,_1889)/Acte_IV"
+      ]
+    }
+  ],
+  "pg_normalization_ja": "170/170でPG記載行の本文と一致（空白、強調の下線、19原注の [Footnote n: …] → [n] の表示用変換を除く）。別途明記した刊本異同は、採用底本の読みを改善する候補。"
+}

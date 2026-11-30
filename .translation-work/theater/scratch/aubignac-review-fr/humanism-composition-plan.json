@@ -1,0 +1,107 @@
+{
+  "reader": {
+    "slug": "la-pratique-du-theatre",
+    "file": "translations/theatre/aubignac-pratique-du-theatre-1657-fr-ja.yaml",
+    "title": "演劇実践論",
+    "author": "フランソワ・エドラン（ドービニャック師）",
+    "author_aliases": [
+      "François Hédelin, abbé d’Aubignac",
+      "Abbé d’Aubignac",
+      "François Hédelin",
+      "ドービニャック"
+    ],
+    "category": "芸術・演劇",
+    "tone": "theatre",
+    "summary": "舞台の上で、何がもっともらしく見えるのか。17世紀フランスの劇作論が、時間・場所・行為の統一、俳優の出入り、台詞、舞台装置を、古代の悲劇やコルネイユの実例から考える。",
+    "coverage": "1657年初版の標題紙、出版特許状、本文全4巻36章、欄外原注、巻末3論考、原刊目次を収録。『アイアス』論の一箇所では具体的な手順のみ省き、該当箇所に注記した。",
+    "date": "2026-11-22",
+    "updated_date": "2026-11-22",
+    "translator": "ChatGPT",
+    "translator_url": "https://chatgpt.com/",
+    "source_reference_labels": {
+      "print": "Acting Archives（1657年初版）",
+      "lyon-1657": "リヨン市立図書館蔵（1657年初版の別個体）",
+      "amsterdam-1715": "Internet Archive（1715年再刊）",
+      "lyon-1683": "リヨン市立図書館蔵（1683年刊の比較資料）"
+    },
+    "public_bibliography": {
+      "edition": "パリ、アントワーヌ・ド・ソマヴィル、1657年初版。Acting Archivesの公開本を底本とし、欠葉・被覆は同年のリヨン市立図書館蔵本で補った。",
+      "source_rights": [
+        {
+          "label": "原著本文：パブリックドメイン（日本・フランス・米国）",
+          "url": "https://www.actingarchives.it/en/catalogue/consultation/scheda/la-pratique-du-theatre.html"
+        }
+      ]
+    },
+    "translation_license": "CC0 1.0",
+    "required_translation_license": "CC0 1.0",
+    "speech_skip_sections": [
+      "front",
+      "priv",
+      "source-toc",
+      "toc-1-head",
+      "toc-2-head",
+      "toc-3-head",
+      "toc-4-head"
+    ],
+    "speech_skip_units": [
+      "aubignac-0009"
+    ],
+    "section_labels": {
+      "book1": "第一巻",
+      "book2": "第二巻",
+      "book3": "第三巻",
+      "book4": "第四巻",
+      "book1-ch1": "第一章　本書の序を兼ねて",
+      "book1-ch2": "第二章　二つの著作のねらい",
+      "book1-ch3": "第三章　「演劇の実践」とは何か",
+      "book1-ch4": "第四章　古代の人々の規則",
+      "book1-ch5": "第五章　劇詩を書くための学び方",
+      "book1-ch6": "第六章　観客と、劇詩人が観客をどう考えるべきか",
+      "book1-ch7": "第七章　上演と劇の行為の真実とが混ざり合うことについて",
+      "book1-ch8": "第八章　劇詩人は、舞台装飾と、劇に欠かせない行為をどう伝えるべきか"
+    },
+    "reader_notice": [
+      "1657年初版の標題紙、出版特許状、本文全4巻36章、欄外原注、巻末3論考、原刊目次を収録。『アイアス』論の一箇所では具体的な手順のみ省き、該当箇所に注記した。 巻末の原刊目次から各章・論考の冒頭へ移動できます。"
+    ],
+    "commit": "8ece45f8a7414af618bbef8b3898a52dcd836faa",
+    "sha256": "d01f99f65133e0ecb925c14be3ab8ed041b27c38195089c0bf9637a5cf3e9a8d"
+  },
+  "cover": {
+    "slug": "la-pratique-du-theatre",
+    "path": "books/la-pratique-du-theatre/cover.webp",
+    "sha256": "5bd2d77a8a5e6462a573d7cbe2952b7680bc41e50b2a99b61653b0117277b0db",
+    "width": 1024,
+    "height": 1536,
+    "alt_ja": "『演劇実践論』の表紙。絵に描かれた宮殿を背景に、十七世紀の舞台と観客を銅版画風に描く。",
+    "kind": "generated_original",
+    "credit": "日本人文",
+    "rights": "CC0 1.0。無償で商用利用・改変・再配布が可能。クレジット表記不要。",
+    "source_file": "book-sources/covers/sources/la-pratique-du-theatre-original-cover.png",
+    "source_url": "",
+    "source_sha256": "a0fd6fbb2f8c3b11bb46bb758232f93ab7c659ecf34598759bc5b766c8834279",
+    "source_width": 1024,
+    "source_height": 1536,
+    "source_type": "built_in_imagegen_tool_output",
+    "generated_date": "2026-11-22",
+    "prompt": "Use case: historical-scene. Asset type: full-bleed flat portrait book-cover artwork for a scholarly Japanese edition, 2:3. Exact two texts, verbatim, no other text or numbers: Japanese title '演劇実践論' prominently centered in upper quarter, author below in a separate centered readable line 'フランソワ・エドラン（ドービニャック師）'. Use high-contrast carefully typeset authentic Japanese Mincho, visually check these exact kanji and katakana including ォ and ッ. Under title panels, 1650s Paris indoor theater, viewed from the pit with stage actor-sized silhouettes, period arched perspective painted flats, and dark burgundy curtains. Restrained theatre engraving, etching-like crosshatching, ivory ink over dark indigo and chalk ochre decorative framing, antique copperplate balance in rich evening light. Theme: how believable action and the unity of time and place emerge from an actual stage. Architecture supports composition without swallowing type. All artwork and text fit safely within outer 8%; pronounced title, optical spacing, author one legible line. Edge to edge design, not a book mockup. No modern equipment, lamps, weapons, gore, logos or fake extra type.",
+    "derivation": "生成PNGの全域を同じ寸法・縦横比のまま、WebP quality=91, method=6で配信用に符号化。切り抜き、反転、改字なし。",
+    "display_notes_ja": [
+      "本書の日本語版のために制作した装画です。初版の装丁ではありません。"
+    ],
+    "display_rights_ja": "CC0 1.0",
+    "verification": {
+      "source_bytes": "saved_from_authorized_tool_output",
+      "source_hash": "matched",
+      "decoded_asset": "verified",
+      "pixel_review": "verified"
+    }
+  },
+  "category": {
+    "slug": "la-pratique-du-theatre",
+    "title": "演劇実践論",
+    "category": "芸術・演劇",
+    "reason": "劇作の題材と三一致、舞台と観客、台詞・役者、舞台装置を具体的な上演例とともに論じる作劇書。"
+  },
+  "site_spec": "| 演劇実践論 | 1657年初版の標題紙・出版特許状、本編全4巻36章、欄外原注、巻末3論考と原刊目次を収録。『アイアス』論の一箇所では具体的な手順だけを省き、該当箇所に訳注を置く。原刊目次39件は対応する章・論考の冒頭へ結ぶ。読み上げは（book1-ch1／aubignac-0010）「第一章」から「本書の序を兼ねて。」（aubignac-0011）、次いで「国を建て、民を導くために、」（aubignac-0012）へ続く。標題紙・出版特許状・本文扉・原刊目次は表示を保ち、発話には含めない。 |"
+}

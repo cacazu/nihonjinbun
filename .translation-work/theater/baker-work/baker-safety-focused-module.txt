@@ -1,0 +1,60 @@
+
+# Keep the precise analytic quotations and original reading continuity, not the full Henderson passage.
+h='dt-c09b-02-016'
+def hend():
+ v=by[h]
+ en=v['source_text']; ja=v['translation_ja']
+ a=en.index('[Editorial note:'); b=en.index('[11]',a)
+ c=ja.index('〔編注：アーチボルド'); e=ja.index('［11］',c)
+ ej='An experimental foreshadowing subject to radical modification […] the skeleton framework for Ibsen’s later ideation.'
+ jj='〔編注：ヘンダーソン『ヨーロッパの劇作家たち』175～176頁から必要箇所のみ。イプセンは構成案を重んじたが、書き始める前に細部がすべて決まっていたわけではない、という説明である。〕「大きな変更を受けうる、試しに描いた見取り図。……のちにイプセンが着想を練るための骨組み。」'
+ editspan(h,'source_text',en[a:b],ej)
+ editspan(h,'translation_ja',ja[c:e],jj)
+ v['issues']=[dict(kind='source_untranscribed',status='resolved',message_ja='ベイカーが筋書きの柔軟性を説明するために挙げたヘンダーソンの短句のみ、出典を明示して翻訳引用。原刊461～462頁、原注11。旧刊本全部は収録しない。')]
+ srcid='henderson-european-dramatists-1913'
+ add_source(srcid,'European Dramatists','Archibald Henderson, Boston: Stewart & Kidd / US copyright 1913; compare original title, pp. 175–176','https://archive.org/details/europeandramatis00hendrich','en','独立した英国初出との差の確認は残る。本版は著作権法32条、47条の6第1項第2号、48条に基づき、論述に要る句のみ明確に翻訳引用。','unknown',jlaw)
+ v['source_locations'].append(dict(source_id=srcid,precision='page',printed_page='175',printed_page_end='176',url='https://archive.org/details/europeandramatis00hendrich/page/175/mode/1up'))
+ v['attributions']=[dict(voice='quoted_person',name_ja='アーチボルド・ヘンダーソン',name_original='Archibald Henderson',source_span=span(v['source_text'],ej),translation_span=span(v['translation_ja'],jj[jj.index('「')+1:-1]),evidence_ja='ベイカー原注11。『ヨーロッパの劇作家たち』175～176頁の、イプセンの構成案について述べた必要な短句のみを示す。')]
+hend()
+# The surrounding plotted action and result remain; redact the linked operational sequences only.
+def safe_sub(id_,efrom,eto,jfrom,jto,en,ja,case):
+ q=by[id_]
+ if q['source_text'] is not None and efrom is not None:
+  s=q['source_text']; a=s.index(efrom); b=s.index(eto,a) if eto else len(s)
+  editspan(id_,'source_text',s[a:b],en)
+ r=q['translation_ja']; a=r.index(jfrom); b=r.index(jto,a) if jto else len(r)
+ editspan(id_,'translation_ja',r[a:b],ja)
+ q['translation_status']='partial'
+ q['issues']=[dict(kind='source_untranscribed',status='resolved',message_ja=case)]
+safe_sub('dt-c09-c-03-005','Executioner unfolds scheme.',None,'死刑執行人が計画を明かす。',None,
+ '[Editorial synopsis: The Executioner tells Hajji of the plan against the Sultan. Operational details are omitted.]',
+ '死刑執行人は、謁見でスルタンの命を狙う計画を明かす。〔編注：実行にかかわる具体的な細部は省いた。〕',
+ '原刊487頁。暗殺を持ちかけ、ハッジーがためらう場面。接近の偽装・時刻の細部のみ日英とも要約。')
+safe_sub('dt-c09-c-03-007','Hajji could get close','Hajji feels doubts.','スルタンに近づいて殺せるだろう。','ハッジーは気が進まない。',
+ '[Editorial synopsis: The Executioner explains the plan and insists Hajji is in no danger. Practical details of the attack and evasion are omitted.]\n',
+ '死刑執行人は、ハッジーに危険はないと言って企てを説明する。〔編注：攻撃と警備回避の具体的な細部は省いた。〕',
+ '原刊487～488頁。力を得る誘い、身分の約束と脅しを残し、前の比較セルと合わせた暗殺・警備回避の手順だけ日英補記に替える。')
+safe_sub('dt-c09-c-05-027','He then gets near','Hajji is surrounded','それからスルタンの近くへ寄る。','たちまちハッジーは取り囲まれ、',
+ '[Editorial synopsis: Hajji suddenly tries to kill the Sultan, who is protected by his coat of mail. The attack fails. The precise attack sequence is omitted.]\n',
+ 'ハッジーは突然スルタンの命を狙う。しかしスルタンは鎖帷子を着ており、暗殺は失敗する。〔編注：攻撃の具体的な動作を省いた。〕',
+ '原刊492～493頁。暗殺失敗、裁き、拷問の宣告と共謀者への疑いの筋は保存。武器を実演に隠す攻撃動作のみ要約。')
+safe_sub('dt-c09-c-06-023',None,None,'ハッジーはすさまじい目で首長をにらむ。',None,'',
+ 'ハッジーは激しい目で首長をにらみ、殺す。首長は最期に「息子よ、息子よ！」と叫ぶ。ハッジーは首長が持っていた割った硬貨の片方を見つけ、身につける。首長になり代わって牢を出ようとする。階段を踏む音。夕日の光が消え、舞台はすっかり暗くなる。〔編注：殺害と隠蔽につながる具体的な動作を省いた。〕',
+ '原刊496～497頁。殺害、最期の呼びかけ、割れた硬貨、身代わりと暗転は保存。既存の英語非掲載と、和訳の殺害・身代わり工作の具体操作の省略を併記。')
+ids9safe=['dt-c09-c-03-005','dt-c09-c-03-007','dt-c09-c-05-027','dt-c09-c-06-023']
+d['scope']['known_gaps'].append(dict(source_id=sid,segment_ids=ids9safe,description_ja='『キスメット』比較稿。具体的な暗殺・警備回避・凶器の使い方および殺害隠しの動作だけ日英の編注で省略。舞台上の因果と人物の台詞を保持。'))
+# Record judicial period evidence which clears the entire passages.
+rights_done={
+ 'euripides-electra-murray-1905':('ギルバート・マレー1957年5月20日没。日本の旧50年に英国／豪の最長戦時加算を加えても2018年5月中に消滅し、2018年末延長では復活しない。1905年英語版の米国の保護期間も満了。','https://www.westminster-abbey.org/abbey-commemorations/commemorations/gilbert-murray'),
+ 'eaton-new-theatre-1910':('ウォルター・プリチャード・イートン1957年没。米国1910年刊掲載分は米国期間が満了し、日本も旧50年＋最大戦時加算が2018年末の法改正前に満了。引用はイートン本人の劇評。','https://centuryarchives.org/member-directory/?PersonID=902'),
+ 'tatlock-martin-english-plays-1916':('米国議会図書館寄託本の扉・刊記は1916年。後刷1922年を初版としない。マーロウ『エドワード二世』序の中世／エリザベス朝担当はRobert G. Martin（1882–1931）、Tatlockも1948年没。仮に共同でも日本旧50年＋最大戦時加算による期間は延長前に満了し、米国刊も満了。','https://archive.org/details/representativeen00tatl'),
+ 'hervieu-haughton-torch-1915':('Hervieu 1915年没、英訳John Alan Haughton 1951年没、NY Garden City 1915刊。日本の旧50年＋最大戦時加算は2018年改正前の2012年に満了、米国期間も満了。ベイカー原注のJ. Haughtonを底本文字として残す。','https://www.worldradiohistory.com/Archive-All-Music/ASCAP/ASCAP-Biographial-Dictionary-McNamarea-1952.pdf')}
+for k,(notes,url) in rights_done.items():
+ z=next(z for z in d['sources'] if z['id']==k)
+ z['work_rights']=dict(status='public_domain',jurisdiction='日本・米国',note_ja=notes,evidence_url=url)
+ md=d['metadata']['translation_rights'];md['attribution']='原著：George Pierce Baker。日本語訳：ChatGPT。第三者の引用・原図の権利とクレジットは個別の記載が優先し、翻訳へのCC0の適用範囲に含まれない。'
+d['provenance']['rights_authoritative_clearances']=rights_done
+def scrub_tuple(x):
+ return {k:list(v) for k,v in x.items()}
+d['provenance']['rights_authoritative_clearances']=scrub_tuple(rights_done)
+

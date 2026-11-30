@@ -1,0 +1,813 @@
+{
+  "chapter": 21,
+  "pg_range": [
+    8241,
+    8638
+  ],
+  "pg_source_sha256": "8885b04b447710403dc53e4b6c7accce05b8270e485e14ddab6b1b420e2f66f8",
+  "first_edition": {
+    "id": "cornell-1912",
+    "title": "Play-Making",
+    "publisher": "Chapman & Hall, London, 1912",
+    "file": "cu31924026078448.pdf",
+    "sha256": "95122bfa13e26ae67c2c2eea4e505ddd983ce2cec3270371ffd85b6deece781c",
+    "url": "https://archive.org/details/cu31924026078448",
+    "pdf_body_pages": [
+      283,
+      295
+    ],
+    "printed_pages": [
+      269,
+      281
+    ]
+  },
+  "sections": [
+    {
+      "id": "pm-c21",
+      "parent_id": "pm-b04",
+      "kind": "chapter",
+      "heading_segment_ids": [
+        "pm-c21-number",
+        "pm-c21-heading"
+      ],
+      "origin": "source"
+    }
+  ],
+  "notes": [
+    {
+      "id": "pm-c21-author-note-1",
+      "segment_id": "pm-c21-note-1",
+      "label": "1",
+      "printed_label": "1",
+      "target_segment_id": "pm-c21-p003",
+      "source_marker": "[1]",
+      "translation_marker": "[1]",
+      "printed_page": 269,
+      "pdf_page": 283,
+      "origin": "author"
+    },
+    {
+      "id": "pm-c21-author-note-2",
+      "segment_id": "pm-c21-note-2",
+      "label": "2",
+      "printed_label": "1",
+      "target_segment_id": "pm-c21-p006",
+      "source_marker": "[2]",
+      "translation_marker": "[2]",
+      "printed_page": 271,
+      "pdf_page": 285,
+      "origin": "author"
+    },
+    {
+      "id": "pm-c21-author-note-3",
+      "segment_id": "pm-c21-note-3",
+      "label": "3",
+      "printed_label": "1",
+      "target_segment_id": "pm-c21-p007",
+      "source_marker": "[3]",
+      "translation_marker": "[3]",
+      "printed_page": 272,
+      "pdf_page": 286,
+      "origin": "author"
+    },
+    {
+      "id": "pm-c21-author-note-4",
+      "segment_id": "pm-c21-note-4",
+      "label": "4",
+      "printed_label": "1",
+      "target_segment_id": "pm-c21-p009",
+      "source_marker": "[4]",
+      "translation_marker": "[4]",
+      "printed_page": 274,
+      "pdf_page": 288,
+      "origin": "author"
+    },
+    {
+      "id": "pm-c21-author-note-5",
+      "segment_id": "pm-c21-note-5",
+      "label": "5",
+      "printed_label": "1",
+      "target_segment_id": "pm-c21-p020",
+      "source_marker": "[5]",
+      "translation_marker": "[5]",
+      "printed_page": 280,
+      "pdf_page": 294,
+      "origin": "author"
+    }
+  ],
+  "exceptions": [
+    {
+      "segment_id": "pm-c21-p012",
+      "type": "electronic_separator",
+      "reason_ja": "PGの星印は初版276頁本文の空き行。",
+      "pdf_page": 290,
+      "printed_page": 276
+    },
+    {
+      "segment_id": "pm-c21-p022",
+      "type": "electronic_separator",
+      "reason_ja": "PGの章末注の前の星印は電子転写上の区切り。初版では原注は該当頁下欄。",
+      "pdf_page": 295,
+      "printed_page": 281
+    },
+    {
+      "segment_id": "pm-c21-note-3",
+      "type": "footnote_runs_across_pages",
+      "reason_ja": "初版272–273頁の下欄を跨ぐ原注。",
+      "pdf_page": 286,
+      "pdf_page_end": 287,
+      "printed_page": 272
+    },
+    {
+      "segment_id": "pm-c21-p020",
+      "type": "paragraph_boundary",
+      "pg_reading": "... no more to be said. M. Brieux experienced ...",
+      "first_edition_reading": "M. Brieux experienced ... begins a new indented paragraph",
+      "reason_ja": "紙面280頁ではブリユーの例から別段落。行構造はPGを底本に保持。",
+      "printed_page": 280,
+      "pdf_page": 294
+    }
+  ],
+  "rows": [
+    {
+      "id": "pm-c21-number",
+      "section_id": "pm-c21",
+      "kind": "heading",
+      "line_start": 8241,
+      "line_end": 8241,
+      "pdf_page": 283,
+      "pdf_page_end": 283,
+      "translation_ja": "第21章",
+      "source_text": "CHAPTER XXI",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 0,
+            "end": 11,
+            "exact": "CHAPTER XXI"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c21-heading",
+      "section_id": "pm-c21",
+      "kind": "heading",
+      "line_start": 8243,
+      "line_end": 8243,
+      "pdf_page": 283,
+      "pdf_page_end": 283,
+      "translation_ja": "締めくくる結末",
+      "source_text": "THE FULL CLOSE"
+    },
+    {
+      "id": "pm-c21-p001",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8246,
+      "line_end": 8253,
+      "pdf_page": 283,
+      "pdf_page_end": 283,
+      "translation_ja": "前の章では、頂点を過ぎて調子を落とすこと、つまり最後から二番目の幕の嵐の後に、第四幕なり第五幕なりで静まりを描くことを、ある程度認めるのは筋が通っており、演劇が生活の現実と本当に深く結びつけば、ほとんど避けがたいことだと述べてきた。だが、最後の瞬間まで緊張を保って、さらに高められる題材の、実際上の、いや芸術上さえの優位を否定していると思われては、私の議論をまったく取り違えたことになる。",
+      "source_text": "In an earlier chapter, I have tried to show that a certain tolerance for anticlimax, for a fourth or fifth act of calm after the storm of the penultimate act, is consonant with right reason, and is a practically inevitable result of a really intimate relation between drama and life. But it would be a complete misunderstanding of my argument to suppose that I deny the practical, and even the artistic, superiority of those themes in which the tension can be maintained and heightened to the very end."
+    },
+    {
+      "id": "pm-c21-p002",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8255,
+      "line_end": 8265,
+      "pdf_page": 283,
+      "pdf_page_end": 283,
+      "translation_ja": "悲劇が古くから喜劇より高い形式と認められてきたのは、一つには、悲劇の詩人には人の運命を死でしめくくる権利があるとされてきたからだろう。「生涯が終わるまで、誰をも幸福と呼ぶな」と、ソポクレスは先人の賢者の言葉を引いた。喜劇の「幸福な結末」が、しきたりに従ったつかのまのものにすぎないことは、深い知恵がなくてもわかる。だが人生の急転をくぐり抜けた末、主人公が「家へ帰り、その報いを受け取った」とき、私たちは少なくとも、ごまかしも逃げもせず、運命をまっすぐに見たと感じる。悲劇が一つの芸術形式として本当に存在する理由は、おそらくこの体験の後に、人生は生きる値打ちが前より乏しいのでなく、いっそう大きく、重い意味を持つと感じることにある。",
+      "source_text": "The fact that tragedy has from of old been recognized as a higher form than comedy is partly due, no doubt, to the tragic poet's traditional right to round off a human destiny in death. \"Call no man happy till his life be ended,\" said Sophocles, quoting from an earlier sage; and it needed no profundity of wisdom to recognize in the \"happy ending\" of comedy a conventional, ephemeral thing. But when, after all the peripeties of life, the hero \"home has gone and ta'en his wages,\" we feel that, at any rate, we have looked destiny squarely in the face, without evasion or subterfuge. Perhaps the true justification of tragedy as a form of art is that, after this experience, we should feel life to be, not less worth living, but greater and more significant than before."
+    },
+    {
+      "id": "pm-c21-p003",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8267,
+      "line_end": 8289,
+      "pdf_page": 283,
+      "pdf_page_end": 284,
+      "translation_ja": "もっとも、ここは悲劇一般の美学上の根拠を論じる場ではない。[1] 作劇の技術から見て必要なのは、悲劇的な終わりを賛美することより、安易な濫用を戒めることである。偉大な戯曲は死によって終わってよい。そうしなければならないことも多い。だが主人公を殺すだけで、芝居が偉大になるわけではない。死は結局のところ、頂点後の失速を避けるのに、たいそう安上がりな手である。緊張の象徴がダモクレスの剣だとは、すでに見たとおりだ。主人公が拳銃をもてあそぶ場を置くなり、過量のクロラールをヒロインの手の届く所に置くなりすれば、仕掛けだけで緊張はいつでも保てる。1870年代の無気力からイギリス劇が目覚めつつあったころ、血を流さず終えるのはいつでも、どうしたって非芸術的で、自尊心のある劇作家なら、何としても幕を下ろす前に一人は殺さねばならないという考えが広まった。観客はいかなる条件でも悲劇的結末を受け入れないという、ひたすら商売本位の原則に対する、行きすぎた反動だった。実際のところ、死者はそれほど多くは出なかった。劇場の経営者たちは古い信念を曲げず、立ち向かえる勇気や発言力のある作者はほとんどいなかったからだ。だが、思い描いた不運な子どもたちを皆殺しにできなかったと嘆く作家の声は、よく聞いた。十人に九人は、そんな運命を招く何事もしなかったのに。困ったのは、静まりを避けるには死しかないように思われたことなのである。",
+      "source_text": "This is no place, however, for a discussion of the aesthetic basis of tragedy in general.[1] What is here required, from the point of view of craftsmanship, is not so much a glorification of the tragic ending, as a warning against its facile misuse. A very great play may, and often must, end in death; but you cannot make a play great by simply killing off your protagonist. Death is, after all, a very inexpensive means of avoiding anticlimax. Tension, as we saw, is symbolized in the sword of Damocles; and it can always be maintained, in a mechanical way, by letting your hero play about with a revolver, or placing an overdose of chloral well within your heroine's reach. At the time when the English drama was awaking from the lethargy of the 'seventies, an idea got abroad that a non-sanguinary ending was always and necessarily inartistic, and that a self-respecting playwright must at all hazards kill somebody before dropping his curtain. This was an extravagant reaction against the purely commercial principle that the public would not, on any terms, accept a tragic ending. As a matter of fact, the mortality was not very great; for managers were resolute in the old belief, and few dramatists had the courage or authority to stand up against them. But I have often heard playwrights lamenting their inability to massacre the luckless children of their fancy, who, nine times out of ten, had done nothing to incur such a doom. The real trouble was that death seemed to be the only method of avoiding anticlimax."
+    },
+    {
+      "id": "pm-c21-p004",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8291,
+      "line_end": 8302,
+      "pdf_page": 284,
+      "pdf_page_end": 285,
+      "translation_ja": "悲劇を書くと決める前に、本当に悲劇となる題材があるかを確かめるのは、まったく妥当な原則だ。つまり、主人公を、生との折り合いがつかず、和解するなりただ耐えるなりすれば、道徳的に卑劣か、心理的にありえないという境地に置けるかどうか、である。それに、自分の人物に死刑を宣するのが正当であるには、その性格の奥深くまで切り込まなければならない。ありふれた、表面しか見ていない人生には、死という結末は釣り合わない。なるほど、ごくありふれた人も死ぬ。実際、死亡者名簿の大半はそういう人たちだ。だが舞台の死は、ある種の格の高さを与えるので、よほどの理由もなしに与えるべきではない。ホラティウスの戒めを、ことにある一柱の神、すなわち死の神にあてはめてよかろう。「その結び目が神にほどかせるに足るのでなければ、神を出してはならぬ」。",
+      "source_text": "It is a very sound rule that, before you determine to write a tragedy, you should make sure that you have a really tragic theme: that you can place your hero at such odds with life that reconciliation, or mere endurance, would be morally base or psychologically improbable. Moreover, you must strike deep into character before you are justified in passing capital sentence on your personages. Death is a disproportionate close for a commonplace and superficially-studied life. It is true that quite commonplace people do die; indeed, they preponderate in the bills of mortality; but death on the stage confers a sort of distinction which ought not to be accorded without due and sufficient cause. To one god in particular we may apply the Horatian maxim, \"Nec deus intersit, nisi dignus vindice nodus.\""
+    },
+    {
+      "id": "pm-c21-p005",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8304,
+      "line_end": 8315,
+      "pdf_page": 285,
+      "pdf_page_end": 285,
+      "translation_ja": "ドイツ美学では「悲劇的な罪」、トラーギシェ・シュルトの考えが大きな役割を担う。悲劇の主人公は善良すぎても邪悪すぎてもいけないというアリストテレスの原則を受け継いだものではあろう。だがまた、劇作家の目的は「神のなさりようを人に弁明する」ことだと、暗黙にせよ明白にせよ前提にする、道徳訓に傾いた考え方の一部でもある。今日の私たちはもっと客観的に劇を見る。ある人が必然的に、あるいはもっともな成り行きによって死を招いたと感じられれば、その人にどれほど死に値するところがあったかまで、決めたいとは思わない。ただしそれで納得するには、その人物を深く知り、強く共感していなければならない。言い換えれば、作者の都合に合わせ、効果的な「幕切れ」を助けるために死ぬのではなく、生きていられないから死ぬ、と信じられなければならない。",
+      "source_text": "In German aesthetic theory, the conception tragische Schuld--\"tragic guilt\"--plays a large part. It descends, no doubt, from the Aristotelian maxim that a tragic hero must neither be too good nor too bad; but it also belongs to a moralizing conception, which tacitly or explicitly assumes that the dramatist's aim ought to be \"to justify the ways of God to man.\" In these days we look at drama more objectively, and do not insist on deciding in what degree a man has deserved death, if only we feel that he has necessarily or probably incurred it. But in order that we may be satisfied of this, we must know him intimately and feel with him intensely. We must, in other words, believe that he dies because he cannot live, and not merely to suit the playwright's convenience and help him to an effective \"curtain.\"",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 43,
+            "end": 59,
+            "exact": "tragische Schuld"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c21-p006",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8317,
+      "line_end": 8349,
+      "pdf_page": 285,
+      "pdf_page_end": 286,
+      "translation_ja": "イプセンの近代劇をひとわたり見ると、死を避けはしなかったが、あの憂鬱な最後の試みを別にすれば、難儀から逃れるだけのためには、けっして死を用いなかったと思わずにいられない。近代劇十三編のうち、五編では誰も死なない。[2] 六編と言ってもよいかもしれない。『幽霊』のオスヴァルは、何年も生きるかもしれないからだ。だが私としては、精神の死は肉体の死に当たる以上のものに数えてこそ公平だと思う。事実の上では、ソルネスは事故死する。象徴として読むなら、ヒルデが彼の「病んだ良心」にあまり大きなことを求めすぎたための死である。小さなエイヨルフの死も象徴的に見られるが、事故以外の何かと考える確かな理由はない。ヨーン・ガブリエル・ボルクマンは、突如ひどい寒さにさらされた結果、心臓の発作で死ぬ。ソルネスとボルクマンでは、死はそれまでの事情から見て、きわめて自然でありそうな結果である。エイヨルフの場合は、筋の出口でなく、むしろ入口になっている。残るのは自殺の三例、レベッカとロスメル、ヘッダ・ガーブレル、ヘドヴィグだ。第19章ですでに述べたように、レベッカの死は状況の必然的な帰結であり、彼女が「高められた」ことを疑いなく示す唯一の証しであった。ロスメルが彼女と最後まで一緒に行くのも、ほぼ同じように避けがたかった。ヘッダ・ガーブレルは、気質から自殺の運命を負っていた。生気に乏しく、利己心が強く、ひどく神経が鋭い女性が、退屈と屈辱のほかは人生に期待できない窮地に置かれたのである。最後のヘドヴィグだけが、無用な流血をイプセンの罪として問えるかもしれない例だ。ビョルンソンは小説『神の道』の胸を打つ一節で、間接にではあるが、実際にそう非難した。たしかに、これほど胸の裂ける出来事は創作にもない。そして円熟した天才だけが、こういうことを正当なものにできる。イプセンにはその才があり、『野鴨』を最大の作品とする意見にも、私は賛成に近い。だが同じ手で観客の涙を誘いたくなる劇作家には、ためらわず、こういう戒めを掲げたい。自分がイプセンだと確かめてから、自分のヘドヴィグを殺せ。",
+      "source_text": "As we review the series of Ibsen's modern plays, we cannot but feel that, though he did not shrink from death, he never employed it, except perhaps in his last melancholy effort, as a mere way of escape from a difficulty. In five out of his thirteen modern plays, no one dies at all.[2] One might even say six: for Oswald, in Ghosts, may live for years; but I hold it as only fair to count the death of his mind as more than equivalent to bodily death. Solness, on the plane of literal fact, dies by an accident; on the plane of symbolic interpretation, he dies of the over-great demands which Hilda makes upon his \"sickly conscience.\" Little Eyolf's death can also be regarded from a symbolic point of view; but there is no substantial reason to think of it otherwise than as an accident. John Gabriel Borkman dies of heart seizure, resulting from sudden exposure to extreme cold. In the case of Solness and Borkman, death is a quite natural and probable result of the antecedent conditions; and in the case of Eyolf, it is not a way out of the action, but rather the way into it. There remain the three cases of suicide: Rebecca and Rosmer, Hedda Gabler, and Hedvig. I have already, in Chapter XIX, shown how the death of Rebecca was the inevitable outcome of the situation--the one conclusive proof of her \"ennoblement\"--and how it was almost equally inevitable that Rosmer should accompany her to her end. Hedda Gabler was constitutionally fated to suicide: a woman of low vitality, overmastering egoism, and acute supersensitiveness, placed in a predicament which left her nothing to expect from life but tedium and humiliation. The one case left--that of Hedvig--is the only one in which Ibsen can possibly be accused of wanton bloodshed. Björnson, in a very moving passage in his novel, The Paths of God, did actually, though indirectly, make that accusation. Certainly, there is no more heartrending incident in fiction; and certainly it is a thing that only consummate genius can justify. Ibsen happened to possess that genius, and I am not far from agreeing with those who hold The Wild Duck to be his greatest work. But for playwrights who are tempted to seek for effects of pathos by similar means, one may without hesitation lay down this maxim: Be sure you are an Ibsen before you kill your Hedvig.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 326,
+            "end": 332,
+            "exact": "Ghosts"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 1794,
+            "end": 1810,
+            "exact": "The Paths of God"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 2088,
+            "end": 2101,
+            "exact": "The Wild Duck"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c21-p007",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8351,
+      "line_end": 8363,
+      "pdf_page": 286,
+      "pdf_page_end": 287,
+      "translation_ja": "イプセンの手法をこうして調べると、ある事実が見えてくる。事実だと私は思うのだが、近代の劇作家が何より用心すべき誘惑は、劇のもつれを断ち切るのに自殺を使いすぎることだ。フランスとドイツには決闘という別の誘惑もある。[3] だが英語圏ではほとんど問題にならない。自分の手で命を絶つのでない死は、それほど誘惑が強くなく、ときも場合も考えずに使われがちというわけでもない。徳の高し悪しにかかわらず、結核で死ぬヒロインは、すっかり流行遅れになった。心が折れれば必ず死ぬとは、もはや考えられていない。まるきりの初心者でも、むき出しの偶然死が真剣な劇の行く末を決めてはならないと心得ている。殺人も、絶対とはいえないが、実際ほぼメロドラマの領域に押しやられた。だから、急いで考えるべき一つの問題は、自殺を芸術上どう使うか、どう使うと濫用になるか、である。",
+      "source_text": "This analysis of Ibsen's practice points to the fact--for such I believe it to be--that what the modern playwright has chiefly to guard against is the temptation to overdo suicide as a means of cutting the dramatic knot. In France and Germany there is another temptation, that of the duel;[3] but in Anglo-Saxon countries it scarcely presents itself. Death, other than self-inflicted, is much less tempting, and less apt to be resorted to in and out of season. The heroine, whether virtuous or erring, who dies of consumption, has gone greatly out of vogue. A broken heart is no longer held to be necessarily fatal. The veriest tyro realizes that death by crude accident is inadmissible as a determining factor in serious drama; and murder is practically (though not absolutely) relegated to the melodramatic domain. The one urgent question, then, is that of the artistic use and abuse of suicide."
+    },
+    {
+      "id": "pm-c21-p008",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8365,
+      "line_end": 8373,
+      "pdf_page": 287,
+      "pdf_page_end": 287,
+      "translation_ja": "これは一人の人間にとっても、芸術家にとっても、最後の手でなければならない。この原則は、かなりはっきりしていると思う。当時の多くの文明国では自殺が大幅に増えており、日常生活でまれな出来事とはいえない。そこへ人を押しやる動機が劇的な性質を帯びることが多く、したがって劇作家の目的に向くのも確かだ。だがその一方で、人生のもつれから出るには、あまりにも荒っぽく無分別なやり方である。感受性の細やかな劇作家は、芸術上の良心がどうしてもそうせよと迫るときにしか、決して用いないだろう。",
+      "source_text": "The principle is pretty plain, I think, that it ought to be the artist's, as it is the man's, last resort. We know that, in most civilized countries, suicide is greatly on the increase. It cannot be called an infrequent incident in daily life. It is certain, too, that the motives impelling to it are apt to be of a dramatic nature, and therefore suited to the playwright's purposes. But it is, on the other hand, such a crude and unreasoning means of exit from the tangle of existence that a playwright of delicate instincts will certainly employ it only under the strongest compulsion from his artistic conscience."
+    },
+    {
+      "id": "pm-c21-p009",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8375,
+      "line_end": 8417,
+      "pdf_page": 287,
+      "pdf_page_end": 289,
+      "translation_ja": "アーサー・ピネロ卿の作品には三例の自殺があるが、その一つは、いわば芽のうちに摘み取られた。『放蕩者』の舞台版では、ダンスタン・レンショーは死をもたらす杯を飲み干す前に思い直した。この場合は、舞台版のほうが確かに正しかった。作者が今も活字の台本で手放さずにいる自殺は、いわば芝居の製造年月を示している。先に述べた、お定まりの「幸福な結末」に反旗を翻した頃、野心的なイギリス劇作家は、ほんのちょっとしたきっかけがあれば、男を殺さねば名が立たないと感じていた。[4] 四半世紀近くが過ぎ、この種の芝居とこの種の悲劇的な結末が釣り合わないことは、今では誰の目にも明らかである。レンショーの行いに死の報いは重すぎる、と私たちが判断するのではない。それは問題ではない。ただ登場人物が十分に大きく、真実らしく、生き生きしていない。芝居が人間の体験に深く切り込まない。だから、死という重々しい介入が場違いになるのである。ポーラ・タンクレーの自殺も大いに批判されたが、それとはまったく違う。避けられなかったとはいえない。過去十年以内に書かれていたら、アーサー卿はそれなしで済ませた可能性が高い。だが、それ自体は十分ありうることだ。ポーラの性格のよい面も悪い面も、人生の残りは飲む値打ちもない澱ばかり、と彼女に思わせても不思議はない。せいぜい非難できるのは、分別のある劇作家は自殺をむやみに使うべきでないという、実際に役立つ原則に背いたことだ。第三の例、荒々しく容赦のない傑作『ミッド・チャネル』で、ゾーイ・ブランデルが身を投げ、消えてしまうのは、人の運命としてこれ以上ないほど避けがたい。ゾーイはどうしようもないほど、みじめに自分の生活を混乱させた。心根は善良でも、自分だけの満足のほかには関心も理想もない。その満足は今や根から損なわれた。他人の運命に割り込んではひどい結果を招いた。彼女は病み、神経は張りつめ、いわば追いつめられ、ほかに容易で即座に抜けられる道はないと感じている。筋の流れ全体が作者に結末を強いる例があるとしたら、これだろう。一連の出来事は偶然に負うところが大きく、たとえばレナード・フェリスがたまたま非常に高い建物の上階に住んでいなければ、ゾーイは突然屈してしまうあの誘惑に出会わなかった、と言われるかもしれない。だが先に示そうとしたとおり、これは当たらない非難である。偶然はいつも生活にあって、意志を助けたりくじいたりする。まったく取り除けば、実際の生活に似ても似つかぬ世界になる。私たちが異議を申し立ててよいのは、劇作家が偶然をいじり、重ねすぎ、もはや偶然でなく意図的な仕掛けに見せてしまうときだけだ。",
+      "source_text": "Sir Arthur Pinero has three suicides on his record, though one of them was, so to speak, nipped in the bud. In The Profligate, as presented on the stage, Dunstan Renshaw changed his mind before draining the fatal goblet; and in this case the stage version was surely the right one. The suicide, to which the author still clings in the printed text, practically dates the play as belonging to the above-mentioned period of rebellion against the conventional \"happy ending,\" when the ambitious British dramatist felt that honour required him to kill his man on the smallest provocation.[4] Nearly a quarter of a century has passed since then, and the disproportion between such a play and such a catastrophe is now apparent to everyone. It is not that we judge Renshaw's delinquencies to be over-punished by death--that is not the question. The fact is simply that the characters are not large enough, true enough, living enough--that the play does not probe deep enough into human experience--to make the august intervention of death seem other than an incongruity. The suicide of Paula Tanqueray, though it, too, has been much criticized, is a very different matter. Inevitable it cannot be called: if the play had been written within the past ten years, Sir Arthur would very likely have contrived to do without it. But it is, in itself, probable enough: both the good and the bad in Paula's character might easily make her feel that only the dregs of life remained to her, and they not worth drinking. The worst one can say of it is that it sins against the canon of practical convenience which enjoins on the prudent dramatist strict economy in suicide. The third case, Zoe Blundell's leap to nothingness, in that harsh and ruthless masterpiece, Mid-Channel, is as inevitable as anything can well be in human destiny. Zoe has made a miserable and hopeless muddle of her life. In spite of her goodness of heart, she has no interests and no ideals, apart from the personal satisfactions which have now been poisoned at their source. She has intervened disastrously in the destinies of others. She is ill; her nerves are all on edge; and she is, as it were, driven into a corner, from which there is but one easy and rapid exit. Here is a case, if ever there was one, where the end is imposed upon the artist by the whole drift of his action. It may be said that chance plays a large part in the concatenation of events--that, for instance, if Leonard Ferris had not happened to live at the top of a very high building, Zoe would not have encountered the sudden temptation to which she yields. But this, as I have tried to show above, is a baseless complaint. Chance is a constant factor in life, now aiding, now thwarting, the will. To eliminate it altogether would be to produce a most unlifelike world. It is only when the playwright so manipulates and reduplicates chance as to make it seem no longer chance, but purposeful arrangement, that we have the right to protest.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 111,
+            "end": 125,
+            "exact": "The Profligate"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 1749,
+            "end": 1760,
+            "exact": "Mid-Channel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c21-p010",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8419,
+      "line_end": 8441,
+      "pdf_page": 289,
+      "pdf_page_end": 290,
+      "translation_ja": "芸術上まぎれもなく正当といえる自殺のもう一例は、ゴールズワージー氏の『正義』にある。運悪く法を犯し、社会のあらゆる力が手を組んで自分に向かうのを知る若者が、死まで追いつめられることこそ、この芝居の主題のすべてである。グランヴィル・バーカー氏の『浪費』で、トレベルが自ら世を去ることの芸術上の必然性は、それほど明白でも強くもない。もとになったのが現実の自殺なのは確かだ。政治家でなく軍人が、見苦しい醜聞で経歴を台なしにされたのだ。しかし作者は実際の事件の事情を再現しようとはしていない。外側の事情を再現しても、心理上の条件は、明らかに作者にはとらえられなかったろう。だから、事実を根拠に訴える道は、いつもそうであるように、閉ざされている。現に、きっかけになった事件よりトレベルの場合にずっと似ており、醜聞で華やかな政治生命が絶たれた有名な二件では、結末に自殺は何の役割も果たさなかった。繰り返すが、これらの実例は関係ない。唯一の問題は、トレベルのような性格の男が、力を発揮する道を断たれた後、どうしても生き続けることはできない、とバーカー氏が私たちに感じさせたか、である。答えは観客がひとりひとり出さなければならない。私はけっして否と答えるのではない。ただこの作者もいつか、自殺以外にはおよそ結末が考えられない題材に出会い、自殺を使いすぎる人と思われないよう、トレベルを生かしておけばよかったと思うかもしれない、と言いたいだけだ。",
+      "source_text": "Another instance of indisputably justified suicide may be found in Mr. Galsworthy's Justice. The whole theme of the play is nothing but the hounding to his end of a luckless youth, who has got on the wrong side of the law, and finds all the forces of society leagued against him. In Mr. Granville Barker's Waste, the artistic justification for Trebell's self-effacement is less clear and compulsive. It is true that the play was suggested by the actual suicide, not of a politician, but of a soldier, who found his career ruined by some pitiful scandal. But the author has made no attempt to reproduce the actual circumstances of that case; and even if he had reproduced the external circumstances, the psychological conditions would clearly have eluded him. Thus the appeal to fact is, as it always must be, barred. In two cases, indeed, much more closely analogous to Trebell's than that which actually suggested it--two famous cases in which a scandal cut short a brilliant political career--suicide played no part in the catastrophe. These real-life instances are, I repeat, irrelevant. The only question is whether Mr. Barker has made us feel that a man of Trebell's character would certainly not survive the paralysing of his energies; and that question every spectator must answer for himself. I am far from answering it in the negative. I merely suggest that the playwright may one day come across a theme for which there is no conceivable ending but suicide, and may wish that he had let Trebell live, lest people should come to regard him as a spendthrift of self-slaughter.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 84,
+            "end": 91,
+            "exact": "Justice"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 306,
+            "end": 311,
+            "exact": "Waste"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c21-p011",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8443,
+      "line_end": 8453,
+      "pdf_page": 290,
+      "pdf_page_end": 290,
+      "translation_ja": "非常によくできたクライド・フィッチ氏の戯曲『成り上がりたち』をしめくくる自殺は、やや別の水準の話だ。命を絶つのは主人公ではなく、その人の運命は劇の中心主題ではない。フィッチ氏は広い社会の姿を描いている。この中で関心が一つのところに集まるとすれば、ブランシュとウォーデンだ。だからスターリングの自殺は、劇の主なもつれを実際に切りほどくにせよ、精神的な悲劇の頂点というより、生活のある局面に特徴的な、起こりそうな出来事と見るべきだ。スターリングの性格と運命にこちらの主な関心があった場合ほどの芸術上の重みは、よい意味でも悪い意味でもない。",
+      "source_text": "The suicide which brings to a close Mr. Clyde Fitch's very able play, The Climbers, stands on a somewhat different level. Here it is not the protagonist who makes away with himself, nor is his destiny the main theme of the play. Mr. Fitch has painted a broad social picture, in which, if there is any concentration of interest, it is upon Blanche and Warden. Sterling's suicide, then, though it does in fact cut the chief knot of the play, is to be regarded rather as a characteristic and probable incident of a certain phase of life, than as the culmination of a spiritual tragedy. It has not the artistic significance, either good or bad, that it would have if the character and destiny of Sterling were our main concernment.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 70,
+            "end": 82,
+            "exact": "The Climbers"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c21-p012",
+      "section_id": "pm-c21",
+      "kind": "separator",
+      "line_start": 8455,
+      "line_end": 8455,
+      "pdf_page": 290,
+      "pdf_page_end": 290,
+      "translation_ja": "＊　＊　＊　＊　＊",
+      "source_text": "*       *       *       *       *"
+    },
+    {
+      "id": "pm-c21-p013",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8457,
+      "line_end": 8468,
+      "pdf_page": 290,
+      "pdf_page_end": 290,
+      "translation_ja": "幸運な劇作家とは、題材に血なまぐさい最終幕も気の抜けた最終幕も強いられず、検死官の手を煩わせずに、最後まで緊張を保ち、高められる人だと言ってよい。そういう題材はさほど多くないが、ないわけではない。デュマは『ドニーズ』で一つ、『フランシヨン』でまた一つ見つけた。後者では、有名な「彼は嘘をついたのよ！」が、幕が下りる二分前になって出る。ズーダーマンは『故郷』（『マグダ』）と『聖ヨハネ祭の火』で、幕が下りるまで緊張を頂点に保つ。アーサー・ピネロ卿の『アイリス』もその一例、ショー氏の『カンディダ』と『悪魔の弟子』も、ゴールズワージー氏の『争い』もそうだ。読者もきっとほかの例を思い出すだろうが、意外と思い出しにくいことに驚くだろう。",
+      "source_text": "The happy playwright, one may say, is he whose theme does not force upon him either a sanguinary or a tame last act, but enables him, without troubling the coroner, to sustain and increase the tension up to the very close. Such themes are not too common, but they do occur. Dumas found one in Denise, and another in Francillon, where the famous \"Il en a menti!\" comes within two minutes of the fall of the curtain. In Heimat (Magda) and in Johannisfeuer, Sudermann keeps the tension at its height up to the fall of the curtain. Sir Arthur Pinero's Iris is a case in point; so are Mr. Shaw's Candida and The Devil's Disciple; so is Mr. Galsworthy's Strife. Other instances will no doubt occur to the reader; yet he will probably be surprised to find that it is not very easy to recall them.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 293,
+            "end": 299,
+            "exact": "Denise"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 316,
+            "end": 326,
+            "exact": "Francillon"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 418,
+            "end": 424,
+            "exact": "Heimat"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 440,
+            "end": 453,
+            "exact": "Johannisfeuer"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 548,
+            "end": 552,
+            "exact": "Iris"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 591,
+            "end": 598,
+            "exact": "Candida"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 603,
+            "end": 623,
+            "exact": "The Devil's Disciple"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 648,
+            "end": 654,
+            "exact": "Strife"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c21-p014",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8470,
+      "line_end": 8481,
+      "pdf_page": 291,
+      "pdf_page_end": 291,
+      "translation_ja": "というのは実のところ、これは近代劇の典型的な型ではないからだ。死で終わらない芝居ではたいてい、頂点の場は最後から二番目の幕にある。最後が尻すぼみにならないのは、緊張を途切れず保つからでなく、最後の幕でもう一度巧みに緊張を起こし、強めるからである。劇作家は、この手を覚えておくとよい。「大きな場面」を最後の幕に置けないとき、緊張がまた強くなる展開を何か取っておけないか、つねに考えるべきだ。意外であるなら、なおよい。私の記憶にも、最後の幕がうれしい不意打ちとなった、とびきりうまくいった芝居がある。どうしても尻すぼみになりそうだったのに、見よ、作者は抜け道を見つけたのである。",
+      "source_text": "For this is not, in fact, the typical modern formula. In plays which do not end in death, it will generally be found that the culminating scene occurs in the penultimate act, and that, if anticlimax is avoided, it is not by the maintenance of an unbroken tension, by its skilful renewal and reinforcement in the last act. This is a resource which the playwright will do well to bear in mind. Where he cannot place his \"great scene\" in his last act, he should always consider whether it be not possible to hold some development in reserve whereby the tension may be screwed up again--if unexpectedly, so much the better. Some of the most successful plays within my recollection have been those in which the last act came upon us as a pleasant surprise. An anticlimax had seemed inevitable; and behold! the author had found a way out of it."
+    },
+    {
+      "id": "pm-c21-p015",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8483,
+      "line_end": 8521,
+      "pdf_page": 291,
+      "pdf_page_end": 292,
+      "translation_ja": "『民衆の敵』もおそらくこの部類だが、すでに述べたように、最後の幕はほとんど独立した喜劇である。第四幕で終わっていたら、欠けたところがあるとは誰も思わなかったろう。だから第五幕でイプセンは、差し迫った技術上の問題と格闘するより、与えられた状況からユーモアを最後の一滴まで絞り出して楽しんでいた。もっとぴったりする例は、アーサー・ピネロ卿の『家を整えて』にある。ここで筋が頂点に達するのは、疑いなく、第三幕でニーナとヒラリー・ジェソンが向き合う大きな場面だ。それでも私たちはリッジリー一家がへこまされるのを心待ちにする。フィルマーにアナベルの秘密が明かされてそうなるとわかったとき、あまりにもぴったりなので、うれしい小さな衝撃を受ける。サマセット・モーム氏も、『グレイス』の最後の幕で、緊張を高く保つ巧妙な手を使う。幕の中心は、グレイス・インソールが夫にあるつらい事実を打ち明けるべきか否か、という議論である。反対の側が勝つと決めている以上、最後の場が笑えるほどの尻すぼみに見える危険は大きいと、モーム氏は見抜いた。それを防ぐため、幕の始めにグレイスに告白の手紙を書かせ、クロード宛てにする。そこで私たちは議論のあいだじゅう、「手紙は彼の手に渡るか？　ダモクレスの剣は落ちるか？」と心の隅に思い続ける。サルドゥーの手口を借りたようにも見えるが、実際にはまったく自然で、正当な工夫だった。倫理上の議論はそれだけでもおもしろいが、明らかに、黙って何もしないという劇にならない選択へ向かっている。この工夫のおかげで、場面じゅう緊張は生き続けた。クライド・フィッチ氏は『真実』の最後の幕で、見え透いたウォーダーとベッキーの仲直りが甘ったるくなるのを救うため、凝った大胆なことを試みた。ベッキーが自殺を図ったふりをしてウォーダーの同情に訴えろ、という父の無茶な考えに、彼女を乗せたのだ。最後の瞬間にようやくこの見苦しい芝居をやめ、それで、もう二度と嘘をつく癖は出ないと証明した、ということになっている。フィッチ氏の着眼は技術上よかったが、性急な扱いが損ねた。ベッキーが昔の手を使いたくなり、その誘惑に打ち勝つのは、まったくもっともだった。だが実際に試みる欺きはあまりに粗雑で成功の見込みがないので、乗ったこと自体が信じにくく、やめたからといって何も立派でない。",
+      "source_text": "An Enemy of the People may perhaps be placed in this class, though, as before remarked, the last act is almost an independent comedy. Had the play ended with the fourth act, no one would have felt that anything was lacking; so that in his fifth act, Ibsen was not so much grappling with an urgent technical problem, as amusing himself by wringing the last drop of humour out of the given situation. A more strictly apposite example may be found in Sir Arthur Pinero's play, His House in Order. Here the action undoubtedly culminates in the great scene between Nina and Hilary Jesson in the third act; yet we await with eager anticipation the discomfiture of the Ridgeley family; and when we realize that it is to be brought about by the disclosure to Filmer of Annabel's secret, the manifest rightness of the proceeding gives us a little shock of pleasure. Mr. Somerset Maugham, again, in the last act of Grace, employs an ingenious device to keep the tension at a high pitch. The matter of the act consists mainly of a debate as to whether Grace Insole ought, or ought not, to make a certain painful avowal to her husband. As the negative opinion was to carry the day, Mr. Maugham saw that there was grave danger that the final scene might appear an almost ludicrous anticlimax. To obviate this, he made Grace, at the beginning of the act, write a letter of confession, and address it to Claude; so that all through the discussion we had at the back of our mind the question \"Will the letter reach his hands? Will the sword of Damocles fall?\" This may seem like a leaf from the book of Sardou; but in reality it was a perfectly natural and justified expedient. It kept the tension alive throughout a scene of ethical discussion, interesting in itself, but pretty clearly destined to lead up to the undramatic alternative--a policy of silence and inaction. Mr. Clyde Fitch, in the last act of The Truth, made an elaborate and daring endeavour to relieve the mawkishness of the clearly-foreseen reconciliation between Warder and Becky. He let Becky fall in with her father's mad idea of working upon Warder's compassion by pretending that she had tried to kill herself. Only at the last moment did she abandon the sordid comedy, and so prove herself (as we are asked to suppose) cured for ever of the habit of fibbing. Mr. Fitch here showed good technical insight marred by over-hasty execution. That Becky should be tempted to employ her old methods, and should overcome the temptation, was entirely right; but the actual deception attempted was so crude and hopeless that there was no plausibility in her consenting to it, and no merit in her desisting from it.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 0,
+            "end": 22,
+            "exact": "An Enemy of the People"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 474,
+            "end": 492,
+            "exact": "His House in Order"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 905,
+            "end": 910,
+            "exact": "Grace"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 1893,
+            "end": 1902,
+            "exact": "The Truth"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c21-p016",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8523,
+      "line_end": 8539,
+      "pdf_page": 292,
+      "pdf_page_end": 293,
+      "translation_ja": "軽い喜劇や笑劇では、まじめな戯曲にもまして、気の抜けた、いかにもおざなりな最後の幕を避けたい。ささいに見える思いつきが、関心をつなぎ止めるのに驚くほどきくことがよくある。アンスティー氏の愉快な笑劇『真鍮の壺』では、どうやら平板な終わりを迎えそうだと、やや気が重かった。しかし、魔神が「すべてを忘れさせる」ときに、プリングルだけを入れ忘れるという単純な工夫で、最後の場はそれまでのどの場にも劣らず愉快になった。アーノルド・ベネット氏は『新婚旅行』で尻すぼみを避けるため、大胆にも観客へわざと一杯食わせた。第三幕がどんなにうまくいっても大したものにはならないと見て、わざと別の方に観客の予想を向け、まったくありきたりの結末、すなわちフローラとチャールズ・ハスラムの結婚を期待させた。それから、飛び抜けてすばらしいわけではないが、少なくとも巧みで意外な結末を代わりに出した。こうして途方もなく出来が悪そうだという予期を裏切ることで、どうということもない幕を比較的よく見せた。こういう技巧はおもしろいが、まねを勧めるには危険すぎる。",
+      "source_text": "In light comedy and farce it is even more desirable than in serious drama to avoid a tame and perfunctory last act. Very often a seemingly trivial invention will work wonders in keeping the interest afoot. In Mr. Anstey's delightful farce, The Brass Bottle, one looked forward rather dolefully to a flat conclusion; but by the simple device of letting the Jinny omit to include Pringle in his \"act of oblivion,\" the author is enabled to make his last scene quite as amusing as any of its predecessors. Mr. Arnold Bennett, in The Honeymoon, had the audacity to play a deliberate trick on the audience, in order to evade an anticlimax. Seeing that his third act could not at best be very good, he purposely put the audience on a false scent, made it expect an absolutely commonplace ending (the marriage of Flora to Charles Haslam), and then substituted one which, if not very brilliant, was at least ingenious and unforeseen. Thus, by defeating the expectation of a superlatively bad act, he made a positively insignificant act seem comparatively good. Such feats of craftsmanship are entertaining, but too dangerous to be commended for imitation.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 240,
+            "end": 256,
+            "exact": "The Brass Bottle"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 525,
+            "end": 538,
+            "exact": "The Honeymoon"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c21-p017",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8541,
+      "line_end": 8556,
+      "pdf_page": 293,
+      "pdf_page_end": 293,
+      "translation_ja": "近代劇のなかには、最後の幕や場を丸ごと省き、芝居の終わりを想像に委ねるという単純な工夫で、しっかりと締めくくるものもある。エドワード・シェルドン氏は力のある戯曲『黒ん坊』〔黒人への侮蔑語を用いた原題〕で、大胆にこの方法をとり、聞くところでは成功した。アメリカ南部のある州で人気のある知事フィリップ・モローは、祖母が当時の差別的な呼び方で「クアドルーン」、すなわち祖先の四分の一が黒人とされる人であり、したがって自分にもわずかながらアフリカ系の祖先がいると知った。南部諸州では、どれほどわずかかなど関係ない。祖先をたどれば一筋でもアフリカへ行きつくなら、「まちがいなく黒ん坊だ」とされる。フィリップは街で人種をめぐる暴動を鎮めたばかりで、州議会議事堂のバルコニーから、自分を助けた軍隊と集まった群衆に演説することになっている。深く愛するがもう結婚できない女性と決然と別れた後、彼は、自分が黒人であること、知事を辞職すること、今後は同じ黒人の仲間と運命をともにすることを宣言しようと、バルコニーへ出る。舞台指示はこうである。",
+      "source_text": "In some modern plays a full close is achieved by the simple expedient of altogether omitting the last act, or last scene, and leaving the end of the play to the imagination. This method is boldly and (I understand) successfully employed by Mr. Edward Sheldon in his powerful play, The Nigger. Philip Morrow, the popular Governor of one of the Southern States, has learnt that his grandmother was a quadroon, and that consequently he has in him a much-attenuated strain of African blood. In the Southern States, attenuation matters nothing: if the remotest filament of a man's ancestry runs back to Africa, he is \"a nigger all right.\" Philip has just suppressed a race-riot in the city, and, from the balcony of the State Capitol, is to address the troops who have aided him, and the assembled multitude. Having resolutely parted from the woman he adores, but can no longer marry, he steps out upon the balcony to announce that he is a negro, that he resigns the Governorship, and that henceforth he casts in his lot with his black brethren. The stage-direction runs thus--",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 281,
+            "end": 291,
+            "exact": "The Nigger"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c21-p018",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8558,
+      "line_end": 8564,
+      "pdf_page": 293,
+      "pdf_page_end": 294,
+      "translation_ja": "午後の日が彼の姿に当たる。彼が姿を現すと歓声が上がる。熱のこもった、長く途切れない喝采。しばらくして、大きな連隊の楽隊が「わが国よ、汝のことを」をきわめてゆっくり演奏し始める。……部屋の人々はみな笑みを浮かべ、熱心に拍手している。フィルが静かにさせようと手を上げても無駄で、楽隊が国歌を高らかに響かせ、下から声のどよめきがなお立ち上るその中で、",
+      "source_kind": "quotation",
+      "source_text": "The afternoon sun strikes his figure. At his appearance a shout goes up--long, steady, enthusiastic cheering; and, after a moment, the big regimental band begins playing, very slowly, \"My Country, 'tis of Thee.\" ... All the people in the room are smiling and applauding enthusiastically; and--as Phil in vain raises his hand for silence, and the band crashes through the National Anthem, and the roar of voices still rises from below--"
+    },
+    {
+      "id": "pm-c21-p019",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8566,
+      "line_end": 8566,
+      "pdf_page": 294,
+      "pdf_page_end": 294,
+      "translation_ja": "幕が下りる。",
+      "source_kind": "quotation",
+      "source_text": "THE CURTAIN FALLS."
+    },
+    {
+      "id": "pm-c21-p020",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8568,
+      "line_end": 8582,
+      "pdf_page": 294,
+      "pdf_page_end": 294,
+      "translation_ja": "シェルドン氏が巧みに尻すぼみを避けたとほめるべきか、平然と難題から逃げたと責めるべきか、迷うところである。私には、この芝居は少し、六脚韻の行からスポンデイオスを末尾で切り取ったように感じられる。[5] 急転がどこに落ち着くか、やはり見届けたい。しかし観客がその先を想像するだけで満足なら、シェルドン氏の技術は正当で、それ以上言うことはない。ブリユー氏は初期作『ブランシェット』を納得のいく結末に導くのに苦労した。初めに書いた第三幕は耐えがたいほど冷笑的だとされ、感じよく直した第三幕は尻すぼみだと非難された。それでしばらく第三幕なしに上演された。芝居は終わらず、ただ途切れた。たしかに、退屈なまま効きもせず引き延ばすくらいなら、途中でやめたほうがよい。だがこの手を一律の方式にするのは愚かだ。結局、作者の難題を解くのでなく、かわしているだけである。",
+      "source_text": "One does not know whether to praise Mr. Sheldon for having adroitly avoided an anticlimax, or to reproach him with having unblushingly shirked a difficulty. To my sense, the play has somewhat the air of a hexameter line with the spondee cut off.[5] One does want to see the peripety through. But if the audience is content to imagine the sequel, Mr. Sheldon's craftsmanship is justified, and there is no more to be said. M. Brieux experienced some difficulty in bringing his early play, Blanchette, to a satisfactory close. The third act which he originally wrote was found unendurably cynical; a more agreeable third act was condemned as an anticlimax; and for some time the play was presented with no third act at all. It did not end, but simply left off. No doubt it is better that a play should stop in the middle than that it should drag on tediously and ineffectually. But it would be foolish to make a system of such an expedient. It is, after all, an evasion, not a solution, of the artist's problem.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 253,
+            "end": 257,
+            "exact": "does"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 487,
+            "end": 497,
+            "exact": "Blanchette"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c21-p021",
+      "section_id": "pm-c21",
+      "kind": "paragraph",
+      "line_start": 8584,
+      "line_end": 8597,
+      "pdf_page": 294,
+      "pdf_page_end": 295,
+      "translation_ja": "ロンドンのノヴェルティ劇場で『人形の家』を初演するため稽古をしていたときの出来事は、幕の引き方について、旧来のやり方と、当時新しかったやり方の違いをよく示している。一座の経営を取り仕切る、芝居を知り尽くした人が、ある日たまたま、アチャーチ嬢とウェアリング氏がノラとヘルメルの最後の大きな場面を稽古するのを見ていた。終わると、ひどく興奮した様子で私に近づいた。「これはすばらしい芝居です！　きっと大当たりしますよ！」私は大いに喜んだ。「よりによってこの場面でスミス氏のような人が足元をさらわれるほどなら、イギリスの観客をとらえられないはずはない」と思った。ところが一日か二日して、スミス氏が先ほどよりずっと意気消沈して、また近寄ってきたときには、私もいささか気落ちした。「あの場面、私の勘違いでした」と彼は言った。「最後の幕の終わりだと言うんです。私は第一幕の終わりだと思っていた！」",
+      "source_text": "An incident which occurred during the rehearsals for the first production of A Doll's House, at the Novelty Theatre, London, illustrates the difference between the old, and what was then the new, fashion of ending a play. The business manager of the company, a man of ripe theatrical experience, happened to be present one day when Miss Achurch and Mr. Waring were rehearsing the last great scene between Nora and Helmar. At the end of it, he came up to me, in a state of high excitement. \"This is a fine play!\" he said. \"This is sure to be a big thing!\" I was greatly pleased. \"If this scene, of all others,\" I thought, \"carries a man like Mr. Smith off his feet, it cannot fail to hold the British public.\" But I was somewhat dashed when, a day or two later, Mr. Smith came up to me again, in much less buoyant spirits. \"I made a mistake about that scene,\" he said. \"They tell me it's the end of the last act--I thought it was the end of the first!\"",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 77,
+            "end": 91,
+            "exact": "A Doll's House"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 902,
+            "end": 906,
+            "exact": "last"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 944,
+            "end": 949,
+            "exact": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c21-p022",
+      "section_id": "pm-c21",
+      "kind": "separator",
+      "line_start": 8599,
+      "line_end": 8599,
+      "pdf_page": 295,
+      "pdf_page_end": 295,
+      "translation_ja": "＊　＊　＊　＊　＊",
+      "source_text": "*       *       *       *       *"
+    },
+    {
+      "id": "pm-c21-note-1",
+      "section_id": "pm-c21",
+      "kind": "note_body",
+      "line_start": 8601,
+      "line_end": 8602,
+      "pdf_page": 283,
+      "pdf_page_end": 283,
+      "translation_ja": "この主題をさらに追いたい読者には、ブラッドリー教授の『シェイクスピアの悲劇』がすこぶる有益である。",
+      "source_text": "[1] The reader who wishes to pursue the theme may do so to excellent advantage in Professor Bradley's Shakespearean Tragedy.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 102,
+            "end": 123,
+            "exact": "Shakespearean Tragedy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c21-note-2",
+      "section_id": "pm-c21",
+      "kind": "note_body",
+      "line_start": 8604,
+      "line_end": 8606,
+      "pdf_page": 285,
+      "pdf_page_end": 285,
+      "translation_ja": "たしかに『人形の家』では、ランク医師が死期が近いことを知らせる。だがその人が実際に舞台で死ぬわけではなく、その運命が芝居の筋に不可欠というわけでもない。",
+      "source_text": "[2] It is true that in A Doll's House, Dr. Rank announces his approaching demise: but he does not actually die, nor is his fate an essential part of the action of the play.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 23,
+            "end": 37,
+            "exact": "A Doll's House"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c21-note-3",
+      "section_id": "pm-c21",
+      "kind": "note_body",
+      "line_start": 8608,
+      "line_end": 8625,
+      "pdf_page": 286,
+      "pdf_page_end": 287,
+      "translation_ja": "決闘を風習が許す国でも、決闘は本質的に芸術的でない結末だ。最後の破局を、偶然か神の摂理に決めさせるからだ。どちらも近代劇では裁定者として受け入れられない。アレクサンドル・デュマ・フィスは、『エロイーズ・パランケ』の序文で、劇の仕掛けに決闘を使うことを非難する。「使いすぎてきたことはさておくとしても」と彼は言う。「神の摂理も、うっかりしているときには、ならず者が正直な男を殺すのを許すことがあると認めなければならない」。そして続ける。「現実の人生の一局面を再現しようとする戯曲を、偶然の介入で決して終わらせないよう、若い同業者に勧めたい」。だがそう勧めるのが、『異国の女』で自分の「ばい菌」セプモン公爵を、クラークソンとの決闘で殺させ、片づけた劇作家なのはいささか奇妙だ。デュマは『異国の女』で、現実の人生の一局面を再現するつもりはなかったのかもしれない。もちろんフランスやドイツの劇で、風俗を描く一部としてなら、決闘はまったく差し支えない。どう決着するか理屈では分からない愚かしさこそ、描きたい点かもしれない。決闘が時代錯誤になるのは、道徳的な裁定を下すものとして描かれるときだけだ。",
+      "source_text": "[3] The duel, even in countries whose customs permit of it, is essentially an inartistic end; for it leaves the catastrophe to be decided either by Chance or Providence--two equally inadmissible arbiters in modern drama. Alexandre Dumas fils, in his preface to Héloïse Paranquet, condemns the duel as a dramatic expedient. \"Not to mention,\" he says, \"the fact that it has been much over-done, we are bound to recognize that Providence, in a fit of absence of mind, sometimes suffers the rascal to kill the honest man. Let me recommend my young colleagues,\" he proceeds, \"never to end a piece which pretends to reproduce a phase of real life, by an intervention of chance.\" The recommendation came rather oddly from the dramatist who, in L'Etrangère, had disposed of his \"vibrion,\" the Duc de Septmonts, by making Clarkson kill him in a duel. Perhaps he did not reckon L'Etrangère as pretending to reproduce a phase of real life. A duel is, of course, perfectly admissible in a French or German play, simply as part of a picture of manners. Its stupid inconclusiveness may be the very point to be illustrated. It is only when represented as a moral arbitrament that it becomes an anachronism.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 237,
+            "end": 241,
+            "exact": "fils"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 261,
+            "end": 278,
+            "exact": "Héloïse Paranquet"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 737,
+            "end": 748,
+            "exact": "L'Etrangère"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 868,
+            "end": 879,
+            "exact": "L'Etrangère"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c21-note-4",
+      "section_id": "pm-c21",
+      "kind": "note_body",
+      "line_start": 8627,
+      "line_end": 8629,
+      "pdf_page": 288,
+      "pdf_page_end": 288,
+      "translation_ja": "出版された戯曲へのマルコム・サラマン氏の序文で、血気盛んな若い時代の私自身の美学上の原則は、それほど好戦的ではなかったとわかり、うれしく思う。",
+      "source_text": "[4] I am glad to see, from Mr. Malcolm Salaman's introduction to the printed play, that, even in those days of our hot youth, my own aesthetic principles were less truculent."
+    },
+    {
+      "id": "pm-c21-note-5",
+      "section_id": "pm-c21",
+      "kind": "note_body",
+      "line_start": 8631,
+      "line_end": 8638,
+      "pdf_page": 294,
+      "pdf_page_end": 294,
+      "translation_ja": "際立った状況を明らかに未決着のまま残して幕が終わるときにも、このたとえが浮かぶことがある。一瞬と保てず、その場ですぐ重要な展開を続けざるをえないような、身体や心の構えのまま登場人物を残して、決して幕を下ろしてはならない。言い換えれば、緊張のまさに頂点で状況を断ち切ってはならず、たとえつかの間でも、緊張のゆるむところに達してからでなければならない。",
+      "source_text": "[5] This image is sometimes suggested by an act-ending which leaves a marked situation obviously unresolved. The curtain should never be dropped at such a point as to leave the characters in a physical or mental attitude which cannot last for more than a moment, and must certainly be followed, then and there, by important developments. In other words, a situation ought not to be cut short at the very height of its tension, but only when it has reached a point of--at any rate momentary--relaxation."
+    }
+  ],
+  "other_verification": {
+    "covered_nonblank_pg_lines": 369,
+    "rows": 29,
+    "notes": 5
+  }
+}

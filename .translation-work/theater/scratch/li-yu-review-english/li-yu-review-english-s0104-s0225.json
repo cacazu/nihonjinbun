@@ -1,0 +1,226 @@
+{
+  "part": "演習部",
+  "yaml_base_sha256": "2a533c903ec2b9a0275f1aa670e7240af60442ce7de5f06104c7c7fad11234f9",
+  "source_sha256": "17d48cfc04e2a0e1439a9f30421c45b83f44ba4f477af2d433d75bd2e1d8dfe3",
+  "source": "Project Gutenberg eBook 25471, 25471-0.txt",
+  "ids": [
+    "s0104",
+    "s0225"
+  ],
+  "pg_lines": [
+    1045,
+    1800
+  ],
+  "human_reviewed_units": 122,
+  "snapshot_sha256": "51ee306d93ba6bfa4fb35d364f3b9e6d5191ae5c9d8eb044616c99755e7d1283",
+  "unit_counts_by_kind": {
+    "heading": 27,
+    "paragraph": 54,
+    "verse": 41
+  },
+  "correction_units": 17,
+  "corrections": [
+    {
+      "id": "s0112",
+      "line_start": 1100,
+      "line_end": 1109,
+      "source_phrase": "佳人所制锦绣花样",
+      "old_ja": "手先の美しい女性",
+      "new_ja": "美しい女性",
+      "reason_ja": "「佳人」は女性自身を指す。手の造作を評する言葉はない。",
+      "source_text_sha256": "55661676ce7551848303a3c66453bd1aef9d1bd5d29930a5e6456684388ee556",
+      "translation_ja_sha256_at_review": "f035f01f8a35c3f38293dedbd7af5d684262c7385605a0381d9ca7d85c1789be"
+    },
+    {
+      "id": "s0116",
+      "line_start": 1138,
+      "line_end": 1189,
+      "source_phrase": "若欲于本家之外，凿空构一妇人",
+      "old_ja": "王家の外から、無双という娘と会ったことのない女を無から作り",
+      "new_ja": "もとの登場人物とは別に、無双という娘に会ったこともない女を一人作り出し",
+      "reason_ja": "｢本家｣を王家と断定しない。架空の女を作る案と、既出の采蘋を起用する案が対になっている。",
+      "source_text_sha256": "6cff044e907dc34dc5b2847a5f8890577da3f8fe76fbeb53aca61452b146d4b2",
+      "translation_ja_sha256_at_review": "c1391a48a1e48fbca778ee87ed42f9de714e1b53aabcd6843fac1c3c873e6f8e"
+    },
+    {
+      "id": "s0124",
+      "line_start": 1232,
+      "line_end": 1267,
+      "source_phrase": "有碍他终身名节，日后把甚么颜面见他",
+      "old_ja": "生涯の名節に傷をつける",
+      "new_ja": "あなたの夫の一生の名誉に傷をつける",
+      "reason_ja": "「他」は直前の「你丈夫」。この場面では五娘自身の名節も論じるので、主語を補えば混同しない。",
+      "source_text_sha256": "44169b955d37e92957511dfdf7359487141ab7bda8ffdab12fc2e9691397a256",
+      "translation_ja_sha256_at_review": "72d634adae81de68319bc5cf61537ba0fe22ee3f7399f2bf120f974d086170f6"
+    },
+    {
+      "id": "s0127",
+      "line_start": 1276,
+      "line_end": 1277,
+      "source_phrase": "祸及椿萱",
+      "old_ja": "災いは両親に及んだ",
+      "new_ja": "災いはお舅さまとお姑さまに及んだ",
+      "reason_ja": "趙五娘の台詞。第s0142の「公婆」同様、世話を任された夫の両親と明示する。",
+      "source_text_sha256": "fda4957f5a9824784e37836a97e420bd9f62821857feaedf22f25758691009e0",
+      "translation_ja_sha256_at_review": "3631cb546f888d0fe5584e5c357ca352908d57871734e2df8ea9e6859378a766"
+    },
+    {
+      "id": "s0128",
+      "line_start": 1279,
+      "line_end": 1280,
+      "source_phrase": "慰亲心",
+      "old_ja": "両親の胸を慰め",
+      "new_ja": "お舅さまとお姑さまの心を慰め",
+      "reason_ja": "直前s0127と同じ夫の両親。",
+      "source_text_sha256": "a05ac2d2c2a8c6d2ee528e85c779f05fa93f0cc8a18db9b7fa188aef29588c5c",
+      "translation_ja_sha256_at_review": "7ca0f8141ca973b87c8502a11e0bdfdaac31397d64400f60c40f053f304092aa"
+    },
+    {
+      "id": "s0132",
+      "line_start": 1291,
+      "line_end": 1292,
+      "source_phrase": "怎忍得亲骸朽露饱飞鸢",
+      "old_ja": "親の亡骸を朽ちるに任せ",
+      "new_ja": "お舅さまとお姑さまの亡骸を朽ちるに任せ",
+      "reason_ja": "同じ趙五娘の章段で、埋葬しようとしているのは夫の両親。",
+      "source_text_sha256": "15ffb032ae9eaceaecf97712bd1909f5bfa35c5c645864bd1f8d92b6ba94600e",
+      "translation_ja_sha256_at_review": "075e915096b20bb598112b584a078723ba4335dd9b1d9446ac1e11a492824244"
+    },
+    {
+      "id": "s0140",
+      "line_start": 1328,
+      "line_end": 1335,
+      "source_phrase": "就死也瞑目了",
+      "old_ja": "死んでも目を閉じられます。",
+      "new_ja": "死んでも思い残すことはありません。",
+      "reason_ja": "「瞑目」はこの文脈では、安心して死ねるという慣用表現。",
+      "source_text_sha256": "c83bd906c203655400ede819ec20880a0c5496b94cf59d01b486bb51836cfaba",
+      "translation_ja_sha256_at_review": "0742c3885b404ac6e2e26b65bdc91ce1d3b1772f6d0c92f82baec0a6dca86759"
+    },
+    {
+      "id": "s0143",
+      "line_start": 1343,
+      "line_end": 1343,
+      "source_phrase": "只怕儿夫不认真",
+      "old_ja": "子はどれだけ　真心を分かってくれるか",
+      "new_ja": "ご主人がまともに取り合ってくださるか　それが気がかりだ",
+      "reason_ja": "直前「夫婿」に応じる「儿夫」は趙五娘の夫であり、息子ではない。｢只怕｣は心配を明示する。",
+      "source_text_sha256": "8451927facd642d17f642f1873d4cec804cf089dac4048ca711905600c1022a2",
+      "translation_ja_sha256_at_review": "85888e54177bc9daa82b66fdb0ea5f3a9c067bc3988dfb2e5a62f52743cc1af5"
+    },
+    {
+      "id": "s0158",
+      "line_start": 1399,
+      "line_end": 1402,
+      "source_phrase": "姻缘生割断",
+      "old_ja": "結ばれる縁を生きたまま断ち切るとは",
+      "new_ja": "結ばれるはずの縁を無理やり断ち切るとは",
+      "reason_ja": "「生」は「割断」を強める副詞で、「生きたまま」ではない。",
+      "source_text_sha256": "c661deecc06fb2c661ad0c08526eeda2ed9e8977b4aaf2263c71be3495be00d8",
+      "translation_ja_sha256_at_review": "bf5bb0af0d674ad120eb4cc67cdfb47e762e8b42a59c40991202a530933d547b"
+    },
+    {
+      "id": "s0170",
+      "line_start": 1455,
+      "line_end": 1456,
+      "source_phrase": "他自分散之后，贼平到京",
+      "old_ja": "離ればなれになってから、賊が平らいだ都へいらっしゃいました。",
+      "new_ja": "離ればなれになったのち、賊が鎮圧されると都へいらっしゃいました。",
+      "reason_ja": "「賊平」で一まとまり。その後に「到京」と続く。「平らいだ都」だと都自体の形容に見える。",
+      "source_text_sha256": "61f26f313704e5e8d0ca575478508a2f06d5177e185104a71a685c8625b67fe7",
+      "translation_ja_sha256_at_review": "bcf0e06f063203cd4e65a90ad6896a35e0267a69e4ebf2e606347c3e8d079eff"
+    },
+    {
+      "id": "s0176",
+      "line_start": 1485,
+      "line_end": 1488,
+      "source_phrase": "锦袋重封花押巧",
+      "old_ja": "錦の袋をしっかり封じ　判を細工して押す",
+      "new_ja": "錦の袋をしっかり封じ　巧みに花押を記す",
+      "reason_ja": "「花押」は署名・書き判。「押す印を細工する」という動作はない。",
+      "source_text_sha256": "405a4b1e05582d7901736922d098f3acd524cce38c6dc5ff1c660c74bc8a974c",
+      "translation_ja_sha256_at_review": "ed10010017d49c66a8d61b45a58ff57ae92eaff4a21edca149dd93a6614af883"
+    },
+    {
+      "id": "s0180",
+      "line_start": 1504,
+      "line_end": 1506,
+      "source_phrase": "昨宵不睡挨到晓",
+      "old_ja": "明け方まで起きてきました",
+      "new_ja": "明け方まで起きていました",
+      "reason_ja": "「挨到曉」は明け方まで辛抱して過ごす。移動は述べていない。",
+      "source_text_sha256": "def841808608110c04238e7b95001f19772292785fcf64e208c5a9061775b0ae",
+      "translation_ja_sha256_at_review": "e8befbcef017caece72ff34d163708c18adad5411d81c7ecbfdcb3a3a7f506d6"
+    },
+    {
+      "id": "s0186",
+      "line_start": 1519,
+      "line_end": 1530,
+      "source_phrase": "术疏则巧者亦拙，业久则粗者亦精",
+      "old_ja": "粗略な人も巧みになる",
+      "new_ja": "不器用な人も巧みになる",
+      "reason_ja": "「粗者」は技の未熟さをいう。いい加減に振る舞うという性格評ではない。",
+      "source_text_sha256": "74e0bfd63519315d7ddf80739ed91deed768e4199550f2c05174bca5e3e09f12",
+      "translation_ja_sha256_at_review": "c37b06381aea2435d3d3b13a381afdcfc2864ef6755a1f3f3d1bfd800f8bda5b"
+    },
+    {
+      "id": "s0195",
+      "line_start": 1584,
+      "line_end": 1589,
+      "source_phrase": "学唱之人，勿论巧拙，只看有口无口；听曲之人，慢讲精粗，先问有字无字",
+      "old_ja": "歌を習う人は、巧い下手を問う前に、口があるかないかを見る。曲を聞く人は、出来が精妙か粗いかを論じる前に、字があるかないかを聞く。",
+      "new_ja": "歌を習う人については、巧い下手を問う前に、まずその人に「口」があるかどうかを見る。曲を聞くときは、出来が精妙か粗いかを論じる前に、まず「字」が聞こえるかを問う。",
+      "reason_ja": "最初は稽古する本人が判断するのではなく、教える側が学ぶ者に声を言葉にする口があるか見る。段落後半の「選材者任其咎」と一致。",
+      "source_text_sha256": "05602a5eaa83a9b7630ff792603d44564f68e3b260c9e8c26c71a06c2bbc7618",
+      "translation_ja_sha256_at_review": "5b63333ddee359a0b40c3fa24a02c92b90350636c96efaa40fdad77734d210ab"
+    },
+    {
+      "id": "s0213",
+      "line_start": 1721,
+      "line_end": 1726,
+      "source_phrase": "即能令人发笑，亦笑其雷同他剧，不出范围，非有新奇莫测之可喜也",
+      "old_ja": "たとえ人を笑わせても、他の芝居と判で押したように同じで、そこから出られないことを笑うのであって、思いもよらない新しいおもしろさを笑うのではない。",
+      "new_ja": "たとえ人を笑わせても、他の芝居と判で押したように同じで、そこから出られないことを笑われるだけであり、思いもよらぬ新しさが喜ばれるわけではない。",
+      "reason_ja": "「笑」と「可喜」の対比は、型通りの演技への嘲笑と、思いがけない工夫が生む歓び。",
+      "source_text_sha256": "8f947c35823d4aa89a271ec39303139df65492903ae3a1b5e9978308286f5bbd",
+      "translation_ja_sha256_at_review": "1875baca14a4d7a93dfc64feac70052233bf1e85afa5266a0c60223aea530459"
+    },
+    {
+      "id": "s0215",
+      "line_start": 1730,
+      "line_end": 1737,
+      "source_phrase": "惟以净丑脚色而为小人者，则着蓝衫",
+      "old_ja": "浄や丑が小人物を演じるときだけ藍衫を着る",
+      "new_ja": "浄や丑が卑しい人物を演じるときだけ藍衫を着る",
+      "reason_ja": "「君子」に対する「小人」は品性の対比。役の大小ではない。",
+      "source_text_sha256": "e6d602e0ea2f83343bd7d33dcecf2e4a416f742fb12ef7e6f5bee0292bb34d8d",
+      "translation_ja_sha256_at_review": "661782f83662492c9ab975d355d8cf8fc154382064ef8e23796a9763a85b358c"
+    },
+    {
+      "id": "s0225",
+      "line_start": 1796,
+      "line_end": 1800,
+      "source_phrase": "必使被殴者走脱，而误打劝解之人",
+      "old_ja": "やられていた者が逃げ、間違って仲裁に入った人を打つ。",
+      "new_ja": "やられていた者が逃げ、勝っていた方がまちがって仲裁に入った人を殴る。",
+      "reason_ja": "原文はよくある舞台ギャグを具体的に示す。旧訳では逃げた側が殴ったと読みうる。",
+      "source_text_sha256": "4e60d6fb9df509888858e621068f4bf35de670d9f7f1065977ad487699c8e12f",
+      "translation_ja_sha256_at_review": "d7893d177ffccfe4203aebb6d933959b033f4142eaf43927d1452a233c462244"
+    },
+    {
+      "id": "s0225",
+      "line_start": 1796,
+      "line_end": 1800,
+      "source_phrase": "《幽闺．旷野奇逢》之酒保是也",
+      "old_ja": "「荒野の奇遇」の酒屋の男",
+      "new_ja": "「荒野の奇遇」の酒場の給仕",
+      "reason_ja": "「酒保」は酒場で客に酒を出す者。酒を販売する店の男とは区別する。",
+      "source_text_sha256": "4e60d6fb9df509888858e621068f4bf35de670d9f7f1065977ad487699c8e12f",
+      "translation_ja_sha256_at_review": "d7893d177ffccfe4203aebb6d933959b033f4142eaf43927d1452a233c462244"
+    }
+  ],
+  "notes_ja": [
+    "PGの段落境界と原文から全122単位を読み合わせた。既出のOCR異読は別版入手・校訂の作業として区別し、確信のない修正は入れていない。",
+    "固定正本は未編集。このファイルは校閲提案のみ。"
+  ]
+}

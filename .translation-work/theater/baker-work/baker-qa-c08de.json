@@ -1,0 +1,202 @@
+{
+  "checked_units": {
+    "dt_c08_D": 130,
+    "dt_c08_E": 97
+  },
+  "source_notes": "1919 BPL original read for Anglin four and broken source p404. C8E(97 units) currently PG-only locators: augment original folio using baker-back-page-lines.json before release. Q627 BPL OCR reads tempers (not tamper); no silent modernization.",
+  "replacements": [
+    {
+      "id": "dt-c08-d-01-004",
+      "field": "translation_ja",
+      "find": "町は仮面をかぶっている。おれたちもだ。夜になれば素っ裸の本性が出る。",
+      "replace": "町は仮面をかぶっているが、おれたちは……夜こそ何もかぶらない、素の自分だ。",
+      "reason_ja": "and we—at night we are… 自己と町を対置し、言いさして夜を強める。"
+    },
+    {
+      "id": "dt-c08-d-01-011",
+      "field": "translation_ja",
+      "find": "最初にもらった形見の品",
+      "replace": "最初に贈られた思い出の品",
+      "reason_ja": "初めての贈り物。ムーア人は健在。"
+    },
+    {
+      "id": "dt-c08-d-02-007",
+      "field": "translation_ja",
+      "find": "一生のどんなことをも決めてしまうような重大な出来事",
+      "replace": "その人の生涯を決定づける重大な動き",
+      "reason_ja": "暗黙の一生の転機。"
+    },
+    {
+      "id": "dt-c08-d-02-008",
+      "field": "translation_ja",
+      "find": "それがいまは皆さま、厳めしく座り、恐ろしそうに見つめておられる。",
+      "replace": "それがいまは皆さま、厳めしく座り、ぎょっとした目で私を見つめておられる。",
+      "reason_ja": "aghast は見ている裁判官側の驚き。"
+    },
+    {
+      "id": "dt-c08-d-03-019",
+      "field": "translation_ja",
+      "find": "君のもとに集まる友人一同を代表して。",
+      "replace": "会合した君の友人一同を代表して。",
+      "reason_ja": "この書簡の差出人たちが相手の手元にいるとはいわない。"
+    },
+    {
+      "id": "dt-c08-d-04-013",
+      "field": "translation_ja",
+      "find": "この刺々しさは私に向けられたものかと心配するところだ。",
+      "replace": "この刺々しさは私のせいかと心配するところだ。",
+      "reason_ja": "attributable は向け先でなく原因。"
+    },
+    {
+      "id": "dt-c08-d-04-018",
+      "field": "translation_ja",
+      "find": "まるで遠くからたまたま来た人が自然に話を運ぶように、法と秩序、民を慈しむ統治を称えるところに行き着いた。",
+      "replace": "ごく自然な成り行きで、法と秩序を称え、少し離れた所の誰かに慈父のように治めてもらうのがよい、という話にたどりついた。",
+      "reason_ja": "by somebody from rather a distance は統治者の所在、教皇使節の外部統治をほのめかす。"
+    },
+    {
+      "id": "dt-c08-d-05-007",
+      "field": "translation_ja",
+      "find": "（ジャックは引きつるように手を握る。）",
+      "replace": "（ジャックは思わずチャズブルの手をぎゅっと握る。）",
+      "reason_ja": "presses his hand は相手の手を握る。"
+    },
+    {
+      "id": "dt-c08-d-05-012",
+      "field": "source_text",
+      "find": "Lady Plymdale. My dear woman your husband",
+      "replace": "Lady Plymdale. My dear Margaret, what a fascinating woman your husband",
+      "reason_ja": "BPL1919 p404 左欄、脱落した第二行を写真で復元。"
+    },
+    {
+      "id": "dt-c08-d-05-012",
+      "field": "source_text",
+      "find": "Dumby. Awful manners young\n",
+      "replace": "Dumby. Awful manners young Hopper has!\n",
+      "reason_ja": "BPL1919 p404 左欄、折返しを写真で復元。"
+    },
+    {
+      "id": "dt-c08-d-05-014",
+      "field": "translation_ja",
+      "find": "罠を仕掛けたつもりが劇作家を捕まえたのである。",
+      "replace": "罠を仕掛けた頭韻に、劇作家のほうがつかまってしまった。",
+      "reason_ja": "擬人化した alliteration が she／しかける主体。"
+    },
+    {
+      "id": "dt-c08-d-05-016",
+      "field": "translation_ja",
+      "find": "神様もたしかに居眠りをしたものだ。",
+      "replace": "大神ジュピターもこの時ばかりは、たしかに居眠りをしたらしい。",
+      "reason_ja": "Jove の固有名と大家の失策を比喩する含み。"
+    },
+    {
+      "id": "dt-c08-d-06-024",
+      "field": "translation_ja",
+      "find": "お疲れの王権が、あなたご自身からお申し出になるようにした務めを、\nご自身のご意志で行っていただくためです。",
+      "replace": "王であることにお疲れになって、ご自分で申し出られた務めを、\nご自身の意志で果たしていただくためです。",
+      "reason_ja": "君主の人格に kingly majesty を帰属させた呼称。"
+    },
+    {
+      "id": "dt-c08-d-06-025",
+      "field": "translation_ja",
+      "find": "家の中にいる私の魂を呼びます。",
+      "replace": "家の中にいる、私の魂ともいうべきあなたに呼びかけます。",
+      "reason_ja": "my soul は心を焦がす相手オリヴィアへの呼称。"
+    },
+    {
+      "id": "dt-c08-e-01-003",
+      "field": "translation_ja",
+      "find": "おかけになってよ、ワーシングさん。（ポケットのうちに手帳と鉛筆をさがす。）",
+      "replace": "お座りになって結構よ、ワーシングさん。（ポケットを探って手帳と鉛筆を出そうとする。）",
+      "reason_ja": "尊大な許しの調子。行動は順序を保つ。"
+    },
+    {
+      "id": "dt-c08-e-01-023",
+      "field": "translation_ja",
+      "find": "流行らない側ね。",
+      "replace": "流行から外れたほうの並びね。",
+      "reason_ja": "広場を挟んだ町並みの位置を受ける次の洒落へ。"
+    },
+    {
+      "id": "dt-c08-e-01-027",
+      "field": "translation_ja",
+      "find": "少なくとも夜にはいらっしゃいます。",
+      "replace": "まあ少なくとも、晩餐のあとの集まりには参ります。",
+      "reason_ja": "Or come in the evening, at any rate：会食と、その後の訪問を区別。"
+    },
+    {
+      "id": "dt-c08-e-02-036",
+      "field": "translation_ja",
+      "find": "トランプの札で組をいくつも作るぐらいのことなんだ。",
+      "replace": "付け木を何本もこしらえるぐらい、たやすいことなんだ。",
+      "reason_ja": "card-matches は現物の付け木。Webster 1828 card-match、Century Dictionary card-match、Congreve 1710原刊を参照。"
+    },
+    {
+      "id": "dt-c08-e-02-041",
+      "field": "translation_ja",
+      "find": "しゃべるのが絶え間なく好きで、山びこにさえ公平な機会をあげない",
+      "replace": "しゃべるのが好きでひっきりなしに話し、山びこにさえ口を挟む隙をやらない",
+      "reason_ja": "incessantly は話し続ける、not 好きの継続。"
+    },
+    {
+      "id": "dt-c08-e-02-043",
+      "field": "translation_ja",
+      "find": "その腕の広がりを",
+      "replace": "その技量の違いを",
+      "reason_ja": "range of accomplishment の段階差。"
+    },
+    {
+      "id": "dt-c08-e-02-045",
+      "field": "translation_ja",
+      "find": "その人がたえず次の台詞をつかえたという。",
+      "replace": "その人が何度やっても次の台詞でつかえたという。",
+      "reason_ja": "助詞と意味。"
+    },
+    {
+      "id": "dt-c08-e-02-048",
+      "field": "translation_ja",
+      "find": "あるいは新聞が読めない頃に自分の子ども部屋で口にしたことのない言葉は、",
+      "replace": "また小さな頃に家の子ども部屋で話されているのを聞いたこともない言葉は、",
+      "reason_ja": "heard among the country people, or [heard] spoken in my own nursery。シング自身の幼児語だけとしない。"
+    }
+  ],
+  "anglin": {
+    "workflow": "Public-domain Wilde dialogue vs Anglin prompt-book stage directions and arrangement. Do not label Anglin CC0/expired based solely on 1919 or USA performance. Quote only the part that the immediately preceding Baker criticism actually analyses, with notes/label, rest editorial reported action in JA only. Use original layout; no raw archive of proprietary text. Retain source_locations to 1919 and qualifying issue/note for abridged or described material. No independent downloadable promptbook.",
+    "primary": [
+      "https://archive.org/details/dramatictechniqu00bake/page/n7/mode/1up",
+      "https://archives.nypl.org/the/18362",
+      "https://laws.e-gov.go.jp/law/345AC0000000048",
+      "https://archive.org/details/dramatictechniqu00bake/page/388/mode/1up",
+      "https://archive.org/details/dramatictechniqu00bake/page/389/mode/1up",
+      "https://archive.org/details/dramatictechniqu00bake/page/402/mode/1up",
+      "https://archive.org/details/dramatictechniqu00bake/page/404/mode/1up"
+    ],
+    "rights_ja": "ベイカーの本文が、アングリンによるワイルドの改変を、対象の動き・切り詰め・台詞移動に即して分析する。1919年原刊著作権頁に著者・版元の許諾に対する謝辞。後日の独立転載許諾ではない。日本の著作権法32条1項の批評に必要な引用、47条の6第1項第2号の翻訳、48条の出所明示により必要な短句に限る。ワイルド(1854–1900)の固有の台詞とアングリン(1876–1958)の上演版の構成・ト書きを区別。本文の説明と同一ページの従属資料として扱い、CC0は原作・上演改稿を包括しない。",
+    "cells": [
+      {
+        "id": "dt-c08-d-02-003",
+        "orig": "Mrs. Erlynne—£600—Mrs. Erlynne—£700—Mrs. Erlynne—£400. Oh! it is true! it is true!",
+        "ja": "［編注：マーガレット・アングリン上演版。原作はオスカー・ワイルド］座っていた夫人は机を見て立つ。近づきかけてためらう。鍵を見つけ、小切手帳の控えに目を通していったん安堵する。初めの記載に気づいてようやく口を開く。\nウィンダミア卿夫人　「アーリン夫人、六百ポンド。アーリン夫人、七百ポンド。アーリン夫人、四百ポンド。ああ、ほんとうだった！　ほんとうだったのね！」［51］",
+        "note": "舞台指示は編集部による動作説明。原刊右欄の発話だけを掲載。ワイルドから残した台詞と上演改訂を区別。"
+      },
+      {
+        "id": "dt-c08-d-02-006",
+        "orig": "stops, decides to stay",
+        "ja": "［編注：マーガレット・アングリン上演版。原作はオスカー・ワイルド］暖炉にいた夫人は外套を取り、帰りかける。長い独白を置かず、ト書きの「立ち止まり、残ると決める」で心変わりを見せる。夫人が部屋へ戻るとアーリン夫人が登場する。口に出す台詞は一つもない。［52］",
+        "note": "原刊389頁右。決意を表す4語だけをト書きとして引用。390頁は左の原作のみ。"
+      },
+      {
+        "id": "dt-c08-d-05-005",
+        "orig": "How charming your sweet wife looks! Quite a picture!",
+        "ja": "［編注：マーガレット・アングリン上演版。台詞はオスカー・ワイルド］アーリン夫人の挨拶にウィンダミア卿がすぐ答える。原作では挨拶に続いていた「奥様はなんてすてきなんでしょう！　絵のようですわ！」を、夫人の次の「生まれてから一番賢明なことをしましたわ」の直後に移す。［61］",
+        "note": "402頁右。移動箇所の文言はWildeの元の二句そのまま。英語は移動句のみ。"
+      },
+      {
+        "id": "dt-c08-d-05-013",
+        "orig": "Dumby! […] No!",
+        "ja": "［編注：マーガレット・アングリン上演版。原作はオスカー・ワイルド］ホッパー評で始め、ジェドバラ夫人がアーリン夫人を昼食に招いた話、ダンビーたちの夫婦評へと続ける。プリムデイル夫人が「ダンビー！」と呼んで男を退場させてから、原作冒頭の質問をここへ移す。夫人が夫と踊っていた女と親しいかと問われ、ウィンダミア卿夫人は「いいえ！」。その緊張のなかにアーリン夫人と卿が現れる。［63］",
+        "note": "404–405頁。原作の長い台詞の重出でなく、上演版の順序と終盤の転換二短句のみを比較。『いいえ！』はウィンダミア卿夫人の返事。"
+      }
+    ]
+  }
+}

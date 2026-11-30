@@ -1,0 +1,43 @@
+{
+  "id": "asset-littmann-theatre-section-1904",
+  "path": "assets/fuchs-revolution-of-the-theatre/littmann-theatre-section-1904.jpg",
+  "status": "available",
+  "media_type": "image/jpeg",
+  "sha256": "0076a0e8b135374eb40280bd9446b2d92976670460723c3e032f598c2e28ccfb",
+  "bytes": 469129,
+  "width": 2850,
+  "height": 1020,
+  "rights": {
+    "status": "public_domain",
+    "jurisdiction": "JP / DE / US",
+    "attribution": "マックス・リットマン「劇場の断面図」（1904年構想）。Georg Fuchs, Die Revolution des Theaters, 1909年、原刊56–57頁間。トロント大学所蔵本のInternet Archiveスキャン。",
+    "evidence_url": "https://www.deutsche-biographie.de/sfz51960.html",
+    "note_ja": "原刊の署名 Prof. M. Littmann により建築家マックス・リットマン（1862–1931）を特定。図に1904年の構想と明記され、ドイツでの1909年公刊を底本で確認。ドイツおよび日本では作者没後の保護期間が満了し、アメリカでも1909年に出た版は満了。忠実なスキャンから図の範囲だけを裁ち出して回転。"
+  },
+  "source_locations": [
+    {
+      "source_id": "uoft-1909",
+      "precision": "page",
+      "url": "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft%2477/full/full/0/default.jpg"
+    }
+  ],
+  "processing": [
+    {
+      "kind": "crop",
+      "description_ja": "図全体を裁ち出し、紙面の活字題字と署名は別途翻刻・翻訳した。",
+      "crop": {
+        "unit": "pixel",
+        "x": 175,
+        "y": 155,
+        "width": 1020,
+        "height": 2850
+      },
+      "coordinate_image_width": 1887,
+      "coordinate_image_height": 3145
+    },
+    {
+      "kind": "rotate",
+      "description_ja": "本来の横向きで読めるよう、時計回りに90度回転した。"
+    }
+  ]
+}

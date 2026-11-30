@@ -1,0 +1,679 @@
+{
+  "schema": "baker-figure-handoff/1",
+  "book": {
+    "author": "George Pierce Baker",
+    "title": "Dramatic Technique",
+    "published": 1919,
+    "publisher": "Houghton Mifflin Company",
+    "print_source": "Boston Public Library / Internet Archive",
+    "print_url": "https://archive.org/details/dramatictechniqu00bake",
+    "text_source": "Project Gutenberg #36580",
+    "text_url": "https://www.gutenberg.org/ebooks/36580"
+  },
+  "items": [
+    {
+      "figure_id": "dt-c09-figure-05",
+      "number": 5,
+      "section_id": "dt-c09",
+      "anchor_segment_id": "dt-c09-a-03-020",
+      "placement": "after_segment",
+      "placement_segment_id": "dt-c09-a-03-020",
+      "caption_ja": "『エリコの城壁』第1幕：舞踏会の控えの間の舞台平面図",
+      "source_locus": {
+        "printed_page": 441,
+        "first_edition_page_url": "https://archive.org/details/dramatictechniqu00bake/page/441/mode/1up",
+        "project_gutenberg_line": 18097,
+        "project_gutenberg_xpath": "/html/body/div[218]/img",
+        "project_gutenberg_html_src": "images/img450.jpg",
+        "anchor_source_locations": [
+          {
+            "source_id": "pg-36580-2011",
+            "precision": "line",
+            "line_start": 18097,
+            "line_end": 18097
+          },
+          {
+            "source_id": "pg-36580-html",
+            "precision": "block",
+            "xpath": "/html/body/div[218]/img"
+          },
+          {
+            "source_id": "houghton-mifflin-1919",
+            "precision": "page",
+            "printed_page": "441",
+            "url": "https://archive.org/details/dramatictechniqu00bake/page/441/mode/1up"
+          }
+        ],
+        "related_baker_original_note": "6（440頁）",
+        "related_baker_original_note_publisher": "Samuel French, publisher, New York"
+      },
+      "media": {
+        "work_relative_path": "baker-c09-figure-witnesses/pg-img450.jpg",
+        "adopted_bytes_unchanged": true,
+        "mime_type": "image/jpeg",
+        "paper_witness_work_relative_path": "baker-c09-figure-witnesses/paper-441.jpg",
+        "width_px": 800,
+        "height_px": 547,
+        "sha256": "9db382dfe033b562f294608d307b696bfb130b5144531184489fc3a4d51cff65",
+        "byte_count": 37045,
+        "paper_witness": {
+          "width_px": 2199,
+          "height_px": 3745,
+          "sha256": "3bce16c2966c65ee525e3f7df152f3b627103b5da45a93747d97dae5d444df08",
+          "byte_count": 407898
+        },
+        "paper_witness_image_url": "https://archive.org/download/dramatictechniqu00bake/page/441/scale/2",
+        "project_gutenberg_image_url": "https://www.gutenberg.org/files/36580/36580-h/images/img450.jpg"
+      },
+      "alt_ja": "平面図。左の舞踏室と中央の控えの間は、二本の柱の間の広い開口でつながる。奥に庭の裏景、右には斜めの壁に沿ってフランス窓と暖炉がある。",
+      "orientation_note_ja": "ベイカー初版では横向きに掲載。PG画像は字が読める向きで、上が舞台奥、下が客席側。左右は反転していない。「図の左・右」は画像面の左右を指す。",
+      "diagram_explanation_ja": "図の左は舞踏室、中央から右は控えの間。柱は二本で、その間が大きな開口部。斜めの右壁に窓や暖炉が並び、三か所のヤシの鉢や、様々な腰掛けの位置も描く。庭・室内・屋外の「裏景」は、開口の向こうに見せる背景で、控えの間の家具とは別。",
+      "legend": [
+        {
+          "en": "ACT. 1",
+          "ja": "第1幕",
+          "position_ja": "図の左下",
+          "count": 1
+        },
+        {
+          "en": "Garden Backing",
+          "ja": "庭を描いた裏景",
+          "position_ja": "図の中央奥、フランス窓の奥",
+          "count": 1
+        },
+        {
+          "en": "French Window",
+          "ja": "フランス窓（床まで届くガラス戸）",
+          "position_ja": "中央奥の庭に面する開口",
+          "count": 1
+        },
+        {
+          "en": "Interior Backing",
+          "ja": "室内を描いた裏景",
+          "position_ja": "左奥と、左下寄りの壁の外",
+          "count": 2
+        },
+        {
+          "en": "Light Chamber",
+          "ja": "明るく照らした小部屋",
+          "position_ja": "図の左奥",
+          "count": 1
+        },
+        {
+          "en": "Seat",
+          "ja": "腰掛け",
+          "position_ja": "奥壁に沿う二か所",
+          "count": 2
+        },
+        {
+          "en": "Palm",
+          "ja": "ヤシの鉢植え",
+          "position_ja": "左奥、中央奥、右の斜めの壁のそば",
+          "count": 3
+        },
+        {
+          "en": "Column",
+          "ja": "柱",
+          "position_ja": "大きな開口部を挟む上下の二本",
+          "count": 2
+        },
+        {
+          "en": "High Backed Settee",
+          "ja": "背の高い長椅子",
+          "position_ja": "図の中央奥寄り。家具の輪郭の上下に分けて表記",
+          "count": 1
+        },
+        {
+          "en": "Exterior Backing",
+          "ja": "屋外を描いた裏景",
+          "position_ja": "図の右奥、斜めの壁の外側",
+          "count": 1
+        },
+        {
+          "en": "Ball Room",
+          "ja": "舞踏室",
+          "position_ja": "図の左の広い区画",
+          "count": 1
+        },
+        {
+          "en": "Large Opening",
+          "ja": "大きな開口部",
+          "position_ja": "二本の柱の間",
+          "count": 1
+        },
+        {
+          "en": "Window Seat",
+          "ja": "窓下の腰掛け",
+          "position_ja": "右側の斜めの壁の窓辺",
+          "count": 1
+        },
+        {
+          "en": "French Windows",
+          "ja": "フランス窓（床まで届くガラス戸、複数）",
+          "position_ja": "右側の斜めの壁の外寄り",
+          "count": 1
+        },
+        {
+          "en": "Door",
+          "ja": "戸",
+          "position_ja": "左手前寄りの出入口",
+          "count": 1
+        },
+        {
+          "en": "Ottoman",
+          "ja": "オットマン（背もたれのない腰掛け）",
+          "position_ja": "中央寄りの楕円の家具",
+          "count": 1
+        },
+        {
+          "en": "Chesterfield",
+          "ja": "チェスターフィールド型のソファ",
+          "position_ja": "右手前の長い家具",
+          "count": 1
+        },
+        {
+          "en": "Fireplace",
+          "ja": "暖炉",
+          "position_ja": "右手前の斜めの壁",
+          "count": 1
+        },
+        {
+          "en": "Club Fender",
+          "ja": "腰掛けを兼ねる暖炉柵",
+          "position_ja": "暖炉の炉口を手前から囲う",
+          "count": 1
+        }
+      ],
+      "rights": {
+        "status": "public_domain",
+        "territory": [
+          "JP",
+          "US"
+        ],
+        "laws": [
+          {
+            "label": "U.S. Copyright Office Circular 15A, Duration of Copyright",
+            "url": "https://www.copyright.gov/circs/circ15a.pdf"
+          },
+          {
+            "label": "e-Gov 法令検索：著作権法第51〜53・57・58条",
+            "url": "https://laws.e-gov.go.jp/law/345AC0000000048"
+          },
+          {
+            "label": "文化庁：著作物等の保護期間の延長に関するQ&A",
+            "url": "https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html"
+          },
+          {
+            "label": "WIPO Lex: Berne Convention, arts. 3(3)–(4), 5(4), 7(8)",
+            "url": "https://www.wipo.int/wipolex/en/text/500541"
+          }
+        ],
+        "reproduction_note_ja": "採用画像はProject Gutenbergで公開されている、歴史的図版のデジタル複製。そのバイトを改変せず使用する。新規作図ではなく、商標・配布条件や他の資料の権利までは判断しない。",
+        "original_credit": "George Pierce Baker, Dramatic Technique (Houghton Mifflin Company, 1919), p. 441, unsigned diagram for The Walls of Jericho; image: Project Gutenberg #36580; checked against the Boston Public Library first-edition copy.",
+        "attribution_note_ja": "ベイカー印刷441頁の無署名図が同一図版の最古の確認例。戯曲の1906年版の場面・作者・版元は確認したが、この図が同版にあったとはいえず、図の制作年・実作図者・別媒体での初出は未同定。",
+        "term_note_ja": "米国での同一図の刊行を1919年に確認。日本では刊行時に図の作者を表示しない図として扱うと、刊行後の旧50年および該当する戦時加算を見込んでも2018年の延長前に満了する。Sutroの1933年没は戯曲の著者の情報であり、図にその没年を適用する根拠ではない。",
+        "rights_scope_note_ja": "JP/USに限る。公表時無署名で、確認した版または刊行記録に作図者の氏名表示は見つからない。日本著作権法58条による本国保護期間の判断では30日内の両国刊行など別条件があるため、書誌の両都市併記を同日刊行または米国唯一の本国と断定せず、日本の無署名刊行図の経過を別途検討した。確認していない作者の名義や別の近代改作には及ばない。"
+      },
+      "related_play_edition": {
+        "title_en": "The Walls of Jericho",
+        "title_ja": "エリコの城壁",
+        "author": "Alfred Sutro (1863–1933)",
+        "publisher": "Samuel French, New York and London",
+        "year": 1906,
+        "edition_url": "https://archive.org/details/cu31924013228220",
+        "loci": [
+          {
+            "url": "https://archive.org/details/cu31924013228220/page/n6/mode/1up",
+            "file": "cu31924013228220-n6.jpg",
+            "note_ja": "扉。Samuel Frenchのニューヨーク・ロンドン併記と1906年表示。"
+          },
+          {
+            "url": "https://archive.org/details/cu31924013228220/page/n10/mode/1up",
+            "file": "cu31924013228220-n10.jpg",
+            "note_ja": "原作第1幕冒頭（印刷5頁）。舞踏会の控えの間は合うが、原作の該当頁にこの図はない。"
+          }
+        ],
+        "relationship_ja": "ベイカー印刷441頁の無署名図が同一図版の最古の確認例。戯曲の1906年版の場面・作者・版元は確認したが、この図が同版にあったとはいえず、図の制作年・実作図者・別媒体での初出は未同定。",
+        "first_print_figure_year": 1919
+      }
+    },
+    {
+      "figure_id": "dt-c09-figure-06",
+      "number": 6,
+      "section_id": "dt-c09",
+      "anchor_segment_id": "dt-c09-a-03-027",
+      "placement": "after_segment",
+      "placement_segment_id": "dt-c09-a-03-027",
+      "caption_ja": "『若きアメリカ』第2幕：少年裁判所の舞台平面図",
+      "source_locus": {
+        "printed_page": 443,
+        "first_edition_page_url": "https://archive.org/details/dramatictechniqu00bake/page/443/mode/1up",
+        "project_gutenberg_line": 18120,
+        "project_gutenberg_xpath": "/html/body/div[220]/img",
+        "project_gutenberg_html_src": "images/img452.jpg",
+        "anchor_source_locations": [
+          {
+            "source_id": "pg-36580-2011",
+            "precision": "line",
+            "line_start": 18120,
+            "line_end": 18120
+          },
+          {
+            "source_id": "pg-36580-html",
+            "precision": "block",
+            "xpath": "/html/body/div[220]/img"
+          },
+          {
+            "source_id": "houghton-mifflin-1919",
+            "precision": "page",
+            "printed_page": "443",
+            "url": "https://archive.org/details/dramatictechniqu00bake/page/443/mode/1up"
+          }
+        ],
+        "related_baker_original_note": "7（442頁）",
+        "related_baker_original_note_publisher": "Samuel French, publisher, New York"
+      },
+      "media": {
+        "work_relative_path": "baker-c09-figure-witnesses/pg-img452.jpg",
+        "adopted_bytes_unchanged": true,
+        "mime_type": "image/jpeg",
+        "paper_witness_work_relative_path": "baker-c09-figure-witnesses/paper-443.jpg",
+        "width_px": 800,
+        "height_px": 388,
+        "sha256": "4afe73e2d4f7dc37e407d0e88727d21f7ce9a234f9b5fcfcc80f11a40e62331a",
+        "byte_count": 35004,
+        "paper_witness": {
+          "width_px": 2199,
+          "height_px": 3745,
+          "sha256": "2300acf926de46312326e54169526bd45b753c67b7d8ab808286249c6c2acc70",
+          "byte_count": 421681
+        },
+        "paper_witness_image_url": "https://archive.org/download/dramatictechniqu00bake/page/443/scale/2",
+        "project_gutenberg_image_url": "https://www.gutenberg.org/files/36580/36580-h/images/img452.jpg"
+      },
+      "alt_ja": "平面図。左に一段高い裁判官席、中央に被告人と証人の席、右に柵で囲まれた三列の長椅子。出入口は図の左奥と右手前にある。",
+      "orientation_note_ja": "ベイカー初版では横向きに掲載。PG画像は字が読める向きで、上が舞台奥、下が客席側。左右は反転していない。「図の左・右」は画像面の左右を指す。",
+      "diagram_explanation_ja": "柵と小さな扉で裁判官・書記などの側と被告人・証人、長椅子の側を区画する。三列の長椅子には図でいずれも「陪審員用長椅子」とあるが、ベイカーの前頁の本文と戯曲1917年版52頁のト書きは「傍聴人と証人のための長椅子」とする。図と本文の呼び分けを維持した。図の右手前、柵の短い開閉部のそばに別のごく小さな刻印がある。1917年版の拡大でも全字は確定できず、戸口番号とは断定しない。",
+      "legend": [
+        {
+          "en": "DOOR",
+          "ja": "戸",
+          "position_ja": "図の左奥、裁判官席の背後の出入口",
+          "count": 1
+        },
+        {
+          "en": "STEPS LEADING UP TO DESK",
+          "ja": "机へ上がる階段",
+          "position_ja": "左奥、裁判官の机の脇。図中は行末で LEAD-／ING に分かれる",
+          "count": 1
+        },
+        {
+          "en": "PICTURE OF JURIST ON WALL",
+          "ja": "壁に掛かった法律家の肖像",
+          "position_ja": "裁判官席の背後の壁",
+          "count": 1
+        },
+        {
+          "en": "JUDGES HIGH DESK",
+          "ja": "裁判官の高い机",
+          "position_ja": "左奥",
+          "count": 1
+        },
+        {
+          "en": "CHAIR",
+          "ja": "椅子",
+          "position_ja": "裁判官の机に一つ、小机のそばに一つ、証人台に一つ",
+          "count": 3
+        },
+        {
+          "en": "GATE",
+          "ja": "柵の小扉",
+          "position_ja": "図の左側、小机付近",
+          "count": 1
+        },
+        {
+          "en": "SMALL DESK",
+          "ja": "小机",
+          "position_ja": "裁判官席と証人台の間",
+          "count": 1
+        },
+        {
+          "en": "RAILING",
+          "ja": "柵",
+          "position_ja": "左側・手前側の二か所",
+          "count": 2
+        },
+        {
+          "en": "PRISONERS PEN",
+          "ja": "被告人席（囲い）",
+          "position_ja": "図の中央の左寄り",
+          "count": 1
+        },
+        {
+          "en": "WITNESS STAND",
+          "ja": "証人席",
+          "position_ja": "図の中央、椅子のある区画",
+          "count": 1
+        },
+        {
+          "en": "STEPS",
+          "ja": "証人台へ上がる段",
+          "position_ja": "証人席の手前",
+          "count": 1
+        },
+        {
+          "en": "JURY BENCHES",
+          "ja": "陪審員用長椅子",
+          "position_ja": "図の右半分、三列の長椅子それぞれ",
+          "count": 3
+        },
+        {
+          "en": "STEP",
+          "ja": "段",
+          "position_ja": "三列の長椅子の区画に上がる二つの段",
+          "count": 2
+        },
+        {
+          "en": "DOOR",
+          "ja": "戸",
+          "position_ja": "図の右手前、外側の出入口",
+          "count": 1
+        },
+        {
+          "en": "[partly legible mark; possibly …TE]",
+          "ja": "［一部判読不能の刻印。末尾が「…TE」にも見える］",
+          "position_ja": "図の右手前、柵の短い開閉部のそば。頁間で印影に差があり確定できない",
+          "count": 1,
+          "reading_status": "uncertain"
+        }
+      ],
+      "rights": {
+        "status": "public_domain",
+        "territory": [
+          "JP",
+          "US"
+        ],
+        "laws": [
+          {
+            "label": "U.S. Copyright Office Circular 15A, Duration of Copyright",
+            "url": "https://www.copyright.gov/circs/circ15a.pdf"
+          },
+          {
+            "label": "e-Gov 法令検索：著作権法第51〜53・57・58条",
+            "url": "https://laws.e-gov.go.jp/law/345AC0000000048"
+          },
+          {
+            "label": "文化庁：著作物等の保護期間の延長に関するQ&A",
+            "url": "https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html"
+          },
+          {
+            "label": "WIPO Lex: Berne Convention, arts. 3(3)–(4), 5(4), 7(8)",
+            "url": "https://www.wipo.int/wipolex/en/text/500541"
+          }
+        ],
+        "reproduction_note_ja": "採用画像はProject Gutenbergで公開されている、歴史的図版のデジタル複製。そのバイトを改変せず使用する。新規作図ではなく、商標・配布条件や他の資料の権利までは判断しない。",
+        "original_credit": "George Pierce Baker, Dramatic Technique (Houghton Mifflin Company, 1919), p. 443, unsigned diagram for Young America; image: Project Gutenberg #36580; checked against the Boston Public Library first-edition copy.",
+        "attribution_note_ja": "1917年版51頁でこの図を確認できる。ベイカー版は作品名・幕の外題を載せない同図の再録。何年に誰が作図したか、この米国版以前に同図が刊行されたか、ロンドン刊との30日以内の先後は未確認。戯曲著者Ballard、原案のFranklin、版元Samuel Frenchのいずれも作図者とはいえない。",
+        "term_note_ja": "米国の1917年版51頁および1919年版443頁に同一図の刊行例があり、米国の最長期間を経過。日本では1917年刊の無署名図として、刊行後の旧50年に該当する戦時加算を見込んでも2018年の延長前に満了。仮に米国人戯曲著者Ballard（1957年没）の作図だった場合にも、旧死後50年を経て米国の3794日を加えても2018年12月29日前に満了するが、これは帰属の主張ではない。",
+        "rights_scope_note_ja": "JP/USに限る。公表時無署名で、確認した版または刊行記録に作図者の氏名表示は見つからない。日本著作権法58条による本国保護期間の判断では30日内の両国刊行など別条件があるため、書誌の両都市併記を同日刊行または米国唯一の本国と断定せず、日本の無署名刊行図の経過を別途検討した。確認していない作者の名義や別の近代改作には及ばない。"
+      },
+      "related_play_edition": {
+        "title_en": "Young America",
+        "title_ja": "若きアメリカ",
+        "author": "Frederick Ballard (1884–1957)",
+        "inspiration": "Pearl Franklin’s “Mrs. Doray” stories (acknowledged as source for the play, not credited for the plan)",
+        "publisher": "Samuel French, New York; London address also given",
+        "year": 1917,
+        "edition_url": "https://archive.org/details/youngamericaplay00ball",
+        "loci": [
+          {
+            "url": "https://archive.org/details/youngamericaplay00ball/page/51/mode/1up",
+            "file": "youngamericaplay00ball-51.jpg",
+            "note_ja": "印刷51頁の第2幕図を紙面照合。開口・柵・階段・机・長椅子・不鮮明な小刻印まで一致。1917年版下欄の作品名と幕題はベイカー図にない。"
+          },
+          {
+            "url": "https://archive.org/details/youngamericaplay00ball/page/52/mode/1up",
+            "file": "youngamericaplay00ball-52.jpg",
+            "note_ja": "印刷52頁のト書きは「傍聴人と証人のための長椅子」。同版51頁の図にある「陪審員用」と区別。"
+          },
+          {
+            "url": "https://archive.org/details/youngamericaplay00ball/page/n3/mode/1up",
+            "file": "youngamericaplay00ball-n3.jpg",
+            "note_ja": "裏面の米議会図書館の登録関連印は1918年2月9日。版の1917年表示とは別。"
+          }
+        ],
+        "relationship_ja": "1917年版51頁でこの図を確認できる。ベイカー版は作品名・幕の外題を載せない同図の再録。何年に誰が作図したか、この米国版以前に同図が刊行されたか、ロンドン刊との30日以内の先後は未確認。戯曲著者Ballard、原案のFranklin、版元Samuel Frenchのいずれも作図者とはいえない。",
+        "first_print_figure_year": 1917
+      },
+      "source_edition_extra_labels": [
+        {
+          "en": "YOUNG AMERICA",
+          "ja": "若きアメリカ",
+          "in_baker_1919": false,
+          "in_project_gutenberg": false
+        },
+        {
+          "en": "ACT II",
+          "ja": "第2幕",
+          "in_baker_1919": false,
+          "in_project_gutenberg": false
+        }
+      ]
+    },
+    {
+      "figure_id": "dt-c09-figure-07",
+      "number": 7,
+      "section_id": "dt-c09",
+      "anchor_segment_id": "dt-c09-a-03-033",
+      "placement": "after_segment",
+      "placement_segment_id": "dt-c09-a-03-033",
+      "caption_ja": "『踊り子』第1幕：セント・エンデリオン島の舞台平面図",
+      "source_locus": {
+        "printed_page": 445,
+        "first_edition_page_url": "https://archive.org/details/dramatictechniqu00bake/page/445/mode/1up",
+        "project_gutenberg_line": 18150,
+        "project_gutenberg_xpath": "/html/body/div[222]/img",
+        "project_gutenberg_html_src": "images/img454.jpg",
+        "anchor_source_locations": [
+          {
+            "source_id": "pg-36580-2011",
+            "precision": "line",
+            "line_start": 18150,
+            "line_end": 18150
+          },
+          {
+            "source_id": "pg-36580-html",
+            "precision": "block",
+            "xpath": "/html/body/div[222]/img"
+          },
+          {
+            "source_id": "houghton-mifflin-1919",
+            "precision": "page",
+            "printed_page": "445",
+            "url": "https://archive.org/details/dramatictechniqu00bake/page/445/mode/1up"
+          }
+        ],
+        "related_baker_original_note": "8（444頁）",
+        "related_baker_original_note_publisher": "Samuel French, publisher, New York"
+      },
+      "media": {
+        "work_relative_path": "baker-c09-figure-witnesses/pg-img454.jpg",
+        "adopted_bytes_unchanged": true,
+        "mime_type": "image/jpeg",
+        "paper_witness_work_relative_path": "baker-c09-figure-witnesses/paper-445.jpg",
+        "width_px": 800,
+        "height_px": 409,
+        "sha256": "4f9fadf01e8804d55937da6fd87636dc59eff89c9f0a55918eeb4f47a20bb46f",
+        "byte_count": 41038,
+        "paper_witness": {
+          "width_px": 2199,
+          "height_px": 3745,
+          "sha256": "5b21f07bc43dccb87a853eab3d054595f4a59036b65bcd4ab433d29448c63be1",
+          "byte_count": 433586
+        },
+        "paper_witness_image_url": "https://archive.org/download/dramatictechniqu00bake/page/445/scale/2",
+        "project_gutenberg_image_url": "https://www.gutenberg.org/files/36580/36580-h/images/img454.jpg"
+      },
+      "alt_ja": "平面図。奥に海を描いた背景幕と岩の連なり。図の左手前に集会所、右にデイヴィッド・アイヴズの家があり、中央に岩と小道がある。",
+      "orientation_note_ja": "ベイカー初版では横向きに掲載。PG画像は字が読める向きで、上が舞台奥、下が客席側。左右は反転していない。「図の左・右」は画像面の左右を指す。",
+      "diagram_explanation_ja": "岩と小道で起伏を作り、奥の背景幕に海を見せる。岩の高さは図中で複数の指定に分かれ、中央は2フィート、奥の低い岩は2～3フィート、集会所の近くは3フィート。ベイカー前頁のト書きに見える「3～4フィート」で図の「3フィート」を改めない。図下の Right・Left は俳優から見た向きなので、読者から見た図の左に Right、右に Left とある。",
+      "legend": [
+        {
+          "en": "Back Cloth Representing Sealine",
+          "ja": "海の線を描いた背景幕",
+          "position_ja": "図の奥いっぱい",
+          "count": 1
+        },
+        {
+          "en": "Low Rock Pieces 2 to 3 Feet High",
+          "ja": "高さ2～3フィートの低い岩の大道具",
+          "position_ja": "奥の背景幕の手前、横に並ぶ岩",
+          "count": 1
+        },
+        {
+          "en": "Rock Pieces",
+          "ja": "岩の大道具",
+          "position_ja": "左右の岩場に各一か所",
+          "count": 2
+        },
+        {
+          "en": "Pathway Leading Down",
+          "ja": "下り道",
+          "position_ja": "左奥、岩の間",
+          "count": 1
+        },
+        {
+          "en": "Pathway",
+          "ja": "小道",
+          "position_ja": "右奥、岩の間",
+          "count": 1
+        },
+        {
+          "en": "Path",
+          "ja": "小道",
+          "position_ja": "右側、アイヴズの家のわき",
+          "count": 1
+        },
+        {
+          "en": "Sloping Rock",
+          "ja": "傾斜した岩",
+          "position_ja": "集会所の近くの岩",
+          "count": 1
+        },
+        {
+          "en": "3 Feet High",
+          "ja": "高さ3フィート",
+          "position_ja": "集会所寄りの岩。1919年版・1907年版いずれも3",
+          "count": 1
+        },
+        {
+          "en": "Rock 2 Feet High",
+          "ja": "高さ2フィートの岩",
+          "position_ja": "図中央の岩",
+          "count": 1
+        },
+        {
+          "en": "Meeting House",
+          "ja": "集会所（クエーカーの礼拝集会所）",
+          "position_ja": "図の左手前の建物",
+          "count": 1
+        },
+        {
+          "en": "Window",
+          "ja": "窓",
+          "position_ja": "集会所に二つ、アイヴズの家に一つ",
+          "count": 3
+        },
+        {
+          "en": "Door",
+          "ja": "戸",
+          "position_ja": "集会所とアイヴズの家に一つずつ",
+          "count": 2
+        },
+        {
+          "en": "David Ives’ House",
+          "ja": "デイヴィッド・アイヴズの家",
+          "position_ja": "図の右手前の建物",
+          "count": 1
+        },
+        {
+          "en": "Right",
+          "ja": "俳優から見た舞台右（下手）",
+          "position_ja": "図の左手前",
+          "count": 1
+        },
+        {
+          "en": "Left",
+          "ja": "俳優から見た舞台左（上手）",
+          "position_ja": "図の右手前",
+          "count": 1
+        }
+      ],
+      "rights": {
+        "status": "public_domain",
+        "territory": [
+          "JP",
+          "US"
+        ],
+        "laws": [
+          {
+            "label": "U.S. Copyright Office Circular 15A, Duration of Copyright",
+            "url": "https://www.copyright.gov/circs/circ15a.pdf"
+          },
+          {
+            "label": "e-Gov 法令検索：著作権法第51〜53・57・58条",
+            "url": "https://laws.e-gov.go.jp/law/345AC0000000048"
+          },
+          {
+            "label": "文化庁：著作物等の保護期間の延長に関するQ&A",
+            "url": "https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html"
+          },
+          {
+            "label": "WIPO Lex: Berne Convention, arts. 3(3)–(4), 5(4), 7(8)",
+            "url": "https://www.wipo.int/wipolex/en/text/500541"
+          }
+        ],
+        "reproduction_note_ja": "採用画像はProject Gutenbergで公開されている、歴史的図版のデジタル複製。そのバイトを改変せず使用する。新規作図ではなく、商標・配布条件や他の資料の権利までは判断しない。",
+        "original_credit": "George Pierce Baker, Dramatic Technique (Houghton Mifflin Company, 1919), p. 445, unsigned diagram for The Dancing Girl; image: Project Gutenberg #36580; checked against the Boston Public Library first-edition copy.",
+        "attribution_note_ja": "1907年版の第1幕に同一図を確認。ベイカーでは上の幕題を省く。1891年の上演資料が挙げる舞台美術担当者と、1907年刊行図の実作図者を同一視しない。初演の年は刊行図の初出年ではない。",
+        "term_note_ja": "米国の1907年版に同一図があり、1919年米国版にも再録。米国の最長期間を経過し、日本でも無署名図として刊行後の旧50年に該当する戦時加算を見込んでも2018年の延長前に満了する。Jonesの1929年没は戯曲の著者の情報であり、図にその没年を適用する根拠ではない。",
+        "rights_scope_note_ja": "JP/USに限る。公表時無署名で、確認した版または刊行記録に作図者の氏名表示は見つからない。日本著作権法58条による本国保護期間の判断では30日内の両国刊行など別条件があるため、書誌の両都市併記を同日刊行または米国唯一の本国と断定せず、日本の無署名刊行図の経過を別途検討した。確認していない作者の名義や別の近代改作には及ばない。"
+      },
+      "related_play_edition": {
+        "title_en": "The Dancing Girl",
+        "title_ja": "踊り子",
+        "author": "Henry Arthur Jones (1851–1929)",
+        "publisher": "Samuel French, New York and London",
+        "year": 1907,
+        "edition_url": "https://archive.org/details/cu31924013489301",
+        "loci": [
+          {
+            "url": "https://archive.org/details/cu31924013489301/page/n6/mode/1up",
+            "file": "cu31924013489301-n6.jpg",
+            "note_ja": "著者、Samuel French、1907年表記。"
+          },
+          {
+            "url": "https://archive.org/details/cu31924013489301/page/n14/mode/1up",
+            "file": "cu31924013489301-n14.jpg",
+            "note_ja": "印刷7頁、第1幕舞台指定。"
+          },
+          {
+            "url": "https://archive.org/details/cu31924013489301/page/n15/mode/1up",
+            "file": "cu31924013489301-n15.jpg",
+            "note_ja": "印刷7頁直後の無頁の図。岩・左右・建物・文字位置がベイカー図に一致。外題ACT I.は戯曲版のみ。"
+          }
+        ],
+        "relationship_ja": "1907年版の第1幕に同一図を確認。ベイカーでは上の幕題を省く。1891年の上演資料が挙げる舞台美術担当者と、1907年刊行図の実作図者を同一視しない。初演の年は刊行図の初出年ではない。",
+        "first_print_figure_year": 1907
+      },
+      "source_edition_extra_labels": [
+        {
+          "en": "ACT I.",
+          "ja": "第1幕",
+          "in_baker_1919": false,
+          "in_project_gutenberg": false
+        }
+      ]
+    }
+  ]
+}

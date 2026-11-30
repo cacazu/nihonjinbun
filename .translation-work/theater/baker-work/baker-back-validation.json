@@ -1,0 +1,47 @@
+{
+  "baker-back-authors.json": {
+    "rows": 95,
+    "references": 217,
+    "start_ids_verified": 217,
+    "unmapped_range_endpoints_with_original_page_links": [],
+    "sha256": "4dedcd3e2c9c931255ccbe88db7a012fcd6221e9e26188b06dc3b10c0b511c23"
+  },
+  "baker-back-quotations.json": {
+    "rows": 187,
+    "references": 256,
+    "start_ids_verified": 256,
+    "unmapped_range_endpoints_with_original_page_links": [],
+    "sha256": "e9d0ae4dabef198285482492a99df389c20644072e029abc39d43ea007cf008f"
+  },
+  "baker-back-subjects.json": {
+    "rows": 221,
+    "references": 211,
+    "start_ids_verified": 211,
+    "unmapped_range_endpoints_with_original_page_links": [
+      [
+        "dt-index-subjects-166",
+        "445"
+      ],
+      [
+        "dt-index-subjects-178",
+        "445"
+      ]
+    ],
+    "sha256": "bf64eed7bf0a68cc36e44211975f73da2b1435ffd8c99c1f44aa4f0a6ddd4529"
+  },
+  "baker-back-advertisements.json": {
+    "sha256": "b44806a68c44c140b3ff1a5eca9f7190b9048822eaa52b79db12e5594ae798f8",
+    "units": 43,
+    "catalog_entries": 39
+  },
+  "baker-back-scope-and-mapping.json": {
+    "sha256": "2e89774146eac330f0a6bb1866d155b41c70dc623493519feb14a637a095be77"
+  },
+  "review": {
+    "fixed_candidate_sha": "585318dd7494913ad34c47d4b668f831cd0b03925dc385f4494913c592b7ce2e",
+    "pg_source_sha256": "c58bf6253b0f390ecf15208ceaf2cb518f0bd04102a8ba7b66db727b5c0907cb",
+    "printed_page_audit_ja": "BPL初版523〜531を実影印で見て、2段組のOCRを使って全行の照合を補助。OCRが疑わしい字・頁は画像で再読。528白。広告n546およびn547、次の白・所蔵印・装丁も画像照合。463–464を採用し、句読・綴りだけの初版異同は該当行primary_source_textに保持。",
+    "exact_citation_distinction_ja": "内部の着点は原則参照頁の冒頭にあたる本文段落または抜粋の収録位置。語句の完全一致を保証するものではない。武者小路氏関連は明示的な非掲載編注を着点とする。445頁はいずれも依存のない範囲終端、原刊図のみなので外部紙面URLを保持。",
+    "ending_url": "https://archive.org/details/dramatictechniqu00bake/page/n547/mode/1up"
+  }
+}

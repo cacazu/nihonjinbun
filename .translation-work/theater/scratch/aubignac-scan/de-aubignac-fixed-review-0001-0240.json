@@ -1,0 +1,147 @@
+{
+  "source_sha256": "ab4015533518a45cd6b5fab2e44c97c55116e2845ba4fe1ddb01c23177b0ec22",
+  "reviewed_ids": [
+    "aubignac-0001",
+    "aubignac-0240"
+  ],
+  "count": 240,
+  "scope": "扉から原刊146頁、第二巻第七章途中。独立の固定後仏語（原注のラテン語・ギリシア語を含む）→日本語全単位対読。前回のリヨン1657異同は別ファイルとし、この記録に重ねない。本文ブロック全体の脱落は見つからず、以下は局所的修正候補。",
+  "crosscutting": "第I–II巻途中で「アテナイ／アテネ」「私たち／わたしたち」が揺れる。representation を著者が「劇の行為の真実」と対概念にするときは006章–007章・第II巻第七章に合う『上演』を原則とし、第II巻第六章0206/0209等『再現』との連絡を保つと読解しやすい。段落ID・原文をこの報告では変更しない。",
+  "findings": [
+    {
+      "id": "aubignac-0013",
+      "old": "なくても済む仕事に就く人間を数多く抱えてなお負担にならないこと",
+      "proposed": "生業に従事しない者が大勢いても国の負担にならないこと",
+      "reason": "beaucoup d’Hommes inutiles sans luy estre à charge は役に立たない／生産に関わらない人、訳に足された不要な仕事への就業のことではない。"
+    },
+    {
+      "id": "aubignac-0015",
+      "old": "偉大なリシュリュー枢機卿の治世に",
+      "proposed": "偉大なリシュリュー枢機卿が政務を担った時期に",
+      "reason": "sous le ministere は枢機卿の政務・在職であり、統治者としての治世ではない。"
+    },
+    {
+      "id": "aubignac-0032",
+      "old": "ファベル『アゴノテス』第6章。",
+      "proposed": "ファベル、Agonot. 第6章。",
+      "reason": "Agonot. は略記であり『アゴノテス』と書名に展開する根拠がない。本書の直後0034の原注は同著者を Petr. Fabr. in Agon. とし、1592年刊本の正式題は Agonisticon。第6章との所在が確認できれば『アゴニスティコン』に統一、さもなければ略記を保持。",
+      "reference": "https://www.e-rara.ch/gep_g/content/titleinfo/976638"
+    },
+    {
+      "id": "aubignac-0037",
+      "old": "世界の成り立ちのすべて、天と海、地と冥界",
+      "proposed": "世界の全体、天界、海、地上、冥界",
+      "reason": "toute la machine du monde は列挙される宇宙全体・その構造で、世界の成立過程でない。"
+    },
+    {
+      "id": "aubignac-0074",
+      "old": "自分を信じる読者をまず欺かない著者",
+      "proposed": "自分を信じる読者をめったに誤らせない著者",
+      "reason": "qui credentem sibi minimè fallat は「信頼を寄せる者をほとんど欺かない」の意で、まず＝先にと誤読させない。"
+    },
+    {
+      "id": "aubignac-0085",
+      "old": "観客がいるから、登場人物には日常の言葉で話させ",
+      "proposed": "観客がいるから、登場人物には観客の分かる土地の言葉で話させ",
+      "reason": "en langue vulgaire は通俗的・日常的な言葉遣いではなく、ラテン語等に対する自国語・土地の言葉。"
+    },
+    {
+      "id": "aubignac-0086",
+      "old": "すべてがアガメムノンが本当に刺されたかのように進む",
+      "proposed": "アガメムノンが本当に刺されたかのように、すべてが進む",
+      "reason": "tout se passe comme si の意味は現訳で保たれるが、格助詞の衝突を解く。"
+    },
+    {
+      "id": "aubignac-0101",
+      "old": "観客の利害と演じ手の利害を混ぜ",
+      "proposed": "観客の都合と劇中の人物の利害を混ぜ",
+      "reason": "l’interest des Spectateurs avec celuy des Acteurs につづく personnes que l’on suppose agir en Grece、およびアルクメネを救う事情という対比では Acteurs は劇中の人物のこと。"
+    },
+    {
+      "id": "aubignac-0123",
+      "old": "兄は宮殿の扉の前で",
+      "proposed": "兄弟は宮殿の扉の前で",
+      "reason": "son frere は兄弟のどちらかを指定しない。オレステスだと同定する場合は「弟のオレステス」とする根拠確認を別にし、現状の「兄」は避ける。"
+    },
+    {
+      "id": "aubignac-0126",
+      "old": "夫が彼女の機嫌を直そうと手でなだめている",
+      "proposed": "夫が彼女の機嫌を直そうと手で彼女をなでている",
+      "reason": "la caresse avec la main は具体的身振りを台詞が示す例であるため、「なだめる」だけで済ませない。"
+    },
+    {
+      "id": "aubignac-0143",
+      "old": "失敗を帰せられるのは、乏しい想像力か、筋の運びの不手際にしかないからだ。",
+      "proposed": "失敗の原因は、劇詩人の乏しい想像力か、筋の運びの不手際にしか求められないからだ。",
+      "reason": "on ne peut en rejetter le mal sur autre chose que… 主語と助詞のかかり。"
+    },
+    {
+      "id": "aubignac-0147",
+      "old": "オレステスが同時に幼くもあり大人でもあったか",
+      "proposed": "オレステスが同時に幼くもあり年を取ってもいたか",
+      "reason": "jeune & vieil は若さと老いの同時性を言う誇張で、成人と幼少の区別だけで済ませない。任意。"
+    },
+    {
+      "id": "aubignac-0154",
+      "old": "それが絵に描かれたものだとしてもである。",
+      "proposed": "たとえ舞台の上のことにすぎなくても、である。",
+      "reason": "non pas mesme en peinture はここでは模像・仮構としてさえ不可との意味。舞台から絵画へ話題が移ってはいない。"
+    },
+    {
+      "id": "aubignac-0154",
+      "old": "簒奪者の暴政の下で耐えてきた苦しみに報いるために",
+      "proposed": "簒奪者の暴政の下で受けた苦しみの報復をするために",
+      "reason": "se vanger des maux は苦しみに対する報復。"
+    },
+    {
+      "id": "aubignac-0156",
+      "old": "この劇の利害に、いっそう深く共感したのだろう。",
+      "proposed": "この劇の登場人物たちの利害や運命を、いっそうわがことのように感じたのだろう。",
+      "reason": "prenoient plus de part dans les interests と、作品の（財政上の）利害に読める訳を区別。反ユダヤ的結びつけは著者自身の推測であり、それを裏打ちした記述ではない点も維持。"
+    },
+    {
+      "id": "aubignac-0206",
+      "old": "演じている人物のオラースである。",
+      "proposed": "演じている人物のホラティウス（オラース）である。",
+      "reason": "この人物は0088/0095/0136/0145のホラティウスと同一（コルネイユ作品の登場人物）。原刊人物名を日訳で使い分けるなら初出同定を推奨。",
+      "reference": "https://fr.wikisource.org/wiki/Horace_%28Corneille%29/%C3%89dition_Courb%C3%A9"
+    },
+    {
+      "id": "aubignac-0206",
+      "old": "かつてオラースがいた場所",
+      "proposed": "かつてホラティウスがいた場所",
+      "reason": "同ID内で名前表記を一致させる。"
+    },
+    {
+      "id": "aubignac-0213",
+      "old": "『救いを求める女たち』",
+      "proposed": "『嘆願する女たち』",
+      "reason": "Les Suppliantes d’Euripide、0063/0182と同じエウリピデス作品。0227にも同様。"
+    },
+    {
+      "id": "aubignac-0214",
+      "old": "人々を砦の張り出しに姿を見せ、下にいる敵と応酬させた。続いてその同じ場所から砦を陥落させたのだが",
+      "proposed": "人々を稜堡の上に出し、真下にいる敵と応酬させた。続いてその同じ稜堡を突破口として城塞を陥落させたのだが",
+      "reason": "bastion（稜堡）と place（拠点たる城塞）を分け、語法「人々を…姿を見せ」を修正。"
+    },
+    {
+      "id": "aubignac-0227",
+      "old": "『救いを求める女たち』",
+      "proposed": "『嘆願する女たち』",
+      "reason": "0213と同じ。"
+    },
+    {
+      "id": "aubignac-0233",
+      "old": "わたしが十分に［分かってもらうために］努める理由は大いにある。",
+      "proposed": "わたしがよく［理解してもらえるよう］力を尽くすのも、もっともなことだ。",
+      "reason": "avoir tout sujet de se mettre en peine de la bien faire connoistre。「十分に」の係りが分かるようにする。前回p143版差で角括弧を外すとき同時対応可。"
+    },
+    {
+      "id": "aubignac-0239",
+      "old": "わたしたちの英雄詩の行",
+      "proposed": "わたしたちの十二音節の英雄詩行",
+      "reason": "nos Heroïques は vers héroïques の省略で、作品ジャンルではなく長さが具体的なフランス語詩行（アレクサンドラン）を比べている。",
+      "reference": "https://www.dictionnaire-academie.fr/article/A6A0817"
+    }
+  ]
+}

@@ -1,0 +1,1132 @@
+{
+  "reviewer": "independent_review",
+  "review_kind": "partial_independent_source_translation_review",
+  "reviewed_at_utc": "2026-11-09T20:07:28.717807+00:00",
+  "ranges": [
+    "front-01-s0001–front-01-s0019",
+    "front-02-s0001–front-02-s0018",
+    "front-03-s0001–front-03-s0008",
+    "b01-s0001–b01-s0176"
+  ],
+  "count": 221,
+  "source_translation_snapshot_sha256": "76d13e8a7d7f30867debf61f9fcf4058315fc797d08d12217feaff68be3fab13",
+  "unresolved_findings": [],
+  "resolved_findings": {
+    "front-01-s0011": "兄を弟に修正したことを再確認",
+    "front-02-s0007": "足し算を掛け算に修正したことを再確認",
+    "front-02-s0018": "破壊の割合ではなく頻度として訳し直したことを再確認",
+    "b01-s0040": "絶対的な要請ではなく努力の極限の仮定として訳し直したことを再確認"
+  },
+  "structure_checks": [
+    "前付原注Note/Reference追加と両側Span一致を確認",
+    "署名Groupの二単位順と結合文を確認"
+  ],
+  "whole_work_full_review_complete": false,
+  "reviewed_segments": [
+    {
+      "id": "front-01-s0001",
+      "source_text": "Vorrede",
+      "translation_ja": "序文"
+    },
+    {
+      "id": "front-01-s0002",
+      "source_text": "Es wird mit Recht befremden, daß eine weibliche Hand es wagt, ein Werk von solchem Inhalt wie das vorliegende mit einer Vorrede zu begleiten. Für meine Freunde bedarf es hierüber keiner Erklärung, aber auch in den Augen derer, die mich nicht kennen, hoffe ich durch die einfache Erzählung dessen, was mich dazu veranlaßte, jeden Schein einer Anmaßung von mir zu entfernen.",
+      "translation_ja": "女性の手で、本書のような内容の著作に序文を添えようとすることを、不思議に思われるのも当然でしょう。友人の皆様には説明の必要もありませんが、私をご存じない方々にも、そうするに至った事情をありのままにお話しすれば、身の程をわきまえない振る舞いだとの印象を残さずに済むと願っています。"
+    },
+    {
+      "id": "front-01-s0003",
+      "source_text": "Das Werk, dem diese Zeilen vorangehen sollen, hat meinen unaussprechlich geliebten, mir und dem Vaterlande leider zu früh entrissenen Mann während der letzten zwölf Jahre seines Lebens fast ausschließend beschäftigt. Es zu vollenden, war sein sehnlichster Wunsch, aber nicht seine Absicht, es während seines Lebens der Welt mitzuteilen; und wenn ich mich bemühte, ihn von diesem Vorsatz abzubringen, gab er mir oft, halb im Scherz, halb aber auch wohl im Vorgefühl eines frühen Todes, zur Antwort: «Du sollst es herausgeben.» Diese Worte (die mir in jenen glücklichen Tagen oft Tränen entlockten, sowenig ich damals geneigt war, ihnen eine ernsthafte Bedeutung unterzulegen) sind es nun, die es mir nach der Ansicht meiner Freunde zur Pflicht machen, den hinterlassenen Werken meines geliebten Mannes einige Zeilen vorauszuschicken; und wenn man auch hierüber verschiedener Meinung sein kann, so wird man doch das Gefühl gewiß nicht mißdeuten, das mich veranlaßt hat, die Schüchternheit zu überwinden, welche einer Frau jedes auch noch so untergeordnete Auftreten der Art so sehr erschwert.",
+      "translation_ja": "この序文に続く著作は、私が言葉に尽くせぬほど愛し、私と祖国からあまりにも早く奪われた夫が、生涯の最後の十二年間、ほとんど専念していた仕事です。これを完成させることが夫の切なる願いでしたが、生前に世に出すつもりはありませんでした。私がその考えを変えようとすると、夫はよく、半ば冗談に、しかし半ばは早い死を予感していたのでしょうか、こう答えました。夫「おまえが出版しておくれ。」幸福だったあの日々、この言葉に深い意味を認めようとはしなかった私の目にも、たびたび涙が浮かびました。その言葉がある以上、愛する夫の遺著に私の言葉を添えるのは義務だ、と今では友人たちは言ってくれます。この点に意見の違いはあっても、女性にはどんなささやかな形であれ、このように人前に出ることをためらわせる強い気後れがあり、それを乗り越えさせた私の気持ちまで誤解されることはないでしょう。"
+    },
+    {
+      "id": "front-01-s0004",
+      "source_text": "Es versteht sich von selbst, daß ich dabei auch nicht die entfernteste Absicht haben kann, mich als die eigentliche Herausgeberin eines Werkes zu betrachten, das weit über meinem Horizont liegt. Nur als eine teilnehmende Begleiterin will ich demselben bei seinem Eintritt in die Welt zur Seite stehen. Diese Stelle darf ich wohl in Anspruch nehmen, da mir auch bei dessen Entstehung und Ausbildung eine ähnliche vergönnt wurde. Wer unsere glückselige Ehe gekannt hat und weiß, wie wir alles miteinander teilten, nicht allein Freude und Leid, sondern auch jede Beschäftigung, jedes Interesse des täglichen Lebens: der wird begreifen, daß eine Arbeit dieser Art meinen geliebten Mann nicht beschäftigen konnte, ohne auch mir genau bekannt zu sein. Es kann also auch niemand so wie ich, Zeugnis geben von dem Eifer, von der Liebe, mit der er sich ihr widmete, von den Hoffnungen, die er damit verband, sowie von der Art und dem Zeitpunkt ihres Entstehens. Sein so reich begabter Geist hatte von früher Jugend an das Bedürfnis des Lichts und der Wahrheit empfunden, und so vielseitig er auch gebildet war, hatte sich sein Nachdenken doch hauptsächlich auf die Kriegswissenschaften gerichtet, welchen sein Beruf ihn widmete, und welche von so großer Wichtigkeit für das Wohl der Staaten sind. Scharnhorst hatte ihn zuerst auf die richtige Bahn geführt, und seine im Jahre 1810 erfolgte Anstellung als Lehrer bei der Allgemeinen Kriegsschule sowie die Ehre, die ihm in derselben Zeit zuteil wurde, Seiner Königlichen Hoheit dem Kronprinzen den ersten militärischen Unterricht zu erteilen, waren ihm neue Veranlassungen, seinen Forschungen und Bestrebungen diese Richtung zu geben sowie dasjenige niederzuschreiben, worüber er mit sich selbst aufs reine gekommen war. Ein Aufsatz, mit welchem er im Jahre 1812 den Unterricht Seiner Königlichen Hoheit des Kronprinzen schloß, enthält schon die Keime seiner folgenden Werke. Aber erst im Jahre 1816 in Koblenz fing er wieder an, sich mit wissenschaftlichen Arbeiten zu beschäftigen und die Früchte zu sammeln, welche die reichen Erfahrungen von vier so gewichtigen Kriegsjahren in ihm zur Reife gebracht hatten. Er schrieb seine Ansichten zuerst in kurzen, untereinander nur lose verbundenen Aufsätzen nieder. Der nachfolgende, der sich ohne Datum unter seinen Papieren fand, scheint auch aus jener früheren Zeit herzustammen:",
+      "translation_ja": "もちろん、私の理解の及ぶ範囲をはるかに超えたこの著作について、私自身を実質的な編者と考えるつもりは、みじんもありません。ただ、心を寄せる伴侶として、この本が世に出るのに付き添いたいのです。成立し、形を整えてゆく間にも同じような役割を許されていたのですから、この立場を願うことは許されると思います。私たちの幸福な結婚生活を知り、喜びや悲しみだけでなく、日々の仕事も関心事もすべて分かち合っていたことをご存じの方なら、このような仕事に夫が取り組みながら、私だけが詳しく知らずにいるはずはないとお分かりになるでしょう。それゆえ、夫がこの仕事に注いだ熱意と愛情、そこに託した希望、また着手した経緯と時期について、私ほどよく証言できる者もいないのです。豊かな才能に恵まれた夫は、若い頃から明晰さと真理を求めていました。多方面にわたる教養を備えていましたが、その思索が主として向けられたのは、職業を通じて携わり、国家の安寧にとってもきわめて重要な軍事学でした。最初に正しい道へ導いたのはシャルンホルストです。さらに一八一〇年、一般軍事学校の教官に任命され、同じ頃、皇太子殿下に初歩の軍事教育を行う栄誉を得たことが、研究と努力をこの方向に向け、自分の中で考えをまとめた事柄を書き留める新たなきっかけとなりました。一八一二年、皇太子殿下の教育を締めくくるために書いた論文には、後の著作の萌芽がすでに見られます。しかし、学問的な仕事に再び取り組み、重要な四年間の戦争で得た豊かな経験が心の中に実らせた成果を集め始めたのは、一八一六年、コブレンツでのことでした。最初は、互いに緩やかにつながる短い論文の形で見解を書き留めていました。遺稿の中から日付のないまま見つかった次の文章も、この初期の時期に書かれたようです。"
+    },
+    {
+      "id": "front-01-s0005",
+      "source_text": "«Durch die hier niedergeschriebenen Sätze sind nach meiner Meinung die Hauptsachen, welche die sogenannte Strategie ausmachen, berührt. Ich sah sie noch als bloße Materialien an und war ziemlich so weit gekommen, sie zu einem Ganzen zu verschmelzen.",
+      "translation_ja": "「ここに書き留めた命題によって、いわゆる戦略を構成する主要な事柄には触れられたと考えている。私はこれらをまだ単なる材料と見ており、それを一つの全体にまとめ上げるところまで、ほぼ進んでいた。"
+    },
+    {
+      "id": "front-01-s0006",
+      "source_text": "Es sind nämlich diese Materialien ohne vorher gemachten Plan entstanden. Meine Absicht war anfangs, ohne Rücksicht auf System und strengen Zusammenhang über die wichtigsten Punkte dieses Gegenstandes dasjenige in ganz kurzen, präzisen, gedrungenen Sätzen niederzuschreiben, was ich darüber mit mir selbst ausgemacht hatte. Die Art, wie Montesquieu seinen Gegenstand behandelt hat, schwebte mir dabei dunkel vor. Ich dachte mir, solche kurze, sentenzreiche Kapitel, die ich anfangs nur Körner nennen wollte, würden den geistreichen Menschen anziehen ebensosehr durch das, was weiter aus ihnen entwickelt werden konnte, als durch das, was sie selbst feststellten; es schwebte mir also ein geistreicher, schon mit der Sache bekannter Leser vor. Allein meine Natur, die mich immer zum Entwickeln und Systematisieren treibt, hat sich am Ende auch hier wieder hervorgearbeitet. Eine Zeitlang vermochte ich es über mich, aus den Abhandlungen, welche ich für einzelne Gegenstände schrieb, weil sie mir dadurch selbst erst recht klar und sicher werden sollten, nur die wichtigsten Resultate herauszuheben und also den Geist in ein kleineres Volumen zu konzentrieren; später aber ist meine Eigentümlichkeit völlig mit mir durchgegangen, ich habe entwickelt, was ich gekonnt habe, und mir dann natürlich dabei einen mit dem Gegenstand noch nicht bekannten Leser gedacht.",
+      "translation_ja": "というのも、これらの材料は、あらかじめ計画を立てずに生まれたものだからである。当初の目的は、体系や厳密なつながりを気にせず、この問題の重要な点について、自分なりに結論を得たことを、ごく短く、正確で、引き締まった命題に書き留めることにあった。そのとき、モンテスキューが問題を扱った方法が、ぼんやりと頭に浮かんでいた。初めは『粒』と呼ぼうと思っていた、短く含蓄のある章なら、それ自体が明らかにする事柄によっても、そこからさらに展開できる事柄によっても、知性ある人を引きつけるだろうと考えたのである。つまり、すでにこの問題を知っている、知的な読者を念頭に置いていた。しかし、絶えず議論を展開し、体系づけずにいられない私の性分が、ここでも結局は顔を出した。しばらくの間は、それぞれの問題を自分自身ではっきりと確実に理解するために書いた論考から、最も重要な結論だけを抜き出し、その中身を小さな容積に凝縮することができた。だが後には、とうとう性分を抑えられなくなり、展開できることはすべて展開した。その際には当然、まだこの問題を知らない読者を思い描くようになった。"
+    },
+    {
+      "id": "front-01-s0007",
+      "source_text": "Je mehr ich fortgearbeitet, je mehr ich mich dem Geiste der Untersuchung hingegeben habe, um so mehr bin ich auch auf das System zurückgeführt, und so sind denn nach und nach Kapitel eingeschaltet worden.",
+      "translation_ja": "仕事を進め、研究の精神に身を委ねるほど、私はますます体系へ引き戻された。こうして、少しずつ章が付け加えられていった。"
+    },
+    {
+      "id": "front-01-s0008",
+      "source_text": "Meine letzte Absicht war nun, alles noch einmal durchzugehen, in den früheren Aufsätzen manches mehr zu motivieren, in den späteren vielleicht manche Analyse in ein Resultat zusammenzuziehen und so ein erträgliches Ganze daraus zu machen, welches einen kleinen Oktavband bildete. Aber auch dabei wollte ich durchaus alles Gewöhnliche, was sich von selbst versteht, hundertmal gesagt, allgemein angenommen ist, vermeiden; denn mein Ehrgeiz war, ein Buch zu schreiben, was nicht nach zwei oder drei Jahren vergessen wäre, und was derjenige, welcher sich für den Gegenstand interessiert, allenfalls mehr als einmal in die Hand nehmen könnte.»",
+      "translation_ja": "最後に考えていたのは、全体をもう一度見直し、初期の論考にはいくらか詳しい根拠を与え、後の論考では分析の一部を結論へとまとめ、そうして小さな八つ折り判一冊ほどの、まずまずまとまりのある全体に仕上げることであった。ただし、その場合にも、ありきたりなこと、自明なこと、何百回となく言われ、一般に受け入れられていることは、あくまで避けるつもりだった。私の望みは、二、三年で忘れられるような本ではなく、この問題に関心を持つ人が、ときには繰り返し手に取ってくれるような本を書くことだったからである。」"
+    },
+    {
+      "id": "front-01-s0009",
+      "source_text": "In Koblenz, wo er viele Dienstgeschäfte hatte, konnte er seinen Privatarbeiten nur abgebrochene Stunden widmen; erst durch seine im Jahre 1818 erfolgte Ernennung zum Direktor der Allgemeinen Kriegsschule in Berlin gewann er die Muße, seinem Werk eine weitere Ausdehnung zu geben und es auch durch die Geschichte der neueren Kriege zu bereichern. Diese Muße söhnte ihn auch mit seiner neuen Bestimmung aus, die ihm in anderer Hinsicht wohl nicht ganz genügen konnte, da nach der einmal bestehenden Einrichtung der Kriegsschule der wissenschaftliche Teil der Anstalt nicht unter dem Direktor steht, sondern von einer besonderen Studienkommission geleitet wird. So frei er auch von jeder kleinlichen Eitelkeit, von jedem unruhigen egoistischen Ehrgeiz war, so fühlte er doch das Bedürfnis, wahrhaft nützlich zu sein und die Fähigkeiten, mit welchen Gott ihn begabt hatte, nicht ungebraucht zu lassen. Im tätigen Leben stand er nicht an einer Stelle, wo dies Bedürfnis Befriedigung finden konnte, und er machte sich wenig Hoffnung, noch einst zu einer solchen zu gelangen; sein ganzes Streben richtete sich also auf das Reich der Wissenschaft, und der Nutzen, den er einst durch sein Werk zu stiften hoffte, wurde der Zweck seines Lebens. Wenn trotzdem der Entschluß, dies Werk erst nach seinem Tode erscheinen zu lassen, immer fester in ihm wurde, so ist dies wohl der beste Beweis, daß kein eitles Verlangen nach Lob und Anerkenntnis, keine Spur irgendeiner egoistischen Rücksicht diesem edlen Drange nach einer großen und dauernden Wirksamkeit beigemischt war.",
+      "translation_ja": "公務の多かったコブレンツでは、夫は自分の仕事に細切れの時間しか割けませんでした。一八一八年、ベルリンの一般軍事学校校長に任命されて初めて余裕が生まれ、著作をさらに広げ、近年の戦争の歴史によって内容を豊かにすることができました。この余裕のおかげで、夫は新しい職務にも心を落ち着けられました。他の点では、その職務に十分満足していたとは言えなかったでしょう。軍事学校の従来の仕組みでは、学問に関わる部門は校長の管轄ではなく、特別の教育委員会が指導していたからです。夫には、つまらない虚栄心も、落ち着きなく自分だけの栄達を求める野心もありませんでした。それでも、本当に役に立ちたい、神から授かった能力を使わずに終わりたくないという願いはありました。実際の職務では、その願いを満たせる地位に就いておらず、将来そこに至る見込みもほとんど持っていませんでした。そこで、努力のすべてを学問の領域に向け、いつか著作を通じて人々の役に立つことを、生涯の目的としたのです。それにもかかわらず、この本は死後に出版するという決意がますます固くなっていったことは、大きく長く続く働きをしたいという気高い願いに、賞賛や承認を求める虚しい欲望も、利己的な配慮も、少しも混じっていなかった何よりの証拠でしょう。"
+    },
+    {
+      "id": "front-01-s0010",
+      "source_text": "So arbeitete er eifrig fort, bis er im Frühjahr 1830 zur Artillerie versetzt und seine Tätigkeit nun auf eine ganz andere Weise, und zwar in so hohem Grade in Anspruch genommen wurde, daß er, wenigstens fürs erste, allen schriftstellerischen Arbeiten entsagen mußte. Er ordnete seine Papiere, versiegelte die einzelnen Pakete, versah sie mit Aufschriften und nahm einen wehmütigen Abschied von dieser ihm so liebgewordenen Beschäftigung. Er wurde im August desselben Jahres nach Breslau versetzt, wo er die zweite Artillerieinspektion erhielt, aber schon im Dezember wieder nach Berlin zurückberufen und als Chef des Generalstabes bei dem Feldmarschall Grafen von Gneisenau (für die Dauer des demselben verliehenen Oberkommandos) angestellt. Im März 1831 begleitete er seinen verehrten Feldherrn nach Posen. Als er nach dem schmerzlichsten Verlust im November von dort nach Breslau zurückkehrte, erheiterte ihn die Hoffnung, sein Werk wieder vornehmen und vielleicht im Laufe des Winters vollenden zu können. Gott hatte es anders gewollt; er war am 7. November nach Breslau zurückgekehrt, am 16. war er nicht mehr, und die von seiner Hand versiegelten Pakete wurden erst nach seinem Tode eröffnet! -",
+      "translation_ja": "夫はこうして熱心に仕事を続けていましたが、一八三〇年の春、砲兵部門へ転属となりました。すると、それまでとまったく違う仕事に力を注がねばならなくなり、あまりの忙しさに、少なくとも当面は、執筆の仕事をすべて断念せざるを得ませんでした。書類を整理し、一包みずつ封をして表書きを付け、深く愛着を覚えるようになっていたこの仕事に、悲しい思いで別れを告げました。同年八月、ブレスラウへ転任して第二砲兵監督官となりましたが、十二月にはベルリンへ呼び戻され、グナイゼナウ伯爵元帥が最高指揮官を務める間、その参謀長に任命されました。一八三一年三月、夫は敬愛するこの指揮官に従ってポーゼンへ赴きました。そして、あまりにもつらい喪失を経験した後、十一月にポーゼンからブレスラウへ戻ったときには、著作を再び手に取り、冬の間には完成させられるかもしれないという希望に、心を明るくしていました。しかし、神のお考えは別でした。十一月七日にブレスラウへ戻った夫は、十六日には、もうこの世にいませんでした。そして、夫自身の手で封をした包みが開かれたのは、その死後だったのです。――"
+    },
+    {
+      "id": "front-01-s0011",
+      "source_text": "Dieser Nachlaß ist es nun, der in den folgenden Bänden mitgeteilt wird, und zwar ganz so, wie er sich vorfand, ohne daß ein Wort hinzugefügt oder gestrichen worden wäre. Dennoch war bei der Herausgabe desselben vieles zu tun, zu ordnen und zu beraten, und ich bin mehreren treuen Freunden für den mir hierbei geleisteten Beistand den herzlichsten Dank schuldig. Namentlich dem Herrn Major O'Etzel, der die Korrektur des Druckes sowie die Anfertigung der Karten, welche den historischen Teil des Werkes begleiten sollen, gütigst übernommen hat. Ich darf auch wohl meinen geliebten Bruder hier nennen, der meine Stütze war in der Stunde des Unglücks, und der sich auch um diesen Nachlaß in so vieler Hinsicht verdient gemacht hat. Er hat unter anderem bei dem sorgfältigen Durchlesen und Ordnen desselben die angefangene Umarbeitung gefunden, welche mein geliebter Mann in der im Jahre 1827 geschriebenen und weiter unten folgenden Nachricht als eine beabsichtigte Arbeit erwähnt, und hat sie an den Stellen des ersten Buches, für welche sie bestimmt war (denn weiter reichte sie nicht), eingeschaltet. Noch vielen anderen Freunden möchte ich danken für den mir erteilten Rat, für die mir erwiesene Teilnahme und Freundschaft, aber wenn ich sie auch nicht alle nennen kann, werden sie doch gewiß an meiner innigsten Dankbarkeit nicht zweifeln. Diese ist um so größer, je fester ich überzeugt bin, daß alles, was sie für mich taten, nicht allein um meinetwillen geschah, sondern dem Freunde galt, den ihnen Gott so früh entrissen hat.",
+      "translation_ja": "これからの諸巻に収めるのは、その遺稿です。見つかったままの形で、一語も加えず、削らずに公にします。それでも、出版に際しては、手を尽くし、整理し、相談しなければならないことが数多くありました。その際に力を貸してくださった幾人もの誠実な友人に、心から感謝しなければなりません。とりわけオーエッツェル少佐は、印刷の校正と、著作の歴史を扱う部分に添える地図の作成を、快く引き受けてくださいました。また、愛する弟の名をここに挙げることも許されるでしょう。弟は不幸の時に私を支え、この遺稿のためにも多くの点で尽くしてくれました。たとえば、遺稿を注意深く読み、整理するうちに、夫が一八二七年に書き、この後に掲げる覚書の中で予定していた改稿の、着手済みの部分を見つけ、第1篇の該当箇所へ組み入れてくれました。改稿は第1篇より先には及んでいなかったのです。助言を与え、思いやりと友情を示してくださった、さらに多くの友人にもお礼を申し上げたいのですが、すべてのお名前を挙げられなくても、私の深い感謝を疑われることはないでしょう。皆様がしてくださったことは、私のためだけではなく、神があまりにも早く皆様から奪われた友のためでもあったと、私は固く信じています。それだけに、感謝も深いのです。"
+    },
+    {
+      "id": "front-01-s0012",
+      "source_text": "War ich einundzwanzig Jahre Lang hochbeglückt an der Hand eines solchen Mannes, so bin ich es auch noch ungeachtet meines unersetzlichen Verlustes durch den Schatz meiner Erinnerungen und meiner Hoffnungen, durch das reiche Vermächtnis von Teilnahme und Freundschaft, das ich dem geliebten Verstorbenen verdanke, und durch das erhebende Gefühl, seinen seltenen Wert so allgemein und so ehrenvoll anerkannt zu sehen.",
+      "translation_ja": "このような人と二十一年間を共に過ごせたことは、私にとってこの上ない幸福でした。そして、取り返しのつかない喪失を抱えた今もなお、思い出と希望という宝、愛する亡き夫のおかげで受け継いだ思いやりと友情の豊かな遺産、さらに、夫のまれな価値が広く、しかも栄誉ある形で認められているのを目にする崇高な喜びによって、私は幸福であり続けています。"
+    },
+    {
+      "id": "front-01-s0013",
+      "source_text": "Das Vertrauen, mit welchem ein edles Fürstenpaar mich zu sich rief, ist eine neue Wohltat, für die ich Gott zu danken habe, da es mir einen ehrenvollen Beruf eröffnet, dem ich mich freudig widme. Möchte dieser Beruf gesegnet sein, und möchte der teure kleine Prinz, der in diesem Augenblick meiner Obhut anvertraut ist, einst dieses Buch lesen und durch dasselbe zu Taten begeistert werden, ähnlich denen seiner glorreichen Ahnen!",
+      "translation_ja": "高貴な王族ご夫妻が信頼をもって私をおそばへお招きくださったことも、神に感謝すべき新たな恵みです。それによって、喜んで身を捧げられる名誉ある務めが開かれたからです。この務めが祝福され、今まさに私に養育を委ねられている、いとしい幼い王子が、いつの日かこの本を読み、輝かしい祖先に倣う行いへと励まされますように。"
+    },
+    {
+      "id": "front-01-s0014",
+      "source_text": "Geschrieben im Marmor-Palais bei Potsdam,",
+      "translation_ja": "ポツダム近郊、大理石宮殿にて記す。"
+    },
+    {
+      "id": "front-01-s0015",
+      "source_text": "den 30. Juni 1832.",
+      "translation_ja": "一八三二年六月三十日。"
+    },
+    {
+      "id": "front-01-s0016",
+      "source_text": "Marie von Clausewitz,",
+      "translation_ja": "マリー・フォン・クラウゼヴィッツ"
+    },
+    {
+      "id": "front-01-s0017",
+      "source_text": "geborene Gräfin Brühl,",
+      "translation_ja": "旧姓ブリュール伯爵令嬢"
+    },
+    {
+      "id": "front-01-s0018",
+      "source_text": "Oberhofmeisterin Ihrer Königlichen Hoheit",
+      "translation_ja": "ヴィルヘルム王子妃殿下付き"
+    },
+    {
+      "id": "front-01-s0019",
+      "source_text": "der Prinzessin Wilhelm.",
+      "translation_ja": "女官長。"
+    },
+    {
+      "id": "front-02-s0001",
+      "source_text": "Nachricht.",
+      "translation_ja": "覚書。"
+    },
+    {
+      "id": "front-02-s0002",
+      "source_text": "Ich betrachte die ersten sechs Bücher, welche sich schon ins reine geschrieben finden, nur als eine noch ziemlich unförmliche Masse, die durchaus noch einmal umgearbeitet werden soll. Bei dieser Um­arbeitung wird die doppelte Art des Krieges überall schärfer im Auge behalten werden, und dadurch werden alle Ideen einen schärferen Sinn, eine bestimmte Richtung, eine nähere Anwendung bekommen. Diese doppelte Art des Krieges ist nämlich diejenige, wo der Zweck das Niederwerfen des Gegners ist, sei es, daß man ihn politisch vernichten oder bloß wehrlos machen und also zu jedem beliebigen Frieden zwingen will, und diejenige, wo man bloß an den Grenzen seines Reiches einige Eroberungen machen will, sei es, um sie zu behalten, oder um sie als nützliches Tauschmittel beim Frieden geltend zu machen. Die Übergänge von einer Art in die andere müssen freilich bestehenbleiben, aber die ganz verschiedene Natur beider Bestrebungen muß überall durchgreifen und das Unverträgliche voneinander sondern.",
+      "translation_ja": "すでに清書の済んでいる最初の六篇も、私にはまだ、形の整わない一つの素材の塊にすぎない。全体を必ずもう一度改稿しなければならない。その際には、戦争の二つのあり方をどの箇所でもいっそう明確に意識するつもりである。そうすれば、すべての考えはいっそう鋭い意味、明確な方向、具体的な適用を得るだろう。この二つのあり方とは、一つは、敵を政治的に滅ぼすにせよ、単に抵抗できない状態にして望みどおりの講和を強いるにせよ、敵の打倒を目的とする戦争であり、もう一つは、相手の国境付近でいくらかの領土を占領し、それを保持するか、講和の際の有利な交換材料にしようとする戦争である。もちろん、一方から他方へ移り変わる場合も残る。しかし、両者が目指すものの性質はまったく違う。この違いをあらゆる箇所に行き渡らせ、両立しないものを区別しなければならない。"
+    },
+    {
+      "id": "front-02-s0003",
+      "source_text": "Außer diesem faktisch bestehenden Unterschied in den Kriegen muß noch der ebenfalls praktisch notwendige Gesichtspunkt ausdrücklich und genau festgestellt werden, daß der Krieg nichts ist als die fortgesetzte Staatspolitik mit anderen Mitteln. Dieser Gesichtspunkt, überall fest­gehalten, wird vielmehr Einheit in die Betrachtung bringen, und es wird sich alles leichter auseinanderwirren. Obgleich dieser Gesichtspunkt hauptsächlich erst im achten Buche seine Wirksamkeit haben wird, so muß er doch schon im ersten Buche vollständig entwickelt werden und auch bei der Umarbeitung der sechs ersten Bücher mitwirken. Mit einer solchen Umarbeitung werden die sechs ersten Bücher manche Schlacke loswerden, manche Spalte und Kluft wird sich zusammenziehen, und manche Allgemeinheit wird in bestimmtere Gedanken und Formen übergehen können.",
+      "translation_ja": "戦争に実際に存在するこの違いに加え、実践上やはり欠くことのできない、もう一つの観点を、はっきりと正確に定めなければならない。戦争は、他の手段によって継続される国家の政治にほかならない、という観点である。これをどの箇所でも保てば、考察はいっそう統一され、複雑な事柄も解きほぐしやすくなる。この観点が本格的に働くのは主として第8篇であるが、第1篇ですでに十分に展開し、最初の六篇の改稿にも反映させなければならない。このように改稿すれば、最初の六篇からは不要なものがいくらか取り除かれ、あちこちの裂け目や隔たりも狭まり、漠然とした一般論の一部は、より明確な考えと形へ変わるだろう。"
+    },
+    {
+      "id": "front-02-s0004",
+      "source_text": "Das siebente Buch, Vom Angriff, wozu die Skizzen der einzelnen Kapitel bereits entworfen sind, ist als ein Reflex des sechsten Buches zu betrachten und soll sogleich nach den eben angegebenen bestimmteren Gesichtspunkten bearbeitet werden, so daß es keiner neuen Um­arbeitung bedürfen wird, sondern vielmehr bei der Umarbeitung der sechs ersten Bücher als Norm dienen kann.",
+      "translation_ja": "第7篇『攻撃について』は、各章の草稿がすでにできている。これは第6篇を裏側から映すものと考えるべきであり、今述べたいっそう明確な観点に従って、すぐに書き進めるつもりである。そのため、第7篇自体を改めて改稿する必要はなく、むしろ最初の六篇を改稿する際の基準にできるはずである。"
+    },
+    {
+      "id": "front-02-s0005",
+      "source_text": "Zum achten Buch, Vom Kriegsplan, d. h. überhaupt von der Ein­richtung eines ganzen Krieges, finden sich mehrere Kapitel entworfen, die aber nicht einmal als wahre Materialien betrachtet werden können, sondern ein bloßes rohes Durcharbeiten durch die Masse sind, um in der Arbeit selbst erst recht gewahr zu werden, worauf es ankommt. Diesen Zweck haben sie erfüllt, und ich denke nach Beendigung des siebenten Buches gleich zur Ausarbeitung des achten zu schreiten, wo dann hauptsächlich die beiden oben angegebenen Gesichtspunkte geltend gemacht werden und alles vereinfachen, aber auch zugleich vergeistigen sollen. Ich hoffe in diesem Buche manchen Faltenkniff in den Köpfen der Strategen und Staatsmänner auszubügeln, und wenig­stens überall zu zeigen, worum es sich handelt, und was bei einem Kriege eigentlich in Betrachtung zu ziehen ist.",
+      "translation_ja": "第8篇『戦争計画について』、すなわち戦争全体の組み立てを扱う篇には、いくつかの章の草稿がある。しかし、これらはまだ本当の材料とも呼べない。大量の事柄をひとまず粗く検討し、仕事を進める中で初めて、何が肝要なのかを十分に知るためのものにすぎない。その目的は果たされたので、第7篇を終えたら、直ちに第8篇の執筆へ進もうと思う。その際には、先に挙げた二つの観点をとりわけ重視し、それによってすべてを簡明にすると同時に、精神的な深みも与えるつもりである。この篇によって、戦略家や政治家の頭にこびりついた思い込みをいくらか取り除き、少なくともどの箇所でも、何が問題であり、戦争において本来何を考慮すべきなのかを示したい。"
+    },
+    {
+      "id": "front-02-s0006",
+      "source_text": "Bin ich nun durch die Ausarbeitung dieses achten Buches mit meinen Ideen ins klare gekommen, und haben die großen Lineamente des Krieges sich gehörig festgestellt, so wird es mir dann um so leichter werden, diesen Geist in die ersten sechs Bücher überzutragen und jene Lineamente auch hier überall durchschimmern zu lassen. Also erst als­dann werde ich die Umarbeitung der sechs ersten Bücher vornehmen.",
+      "translation_ja": "こうして第8篇を書き上げ、自分の考えがはっきりし、戦争の大きな輪郭がしっかりと定まれば、その精神を最初の六篇へ移し、そこにもこの輪郭を隅々まで浮かび上がらせることが、ずっと容易になるだろう。したがって、最初の六篇の改稿に取りかかるのは、その後になる。"
+    },
+    {
+      "id": "front-02-s0007",
+      "source_text": "Sollte mich ein früher Tod in dieser Arbeit unterbrechen, so wird das, was sich vorfindet, freilich nur eine unförmliche Gedankenmasse genannt werden können, die, unaufhörlichen Mißverständnissen ausgesetzt, zu einer Menge unreifer Kritiken Veranlassung geben wird; denn in diesen Dingen glaubt jeder das, was ihm einfällt, indem er die Feder ergreift, eben gut genug, um gesagt und gedruckt zu werden, und hält es für ebenso unbezweifelhaft, als daß zwei mal zwei vier ist. Wollte er sich die Mühe geben wie ich, jahrelang über den Gegenstand nachzudenken und ihn immer mit der Kriegsgeschichte zu vergleichen, so würde er freilich mit der Kritik behutsamer sein.",
+      "translation_ja": "もし早い死によってこの仕事を中断されるなら、残されたものは、形の整わない思考の塊としか呼べないだろう。それは絶えず誤解にさらされ、未熟な批判を数多く招くことになる。この種の問題では、誰もが、筆を取った瞬間に思いついたことを、口にし、印刷するのに十分な考えだと思い、二に二を掛ければ四になるのと同じくらい、疑いのないことと見なしているからである。もし私と同じように、何年もこの問題を考え、常に戦争の歴史と照らし合わせる労を取ったなら、批判にももっと慎重になるだろう。"
+    },
+    {
+      "id": "front-02-s0008",
+      "source_text": "Aber trotz dieser unvollendeten Gestalt glaube ich doch, daß ein vorurteilsfreier, nach Wahrheit und Überzeugung dürstender Leser in den sechs ersten Büchern die Früchte eines mehrjährigen Nachdenkens und eifrigen Studiums des Krieges nicht verkennen und vielleicht darin die Hauptgedanken finden werde, von denen eine Revolution in dieser Theorie ausgehen könnte.",
+      "translation_ja": "それでも、この未完成な姿のままであっても、偏見なく真理と確信を求める読者なら、最初の六篇に、長年の思索と戦争についての熱心な研究の成果を認め、おそらく、この理論に変革をもたらす出発点となりうる主要な考えを見いだしてくれると信じている。"
+    },
+    {
+      "id": "front-02-s0009",
+      "source_text": "Berlin, den 10. Juli 1827.",
+      "translation_ja": "ベルリン、一八二七年七月十日。"
+    },
+    {
+      "id": "front-02-s0010",
+      "source_text": "Außer dieser Nachricht fand sich noch in dem Nachlasse folgender unvol­lendete Aufsatz, der, wie es scheint, von sehr neuem Datum ist.",
+      "translation_ja": "この覚書のほかに、遺稿の中には、かなり最近書かれたと思われる、次の未完の文章も残されていた。"
+    },
+    {
+      "id": "front-02-s0011",
+      "source_text": "Das Manuskript über die Führung des großen Krieges, welches man nach meinem Tode finden wird, kann, so wie es da ist, nur als eine Sammlung von Werkstücken betrachtet werden, aus denen eine Theorie des großen Krieges aufgebaut werden sollte. Das meiste hat mich noch nicht befriedigt, und das sechste Buch ist als ein bloßer Versuch zu betrachten; ich würde es ganz umgearbeitet und den Ausweg anders gesucht haben.",
+      "translation_ja": "私の死後に見つかるであろう、大規模な戦争の遂行に関する原稿は、現状では、大規模な戦争の理論を組み立てるための部材を集めたものにすぎない。大部分はまだ満足のいくものではなく、第6篇は単なる試みと考えるべきである。私はこれを全面的に改稿し、別の方向から解決を探っただろう。"
+    },
+    {
+      "id": "front-02-s0012",
+      "source_text": "Allein die Hauptlineamente, welche man in diesen Materialien herrschen sieht, halte ich für die richtigen in der Ansicht vom Kriege; sie sind die Frucht eines vielseitigen Nachdenkens mit beständiger Richtung gegen das praktische Leben, in beständiger Erinnerung dessen, was die Erfahrung und der Umgang mit ausgezeichneten Soldaten mich gelehrt hatten.",
+      "translation_ja": "ただし、これらの材料を貫いている基本的な輪郭は、戦争の見方として正しいと考えている。それは、常に実際の生活へ目を向け、経験や優れた軍人との交わりから学んだことを絶えず思い起こしながら、多方面から考え抜いた成果だからである。"
+    },
+    {
+      "id": "front-02-s0013",
+      "source_text": "Das siebente Buch sollte den Angriff enthalten, wovon die Gegen­stände flüchtig hingeworfen sind; das achte den Kriegsplan, worin ich die politische und menschliche Seite des Krieges noch besonders aufgefaßt haben würde.",
+      "translation_ja": "第7篇では攻撃を扱う予定であり、その論点は大まかに書き留めてある。第8篇は戦争計画を扱い、そこでは戦争の政治的側面と人間的側面を、とりわけ詳しく考察するつもりだった。"
+    },
+    {
+      "id": "front-02-s0014",
+      "source_text": "Das erste Kapitel des ersten Buches ist das einzige, was ich als vollendet betrachte; es wird wenigstens dem Ganzen den Dienst erweisen, die Richtung anzugeben, die ich überall halten wollte.",
+      "translation_ja": "私が完成したと考えているのは、第1篇の第1章だけである。この章は少なくとも、私が全体を通じて進もうとしていた方向を示し、著作全体のために役立つだろう。"
+    },
+    {
+      "id": "front-02-s0015",
+      "source_text": "Die Theorie des großen Krieges oder die sogenannte Strategie hat außerordentliche Schwierigkeiten, und man kann wohl sagen, daß sehr wenig Menschen von den einzelnen Gegenständen deutliche, d. h. bis auf das Notwendige in beständigem Zusammenhange zurückgeführte Vorstellungen haben. Beim Handeln folgen die meisten einem bloßen Takt des Urteils, der mehr oder weniger gut trifft, je nachdem mehr oder weniger Genie in ihnen ist.",
+      "translation_ja": "大規模な戦争の理論、すなわち、いわゆる戦略には、並外れた困難がある。個々の問題について明確な考えを持つ人、つまり、その考えを必然的な根拠に至るまで一貫したつながりの中で理解している人は、ほとんどいないと言ってよい。行動するとき、大多数の人は判断の勘に従うだけであり、その当たり具合は、備わっている天分の大きさによって良くも悪くもなる。"
+    },
+    {
+      "id": "front-02-s0016",
+      "source_text": "So haben alle großen Feldherren gehandelt, und darin lag zum Teil ihre Größe und ihr Genie, daß Sie mit diesem Takt immer das Rechte trafen. So wird es auch für das Handeln immer bleiben; und dieser Takt reicht dazu vollkommen hin. Aber wenn es darauf ankommt, nicht selbst zu handeln, sondern in einer Beratung andere zu überzeugen, dann kommt es auf klare Vorstellungen, auf das Nachweisen des inneren Zusammenhanges an; und weil die Ausbildung in diesem Stück noch so wenig fortgeschritten ist, so sind die meisten Beratungen ein fundamentloses Hin- und Herreden, wobei entweder jeder seine Mei­nung behält, oder ein bloßes Abkommen aus gegenseitiger Rücksicht zu einem Mittelwege führt, der eigentlich ohne allen Wert ist.",
+      "translation_ja": "偉大な指揮官は皆、このように行動してきた。この勘によって常に正しいところを捉えたことに、その偉大さと天才の一端があったのである。行動については、これからも同じであり、この勘で十分に間に合う。しかし、自分で行動するのではなく、協議の場で他人を説得しなければならないときには、明確な考えを持ち、内的なつながりを示すことが必要になる。この点での訓練がまだほとんど進んでいないため、多くの協議は、根拠のない言い合いに終わる。その結果、それぞれが自説を保つか、互いへの遠慮から単に折り合いをつけ、実際には何の価値もない中間案に落ち着くのである。"
+    },
+    {
+      "id": "front-02-s0017",
+      "source_text": "Die klaren Vorstellungen in diesen Dingen sind also nicht unnütz, außerdem hat der menschliche Geist nun einmal ganz allgemein die Richtung auf Klarheit und das Bedürfnis, überall in einem notwendigen Zusammenhang zu stehen.",
+      "translation_ja": "したがって、この種の問題について明確な考えを持つことは、無益ではない。そのうえ、人間の精神には、そもそも広く明晰さを目指す傾向があり、どんな事柄についても、必然的なつながりの中に身を置きたいという欲求がある。"
+    },
+    {
+      "id": "front-02-s0018",
+      "source_text": "Die großen Schwierigkeiten, welche ein solcher philosophischer Aufbau der Kriegskunst hat, und die vielen sehr schlechten Versuche, welche darin gemacht sind, hat die meisten Leute dahin gebracht, zu sagen: es ist eine solche Theorie nicht möglich, denn es ist von Dingen die Rede, die kein stehendes Gesetz umfassen kann. Wir würden in diese Meinung einstimmen und jeden Versuch einer Theorie aufgeben, wenn sich nicht eine ganze Anzahl von Sätzen ohne Schwierigkeit ganz evident machen ließe: daß die Verteidigung die stärkere Form mit dem negativen Zweck, der Angriff die schwächere mit dem positiven Zweck ist; daß die großen Erfolge die kleinen mitbestimmen; daß man also die strategischen Wirkungen auf gewisse Schwerpunkte zurückführen kann; daß eine Demonstration eine schwächere Kraftverwendung ist als ein wirklicher Angriff, daß sie also besonders bedingt sein muß; daß der Sieg nicht bloß in der Eroberung des Schlachtfeldes, sondern in der Zerstörung der physischen und moralischen Streitkraft besteht, und daß diese meistens erst im Verfolgen der gewonnenen Schlacht erreicht wird; daß der Erfolg immer am größten ist, wo man den Sieg erfochten hat, daß also das Überspringen von einer Linie und Richtung auf die andere nur als ein notwendiges Übel betrachtet werden kann; daß die Berechtigung zum Umgehen nur von der Überlegenheit überhaupt oder von der Überlegenheit der eigenen Verbindungs- und Rückzugslinie über die des Gegners entstehen kann; daß Flankenstellungen also auch durch dieselben Verhältnisse bedingt werden; daß sich jeder Angriff im Vorgehen schwächt.",
+      "translation_ja": "戦争術をこのように哲学的に組み立てるには大きな困難があり、これまでの試みも数多くがきわめて不出来だった。そのため、多くの人は、このような理論は不可能だと言うようになった。一定の法則では捉えられない事柄が問題なのだ、というのである。もし、次のような数多くの命題を、何の困難もなく明白に示せなかったなら、われわれもこの意見に同意し、理論を築く試みをすべて断念しただろう。すなわち、防御は消極的な目的を持つ強い形態であり、攻撃は積極的な目的を持つ弱い形態であること。大きな成功は小さな成功をも左右し、したがって戦略的な作用を、いくつかの重心へと帰着させられること。示威行動は実際の攻撃よりも弱い戦力の使用法であり、それゆえ特別な条件を必要とすること。勝利は単に戦場を占領することではなく、敵の物理的・精神的な戦力を破壊することにあり、その破壊は、たいてい会戦に勝った後の追撃によって初めて達成されること。成功は常に、勝利を収めた場所で最も大きくなるので、ある線や方向から別の線や方向へ飛び移ることは、必要悪としか考えられないこと。迂回が正当化されるのは、全般的な優勢があるか、自軍の連絡線・退却線が敵のそれより有利な場合だけであること。したがって、側面陣地も同じ条件に制約されること。そして、どのような攻撃も、前進するにつれて弱まることである。"
+    },
+    {
+      "id": "front-03-s0001",
+      "source_text": "Vorrede des Verfassers.",
+      "translation_ja": "著者序文。"
+    },
+    {
+      "id": "front-03-s0002",
+      "source_text": "Daß der Begriff des Wissenschaftlichen nicht allein oder hauptsächlich im System und seinem fertigen Lehrgebäude besteht, bedarf heutigentages keiner Auseinandersetzung. - System ist in dieser Darstellung auf der Oberfläche gar nicht zu finden, und statt eines fertigen Lehrgebäudes sind es nichts als Werkstücke.",
+      "translation_ja": "学問的であるということは、体系や完成した学説の構築だけに、あるいは主としてそこにあるのではない。この点を今あらためて論じる必要はないだろう。――本書の叙述には、表面上、体系と呼べるものはまったく見当たらない。完成した学説の代わりにあるのは、ただその部材だけである。"
+    },
+    {
+      "id": "front-03-s0003",
+      "source_text": "Die wissenschaftliche Form liegt in dem Bestreben, das Wesen der kriegerischen Erscheinungen zu erforschen, ihre Verbindung mit der Natur der Dinge, aus denen sie zusammengesetzt sind, zu zeigen. Nirgends ist der philosophischen Konsequenz ausgewichen, wo sie aber in einem gar zu dünnen Faden ausläuft, hat der Verfasser es vorgezogen, ihn abzureißen und an die entsprechenden Erscheinungen der Erfahrung wieder anzuknüpfen; denn so wie manche Pflanzen nur Früchte tragen, wenn sie nicht zu hoch in den Stengel schießen, so müssen in praktischen Künsten die theoretischen Blätter und Blumen nicht zu hoch getrieben, sondern der Erfahrung, ihrem eigentümlichen Boden, nahegehalten werden.",
+      "translation_ja": "本書が学問的な形を持つのは、戦争に現れるさまざまな事象の本質を探り、それらを構成する事物の性質とのつながりを示そうとしているからである。哲学的な筋道を追うことは、どこでも避けていない。ただ、その筋道があまりにも細い糸になってしまうところでは、著者はそれを断ち、対応する経験上の事象へと結び直すほうを選んだ。茎ばかり高く伸ばさなければ実を結ぶ植物があるように、実践に関わる技術でも、理論の葉や花を伸ばしすぎず、その本来の土壌である経験の近くにとどめなければならないのである。"
+    },
+    {
+      "id": "front-03-s0004",
+      "source_text": "Unstreitig wäre es ein Fehler, aus den chemischen Bestandteilen des Weizenkorns die Gestalt der Ähre erforschen zu wollen, die es treibt, da man nur aufs Feld zu gehen braucht, um die Ähren fertig zu sehen. Untersuchung und Beobachtung, Philosophie und Erfahrung dürfen nie einander verachten noch ausschließen; sie leisten einander gegenseitige Bürgschaft. Die Sätze dieses Buches stützen sich daher mit dem kurzen Gewölbe ihrer inneren Notwendigkeit entweder auf die Erfahrung oder auf den Begriff des Krieges selbst als einen äußeren Punkt und entbehren also der Widerlagen nicht *).",
+      "translation_ja": "麦粒の化学的な成分から、それが伸ばす穂の形を調べようとするのは、明らかに誤りだろう。畑へ行くだけで、できあがった穂を見られるのだから。研究と観察、哲学と経験は、互いを軽んじても、排除してもならない。両者は互いに確かさを保証し合う。本書の命題も、その内的必然性という短いアーチによって、経験、または戦争そのものの概念という外部の支点に支えられている。したがって、支えとなる橋台を欠いてはいないのである *)。"
+    },
+    {
+      "id": "front-03-s0005",
+      "source_text": "Es ist vielleicht nicht unmöglich, eine systematische Theorie des Krieges voll Geist und Gehalt zu schreiben, unsere bisherigen aber sind weit davon entfernt. Ihres unwissenschaftlichen Geistes gar nicht zu gedenken, strotzen sie in dem Bestreben nach dem Zusammenhang und der Vollständigkeit des Systems von Alltäglichkeiten, Gemeinsprüchen und Salbadereien aller Art. Will man ein treffendes Bild davon, so lese man Lichtenbergs Auszug aus einer Feuerverordnung:",
+      "translation_ja": "知性と内容に富む、体系的な戦争理論を書くことは、不可能ではないかもしれない。しかし、これまでの理論は、そのようなものから遠く隔たっている。学問的な精神を欠いていることはひとまず措くとしても、体系のつながりや完全さを追い求めるあまり、ありふれた事柄、決まり文句、あらゆる種類のくどい空論であふれている。その様子をよく知りたければ、リヒテンベルクが消防規則から抜き出した、次の一節を読めばよい。"
+    },
+    {
+      "id": "front-03-s0006",
+      "source_text": "«Wenn ein Haus brennt, so muß man vor allen Dingen die rechte Wand des zur Linken stehenden Hauses und hingegen die linke Wand des zur Rechten stehenden Hauses zu decken suchen; denn wenn man zum Exempel die linke Wand des zur Linken stehenden Hauses decken wollte, so liegt ja die rechte Wand des Hauses der linken Wand zur Rechten, und folglich, da das Feuer auch dieser Wand und der rechten Wand zur Rechten liegt (denn wir haben ja angenommen, daß das Haus dem Feuer zur Linken liege), so liegt die rechte Wand dem Feuer näher als die linke, und die rechte Wand des Hauses könnte abbrennen, wenn sie nicht gedeckt würde, ehe das Feuer an die linke, die gedeckt wird, käme; folglich könnte etwas abbrennen, das man nicht deckt, und zwar eher, als etwas anderes abbrennen würde, auch wenn man es nicht deckte; folglich muß man dieses lassen und jenes decken. Um sich die Sache zu imprimieren, darf man nur merken: wenn das Haus dem Feuer zur Rechten liegt, so ist es die linke Wand, und liegt das Haus zur Linken, so ist es die rechte Wand.»",
+      "translation_ja": "「家が燃えたときは、何よりもまず、その左にある家の右側の壁と、逆に、その右にある家の左側の壁を守るよう努めなければならない。というのも、たとえば左にある家の左側の壁を守ろうとした場合、その家の右側の壁は左側の壁の右にある。そして、火もその壁と右側の壁の右にあるのだから――その家は火の左にあると仮定しているのだから――、右側の壁は左側の壁より火に近い。したがって、守っている左側の壁に火が届く前に、守っていない右側の壁が燃え尽きるかもしれない。つまり、守っていないものが、ほかのものを守らなかった場合にそれが燃え尽きるより先に、燃え尽きるかもしれない。したがって、こちらはそのままにして、あちらを守らなければならない。このことを頭に刻み込むには、家が火の右にあれば左側の壁、家が火の左にあれば右側の壁、とだけ覚えておけばよい。」"
+    },
+    {
+      "id": "front-03-s0007",
+      "source_text": "Um mit solchen Gemeinsprüchen den Leser von Geist nicht zurückzuschrecken und das wenige Gute durch den wäßrigen Aufguß unschmackhaft zu machen, hat der Verfasser es vorgezogen, was vieljähriges Nachdenken über den Krieg, der Umgang mit gescheiten Leuten, die ihn kannten, und manche eigene Erfahrung in ihm hervorriefen und feststellten, in kleinen Körnern gediegenen Metalls zu geben. So sind die äußerlich nur schwach verbundenen Kapitel dieses Buches entstanden, denen es doch hoffentlich nicht an innerem Zusammenhange fehlt. Vielleicht erscheint bald ein größerer Kopf, der statt dieser einzelnen Körner das Ganze in einem Guß gediegenen Metalls ohne Schlacken gibt.",
+      "translation_ja": "著者は、このような決まり文句で知的な読者を遠ざけたり、わずかにある良いものまで水増しして味気なくしたりしないために、別の方法を選んだ。長年にわたって戦争を考え、戦争をよく知る賢明な人々と交わり、自分でもいくらかの経験を積む中で生まれ、確かなものとなった考えを、純良な金属の小粒として差し出すのである。こうして本書の各章は生まれた。外見上の結びつきは弱くとも、内的なつながりまで欠けてはいないと願っている。やがて、もっと優れた頭脳の持ち主が現れ、これらの個々の粒の代わりに、不純物のない純良な金属で、全体を一度に鋳上げてくれるかもしれない。"
+    },
+    {
+      "id": "front-03-s0008",
+      "source_text": "*) Daß dies bei vielen militärischen Schriftstellern, besonders solchen, die den Krieg selbst wissenschaftlich behandeln wollten, nicht der Fall ist, beweisen die vielen Beispiele, wo in ihrem Räsonnement das pro et contra sich gegenseitig so verschlingen, daß nicht einmal wie bei den beiden Löwen die Schwänze übrigbleiben.",
+      "translation_ja": "*) 軍事を論じる多くの著者、とりわけ戦争そのものを学問的に扱おうとした人々には、このような支えがない。そのことは、賛成と反対の議論が互いに食い合い、二頭のライオンの話とは違って、尻尾さえ残らないような例が数多くあることからも分かる。"
+    },
+    {
+      "id": "b01-s0001",
+      "source_text": "Erster Theil",
+      "translation_ja": "第1分冊"
+    },
+    {
+      "id": "b01-s0002",
+      "source_text": "Erstes Buch",
+      "translation_ja": "第1篇"
+    },
+    {
+      "id": "b01-s0003",
+      "source_text": "Über die Natur des Krieges",
+      "translation_ja": "戦争の本性について"
+    },
+    {
+      "id": "b01-s0004",
+      "source_text": "Erstes Kapitel:",
+      "translation_ja": "第1章："
+    },
+    {
+      "id": "b01-s0005",
+      "source_text": "Was ist der Krieg?",
+      "translation_ja": "戦争とは何か"
+    },
+    {
+      "id": "b01-s0006",
+      "source_text": "1.",
+      "translation_ja": "1."
+    },
+    {
+      "id": "b01-s0007",
+      "source_text": "Einleitung.",
+      "translation_ja": "はじめに。"
+    },
+    {
+      "id": "b01-s0008",
+      "source_text": "Wir denken die einzelnen Elemente unseres Gegenstandes, dann die einzelnen Teile oder Glieder desselben und zuletzt das Ganze in seinem inneren Zusammenhange zu betrachten, also vom Einfachen zum Zusammengesetzten fortzuschreiten. Aber es ist hier mehr als irgendwo nötig, mit einem Blick auf das Wesen des Ganzen anzufangen, weil hier mehr als irgendwo mit dem Teile auch zugleich immer das Ganze gedacht werden muß.",
+      "translation_ja": "われわれは、まずこの問題の個々の要素を、次いでその各部分や構成要素を、最後に全体を、その内的なつながりとともに考察するつもりである。つまり、単純なものから複雑なものへ進むのである。しかし、この問題では、ほかのどんな問題にも増して、最初に全体の本質を見渡す必要がある。ここでは、部分を考えるとき、常に全体も同時に考えなければならないからである。"
+    },
+    {
+      "id": "b01-s0009",
+      "source_text": "2.",
+      "translation_ja": "2."
+    },
+    {
+      "id": "b01-s0010",
+      "source_text": "Definition.",
+      "translation_ja": "定義。"
+    },
+    {
+      "id": "b01-s0011",
+      "source_text": "Wir wollen hier nicht erst in eine schwerfällige publizistische Definition des Krieges hineinsteigen, sondern uns an das Element desselben halten, an den Zweikampf. Der Krieg ist nichts als ein erweiterter Zweikampf. Wollen wir uns die Unzahl der einzelnen Zweikämpfe, aus denen er besteht, als Einheit denken, so tun wir besser, uns zwei Ringende vorzustellen. Jeder sucht den anderen durch physische Gewalt zur Erfüllung seines Willens zu zwingen; sein nächster Zweck ist, den Gegner niederzuwerfen und dadurch zu jedem ferneren Widerstand unfähig zu machen.",
+      "translation_ja": "ここでは、まず戦争についての重々しい国法学的な定義へ踏み込むことはせず、その基本要素である一騎打ちに目を向けよう。戦争は、拡大された一騎打ちにほかならない。それを構成する無数の一騎打ちを一つのものとして思い描くには、二人の格闘者を想像するのがよい。どちらも、物理的な暴力によって、相手に自分の意志を受け入れさせようとする。その直接の目的は、相手を打ち倒し、それ以上抵抗できない状態にすることである。"
+    },
+    {
+      "id": "b01-s0012",
+      "source_text": "Der Krieg ist also ein Akt der Gewalt, um den Gegner zur Erfüllung unseres Willens zu zwingen..",
+      "translation_ja": "したがって戦争とは、敵にわれわれの意志を受け入れさせるために行う、暴力行為である。"
+    },
+    {
+      "id": "b01-s0013",
+      "source_text": "Die Gewalt rüstet sich mit den Erfindungen der Künste und Wissenschaften aus, um der Gewalt zu begegnen. Unmerkliche, kaum nennenswerte Beschränkungen, die sie sich selbst setzt unter dem Namen völkerrechtlicher Sitte, begleiten sie, ohne ihre Kraft wesentlich zu schwächen. Gewalt, d. h. die physische Gewalt (denn eine moralische gibt es außer dem Begriffe des Staates und Gesetzes nicht), ist also das Mittel, dem Feinde unseren Willen aufzudringen, der Zweck. Um diesen Zweck sicher zu erreichen, müssen wir den Feind wehrlos machen, und dies ist dem Begriff nach das eigentliche Ziel der kriegerischen Handlung. Es vertritt den Zweck und verdrängt ihn gewissermaßen als etwas nicht zum Kriege selbst Gehöriges.",
+      "translation_ja": "暴力は、相手の暴力に対抗するため、技術と学問の発明を身にまとう。国際法上の慣習という名で自らに課す制限も伴うが、それはほとんど目に見えず、取り立てるほどでもなく、暴力の力を実質的に弱めるものではない。したがって、暴力、すなわち物理的な暴力が手段であり――国家と法律の概念を離れては、精神的な強制力は存在しないのだから――、敵にわれわれの意志を押しつけることが目的である。この目的を確実に達成するには、敵を抵抗できない状態にしなければならない。概念の上では、これこそが戦争行動の本来の目標となる。この目標は目的の代わりを務め、ある意味では、目的を戦争そのものに属さないものとして、背後へ押しやるのである。"
+    },
+    {
+      "id": "b01-s0014",
+      "source_text": "3.",
+      "translation_ja": "3."
+    },
+    {
+      "id": "b01-s0015",
+      "source_text": "Äußerste Anwendung der Gewalt.",
+      "translation_ja": "暴力を極限まで用いること。"
+    },
+    {
+      "id": "b01-s0016",
+      "source_text": "Nun könnten menschenfreundliche Seelen sich leicht denken, es gebe ein künstliches Entwaffnen oder Niederwerfen des Gegners, ohne zuviel Wunden zu verursachen, und das sei die wahre Tendenz der Kriegskunst. Wie gut sich das auch ausnimmt, so muß man doch diesen Irrtum zerstören, denn in so gefährlichen Dingen, wie der Krieg eins ist, sind die Irrtümer, welche aus Gutmütigkeit entstehen, gerade die schlimmsten. Da der Gebrauch der physischen Gewalt in ihrem ganzen Umfange die Mitwirkung der Intelligenz auf keine Weise ausschließt, so muß der, welcher sich dieser Gewalt rücksichtslos, ohne Schonung des Blutes bedient, ein Übergewicht bekommen, wenn der Gegner es nicht tut. Dadurch gibt er dem anderen das Gesetz, und so steigern sich beide bis zum äußersten, ohne daß es andere Schranken gäbe als die der innewohnenden Gegengewichte.",
+      "translation_ja": "人道的な心の持ち主は、あまり多くの傷を負わせずに、技巧によって敵の武装を解き、打ち倒す方法があり、それこそが戦争術の真に目指すところだと考えがちかもしれない。どれほど好ましく聞こえても、この誤りは打ち破らなければならない。戦争のように危険な事柄では、善意から生じる誤りこそ、最も有害だからである。物理的な暴力を全面的に用いても、知性の働きが妨げられるわけではない。したがって、相手がそうしない場合、流血をいとわず、容赦なく暴力を用いる側が優位に立つことになる。こうして一方が他方に行動の法則を押しつけ、双方は極限へ向かって激しさを増してゆく。その際、歯止めとなるのは、それぞれに内在する反対方向の力だけである。"
+    },
+    {
+      "id": "b01-s0017",
+      "source_text": "So muß man die Sache ansehen, und es ist ein unnützes, selbst verkehrtes Bestreben, aus Widerwillen gegen das rohe Element die Natur desselben außer acht zu lassen.",
+      "translation_ja": "このように見なければならない。戦争の野蛮な要素を嫌うあまり、その性質を見落とそうとするのは、無益であるばかりか、誤った態度である。"
+    },
+    {
+      "id": "b01-s0018",
+      "source_text": "Sind die Kriege gebildeter Völker viel weniger grausam und zerstörend als die der ungebildeten, so liegt das in dem gesellschaftlichen Zustande, sowohl der Staaten in sich als unter sich. Aus diesem Zustande und seinen Verhältnissen geht der Krieg hervor, durch ihn wird er bedingt, eingeengt, ermäßigt: aber diese Dinge gehören ihm nicht selbst an, sind ihm nur ein Gegebenes, und nie kann in der Philosophie des Krieges selbst ein Prinzip der Ermäßigung hineingetragen werden, ohne eine Absurdität zu begehen.",
+      "translation_ja": "文明化した諸民族の戦争が、そうでない諸民族の戦争に比べてはるかに残酷さも破壊も少ないのだとすれば、その理由は、各国の内部と国家間の双方における社会状態にある。戦争はこの状態と諸関係から生まれ、それらによって条件づけられ、制約され、緩和される。しかし、それらは戦争自体の性質ではなく、戦争に与えられた条件にすぎない。したがって、戦争そのものについての哲学に、抑制の原理を持ち込めば、必ず不合理に陥る。"
+    },
+    {
+      "id": "b01-s0019",
+      "source_text": "Der Kampf zwischen Menschen besteht eigentlich aus zwei verschiedenen Elementen, dem feindseligen Gefühl und der feindseligen Absicht. Wir haben das letztere dieser beiden Elemente zum Merkmal unserer Definition gewählt, weil es das allgemeine ist. Man kann sich auch die roheste, an Instinkt grenzende Leidenschaft des Hasses nicht ohne feindliche Absicht denken, dagegen gibt es viele feindselige Absichten, die von gar keiner oder wenigstens von keiner vorherrschenden Feindschaft der Gefühle begleitet sind. Bei rohen Völkern herrschen die dem Gemüt, bei Gebildeten die dem Verstande angehörenden Absichten vor; allein dieser Unterschied liegt nicht in dem Wesen von Roheit und Bildung selbst, sondern in den sie begleitenden Umständen, Einrichtungen usw.: er ist also nicht notwendig in jedem einzelnen Fall, sondern er beherrscht nur die Mehrheit der Fälle, mit einem Wort: auch die gebildetsten Völker können gegeneinander leidenschaftlich entbrennen.",
+      "translation_ja": "人間同士の争いは、本来、敵対感情と敵対する意図という、異なる二つの要素から成る。われわれが定義の特徴として後者を選んだのは、それが一般に共通するものだからである。本能に近い、最も粗野な憎悪の激情でさえ、敵対する意図なしには考えられない。これに対して、敵対する意図には、敵対感情がまったく伴わないもの、少なくとも感情が主な働きをしていないものが、数多くある。粗野な諸民族では感情に属する意図が、文明化した諸民族では理性に属する意図が優勢である。ただし、この違いは粗野さや文明化そのものの本質から生じるのではなく、それらに伴う事情や制度などに由来する。したがって、個々の場合に必ず成り立つのではなく、単に多数の場合を支配する傾向にすぎない。一言で言えば、最も文明化した諸民族も、互いに激しい感情を燃え上がらせることがある。"
+    },
+    {
+      "id": "b01-s0020",
+      "source_text": "Man sieht hieraus, wie unwahr man sein würde, wenn man den Krieg der Gebildeten auf einen bloßen Verstandesakt der Regierungen zurückführen und ihn sich immer mehr als von aller Leidenschaft loslassend denken wollte, so daß er zuletzt die physischen Massen der Streitkräfte nicht wirklich mehr brauchte, sondern nur ihre Verhältnisse, eine Art Algebra des Handelns.",
+      "translation_ja": "このことから、文明国の戦争を政府による単なる理性的行為へ還元し、あらゆる激情から次第に離れてゆくものと考えるのが、どれほど事実に反するかが分かる。そのように考えれば、戦争はついには、軍隊という物理的な集団を実際に必要とせず、ただその相互の比率だけを扱う、一種の行動の代数学になってしまうだろう。"
+    },
+    {
+      "id": "b01-s0021",
+      "source_text": "Die Theorie fing schon an, sich in dieser Richtung zu bewegen, als die Erscheinungen der letzten Kriege sie eines Besseren belehrten. Ist der Krieg ein Akt der Gewalt, so gehört er notwendig auch dem Gemüt an. Geht er nicht davon aus, so führt er doch darauf mehr oder weniger zurück, und dieses Mehr oder Weniger hängt nicht von dem Grade der Bildung, sondern von der Wichtigkeit und Dauer der feindseligen Interessen ab.",
+      "translation_ja": "理論はすでにこの方向へ進み始めていたが、近年の戦争に現れた事象が、その誤りを教えた。戦争が暴力行為である以上、必然的に感情の領域にも属する。感情から始まらないとしても、多かれ少なかれ感情へと行き着く。そして、その程度を決めるのは、文明化の度合いではなく、互いに対立する利害の重要さと持続の長さである。"
+    },
+    {
+      "id": "b01-s0022",
+      "source_text": "Finden wir also, daß gebildete Völker den Gefangenen nicht den Tod geben, Stadt und Land nicht zerstören, so ist es, weil sich die Intelligenz in ihre Kriegführung mehr mischt und ihnen wirksamere Mittel zur Anwendung der Gewalt gelehrt hat als diese rohen Äußerungen des Instinkts.",
+      "translation_ja": "したがって、文明化した諸民族が捕虜を殺さず、都市や農村を破壊しないのを見いだすなら、それは、彼らの戦争遂行には知性がより深く関わり、このような本能の粗暴な発露よりも、暴力を有効に用いる方法を教えているからである。"
+    },
+    {
+      "id": "b01-s0023",
+      "source_text": "Die Erfindung des Pulvers, die immer weitergehende Ausbildung des Feuergewehrs zeigen schon hinreichend, daß die in dem Begriff des Krieges liegende Tendenz zur Vernichtung des Gegners auch faktisch durch die zunehmende Bildung keineswegs gestört oder abgelenkt worden ist.",
+      "translation_ja": "火薬の発明と、絶え間なく進む火器の改良を見ただけでも、戦争の概念に内在する敵の撃滅への傾向が、文明化の進展によって、実際にも妨げられたり、別の方向へそらされたりしてはいないことは、十分に分かる。"
+    },
+    {
+      "id": "b01-s0024",
+      "source_text": "Wir wiederholen also unseren Satz: der Krieg ist ein Akt der Gewalt, und es gibt in der Anwendung derselben keine Grenzen; so gibt jeder dem anderen das Gesetz, es entsteht eine Wechselwirkung, die dem Begriff nach zum äußersten führen muß. Dies ist die erste Wechselwirkung und das erste Äußerste, worauf wir stoßen.",
+      "translation_ja": "そこで、われわれの命題を繰り返そう。戦争は暴力行為であり、その暴力の使用に限界はない。そのため、それぞれが相手に法則を押しつけ、相互作用が生じる。この相互作用は、概念の上では、必ず極限へ向かう。これが、われわれの出会う第一の相互作用であり、第一の極限である。"
+    },
+    {
+      "id": "b01-s0025",
+      "source_text": "(Erste Wechselwirkung.).",
+      "translation_ja": "（第一の相互作用。）"
+    },
+    {
+      "id": "b01-s0026",
+      "source_text": "4.",
+      "translation_ja": "4."
+    },
+    {
+      "id": "b01-s0027",
+      "source_text": "Das Ziel ist, den Feind wehrlos zu machen.",
+      "translation_ja": "目標は、敵を抵抗できない状態にすることである。"
+    },
+    {
+      "id": "b01-s0028",
+      "source_text": "Wir haben gesagt: den Feind wehrlos zu machen sei das Ziel des kriegerischen Aktes, und wir wollen nun zeigen, daß dies wenigstens in der theoretischen Vorstellung notwendig ist.",
+      "translation_ja": "われわれは、敵を抵抗できない状態にすることが戦争行動の目標だと述べた。ここでは、少なくとも理論上の考察では、それが必然であることを示そう。"
+    },
+    {
+      "id": "b01-s0029",
+      "source_text": "Wenn der Gegner unseren Willen erfüllen soll, so müssen wir ihn in eine Lage versetzen, die nachteiliger ist als das Opfer, welches wir von ihm fordern; die Nachteile dieser Lage dürfen aber natürlich, wenigstens dem Anscheine nach, nicht vorübergehend sein, sonst würde der Gegner den besseren Zeitpunkt abwarten und nicht nachgeben. Jede Veränderung dieser Lage, welche durch die fortgesetzte kriegerische Tätigkeit hervorgebracht wird, muß also zu einer noch nachteiligeren führen, wenigstens in der Vorstellung. Die schlimmste Lage, in die ein Kriegführender kommen kann, ist die gänzliche Wehrlosigkeit. Soll also der Gegner zur Erfüllung unseres Willens durch den kriegerischen Akt gezwungen werden, so müssen wir ihn entweder faktisch wehrlos machen oder in einen Zustand versetzen, daß er nach Wahrscheinlichkeit damit bedroht sei. Hieraus folgt: daß die Entwaffnung oder das Niederwerfen des Feindes, wie man es nennen will, immer das Ziel des kriegerischen Aktes sein muß.",
+      "translation_ja": "敵にわれわれの意志を受け入れさせるには、こちらが要求する犠牲を払うよりも不利な状況へ、敵を追い込まなければならない。当然ながら、その不利な状況は、少なくとも敵の目には、一時的なものと映ってはならない。そうでなければ、敵は有利な時が来るのを待ち、屈服しないだろう。したがって、戦争行動を続けることでその状況に生じる変化は、少なくとも敵の想像の中では、さらに不利な状況へつながらなければならない。交戦する者が陥りうる最悪の状況は、まったく抵抗できなくなることである。ゆえに、戦争行動によって敵にわれわれの意志を受け入れさせるには、実際に抵抗できない状態にするか、そうなる可能性が高いと脅かされる状況に置かなければならない。ここから、敵の武装解除と呼ぼうと打倒と呼ぼうと、それが常に戦争行動の目標でなければならないことが分かる。"
+    },
+    {
+      "id": "b01-s0030",
+      "source_text": "Nun ist der Krieg nicht das Wirken einer lebendigen Kraft auf eine tote Masse, sondern, weil ein absolutes Leiden kein Kriegführen sein würde, so ist er immer der Stoß zweier lebendiger Kräfte gegeneinander, und was wir von dem letzten Ziel der kriegerischen Handlung gesagt haben, muß von beiden Teilen gedacht werden. Hier ist also wieder Wechselwirkung. Solange ich den Gegner nicht niedergeworfen habe, muß ich fürchten, daß er mich niederwirft, ich bin also nicht mehr Herr meiner, sondern er gibt mir das Gesetz, wie ich es ihm gebe. Dies ist die zweite Wechselwirkung, die zum zweiten Äußersten führt.",
+      "translation_ja": "ところで、戦争は、生きた力が死んだ塊に働きかけることではない。完全に受け身でいるだけでは、戦争を遂行しているとは言えないからである。戦争は常に、二つの生きた力が衝突することであり、戦争行動の最終目標について述べたことは、双方について考えなければならない。ここでも再び相互作用がある。敵を打ち倒さない限り、私は敵に打ち倒されることを恐れなければならない。もはや自分だけで自分の行動を決められず、私が敵に法則を押しつけるのと同様に、敵も私に法則を押しつける。これが第二の相互作用であり、第二の極限へと導く。"
+    },
+    {
+      "id": "b01-s0031",
+      "source_text": "(Zweite Wechselwirkung.).",
+      "translation_ja": "（第二の相互作用。）"
+    },
+    {
+      "id": "b01-s0032",
+      "source_text": "5.",
+      "translation_ja": "5."
+    },
+    {
+      "id": "b01-s0033",
+      "source_text": "Äußerste Anstrengung der Kräfte.",
+      "translation_ja": "力を極限まで尽くすこと。"
+    },
+    {
+      "id": "b01-s0034",
+      "source_text": "Wollen wir den Gegner niederwerfen, so müssen wir unsere Anstrengung nach seiner Widerstandskraft abmessen; diese drückt sich durch ein Produkt aus, dessen Faktoren sich nicht trennen lassen, nämlich: die Größe der vorhandenen Mittel und die Stärke der Willenskraft.",
+      "translation_ja": "敵を打ち倒そうとするなら、敵の抵抗力に合わせて、こちらの努力の大きさを定めなければならない。その抵抗力は、切り離すことのできない二つの要因、すなわち、利用できる手段の大きさと意志の強さとの積で表される。"
+    },
+    {
+      "id": "b01-s0035",
+      "source_text": "Die Größe der vorhandenen Mittel würde sich bestimmen lassen, da sie (wiewohl doch nicht ganz) auf Zahlen beruht, aber die Stärke der Willenskraft läßt sich viel weniger bestimmen und nur etwa nach der Stärke des Motivs schätzen. Gesetzt, wir bekämen auf diese Weise eine erträgliche Wahrscheinlichkeit für die Widerstandskraft des Gegners, so können wir danach unsere Anstrengungen abmessen und diese entweder so groß machen, daß sie überwiegen, oder, im Fall dazu unser Vermögen nicht hinreicht, so groß wie möglich. Aber dasselbe tut der Gegner; also neue gegenseitige Steigerung, die in der bloßen Vorstellung wieder das Bestreben zum Äußersten haben muß. Dies ist die dritte Wechselwirkung und ein drittes Äußerstes, worauf wir stoßen.",
+      "translation_ja": "利用できる手段の大きさは、完全にそうとは言えないにしても、数量に基づくので、定めることができるだろう。しかし、意志の強さを定めるのは、はるかに難しく、せいぜい動機の強さから推し量れる程度である。この方法で敵の抵抗力について、まずまず確からしい見通しを得られたとしよう。そうすれば、それに応じてこちらの努力を定め、敵を上回る大きさにするか、そこまでの能力がなければ、できる限り大きくすることになる。だが、敵も同じことをする。したがって、再び互いに努力を高め合うことになり、純粋に観念の上で考えれば、やはり極限を目指すはずである。これが、われわれの出会う第三の相互作用であり、第三の極限である。"
+    },
+    {
+      "id": "b01-s0036",
+      "source_text": "(Dritte Wechselwirkung.).",
+      "translation_ja": "（第三の相互作用。）"
+    },
+    {
+      "id": "b01-s0037",
+      "source_text": "6.",
+      "translation_ja": "6."
+    },
+    {
+      "id": "b01-s0038",
+      "source_text": "Modifikationen in der Wirklichkeit.",
+      "translation_ja": "現実による修正。"
+    },
+    {
+      "id": "b01-s0039",
+      "source_text": "So findet in dem abstrakten Gebiet des bloßen Begriffs der überlegende Verstand nirgends Ruhe, bis er an dem Äußersten angelangt ist, weil er es mit einem Äußersten zu tun hat, mit einem Konflikt von Kräften, die sich selbst überlassen sind, und die keinen anderen Gesetzen folgen als ihren inneren; wollten wir also aus dem bloßen Begriffe des Krieges einen absoluten Punkt für das Ziel, welches wir aussetzen, und für die Mittel, welche wir anwenden sollen, ableiten, so würden wir bei den beständigen Wechselwirkungen zu Extremen geraten, die nichts als ein Spiel der Vorstellungen wären, hervor­gebracht durch einen kaum sichtbaren Faden logischer Spitzfindigkeit. Wenn man, fest an das Absolute haltend, alle Schwierigkeiten mit einem Federstrich umgehen und mit logischer Strenge darin beharren wollte, daß man sich jederzeit auf das Äußerste gefaßt machen und jedesmal die äußerste Anstrengung daransetzen müsse, so würde ein solcher Federstrich ein bloßes Büchergesetz sein und keins für die wirkliche Welt.",
+      "translation_ja": "こうして、純粋な概念の抽象的な領域では、考察する理性は、極限に到達するまで、どこにも落ち着くところを見いだせない。扱っているもの自体が極限、すなわち、ただ自らに委ねられ、内在する法則以外には従わない力同士の衝突だからである。そこで、戦争の純粋な概念だけから、設定すべき目標と用いるべき手段について、絶対的な基準を導こうとすれば、絶え間ない相互作用によって極端へと行き着く。それは、ほとんど見えないほど細い論理の詭弁の糸で作られた、観念の遊戯にすぎないだろう。絶対的なものに固執し、一筆であらゆる困難を片づけ、いつでも極限に備え、そのつど極限の努力を尽くさねばならないと、厳密な論理に従って言い張るなら、その一筆が作るのは書物の中だけの法則であり、現実世界の法則ではない。"
+    },
+    {
+      "id": "b01-s0040",
+      "source_text": "Gesetzt auch, jenes Äußerste der Anstrengungen wäre ein Absolutes, was leicht gefunden werden könnte, so muß man doch gestehen, daß der menschliche Geist sich dieser logischen Träumerei schwerlich unterordnen würde. Es würde in manchen Fällen ein unnützer Kraftaufwand entstehen, welcher in anderen Grundsätzen der Regierungskunst ein Gegengewicht finden müßte; eine Anstrengung des Willens würde erfordert werden, die mit dem vorgesetzten Zweck nicht im Gleichgewicht stände und also nicht ins Leben gerufen werden könnte, denn der menschliche Wille erhält seine Stärke nie durch logische Spitzfindigkeiten.",
+      "translation_ja": "仮に、努力の極限が、容易に見定められる絶対的なものだったとしても、それでも、人間の精神がこの論理上の夢想におとなしく従うとは考えにくいことを、認めなければならない。場合によっては無益な力の浪費が生じ、統治のほかの原理がそれを抑える必要があるだろう。また、設定された目的と釣り合わないほどの意志の努力が要求され、そのような努力を呼び起こすこと自体ができないだろう。人間の意志は、論理の詭弁によって力を与えられることはないからである。"
+    },
+    {
+      "id": "b01-s0041",
+      "source_text": "Anders aber gestaltet sich alles, wenn wir aus der Abstraktion in die Wirklichkeit übergehen. Dort mußte alles dem Optimismus unterworfen bleiben, und wir mußten uns den einen wie den anderen denken, nicht bloß nach dem Vollkommenen strebend, sondern auch es erreichend. Wird dies jemals in der Wirklichkeit auch so sein? Es würde so sein, wenn:.",
+      "translation_ja": "しかし、抽象から現実へ移れば、事情はすべて変わる。抽象の領域では、すべてを最善の状態という前提に従わせ、双方を、完全さを目指すだけでなく、実際にそれを達成するものと考えなければならなかった。現実にも、そのようなことがあるだろうか。次の条件が成り立つなら、そうなるだろう。"
+    },
+    {
+      "id": "b01-s0042",
+      "source_text": "1. der Krieg ein ganz isolierter Akt wäre, der urplötzlich entstünde und nicht mit dem früheren Staatsleben zusammenhinge,.",
+      "translation_ja": "1. 戦争が、突然生まれ、それ以前の国家の営みとつながりを持たない、完全に孤立した行為であること。"
+    },
+    {
+      "id": "b01-s0043",
+      "source_text": "2. wenn er aus einer einzigen oder aus einer Reihe gleichzeitiger Entscheidungen bestünde,.",
+      "translation_ja": "2. 戦争が、一度の決着、または同時に生じる一連の決着だけで成り立つこと。"
+    },
+    {
+      "id": "b01-s0044",
+      "source_text": "3. wenn er eine in sich vollendete Entscheidung enthielte und nicht der politische Zustand, welcher ihm folgen wird, durch den Kalkül schon auf ihn zurückwirkte.",
+      "translation_ja": "3. 戦争が、それだけで完結した決着をもたらし、戦後の政治情勢を見越した計算が、戦争そのものに影響を及ぼさないこと。"
+    },
+    {
+      "id": "b01-s0045",
+      "source_text": "7.",
+      "translation_ja": "7."
+    },
+    {
+      "id": "b01-s0046",
+      "source_text": "Der Krieg ist nie ein isolierter Akt.",
+      "translation_ja": "戦争は、決して孤立した行為ではない。"
+    },
+    {
+      "id": "b01-s0047",
+      "source_text": "Was den ersten Punkt betrifft, so ist jeder der beiden Gegner dem anderen keine abstrakte Person, auch für denjenigen Faktor im Widerstandsprodukt, der nicht auf äußere Dinge beruht, nämlich den Willen. Dieser Wille ist kein ganz Unbekanntes; er tut sich kund für das, was er morgen sein wird, in dem, was er heute war. Der Krieg entsteht nicht urplötzlich; seine Verbreitung ist nicht das Werk eines Augenblicks, es kann also jeder der beiden Gegner den anderen großenteils schon aus dem beurteilen, was er ist, was er tut, nicht nach dem, was er, strenge genommen, sein und tun müßte. Nun bleibt aber der Mensch mit seiner unvollkommenen Organisation immer hinter der Linie des Absolut-Besten zurück, und so werden diese von beiden Seiten in Wirksamkeit tretenden Mängel ein ermäßigendes Prinzip.",
+      "translation_ja": "第一の点について言えば、双方の敵は、互いにとって抽象的な存在ではない。抵抗力という積を構成する要因のうち、外的な事物に基づかないもの、すなわち意志についても同様である。その意志は、まったく未知のものではなく、明日どうなるかを、今日の姿の中に示している。戦争は突然生まれるものではなく、その広がりも一瞬でできあがるものではない。したがって、双方は、相手が厳密にはどうあるべきか、どう行動すべきかではなく、相手が実際に何者で、何をしているかによって、大部分をすでに判断できる。ところが、人間はその仕組みが不完全であるため、常に絶対的な最善の水準に届かない。こうして、双方に働く不完全さが、激しさを和らげる原理となる。"
+    },
+    {
+      "id": "b01-s0048",
+      "source_text": "8.",
+      "translation_ja": "8."
+    },
+    {
+      "id": "b01-s0049",
+      "source_text": "Er besteht nicht aus einem",
+      "translation_ja": "戦争は、"
+    },
+    {
+      "id": "b01-s0050",
+      "source_text": "einzigen Schlag ohne Dauer.",
+      "translation_ja": "時間の幅を持たない一撃だけで成り立つものではない。"
+    },
+    {
+      "id": "b01-s0051",
+      "source_text": "Der zweite Punkt gibt uns zu folgenden Betrachtungen Veranlassung.",
+      "translation_ja": "第二の点からは、次のような考察が生じる。"
+    },
+    {
+      "id": "b01-s0052",
+      "source_text": "Wäre die Entscheidung im Kriege eine einzige oder eine Reihe gleichzeitiger, so müßten natürlich alle Vorbereitungen zu derselben die Tendenz zum Äußersten bekommen, denn ein Versäumnis ließe sich auf keine Weise wieder einbringen; es würden also aus der wirklichen Welt höchstens die Vorbereitungen des Gegners, soweit sie uns bekannt sind, einen Maßstab für uns abgeben können, und alles übrige fiele wieder der Abstraktion anheim. Besteht aber die Entscheidung aus mehreren sukzessiven Akten, so kann natürlich der vorgehende mit allen seinen Erscheinungen am nachfolgenden ein Maß werden, und auf diese Weise tritt auch hier die wirkliche Welt an, die Stelle des Abstrakten und ermäßigt so das Bestreben nach dem Äußersten.",
+      "translation_ja": "もし戦争の決着がただ一度のもの、または同時に生じる一連のものであるなら、その準備は当然、すべて極限へ向かう傾向を持つはずである。何かを怠っても、後から取り戻す方法がないからである。その場合、現実世界からこちらの尺度となりうるのは、せいぜい、知りうる範囲での敵の準備だけであり、それ以外のすべては再び抽象の領域へ委ねられる。しかし、決着が次々に続く複数の行動から成るのであれば、当然、先行する行動と、そこで起きたすべての事柄が、後の行動を測る尺度となる。このように、ここでも現実世界が抽象的なものに取って代わり、極限へ向かう努力を和らげる。"
+    },
+    {
+      "id": "b01-s0053",
+      "source_text": "Nun würde aber jeder Krieg notwendig in einer einzigen Entscheidung oder in einer Reihe gleichzeitiger enthalten sein müssen, wenn die zum Kampf bestimmten Mittel alle zugleich aufgeboten würden oder sich aufbieten ließen; denn da eine nachteilige Entscheidung die Mittel notwendig vermindert, so kann, wenn sie in der ersten alle angewendet worden sind, eine zweite eigentlich nicht mehr gedacht werden. Alle kriegerischen Akte, die nachfolgen könnten, gehörten dem ersten wesentlich zu und bildeten eigentlich nur seine Dauer.",
+      "translation_ja": "ただし、戦いに用いる手段をすべて同時に投入するか、あるいは投入できるとすれば、どの戦争も必然的に、一度の決着、または同時に生じる一連の決着だけで完結するはずである。不利な決着は、必ず手段を減少させる。したがって、最初に手段をすべて用いてしまったなら、本来、二度目の決着はもはや考えられない。後に続きうる戦争行動も、実質的には最初の行動に属し、単にその持続を成すだけとなるだろう。"
+    },
+    {
+      "id": "b01-s0054",
+      "source_text": "Allein wir haben gesehen, daß schon bei den Vorbereitungen zum Kriege die wirkliche Welt an die Stelle des bloßen Begriffs, ein wirkliches Maß an die Stelle einer äußersten Voraussetzung tritt; also schon darum werden beide Gegner in ihrer Wechselwirkung hinter der Linie einer äußersten Anstrengung zurückbleiben und also nicht sogleich alle Kräfte aufgeboten werden.",
+      "translation_ja": "しかし、すでに見たように、戦争の準備段階でさえ、現実世界が純粋な概念に代わり、現実の尺度が極限を想定した前提に代わる。したがって、そのことだけでも、双方は相互作用の中で、極限の努力の水準には達しなくなり、すべての力が初めから投入されることにはならない。"
+    },
+    {
+      "id": "b01-s0055",
+      "source_text": "Aber es liegt auch in der Natur dieser Kräfte und ihrer Anwendung, daß sie nicht alle zugleich in Wirksamkeit treten können. Diese Kräfte sind: die eigentlichen Streitkräfte, das Land mit seiner Oberfläche und Bevölkerung und die Bundesgenossen.",
+      "translation_ja": "そのうえ、これらの力とその使用の性質自体からしても、すべてが同時に働き始めることはできない。その力とは、軍隊そのもの、地形と住民を含む国土、そして同盟国である。"
+    },
+    {
+      "id": "b01-s0056",
+      "source_text": "Das Land mit seiner Oberfläche und Bevölkerung macht nämlich, außerdem daß es der Quell aller eigentlichen Streitkräfte ist, auch noch für sich einen integrierenden Teil der im Kriege wirksamen Größen aus, und zwar nur mit dem Teile, der zum Kriegstheater gehört oder einen merklichen Einfluß darauf hat.",
+      "translation_ja": "地形と住民を含む国土は、あらゆる軍隊の供給源であるだけでなく、それ自体としても、戦争で働く諸要素の不可欠な一部を成している。ただし、戦域に属する部分、または戦域に目立った影響を及ぼす部分に限られる。"
+    },
+    {
+      "id": "b01-s0057",
+      "source_text": "Nun kann man wohl alle beweglichen Streitkräfte gleichzeitig wirken lassen, aber nicht alle Festungen, Ströme, Gebirge, Einwohner usw., kurz nicht das ganze Land, wenn dieses nicht so klein ist, daß es von dem ersten Akt des Krieges ganz umfaßt wird. Ferner ist die Mitwirkung der Bundesgenossenschaft nicht von dem Willen der Kriegführenden abhängig, und es liegt in der Natur der Staatenverhältnisse, daß sie häufig erst später eintritt oder sich verstärkt zur Herstellung des verlorenen Gleichgewichts.",
+      "translation_ja": "機動できる軍隊をすべて同時に働かせることはできる。しかし、すべての要塞、河川、山地、住民などを、要するに国土全体を、同時に働かせることはできない。国が、戦争の最初の行動で全域を覆えるほど小さい場合は別である。また、同盟国の協力は、交戦国の意志だけで決まるものではない。国家間関係の性質上、失われた均衡を回復するために、後になって初めて協力が始まったり、強められたりすることが多い。"
+    },
+    {
+      "id": "b01-s0058",
+      "source_text": "Daß dieser Teil der Widerstandskräfte, welche nicht sogleich in Wirksamkeit gesetzt werden können, in manchen Fällen einen viel größeren Teil des Ganzen ausmacht, als man auf den ersten Blick glauben sollte, und daß dadurch selbst da, wo die erste Entscheidung mit einer großen Gewalt gegeben und also das Gleichgewicht der Kräfte sehr gestört worden ist, dieses doch wieder hergestellt werden kann, wird in der Folge näher entwickelt werden. Hier genügt es uns zu zeigen, daß der Natur des Krieges eine vollkommene Vereinigung der Kräfte in der Zeit entgegen ist. Nun könnte dies an und für sich kein Grund sein, die Steigerung der Anstrengungen für die erste Entscheidung zu ermäßigen, weil eine ungünstige Entscheidung immer ein Nachteil ist, dem man sich nicht absichtlich aussetzen wird, und weil die erste Entscheidung, wenn sie auch nicht die einzige bleibt, doch um so mehr Einfluß auf die folgenden haben wird, je größer sie gewesen ist; allein die Möglichkeit einer späteren Entscheidung macht, daß der menschliche Geist sich in seiner Scheu vor allzugroßen Anstrengungen dahinein flüchtet, also bei der ersten Entscheidung die Kräfte nicht in dem Maß sammelt und anstrengt, wie sonst geschehen sein würde. Was jeder der beiden Gegner aus Schwäche unterläßt, wird für den anderen ein wahrer objektiver Grund der Ermäßigung, und so wird durch diese Wechselwirkung wieder das Streben nach dem Äußersten auf ein bestimmtes Maß der Anstrengung zurückgeführt.",
+      "translation_ja": "直ちには働かせられない抵抗力が、場合によっては、一見想像するよりはるかに大きな割合を全体の中で占めること、また、それによって、最初の決着が大きな力でつけられ、戦力の均衡が著しく崩れた場合にも、なお均衡を取り戻せることは、後に詳しく述べる。ここでは、力を時間の上で完全に集中させることが、戦争の本性に反することを示せば足りる。ただし、そのことだけでは、最初の決着のために努力を増大させるのを控える理由にはならない。不利な決着は常に不利益であり、わざとその危険に身をさらすことはないし、最初の決着が唯一のものでないにしても、大きな決着であるほど、その後への影響も大きいからである。しかし、後にもう一度決着をつけられる可能性があると、人間の精神は、過大な努力を恐れてその可能性に逃げ込み、最初の決着に際して、そうでなければしたであろうほどには、力を集め、尽くさなくなる。双方がそれぞれ弱さから怠ることが、相手にとっては、努力を控える真に客観的な理由となる。こうして、この相互作用によっても、極限への志向は、一定の度合いの努力へと引き戻される。"
+    },
+    {
+      "id": "b01-s0059",
+      "source_text": "9.",
+      "translation_ja": "9."
+    },
+    {
+      "id": "b01-s0060",
+      "source_text": "Der Krieg ist mit seinem Resultat",
+      "translation_ja": "戦争は、その結果においても、"
+    },
+    {
+      "id": "b01-s0061",
+      "source_text": "nie etwas Absolutes.",
+      "translation_ja": "決して絶対的なものではない。"
+    },
+    {
+      "id": "b01-s0062",
+      "source_text": "Endlich ist selbst die Totalentscheidung eines ganzen Krieges nicht immer für eine absolute anzusehen, sondern der erliegende Staat sieht darin oft nur ein vorübergehendes Übel, für welches in den politischen Verhältnissen späterer Zeiten noch eine Abhilfe gewonnen werden kann. Wie sehr auch dies die Gewaltsamkeit der Spannung und die Heftigkeit der Kraftanstrengung mäßigen muß, versteht sich von selbst.",
+      "translation_ja": "最後に、戦争全体を決する結末でさえ、常に絶対的なものと考えるべきではない。敗れた国家は、それを一時的な災厄にすぎず、後の政治関係の中で、なお救済の道を得られると考えることが多い。これもまた、対立の張りつめ方や、力を尽くす激しさをどれほど和らげるかは、言うまでもない。"
+    },
+    {
+      "id": "b01-s0063",
+      "source_text": "10.",
+      "translation_ja": "10."
+    },
+    {
+      "id": "b01-s0064",
+      "source_text": "Die Wahrscheinlichkeiten des wirklichen",
+      "translation_ja": "概念上の極限と絶対的なものに代わって、"
+    },
+    {
+      "id": "b01-s0065",
+      "source_text": "Lebens treten an die Stelle des Äußersten",
+      "translation_ja": "現実の生活における蓋然性が"
+    },
+    {
+      "id": "b01-s0066",
+      "source_text": "und Absoluten der Begriffe.",
+      "translation_ja": "判断の基準となる。"
+    },
+    {
+      "id": "b01-s0067",
+      "source_text": "Auf diese Weise wird dem ganzen kriegerischen Akte das strenge Gesetz der nach dem Äußersten getriebenen Kräfte genommen. Wird das Äußerste nicht mehr gefürchtet und nicht mehr gesucht, so bleibt dem Urteil überlassen, statt seiner die Grenzen für die Anstrengungen festzustellen, und dies kann nur aus den Daten, welche die Erscheinungen der wirklichen Welt darbieten, nach Wahrscheinlichkeitsgesetzen geschehen. Sind die beiden Gegner nicht mehr bloße Begriffe, sondern individuelle Staaten und Regierungen, ist der Krieg nicht mehr ein idealer, sondern ein sich eigentümlich gestaltender Verlauf der Handlung, so wird das wirklich Vorhandene die Daten abgeben für das Unbekannte, zu Erwartende, was gefunden werden soll.",
+      "translation_ja": "こうして、戦争行動の全体から、力を極限へと駆り立てる厳密な法則が取り除かれる。もはや極限を恐れず、求めもしないなら、その代わりに努力の限度を定めるのは判断の役割となる。そして、それは現実世界の事象が与える資料から、蓋然性の法則に従って行うほかない。双方の敵が、もはや単なる概念ではなく、個々の国家と政府であり、戦争も理想上のものではなく、固有の形を取って進む行動の過程であるなら、未知であり、予想し、探り当てなければならない事柄のための資料は、現に存在するものから得られる。"
+    },
+    {
+      "id": "b01-s0068",
+      "source_text": "Aus dem Charakter, den Einrichtungen, dem Zustande, den Verhältnissen des Gegners wird jeder der beiden Teile nach Wahrscheinlichkeitsgesetzen auf das Handeln des anderen schließen und danach das seinige bestimmen.",
+      "translation_ja": "双方は、それぞれ敵の性格、制度、状態、諸関係から、蓋然性の法則に従って相手の行動を推測し、それに応じて自らの行動を定めることになる。"
+    },
+    {
+      "id": "b01-s0069",
+      "source_text": "11.",
+      "translation_ja": "11."
+    },
+    {
+      "id": "b01-s0070",
+      "source_text": "Nun tritt der politische Zweck",
+      "translation_ja": "ここで政治的な目的が"
+    },
+    {
+      "id": "b01-s0071",
+      "source_text": "wieder hervor.",
+      "translation_ja": "再び前面に現れる。"
+    },
+    {
+      "id": "b01-s0072",
+      "source_text": "Hier drängt sich nun von selbst ein Gegenstand von neuem in die Betrachtung, den wir (s. Nr. 2) daraus entfernt hatten: es ist der politische Zweck des Krieges. Das Gesetz des Äußersten, die Absicht, den Gegner wehrlos zu machen, ihn niederzuwerfen, hatte diesen Zweck bisher gewissermaßen verschlungen. Sowie dieses Gesetz in seiner Kraft nachläßt, diese Absicht von ihrem Ziel zurücktritt, muß der politische Zweck des Krieges wieder hervortreten. Ist die ganze Betrachtung ein Wahrscheinlichkeitskalkül, aus bestimmten Personen und Verhältnissen hervorgehend, so muß der politische Zweck als das ursprüngliche Motiv ein sehr wesentlicher Faktor in diesem Produkt werden. Je kleiner das Opfer ist, welches wir von unserem Gegner fordern, um so geringer dürfen wir erwarten, daß seine Anstrengungen sein werden, es uns zu versagen. Je geringer aber diese sind, um so kleiner dürfen auch die unsrigen bleiben. Ferner, je kleiner unser politischer Zweck ist, um so geringer wird der Wert sein, den wir auf ihn legen, um so eher werden wir uns gefallen lassen, ihn aufzugeben: also um so kleiner werden auch aus diesem Grunde unsere Anstrengungen sein. So wird also der politische Zweck als das ursprüngliche Motiv des Krieges das Maß sein, sowohl für das Ziel, welches durch den kriegerischen Akt erreicht werden muß, als für die Anstrengungen, die erforderlich sind. Aber er wird dies nicht an und für sich sein können, sondern, weil wir es mit wirklichen Dingen zu tun haben und nicht mit bloßen Begriffen, so wird er es in Beziehung auf die beiderseitigen Staaten sein. Ein und derselbe politische Zweck kann bei verschiedenen Völkern, oder selbst bei ein und demselben Volk, zu verschiedenen Zeiten ganz verschiedene Wirkungen hervorbringen. Wir können also den politischen Zweck nur so als das Maß gelten lassen, indem wir uns ihn in Einwirkungen auf die Massen denken, die er bewegen soll, so daß also die Natur dieser Massen in Betrachtung kommt. Daß dadurch das Resultat ein ganz anderes werden kann, je nachdem sich in den Massen Verstärkungs- oder Schwächungsprinzipe für die Handlung finden, ist leicht einzusehen. Es können in zwei Völkern und Staaten sich solche Spannungen, eine solche Summe feindseliger Elemente finden, daß ein an sich sehr geringes politisches Motiv des Krieges eine weit über seine Natur hinausgehende Wirkung, eine wahre Explosion hervorbringen kann.",
+      "translation_ja": "ここで、われわれがいったん考察から取り除いた事柄が、おのずと再び入り込んでくる（第2節参照）。戦争の政治的な目的である。極限へ向かう法則、すなわち敵を抵抗できない状態にして打倒しようとする意図が、これまで、いわばこの目的をのみ込んでいた。その法則の力が弱まり、その意図が目標から後退するにつれて、戦争の政治的な目的は、再び前面に現れなければならない。考察の全体が、具体的な人物と諸関係に基づく蓋然性の計算であるなら、政治的な目的は、そもそもの動機として、この積のきわめて重要な要因となるはずである。敵に要求する犠牲が小さいほど、それを拒むために敵が払う努力も小さいと予想してよい。敵の努力が小さければ、こちらの努力も小さくてよい。また、こちらの政治的な目的が小さいほど、そこに置く価値も小さくなり、それを断念することも受け入れやすくなる。したがって、この理由からも、こちらの努力は小さくなる。このように、政治的な目的は、戦争のそもそもの動機として、戦争行動で達成しなければならない目標と、そのために必要な努力との両方の尺度となる。ただし、目的それ自体だけで尺度になれるのではない。われわれが扱うのは純粋な概念ではなく、現実の事柄なのだから、双方の国家との関係の中で、初めて尺度となるのである。同じ政治的な目的であっても、民族が違えば、また同じ民族でも時代が違えば、まったく異なる作用をもたらしうる。したがって、政治的な目的を尺度として認めるには、それが動かそうとする集団に、どのように働きかけるかを考えなければならない。つまり、その集団の性質も考慮に入る。その中に、行動を強める要因があるか、弱める要因があるかによって、結果がまったく違ってくることは容易に分かる。二つの民族と国家の間に、それほどの緊張、それほど大量の敵対的な要素が蓄積していれば、それ自体はごく小さい戦争の政治的動機でも、その性質から想像される範囲をはるかに超えた作用、まさに爆発を引き起こすことがある。"
+    },
+    {
+      "id": "b01-s0073",
+      "source_text": "Dies gilt für die Anstrengungen, welche der politische Zweck in beiden Staaten hervorrufen, und für das Ziel, welches er der kriegerischen Handlung stecken soll. Zuweilen wird er selbst dieses Ziel sein können, z. B. die Eroberung einer gewissen Provinz. Zuweilen wird der politische Zweck selbst sich nicht dazu eignen, das Ziel der kriegerischen Handlung abzugeben; dann muß ein solches genommen werden, welches als ein Äquivalent für ihn gelten und beim Frieden ihn vertreten kann. Aber auch hierbei ist immer die Rücksicht auf die Eigentümlichkeit der wirkenden Staaten vorausgesetzt. Es gibt Verhältnisse, wo das Äquivalent viel größer sein muß als der politische Zweck, wenn dieser damit errungen werden soll. Der politische Zweck wird als Maß um so mehr vorherrschen und selbst entscheiden, je gleichgültiger sich die Massen verhalten, je geringer die Spannungen sind, die auch außerdem in beiden Staaten und ihren Verhältnissen sich finden, und so gibt es Fälle, wo er fast allein entscheidet.",
+      "translation_ja": "これは、政治的な目的が両国に呼び起こす努力にも、戦争行動に設定する目標にも当てはまる。ある地域の征服のように、政治的な目的そのものが軍事上の目標となることもある。別の場合には、政治的な目的自体は、戦争行動の目標に適さない。その場合には、それと等価なものと見なされ、講和の際にその代わりとなりうる目標を選ばなければならない。ただし、ここでも常に、行動する国家それぞれの特性を考慮することが前提となる。状況によっては、政治的な目的を達成するため、その代わりとなるものを、目的自体よりはるかに大きくしなければならない。集団の関心が薄く、また両国の内部や国家間の関係に、そのほかの緊張が少ないほど、政治的な目的が尺度としていっそう強く働き、それ自体で決定を下すようになる。したがって、政治的な目的だけで、ほとんどすべてが決まる場合もある。"
+    },
+    {
+      "id": "b01-s0074",
+      "source_text": "Ist nun das Ziel des kriegerischen Aktes ein Äquivalent für den politischen Zweck, so wird er im allgemeinen mit diesem heruntergehen, und zwar um so mehr, je mehr dieser Zweck vorherrscht; und so erklärt es sich, wie ohne inneren Widerspruch es Kriege mit allen Graden von Wichtigkeit und Energie geben kann, von dem Vernichtungskriege hinab bis zur bloßen bewaffneten Beobachtung. Dies führt uns aber zu einer Frage anderer Art, die wir noch zu entwickeln und zu beantworten haben.",
+      "translation_ja": "さて、戦争行動の目標が政治的な目的の代わりとなるものであるなら、一般には、目的が小さくなるにつれて目標も小さくなり、目的の影響が強いほど、その傾向も強くなる。このことから、敵の撃滅を目指す戦争から、単に武装して監視するだけの状態まで、重要さと行動の強さがあらゆる段階にわたる戦争が、内的な矛盾なく存在できることが説明される。しかし、ここから別の種類の問いが生じる。それをさらに明らかにし、答えなければならない。"
+    },
+    {
+      "id": "b01-s0075",
+      "source_text": "12.",
+      "translation_ja": "12."
+    },
+    {
+      "id": "b01-s0076",
+      "source_text": "Ein Stillstand im kriegerischen Akt ist",
+      "translation_ja": "これだけでは、戦争行動の停止は"
+    },
+    {
+      "id": "b01-s0077",
+      "source_text": "dadurch noch nicht erklärt.",
+      "translation_ja": "まだ説明されていない。"
+    },
+    {
+      "id": "b01-s0078",
+      "source_text": "Wie unbedeutend auch die politischen Forderungen beider Gegner sein mögen, wie schwach die aufgebotenen Mittel, wie gering das Ziel, welches sie dem kriegerischen Akte stecken, kann dieser Akt je einen Augenblick stillstehen? Dies ist eine in das Wesen der Sache tief eindringende Frage.",
+      "translation_ja": "双方の政治的な要求がどれほど取るに足らず、投入する手段がどれほど弱く、戦争行動に設定する目標がどれほど小さくても、その行動が一瞬でも停止することはありうるのだろうか。これは、事柄の本質に深く踏み込む問いである。"
+    },
+    {
+      "id": "b01-s0079",
+      "source_text": "Jede Handlung braucht zu ihrer Vollziehung eine gewisse Zeit, die wir ihre Dauer nennen. Diese kann größer oder kleiner sein, je nachdem der Handelnde mehr oder weniger Eile hineinlegt.",
+      "translation_ja": "どのような行動も、実行するには一定の時間を必要とする。これを、その行動の持続時間と呼ぶ。それは、行動する者がどれほど急ぐかによって、長くも短くもなる。"
+    },
+    {
+      "id": "b01-s0080",
+      "source_text": "Um dieses Mehr oder Weniger wollen wir uns hier nicht bekümmern. Jeder macht die Sache auf seine Weise; der Langsame aber macht sie nicht darum langsamer, weil er mehr Zeit darauf verbringen will, sondern weil er seiner Natur nach mehr Zeit braucht und sie bei größerer Eile weniger gut machen würde. Diese Zeit hängt also von inneren Gründen ab und gehört zur eigentlichen Dauer der Handlung.",
+      "translation_ja": "この長短については、ここでは立ち入らない。誰もが自分のやり方で仕事をする。仕事の遅い者が遅いのは、時間を多く費やしたいからではなく、その性質上、より多くの時間が必要であり、もっと急げば、仕事の出来が悪くなるからである。したがって、この時間は内的な理由によって決まり、行動そのものの持続時間に属する。"
+    },
+    {
+      "id": "b01-s0081",
+      "source_text": "Lassen wir nun im Kriege einer jeden Handlung diese ihre Dauer, so müssen wir wenigstens auf den ersten Blick dafürhalten, daß jeder Zeitaufwand außer dieser Dauer, d. h. jeder Stillstand im kriegerischen Akt widersinnig erscheint. Wir müssen immer dabei nicht vergessen, daß nicht von dem Fortschreiten des einen oder anderen der beiden Gegner, sondern von dem Fortschreiten des ganzen kriegerischen Aktes die Rede ist.",
+      "translation_ja": "そこで、戦争におけるどの行動にも、その持続時間を認めるとしても、それを超えて費やされる時間、つまり戦争行動のあらゆる停止は、少なくとも一見、不合理に思われるはずである。ここで問題にしているのは、双方のうち、どちらか一方の進展ではなく、戦争行動全体の進展であることを、常に忘れてはならない。"
+    },
+    {
+      "id": "b01-s0082",
+      "source_text": "13.",
+      "translation_ja": "13."
+    },
+    {
+      "id": "b01-s0083",
+      "source_text": "Es gibt nur einen Grund, welcher",
+      "translation_ja": "行動を止めうる理由は"
+    },
+    {
+      "id": "b01-s0084",
+      "source_text": "das Handeln aufhalten kann, und dieser",
+      "translation_ja": "ただ一つしかなく、しかもそれは、"
+    },
+    {
+      "id": "b01-s0085",
+      "source_text": "scheint immer nur auf einer Seite",
+      "translation_ja": "常に一方の側にしか存在しえない"
+    },
+    {
+      "id": "b01-s0086",
+      "source_text": "sein zu können.",
+      "translation_ja": "ように見える。"
+    },
+    {
+      "id": "b01-s0087",
+      "source_text": "Haben beide Teile sich zum Kampf gerüstet, so muß ein feindseliges Prinzip sie dazu vermocht haben; solange sie nun gerüstet bleiben, d.h. nicht Frieden schließen, muß dieses Prinzip vorhanden sein, und es kann bei jedem der beiden Gegner nur unter einer einzigen Bedingung ruhen, nämlich: einen günstigeren Zeitpunkt des Handelns abwarten zu wollen. Nun scheint es auf den ersten Blick, daß diese Bedingung immer nur auf einer Seite vorhanden sein könne, weil sie eo ipso auf der anderen zum Gegenteil wird. Hat der eine das Interesse des Handelns, so muß der andere das Interesse des Abwartens haben.",
+      "translation_ja": "双方が戦いの準備を整えた以上、何らかの敵対的な要因が、それを促したはずである。双方が武装したままでいる限り、すなわち講和しない限り、この要因は存在し続けるはずである。そして、どちらの側でも、この要因が働きを休めることのできる条件は、ただ一つ、行動にいっそう有利な時を待とうとする場合だけである。ところが、一見すると、この条件は常に一方の側にしか存在しえないように思われる。それ自体が、他方にとっては逆の条件となるからである。一方に行動する利益があるなら、他方には待つ利益があるはずである。"
+    },
+    {
+      "id": "b01-s0088",
+      "source_text": "Ein völliges Gleichgewicht der Kräfte kann einen Stillstand nicht hervorbringen, denn bei einem solchen müßte der, welcher den positiven Zweck hat (der Angreifende), der Vorschreitende bleiben.",
+      "translation_ja": "戦力が完全に均衡していても、それだけで停止は生じない。そうした場合でも、積極的な目的を持つ側、すなわち攻撃側は、前進を続けるはずだからである。"
+    },
+    {
+      "id": "b01-s0089",
+      "source_text": "Wollte man sich aber das Gleichgewicht so denken, daß derjenige, welcher den positiven Zweck, also das stärkere Motiv hat, zugleich über die geringeren Kräfte gebietet, so daß die Gleichung aus dem Produkt von Motiv und Kräften entstände, so müßte man immer noch sagen: wenn für diesen Zustand des Gleichgewichts keine Veränderung vorher zu sehen ist, so müssen beide Teile Frieden machen; ist sie aber vorher zu sehen, so wird sie nur dem einen günstig sein und dadurch also der andere zum Handeln bewogen werden müssen. Wir sehen, daß der Begriff des Gleichgewichts den Stillstand nicht erklären kann, sondern daß es doch wieder auf das Abwarten eines günstigeren Augenblicks hinausläuft. Gesetzt also, von zwei Staaten habe der eine einen positiven Zweck: er will eine Provinz des Gegners erobern, um sie beim Frieden geltend zu machen. Nach dieser Eroberung ist sein politischer Zweck erfüllt, das Bedürfnis des Handelns hört auf, für ihn tritt Ruhe ein. Will der Gegner sich auch bei diesem Erfolg beruhigen, so muß er Frieden schließen, will er dies nicht, so muß er handeln; nun läßt sich denken, daß er in vier Wochen mehr dazu organisiert sein wird, er hat also einen hinlänglichen Grund, das Handeln zu verschieben.",
+      "translation_ja": "では、積極的な目的を持ち、したがって動機の強い側が、同時に戦力では劣っており、動機と戦力の積によって釣り合いが生じる、と均衡を考えたらどうか。それでも、なお次のように言わなければならない。この均衡状態に変化が予想されないなら、双方は講和すべきである。変化が予想されるなら、それは一方にしか有利にならないので、他方は行動を促されるはずである。つまり、均衡の概念では停止を説明できず、やはり、より有利な時を待つことへ行き着くのである。そこで、二つの国家の一方が積極的な目的を持ち、講和の際に役立てるため、敵のある地域を征服しようとしているとしよう。征服を終えれば、その政治的な目的は果たされ、行動する必要がなくなって、その側には休止が生じる。相手もこの結果に納得するなら、講和しなければならない。納得しないなら、行動しなければならない。ただし、四週間後には、そのための態勢が今より整うことも考えられる。その場合には、行動を延期する十分な理由がある。"
+    },
+    {
+      "id": "b01-s0090",
+      "source_text": "Von dem Augenblick an aber, so scheint es, fällt die logische Verpflichtung des Handelns dem Gegner zu, damit dem Besiegten nicht Zeit gelassen werde, sich zum Handeln auszurüsten. Es versteht sich, daß hierbei eine vollkommene Einsicht des Falles von beiden Seiten vorausgesetzt wird.",
+      "translation_ja": "だが、その瞬間から、論理上は、行動する義務が相手方へ移るように見える。敗れた側に、行動の準備を整える時間を与えないためである。もちろん、ここでは双方が状況を完全に見通していると仮定している。"
+    },
+    {
+      "id": "b01-s0091",
+      "source_text": "14.",
+      "translation_ja": "14."
+    },
+    {
+      "id": "b01-s0092",
+      "source_text": "Dadurch würde eine Kontinuität",
+      "translation_ja": "その結果、戦争行動に"
+    },
+    {
+      "id": "b01-s0093",
+      "source_text": "in das kriegerische Handeln kommen, die",
+      "translation_ja": "連続性が生じ、すべてが再び"
+    },
+    {
+      "id": "b01-s0094",
+      "source_text": "alles wieder steigerte.",
+      "translation_ja": "激しさを増すことになる。"
+    },
+    {
+      "id": "b01-s0095",
+      "source_text": "Wäre diese Kontinuität des kriegerischen Aktes wirklich vorhanden, so würde durch sie wieder alles zum Äußersten getrieben werden, denn abgesehen davon, daß eine solche rastlose Tätigkeit die Gemütskräfte mehr entflammen und dem Ganzen einen höheren Grad von Leidenschaft, eine größere Elementarkraft geben würde, so würde auch durch die Kontinuität des Handelns eine strengere Folge, eine ungestörtere Kausalverbindung entstehen und damit jede einzelne Handlung bedeutender und also gefahrvoller werden.",
+      "translation_ja": "もし戦争行動に、本当にこのような連続性があるなら、それによって、すべてが再び極限へ追いやられるだろう。こうした休みない活動は精神の力をさらに燃え上がらせ、全体にいっそうの激情と、より強い根源的な力を与える。そればかりでなく、行動の連続によって、結果がより厳密につながり、因果関係もいっそう乱されずに働くため、個々の行動がそれだけ重大となり、したがって危険も増すからである。"
+    },
+    {
+      "id": "b01-s0096",
+      "source_text": "Aber wir wissen, daß die kriegerische Handlung selten oder nie diese Kontinuität hat, und daß es eine Menge von Kriegen gibt, wo das Handeln bei weitem den geringsten Teil der angewendeten Zeit einnimmt und der Stillstand den ganzen übrigen. Dies kann unmöglich immer eine Anomalie, und der Stillstand im kriegerischen Akt muß möglich, d. h. kein Widerspruch in sich sein. Daß und wie es so ist, wollen wir jetzt zeigen.",
+      "translation_ja": "しかし、戦争行動がこのように連続することは、まれにしかなく、あるいはまったくないことを、われわれは知っている。費やされた時間のうち、行動が占めるのはごく小さな部分で、残りのすべてを停止が占める戦争も数多い。これを常に例外と考えることはできない。戦争行動が停止することは可能であり、それ自体に矛盾はないはずである。それが事実であり、なぜそうなるのかを、これから示そう。"
+    },
+    {
+      "id": "b01-s0097",
+      "source_text": "15.",
+      "translation_ja": "15."
+    },
+    {
+      "id": "b01-s0098",
+      "source_text": "Hier wird also ein",
+      "translation_ja": "ここでは、"
+    },
+    {
+      "id": "b01-s0099",
+      "source_text": "Prinzip der Polarität in",
+      "translation_ja": "両極性の原理が"
+    },
+    {
+      "id": "b01-s0100",
+      "source_text": "Anspruch genommen.",
+      "translation_ja": "前提とされている。"
+    },
+    {
+      "id": "b01-s0101",
+      "source_text": "Indem wir das Interesse des einen Feldherrn immer in entgegengesetzter Größe bei dem anderen gedacht haben, haben wir eine wahre Polarität angenommen. Wir behalten uns vor, diesem Prinzip in der Folge ein eigenes Kapitel zu widmen, müssen aber hier folgendes darüber sagen.",
+      "translation_ja": "一方の指揮官の利益を、常に他方にとって同じ大きさの反対の利益として考えてきたことによって、われわれは真の両極性を仮定していた。この原理には、後に独立した一章を充てるつもりだが、ここでは次のことを述べなければならない。"
+    },
+    {
+      "id": "b01-s0102",
+      "source_text": "Das Prinzip der Polarität ist nur gültig, wenn diese an ein und demselben Gegenstand gedacht wird, wo die positive Größe und ihr Gegensatz, die negative, sich genau vernichten. In einer Schlacht will jeder der beiden Teile siegen; das ist wahre Polarität, denn der Sieg des einen vernichtet den des anderen. Wenn aber von zwei verschiedenen Dingen die Rede ist, die eine gemeinschaftliche Beziehung außer sich haben, so haben nicht diese Dinge, sondern ihre Beziehungen die Polarität.",
+      "translation_ja": "両極性の原理が成り立つのは、同一の事柄について、正の量と、その反対である負の量とが、ちょうど打ち消し合う場合だけである。一つの会戦では、双方とも勝とうとする。これは真の両極性である。一方の勝利は他方の勝利を打ち消すからである。しかし、異なる二つの事柄が、それらの外にある共通のものと関係を持つ場合、両極性があるのは、二つの事柄自体ではなく、その関係のほうである。"
+    },
+    {
+      "id": "b01-s0103",
+      "source_text": "16.",
+      "translation_ja": "16."
+    },
+    {
+      "id": "b01-s0104",
+      "source_text": "Angriff und Verteidigung sind",
+      "translation_ja": "攻撃と防御は、"
+    },
+    {
+      "id": "b01-s0105",
+      "source_text": "Dinge von verschiedener Art und von ungleicher",
+      "translation_ja": "性質も強さも異なる。"
+    },
+    {
+      "id": "b01-s0106",
+      "source_text": "Stärke, die Polarität kann also",
+      "translation_ja": "したがって、両極性をそのまま"
+    },
+    {
+      "id": "b01-s0107",
+      "source_text": "nicht auf sie angewendet werden.",
+      "translation_ja": "当てはめることはできない。"
+    },
+    {
+      "id": "b01-s0108",
+      "source_text": "Gäbe es nur eine Form des Krieges, nämlich den Anfall des Gegners, also keine Verteidigung, oder mit anderen Worten, unterschiede sich der Angriff von der Verteidigung bloß durch das positive Motiv, welches jener hat und diese entbehrt, der Kampf wäre aber immer ein und derselbe: so würde in diesem Kampfe jeder Vorteil des einen immer ein ebenso großer Nachteil des anderen sein, und es wäre Polarität vorhanden.",
+      "translation_ja": "もし戦争の形が、敵に襲いかかるという一つしかなく、防御が存在しないなら、言い換えれば、攻撃と防御の違いが、前者には積極的な動機があり、後者にはないという点だけにあり、戦いそのものは常に同じであるなら、その戦いでは、一方の利益は常に、それと同じ大きさの他方の不利益となり、両極性が成り立つだろう。"
+    },
+    {
+      "id": "b01-s0109",
+      "source_text": "Allein die kriegerische Tätigkeit zerfällt in zwei Formen, Angriff und Verteidigung, die, wie wir in der Folge sächlich dartun werden, sehr verschieden und von ungleicher Stärke sind. Die Polarität liegt also in dem, worauf sich beide beziehen, in der Entscheidung, aber nicht im Angriff und der Verteidigung selbst. Will der eine Feldherr die Entscheidung später, so muß der andere sie früher wollen, aber freilich nur bei derselben Form des Kampfes. Hat A das Interesse, seinen Gegner nicht jetzt, sondern vier Wochen später anzugreifen, so hat B das Interesse, nicht vier Wochen später, sondern jetzt von ihm angegriffen zu werden. Dies ist der unmittelbare Gegensatz; daraus folgt aber nicht, daß B das Interesse hätte, A jetzt gleich anzugreifen, welches offenbar etwas ganz Verschiedenes ist.",
+      "translation_ja": "しかし、戦争の活動には、攻撃と防御という二つの形がある。後に具体的に示すように、両者は大きく異なり、その強さも等しくない。したがって、両極性があるのは、両者が関わるもの、つまり決着においてであって、攻撃と防御そのものにあるのではない。一方の指揮官が後に決着をつけたいなら、他方は早くつけたいはずである。ただし、同じ形の戦いについてだけのことである。Aにとって、今ではなく四週間後に敵を攻撃するのが有利であれば、Bにとっては、四週間後ではなく、今Aから攻撃されるほうが有利である。これが直接の対立である。しかし、そこから、Bが今すぐAを攻撃するのが有利だということにはならない。それは明らかに、まったく別の事柄だからである。"
+    },
+    {
+      "id": "b01-s0110",
+      "source_text": "17.",
+      "translation_ja": "17."
+    },
+    {
+      "id": "b01-s0111",
+      "source_text": "Die Wirkung der Polarität wird oft durch",
+      "translation_ja": "攻撃に対する防御の優位によって、"
+    },
+    {
+      "id": "b01-s0112",
+      "source_text": "die Überlegenheit der Verteidigung über den Angriff",
+      "translation_ja": "両極性の作用はしばしば"
+    },
+    {
+      "id": "b01-s0113",
+      "source_text": "vernichtet, und so erklärt sich der Stillstand",
+      "translation_ja": "打ち消される。これによって、戦争行動の停止が"
+    },
+    {
+      "id": "b01-s0114",
+      "source_text": "des kriegerischen Aktes.",
+      "translation_ja": "説明される。"
+    },
+    {
+      "id": "b01-s0115",
+      "source_text": "Ist die Form der Verteidigung stärker als die des Angriffs, wie wir in der Folge zeigen werden, so frägt es sich, ob der Vorteil der späteren Entscheidung bei dem einen so groß ist wie der Vorteil der Verteidigung bei dem anderen; wo das nicht ist, da kann er auch nicht vermittelst seines Gegensatzes diesen aufwiegen und so auf das Fortschreiten des kriegerischen Aktes wirken. Wir sehen also, daß die anregende Kraft, welche die Polarität der Interessen hat, sich in dem Unterschied der Stärke von Angriff und Verteidigung verlieren und dadurch unwirksam werden kann.",
+      "translation_ja": "後に示すように、防御という形が攻撃より強いなら、問題となるのは、一方にとって決着を後に延ばす利益が、他方にとっての防御の利益と同じほど大きいかどうかである。そうでなければ、前者の利益は、その反対側の利益を通じても、防御の利益と釣り合うことができず、戦争行動を前進させるようには働かない。したがって、利害の両極性が持つ行動を促す力は、攻撃と防御の強さの違いの中で失われ、効力をなくすことがあると分かる。"
+    },
+    {
+      "id": "b01-s0116",
+      "source_text": "Wenn also derjenige, für welchen die Gegenwart günstig ist, zu schwach ist, um den Vorteil der Verteidigung entbehren zu können, so muß er sich gefallen lassen, der ungünstigeren Zukunft entgegenzugehen; denn es kann immer noch besser sein, sich in dieser ungünstigen Zukunft verteidigend zu schlagen, als jetzt angreifend, oder als Frieden zu schließen. Da nun nach unserer Überzeugung die Überlegenheit der Verteidigung (richtig verstanden) sehr groß und viel größer ist, als man sich beim ersten Anblick denkt, so erklärt sich daraus ein sehr großer Teil der Stillstandsperioden, welche im Kriege vorkommen, ohne daß man genötigt ist, dabei auf einen inneren Widerspruch zu schließen. Je schwächer die Motive des Handelns sind, um so mehr werden ihrer von diesem Unterschied von Angriff und Verteidigung verschlungen und neutralisiert werden, um so häufiger also wird der kriegerische Akt innehalten, wie die Erfahrung dies auch lehrt.",
+      "translation_ja": "つまり、現在が有利な側でも、防御の利益を手放せないほど弱ければ、より不利な将来へ進むことを受け入れなければならない。その不利な将来に防御して戦うほうが、今攻撃して戦うより、あるいは講和するより、まだましかもしれないからである。われわれの確信では、正しく理解された防御の優位はきわめて大きく、一見考えられるよりもはるかに大きい。したがって、戦争に現れる停止期間のかなりの部分は、内的な矛盾を想定せずとも、ここから説明できる。行動の動機が弱いほど、攻撃と防御のこの違いにのみ込まれ、相殺されるものが多くなる。そのため、経験も示すとおり、戦争行動の停止はいっそう頻繁に起こる。"
+    },
+    {
+      "id": "b01-s0117",
+      "source_text": "18.",
+      "translation_ja": "18."
+    },
+    {
+      "id": "b01-s0118",
+      "source_text": "Ein zweiter Grund",
+      "translation_ja": "第二の理由は、"
+    },
+    {
+      "id": "b01-s0119",
+      "source_text": "liegt in der unvollkommenen",
+      "translation_ja": "状況についての見通しが"
+    },
+    {
+      "id": "b01-s0120",
+      "source_text": "Einsicht des Falles.",
+      "translation_ja": "不完全なことにある。"
+    },
+    {
+      "id": "b01-s0121",
+      "source_text": "Aber es gibt noch einen anderen Grund, welcher den kriegerischen Akt zum Stehen bringen kann, nämlich die unvollkommene Einsicht des Falles. Jeder Feldherr übersieht nur seine eigene Lage genau, die des Gegners nur nach ungewissen Nachrichten; er kann sich also in seinem Urteil darüber irren und infolge dieses Irrtums glauben, das Handeln sei am Gegner, wenn es eigentlich an ihm ist. Dieser Mangel an Einsicht könnte nun zwar ebensooft ein unzeitiges Handeln wie ein unzeitiges Innehalten veranlassen und würde also an sich nicht mehr zur Verzögerung als zur Beschleunigung des kriegerischen Aktes beitragen; aber immer wird es als eine der natürlichen Ursachen betrachtet werden müssen, welche den kriegerischen Akt ohne inneren Widerspruch zum Stehen bringen können. Wenn man aber bedenkt, daß man immer vielmehr geneigt und veranlaßt ist, die Stärke seines Gegners zu hoch, als sie zu gering zu schätzen, weil es so in der menschlichen Natur ist, so wird man auch zugeben, daß die unvollkommene Einsicht des Falles im allgemeinen sehr dazu beitragen muß, die kriegerische Handlung aufzuhalten und das Prinzip derselben zu ermäßigen.",
+      "translation_ja": "しかし、戦争行動を停止させうる理由は、もう一つある。状況についての見通しが不完全なことである。どの指揮官も、自分の状況は詳しく把握できるが、敵の状況は不確かな情報から推し量るしかない。したがって、その判断を誤り、本当は自分が行動すべきときに、行動すべきなのは敵だと思い込むことがある。もっとも、この見通しの不足は、時機を外した行動を、時機を外した停止と同じくらい生じさせうるので、それ自体では、戦争行動を速める以上に遅らせるとは言えない。それでも、内的な矛盾を生じさせずに戦争行動を停止させる、自然な原因の一つと見なさなければならない。ただ、人は、自分の敵の強さを過小評価するよりも、過大評価するほうへ、はるかに傾きやすく、そうするきっかけも多い。これが人間の性質だと考えれば、状況についての見通しの不完全さは、一般に、戦争行動を停止させ、その駆動力を和らげるうえで、大きな役割を果たすはずだと認められるだろう。"
+    },
+    {
+      "id": "b01-s0122",
+      "source_text": "Die Möglichkeit eines Stillstandes führt eine neue Ermäßigung in den kriegerischen Akt, indem sie denselben gewissermaßen mit Zeit verdünnt, die Gefahr in ihrem Schritte hemmt und die Mittel zur Herstellung eines verlorenen Gleichgewichts vermehrt. Je größer die Spannungen sind, aus denen der Krieg hervorgegangen, je größer also seine Energie ist, um so kürzer werden diese Stillstandsperioden sein; je schwächer das kriegerische Prinzip ist, um so länger; denn die stärkeren Motive vermehren die Willenskraft, und diese ist, wie wir wissen, jedesmal ein Faktor, ein Produkt der Kräfte.",
+      "translation_ja": "停止の可能性は、戦争行動を、いわば時間によって薄め、危険が進む歩みを抑え、失われた均衡を取り戻す手段を増やすことによって、新たな緩和をもたらす。戦争を生んだ緊張が大きく、したがって戦争の勢いが強いほど、停止期間は短くなる。戦争を動かす原動力が弱いほど、停止期間は長くなる。強い動機は意志の力を増し、その力は、すでに見たとおり、戦力の積を成す要因の一つだからである。"
+    },
+    {
+      "id": "b01-s0123",
+      "source_text": "19.",
+      "translation_ja": "19."
+    },
+    {
+      "id": "b01-s0124",
+      "source_text": "Der häufige Stillstand im",
+      "translation_ja": "戦争行動の頻繁な停止は、"
+    },
+    {
+      "id": "b01-s0125",
+      "source_text": "kriegerischen Akt entfernt den Krieg noch mehr",
+      "translation_ja": "戦争を絶対的なものからさらに遠ざけ、"
+    },
+    {
+      "id": "b01-s0126",
+      "source_text": "vom Absoluten, macht ihn noch",
+      "translation_ja": "いっそう蓋然性の計算に"
+    },
+    {
+      "id": "b01-s0127",
+      "source_text": "mehr zum Wahrscheinlichkeitskalkül.",
+      "translation_ja": "委ねるものにする。"
+    },
+    {
+      "id": "b01-s0128",
+      "source_text": "Je langsamer aber der kriegerische Akt abläuft, je häufiger und länger er zum Stehen kommt, um so eher wird es möglich, einen Irrtum gutzumachen, um so dreister wird also der Handelnde in seinen Voraussetzungen, um so eher wird er damit hinter der Linie des Äußersten zurückbleiben und alles auf Wahrscheinlichkeiten und Vermutungen bauen. Was also die Natur des konkreten Falles an sich schon erfordert, einen Wahrscheinlichkeitskalkül nach den gegebenen Verhältnissen, dazu läßt der mehr oder weniger langsame Verlauf des kriegerischen Aktes mehr oder weniger Zeit.",
+      "translation_ja": "戦争行動の進み方が遅く、停止する回数が多く、その期間が長いほど、誤りを取り戻すことは容易になる。そのため、行動する者は前提を置く際にいっそう大胆になり、極限の水準より低いところにとどまって、すべてを蓋然性と推測に基づかせやすくなる。つまり、具体的な事例の性質自体がすでに求めていること、すなわち与えられた諸関係に基づく蓋然性の計算に対して、戦争行動の進み方が遅いか速いかに応じ、多かったり少なかったりする時間が与えられるのである。"
+    },
+    {
+      "id": "b01-s0129",
+      "source_text": "20.",
+      "translation_ja": "20."
+    },
+    {
+      "id": "b01-s0130",
+      "source_text": "Es fehlt also nur noch der",
+      "translation_ja": "戦争を賭けにするために、あとは"
+    },
+    {
+      "id": "b01-s0131",
+      "source_text": "Zufall, um ihn zum Spiel zu machen, und dessen",
+      "translation_ja": "偶然が加わるだけでよい。そして、戦争には、"
+    },
+    {
+      "id": "b01-s0132",
+      "source_text": "entbehrt er am wenigsten",
+      "translation_ja": "何よりも偶然が欠けていない。"
+    },
+    {
+      "id": "b01-s0133",
+      "source_text": "Wir sehen hieraus, wie sehr die objektive Natur des Krieges ihn zu einem Wahrscheinlichkeitskalkül macht; nun bedarf es nur noch eines einzigen Elementes, um ihn zum Spiel zu machen, und dieses Elementes entbehrt er gewiß nicht: es ist der Zufall. Es gibt keine menschliche Tätigkeit, welche mit dem Zufall so beständig und so allgemein in Berührung stände als der Krieg. Mit dem Zufall aber nimmt das Ungefähr und mit ihm das Glück einen großen Platz in ihm ein.",
+      "translation_ja": "こうして、戦争の客観的な性質が、どれほど戦争を蓋然性の計算に委ねるものにしているかが分かる。これを賭けにするために必要なのは、あと一つの要素だけであり、戦争には、その要素が確かに欠けていない。偶然である。戦争ほど、絶えず、あらゆる面で偶然と接する人間の活動はない。偶然とともに、予測のつかない成り行きが、そしてそれに伴って運が、戦争の中で大きな場所を占めるようになる。"
+    },
+    {
+      "id": "b01-s0134",
+      "source_text": "21.",
+      "translation_ja": "21."
+    },
+    {
+      "id": "b01-s0135",
+      "source_text": "Wie durch seine objektive",
+      "translation_ja": "戦争は、客観的な性質によってだけでなく、"
+    },
+    {
+      "id": "b01-s0136",
+      "source_text": "Natur, so wird der Krieg auch durch",
+      "translation_ja": "主観的な性質によっても、"
+    },
+    {
+      "id": "b01-s0137",
+      "source_text": "die subjektive zum Spiel.",
+      "translation_ja": "賭けになる。"
+    },
+    {
+      "id": "b01-s0138",
+      "source_text": "Werfen wir nun einen Blick auf die subjektive Natur des Krieges, d.h. auf diejenigen Kräfte, womit er geführt werden muß, so muß er uns noch mehr als ein Spiel erscheinen. Das Element, in welchem die kriegerische Tätigkeit sich bewegt, ist Gefahr; welche aber ist in der Gefahr die vornehmste aller Seelenkräfte? Der Mut. Nun kann zwar Mut sich wohl mit kluger Berechnung vertragen, aber sie sind doch Dinge von verschiedener Art, gehören verschiedenen Seelenkräften an; dagegen sind Wagen, Vertrauen auf Glück, Kühnheit, Verwegenheit nur Äußerungen des Mutes, und alle diese Richtungen der Seele suchen das Ungefähr, weil es ihr Element ist.",
+      "translation_ja": "今度は、戦争の主観的な性質、すなわち、戦争を遂行する際に用いなければならない力へ目を向けよう。すると、戦争はいっそう賭けのように見えるはずである。戦争の活動が行われる場を満たすのは、危険である。その危険の中で、あらゆる精神の力のうち最も重要なものは何か。勇気である。勇気は、確かに賢明な計算と両立する。しかし、両者は性質の違うものであり、異なる精神の力に属する。これに対して、冒険を試みること、運を信じること、大胆さ、向こう見ずは、いずれも勇気の現れである。こうした精神の傾向はすべて、予測のつかない成り行きを求める。それが、自らの活動する場だからである。"
+    },
+    {
+      "id": "b01-s0139",
+      "source_text": "Wir sehen also, wie von Hause aus das Absolute, das sogenannte Mathematische, in den Berechnungen der Kriegskunst nirgends einen festen Grund findet, und daß gleich von vornherein ein Spiel von Möglichkeiten, Wahrscheinlichkeiten, Glück und Unglück hineinkommt, welches in allen großen und kleinen Fäden seines Gewebes fortläuft und von allen Zweigen des menschlichen Tuns den Krieg dem Kartenspiel am nächsten stellt.",
+      "translation_ja": "したがって、戦争術の計算では、絶対的なもの、いわゆる数学的なものが、そもそもどこにも確かな足場を得られないことが分かる。初めから、可能性と蓋然性、幸運と不運の交錯が入り込み、その織物の太い糸にも細い糸にも、すべてを通じて続いてゆく。このため、人間のあらゆる活動の中で、戦争はトランプの賭けに最も近いものとなる。"
+    },
+    {
+      "id": "b01-s0140",
+      "source_text": "22.",
+      "translation_ja": "22."
+    },
+    {
+      "id": "b01-s0141",
+      "source_text": "Wie dies dem",
+      "translation_ja": "この性質が、"
+    },
+    {
+      "id": "b01-s0142",
+      "source_text": "menschlichen Geiste im allgemeinen",
+      "translation_ja": "人間の精神一般にとって、"
+    },
+    {
+      "id": "b01-s0143",
+      "source_text": "am meisten zusagt.",
+      "translation_ja": "最も好ましいものであること。"
+    },
+    {
+      "id": "b01-s0144",
+      "source_text": "Obgleich sich unser Verstand immer zur Klarheit und Gewißheit hingedrängt fühlt, so fühlt sich doch unser Geist oft von der Ungewißheit angezogen. Statt sich mit dem Verstande auf dem engen Pfade philosophischer Untersuchung und logischer Schlußfolgen durchzuwinden, um, seiner selbst sich kaum bewußt, in Räumen anzukommen, wo er sich fremd fühlt, und wo ihn alle bekannten Gegenstände zu verlassen scheinen, weilt er lieber mit der Einbildungskraft im Reiche der Zufälle und des Glücks. Statt jener dürftigen Notwendigkeit schwelgt er hier im Reichtum von Möglichkeiten; begeistert davon, beflügelt sich der Mut, und so wird Wagnis und Gefahr das Element, in welches er sich wirft wie der mutige Schwimmer in den Strom.",
+      "translation_ja": "われわれの理性は、常に明晰さと確実さを求める。それでも、われわれの精神は、しばしば不確実なものに引きつけられる。理性とともに、哲学的な探究と論理的な推論の狭い道を苦労して進み、自分がどう進んだかもほとんど分からぬまま、見知らぬ感じのする、馴染みのものすべてが自分を去ったような領域にたどり着くよりも、想像力とともに偶然と運の領域にとどまるほうを好むのである。そこでは、乏しい必然性の代わりに、豊かな可能性を存分に味わえる。それに心を奮い立たせ、勇気は翼を得る。こうして冒険と危険は、勇敢な泳ぎ手が川へ飛び込むように、精神が自ら身を投じる場となる。"
+    },
+    {
+      "id": "b01-s0145",
+      "source_text": "Soll die Theorie ihn hier verlassen, sich in absoluten Schlüssen und Regeln selbstgefällig fortbewegen? Dann ist sie unnütz fürs Leben. Die Theorie soll auch das Menschliche berücksichtigen, auch dem Mut, der Kühnheit, selbst der Verwegenheit soll sie ihren Platz gönnen. Die Kriegskunst hat es mit lebendigen und mit moralischen Kräften zu tun, daraus folgt, daß sie nirgends das Absolute und Gewisse erreichen kann; es bleibt also überall dem Ungefähr ein Spielraum, und zwar ebenso groß bei dem Größten wie bei dem Kleinsten. Wie dieses Ungefähr auf der einen Seite steht, muß Mut und Selbstvertrauen auf die andere treten und die Lücke ausfüllen. So groß wie diese sind, so groß darf der Spielraum für jenes werden. Mut und Selbstvertrauen sind also dem Kriege ganz wesentliche Prinzipe; die Theorie soll folglich nur solche Gesetze aufstellen, in welchen sich jene notwendigen und edelsten der kriegerischen Tugenden in allen ihren Graden und Veränderungen frei bewegen können. Auch im Wagen gibt es noch eine Klugheit und ebensogut eine Vorsicht, nur daß sie nach einem anderen Münzfuß berechnet sind.",
+      "translation_ja": "理論は、ここで人間の精神を見捨て、絶対的な結論や規則の中を、独りよがりに進むべきだろうか。それでは、実際の生活には役立たない。理論は人間的なものも考慮し、勇気、大胆さ、さらには向こう見ずにさえ、それぞれの場所を認めるべきである。戦争術が扱うのは、生きた力と精神の力である。したがって、どこでも絶対的なものや確実なものには到達できない。そのため、予測のつかない成り行きが入り込む余地は、あらゆる場所に残る。最大の事柄にも、最小の事柄と同じく残るのである。この不確かさが一方にあるのと釣り合うように、他方には勇気と自信が現れ、その隙間を埋めなければならない。勇気と自信が大きければ、それだけ不確かさに残す余地も大きくてよい。ゆえに、勇気と自信は、戦争にとって本質的な原理である。したがって理論が立てるべき法則は、この不可欠で最も気高い軍人の徳が、あらゆる程度と変化において、自由に働けるものだけでなければならない。冒険にも、なお賢明さはあり、慎重さもまたある。ただし、そこでの計算には、別の尺度が用いられるのである。"
+    },
+    {
+      "id": "b01-s0146",
+      "source_text": "23.",
+      "translation_ja": "23."
+    },
+    {
+      "id": "b01-s0147",
+      "source_text": "Aber der Krieg bleibt doch immer ein",
+      "translation_ja": "それでも戦争は、常に重大な目的のための"
+    },
+    {
+      "id": "b01-s0148",
+      "source_text": "ernsthaftes Mittel für einen ernsthaften Zweck.",
+      "translation_ja": "重大な手段である。"
+    },
+    {
+      "id": "b01-s0149",
+      "source_text": "Nähere Bestimmungen desselben.",
+      "translation_ja": "その性質を、さらに詳しく定める。"
+    },
+    {
+      "id": "b01-s0150",
+      "source_text": "So ist der Krieg, so der Feldherr, der ihn führt, so die Theorie, die ihn regelt. Aber der Krieg ist kein Zeitvertreib, keine bloße Lust am Wagen und Gelingen, kein Werk einer freien Begeisterung; er ist ein ernstes Mittel für einen ernsten Zweck. Alles, was er von jenem Farbenspiel des Glückes an sich trägt, was er von den Schwingungen der Leidenschaften, des Mutes, der Phantasie, der Begeisterung in sich aufnimmt, sind nur Eigentümlichkeiten dieses Mittels.",
+      "translation_ja": "戦争とはこのようなものであり、それを指揮する指揮官も、それを律する理論も、このようなものである。しかし、戦争は暇つぶしではなく、危険を冒して成功することへの単なる楽しみでも、何ものにも縛られない熱狂の産物でもない。重大な目的のための、重大な手段なのである。戦争が帯びる運の華やかな彩りも、その内に取り込む激情、勇気、想像力、熱狂の揺れも、すべて、この手段に備わる特性にすぎない。"
+    },
+    {
+      "id": "b01-s0151",
+      "source_text": "Der Krieg einer Gemeinheit - ganzer Völker - und namentlich gebildeter Völker geht immer von einem politischen Zustande aus und wird nur durch ein politisches Motiv hervorgerufen. Er ist also ein politischer Akt. Wäre er nun ein vollkommener, ungestörter, eine absolute Äußerung der Gewalt, wie wir ihn uns aus seinem bloßen Begriff ableiten mußten, so würde er von dem Augenblicke an, wo er durch die Politik hervorgerufen ist, an ihre Stelle treten als etwas von ihr ganz Unabhängiges, sie verdrängen und nur seinen eigenen Gesetzen folgen, so wie eine Mine, die sich entladet, keiner anderen Richtung und Leitung mehr fähig ist, als die man ihr durch vorbereitende Einrichtungen gegeben. So hat man sich die Sache bisher auch wirklich gedacht, sooft ein Mangel an Harmonie zwischen der Politik und Kriegführung zu theoretischen Unterscheidungen der Art geführt hat. Allein so ist es nicht, und diese Vorstellung ist eine grundfalsche. Der Krieg der wirklichen Welt ist, wie wir gesehen haben, kein solches Äußerstes, was seine Spannung in einer einzigen Entladung löst, sondern er ist das Wirken von Kräften, die nicht vollkommen gleichartig und gleichmäßig sich entwickeln, sondern die jetzt hinreichend aufschwellen, um den Widerstand zu überwinden, den die Trägheit und die Friktion ihr entgegenstellen, ein anderes Mal aber zu schwach sind, um eine Wirkung zu äußern; so ist er gewissermaßen ein Pulsieren der Gewaltsamkeit, mehr oder weniger heftig, folglich mehr oder weniger schnell die Spannungen lösend und die Kräfte erschöpfend; mit anderen Worten: mehr oder weniger schnell ans Ziel führend, immer aber lange genug dauernd, um auch noch in seinem Verlauf Einfluß darauf zu gestatten, damit ihm diese oder jene Richtung gegeben werden könne, kurz, um dem Willen einer leitenden Intelligenz unterworfen zu bleiben. Bedenken wir nun, daß der Krieg von einem politischen Zweck ausgeht, so ist es natürlich, daß dieses erste Motiv, welches ihn ins Leben gerufen hat, auch die erste und höchste Rücksicht bei seiner Leistung bleibt. Aber der politische Zweck ist deshalb kein despotischer Gesetzgeber, er muß sich der Natur des Mittels fügen und wird dadurch oft ganz verändert, aber immer ist er das, was zuerst in Erwägung gezogen werden muß. Die Politik also wird den ganzen kriegerischen Akt durchziehen und einen fortwährenden Einfluß auf ihn ausüben, soweit es die Natur der in ihm explodierenden Kräfte zuläßt.",
+      "translation_ja": "共同体、すなわち民族全体が行う戦争、とりわけ文明化した諸民族の戦争は、常にある政治状態から生じ、政治的な動機によってのみ引き起こされる。したがって、それは政治的な行為である。もし戦争が、その純粋な概念から導かざるをえなかったような、完全で、妨げられることのない、絶対的な暴力の発現であるなら、政治によって引き起こされた瞬間から、政治とはまったく独立したものとして、それに取って代わり、政治を押しのけ、自らの法則だけに従うことになるだろう。爆発する地雷が、あらかじめ施された仕掛けによる以外には、もはや方向を変えられず、制御もできないのと同じである。実際、これまでにも、政治と戦争遂行の不調和が、この種の理論上の区別を生むたびに、事態はそのように考えられてきた。しかし、実際はそうではなく、この考え方は根本から誤っている。すでに見たように、現実世界の戦争は、一度の放出で緊張を解消する、そのような極限の現象ではない。完全に同質でも均等でもない発展をする力の働きなのである。その力は、あるときには、惰性と摩擦がもたらす抵抗を克服できるほど強まり、別のときには、作用を生じさせるには弱すぎる。したがって、戦争は、ある意味では暴力の脈動である。その激しさの程度に応じて、緊張を解き、力を消耗させる速さも変わる。言い換えれば、目標へ至る速さも変わるのである。それでも、戦争は常に、進行中にもなお働きかけを受け、ある方向にも別の方向にも導かれうるだけの長さを持つ。要するに、指導する知性の意志に従い続けるのである。戦争が政治的な目的から始まることを考えれば、戦争を生み出したこの最初の動機が、遂行に際しても、第一で最高の考慮事項であり続けるのは自然である。ただし、それゆえ政治的な目的が専制的な立法者になるわけではない。目的は手段の性質に従わなければならず、そのため、しばしばすっかり変えられる。それでも、最初に考慮すべきものであることに変わりはない。したがって政治は、戦争行動の全体を貫き、その中で爆発する力の性質が許す限り、絶えず影響を及ぼすのである。"
+    },
+    {
+      "id": "b01-s0152",
+      "source_text": "24.",
+      "translation_ja": "24."
+    },
+    {
+      "id": "b01-s0153",
+      "source_text": "Der Krieg ist eine bloße Fortsetzung der",
+      "translation_ja": "戦争は、他の手段による"
+    },
+    {
+      "id": "b01-s0154",
+      "source_text": "Politik mit anderen Mitteln.",
+      "translation_ja": "政治の継続にほかならない。"
+    },
+    {
+      "id": "b01-s0155",
+      "source_text": "So sehen wir also, daß der Krieg nicht bloß ein politischer Akt, sondern ein wahres politisches Instrument ist, eine Fortsetzung des politischen Verkehrs, ein Durchführen desselben mit anderen Mitteln. Was dem Kriege nun noch eigentümlich bleibt, bezieht sich bloß auf die eigentümliche Natur seiner Mittel. Daß die Richtungen und Absichten der Politik mit diesen Mitteln nicht in Widerspruch treten, das kann die Kriegskunst im allgemeinen und der Feldherr in jedem einzelnen Falle fordern, und dieser Anspruch ist wahrlich nicht gering; aber wie stark er auch in einzelnen Fällen auf die politischen Absichten zurückwirkt, so muß dies doch immer nur als eine Modifikation derselben gedacht werden, denn die politische Absicht ist der Zweck, der Krieg ist das Mittel, und niemals kann das Mittel ohne Zweck gedacht werden.",
+      "translation_ja": "こうして、戦争は単なる政治的行為ではなく、真に政治の道具であり、政治的交渉の継続、すなわちそれを他の手段で遂行するものだと分かる。戦争に固有のものとしてなお残るのは、その手段に固有の性質に関することだけである。政治の方向と意図が、これらの手段と矛盾しないようにすること。これは、一般には戦争術が、個々の場合には指揮官が、要求してよいことである。この要求は、決して小さなものではない。しかし、個々の場合にそれが政治的意図にどれほど強く作用し返すとしても、常に政治的意図の修正と考えるべきである。政治的意図が目的であり、戦争は手段であって、手段を目的なしに考えることは、決してできないからである。"
+    },
+    {
+      "id": "b01-s0156",
+      "source_text": "25.",
+      "translation_ja": "25."
+    },
+    {
+      "id": "b01-s0157",
+      "source_text": "Verschiedenartigkeit der Kriege.",
+      "translation_ja": "戦争の多様性。"
+    },
+    {
+      "id": "b01-s0158",
+      "source_text": "Je großartiger und stärker die Motive des Krieges sind, je mehr sie das ganze Dasein der Völker umfassen, je gewaltsamer die Spannung ist, die dem Kriege vorhergeht, um so mehr wird der Krieg sich seiner abstrakten Gestalt nähern, um so mehr wird es sich um das Niederwerfen des Feindes handeln, um so mehr fallen das kriegerische Ziel und der politische Zweck zusammen, um so reiner kriegerisch, weniger politisch scheint der Krieg zu sein. Je schwächer aber Motive und Spannungen sind, um so weniger wird die natürliche Richtung des kriegerischen Elementes, nämlich der Gewalt, in die Linie fallen, welche die Politik gibt, um so mehr muß also der Krieg von seiner natürlichen Richtung abgelenkt werden, um so verschiedener ist der politische Zweck von dem Ziel eines idealen Krieges, um so mehr scheint der Krieg politisch zu werden.",
+      "translation_ja": "戦争の動機が大きく強く、民族の存在全体を深く包み込み、戦争に先立つ緊張が激しいほど、戦争はその抽象的な形に近づく。敵の打倒がいっそう中心となり、軍事上の目標と政治的な目的がいっそう一致し、戦争はそれだけ純粋に軍事的で、政治的な性質の薄いものに見える。逆に、動機と緊張が弱いほど、戦争を構成する要素、すなわち暴力の自然な方向は、政治が与える線に沿わなくなる。そのため、戦争をその自然な方向から、いっそうそらさなければならない。政治的な目的は、観念上の戦争の目標とそれだけ異なるものとなり、戦争はいっそう政治的になるように見える。"
+    },
+    {
+      "id": "b01-s0159",
+      "source_text": "Wir müssen aber hier, damit der Leser nicht falsche Vorstellungen unterlege, bemerken, daß mit dieser natürlichen Tendenz des Krieges nur die philosophische, die eigentlich logische gemeint ist und keineswegs die Tendenz der wirklich im Konflikt begriffenen Kräfte, so daß man sich z. B. darunter alle Gemütskräfte und Leidenschaften der Kämpfenden denken sollte. Zwar könnten in manchen Fällen auch diese in solchem Maße angeregt sein, daß sie mit Mühe in dem politischen Wege zurückgehalten werden könnten; in den meisten Fällen aber wird solcher Widerspruch nicht entstehen, weil durch das Dasein so starker Bestrebungen auch ein großartiger, damit zusammenstimmender Plan bedingt sein wird. Wo dieser Plan nur auf Kleines gerichtet ist, da wird auch das Streben der Gemütskräfte in der Masse so gering sein, daß diese Masse immer eher eines Anstoßes als einer Zurückhaltung bedürfen wird.",
+      "translation_ja": "ただし、読者に誤解を与えないよう、ここで断っておかなければならない。この戦争の自然な傾向とは、哲学上の、より正確には論理上の傾向だけを指している。実際に衝突している力の傾向、たとえば戦う人々のあらゆる感情の力や激情を意味しているのでは、決してない。確かに、場合によっては、それらも激しく刺激され、政治の定める道に引きとどめることが難しくなるかもしれない。しかし、大部分の場合、そのような矛盾は生じない。それほど強い努力が存在するなら、それに見合う大きな計画もまた必要となるからである。計画が小さなものしか目指していないところでは、集団の感情の力が向かう努力も小さく、その集団には、抑制よりも、むしろ刺激を与える必要があるだろう。"
+    },
+    {
+      "id": "b01-s0160",
+      "source_text": "26.",
+      "translation_ja": "26."
+    },
+    {
+      "id": "b01-s0161",
+      "source_text": "Sie können alle als politische",
+      "translation_ja": "すべての戦争を、政治的な行為として"
+    },
+    {
+      "id": "b01-s0162",
+      "source_text": "Handlungen betrachtet werden..",
+      "translation_ja": "見ることができる。"
+    },
+    {
+      "id": "b01-s0163",
+      "source_text": "Wenn es also, um zur Hauptsache zurückzukehren, auch wahr ist, daß bei der einen Art Krieg die Politik ganz zu verschwinden scheint, während sie bei der anderen Art sehr bestimmt hervortritt, so kann man doch behaupten, daß die eine so politisch sei wie die andere; denn betrachtet man die Politik wie die Intelligenz des personifizierten Staates, so muß unter allen Konstellationen, die ihr Kalkül aufzufassen hat, doch auch diejenige begriffen sein können, wo die Natur aller Verhältnisse einen Krieg der ersten Art bedingt. Nur insofern man unter Politik nicht eine allgemeine Einsicht, sondern den konventionellen Begriff einer der Gewalt abgewendeten, behutsamen, verschlagenen, auch unredlichen Klugheit versteht, könnte die letzte Art des Krieges ihr mehr angehören als die erstere.",
+      "translation_ja": "本題に戻ろう。一方の種類の戦争では政治がすっかり消えたように見え、他方の種類では政治がはっきりと現れるのは確かである。それでも、どちらも同じように政治的だと言える。政治を、人格化された国家の知性として考えるなら、政治が計算に入れるべきあらゆる状況の組み合わせには、諸関係の性質が第一の種類の戦争を必要とする場合も含まれるはずだからである。政治という語を、全体を見渡す理解力ではなく、暴力を避け、用心深く、狡猾で、ときには不誠実でもある知恵という通俗的な意味で捉える場合に限って、後者の種類の戦争のほうが、前者よりも政治に属すると言えるのである。"
+    },
+    {
+      "id": "b01-s0164",
+      "source_text": "27.",
+      "translation_ja": "27."
+    },
+    {
+      "id": "b01-s0165",
+      "source_text": "Folgen dieser Ansicht für das",
+      "translation_ja": "この見方が、戦争の歴史の理解と、"
+    },
+    {
+      "id": "b01-s0166",
+      "source_text": "Verständnis der Kriegsgeschichte und für",
+      "translation_ja": "理論の基礎に対して"
+    },
+    {
+      "id": "b01-s0167",
+      "source_text": "die Grundlagen der Theorie.",
+      "translation_ja": "もたらすもの。"
+    },
+    {
+      "id": "b01-s0168",
+      "source_text": "Wir sehen also erstens: daß wir uns den Krieg unter allen Umständen als kein selbständiges Ding, sondern als ein politisches Instrument zu denken haben; und nur mit dieser Vorstellungsart ist es möglich, nicht mit der sämtlichen Kriegsgeschichte in Widerspruch zu geraten. Sie allein schließt das große Buch zu verständiger Einsicht auf. - Zweitens: zeigt uns ebendiese Ansicht, wie verschieden die Kriege nach der Natur ihrer Motive und der Verhältnisse, aus denen sie hervorgehen, sein müssen.",
+      "translation_ja": "したがって、第一に、われわれは、いかなる場合にも、戦争を独立したものではなく、政治の道具として考えなければならないと分かる。この見方によってのみ、戦争の歴史全体と矛盾せずに済む。この見方だけが、その大きな書物を、理性的な理解に向けて開くのである。――第二に、この同じ見方は、戦争が、その動機の性質や、それを生む諸関係に応じて、どれほど異なるものでなければならないかを示している。"
+    },
+    {
+      "id": "b01-s0169",
+      "source_text": "Der erste, der großartigste, der entschiedenste Akt des Urteils nun, welchen der Staatsmann und Feldherr ausübt, ist der, daß er den Krieg, welchen er unternimmt, in dieser Beziehung richtig erkenne, ihn nicht für etwas nehme oder zu etwas machen wolle, was er der Natur der Verhältnisse nach nicht sein kann. Dies ist also die erste, umfassendste aller strategischen Fragen; wir werden sie in der Folge beim Kriegsplan näher in Betrachtung ziehen.",
+      "translation_ja": "さて、政治家と指揮官が下す判断のうち、最初で、最も大きく、最も決定的なものは、自分が始める戦争を、この点で正しく見定めることである。諸関係の性質からして、そうはなりえないものと取り違えたり、そういうものにしようとしたりしてはならない。したがって、これがあらゆる戦略上の問いのうち、第一で、最も包括的な問いとなる。後に、戦争計画を扱う際、さらに詳しく考察することにしよう。"
+    },
+    {
+      "id": "b01-s0170",
+      "source_text": "Hier begnügen wir uns, den Gegenstand bis auf diesen Punkt geführt und dadurch den Hauptgesichtspunkt festgestellt zu haben, aus welchem der Krieg und seine Theorie betrachtet werden müssen.",
+      "translation_ja": "ここでは、考察をこの点まで進め、それによって、戦争とその理論を見るべき主要な観点を定めたことで、ひとまず満足しよう。"
+    },
+    {
+      "id": "b01-s0171",
+      "source_text": "28.",
+      "translation_ja": "28."
+    },
+    {
+      "id": "b01-s0172",
+      "source_text": "Resultat für die Theorie.",
+      "translation_ja": "理論にとっての結論。"
+    },
+    {
+      "id": "b01-s0173",
+      "source_text": "Der Krieg ist also nicht nur ein wahres Chamäleon, weil er in jedem konkreten Falle seine Natur etwas ändert, sondern er ist auch seinen Gesamterscheinungen nach, in Beziehung auf die in ihm herrschenden Tendenzen eine wunderliche Dreifaltigkeit, zusammengesetzt aus der ursprünglichen Gewaltsamkeit seines Elementes, dem Haß und der Feindschaft, die wie ein blinder Naturtrieb anzusehen sind, aus dem Spiel der Wahrscheinlichkeiten und des Zufalls, die ihn zu einer freien Seelentätigkeit machen, und aus der untergeordneten Natur eines politischen Werkzeuges, wodurch er dem bloßen Verstande anheimfällt.",
+      "translation_ja": "戦争は、個々の具体的な場合ごとに、その性質を多少変えるという意味で、まさにカメレオンである。それだけでなく、その現象の全体を、支配する諸傾向との関係で見るなら、不思議な三位一体でもある。それは、戦争の根源的な暴力性、すなわち盲目的な自然衝動と見るべき憎悪と敵意、戦争を自由な精神活動にする蓋然性と偶然の働き、そして、戦争を純粋な理性の領域に置く、政治の道具としての従属的な性質から成っている。"
+    },
+    {
+      "id": "b01-s0174",
+      "source_text": "Die erste dieser drei Seiten ist mehr dem Volke, die zweite mehr dem Feldherrn und seinem Heer, die dritte mehr der Regierung zugewendet. Die Leidenschaften, welche im Kriege entbrennen sollen, müssen schon in den Völkern vorhanden sein; der Umfang, welchen das Spiel des Mutes und Talents im Reiche der Wahrscheinlichkeiten des Zufalls bekommen wird, hängt von der Eigentümlichkeit des Feldherrn und des Heeres ab, die politischen Zwecke aber gehören der Regierung allein an.",
+      "translation_ja": "この三つの側面のうち、第一は主として国民に、第二は指揮官とその軍隊に、第三は政府に結びついている。戦争で燃え上がる激情は、国民の中にすでに存在していなければならない。蓋然性と偶然の領域で、勇気と才能の働きがどれほどの幅を持つかは、指揮官と軍隊の特性によって決まる。しかし、政治的な目的を定めるのは、政府だけである。"
+    },
+    {
+      "id": "b01-s0175",
+      "source_text": "Diese drei Tendenzen, die als ebenso viele verschiedene Gesetzgebungen erscheinen, sind tief in der Natur des Gegenstandes gegründet und zugleich von veränderlicher Größe. Eine Theorie, welche eine derselben unberücksichtigt lassen oder zwischen ihnen ein willkürliches Verhältnis feststellen wollte, würde augenblicklich mit der Wirklichkeit in solchen Widerspruch geraten, daß sie dadurch allein schon wie vernichtet betrachtet werden müßte.",
+      "translation_ja": "それぞれ異なる法則の支配として現れるこの三つの傾向は、問題そのものの性質に深く根ざしており、同時に、その大きさは変化する。そのうちの一つを考慮から外したり、三者の間に恣意的な比率を定めたりしようとする理論は、たちまち現実と激しく矛盾し、そのことだけで、すでに成り立たないものと見なさなければならなくなる。"
+    },
+    {
+      "id": "b01-s0176",
+      "source_text": "Die Aufgabe ist also, daß sich die Theorie zwischen diesen drei Tendenzen wie zwischen drei Anziehungspunkten schwebend erhalte.",
+      "translation_ja": "したがって、理論の課題は、この三つの傾向を、三つの引力の中心とするかのように、その間に浮かびながら均衡を保つことである。"
+    }
+  ]
+}

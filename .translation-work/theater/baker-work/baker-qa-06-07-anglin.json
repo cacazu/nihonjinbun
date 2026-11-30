@@ -1,0 +1,46 @@
+{
+  "base_sha256": "3b456ad3f28d1c1b2d20eb6a6398d78f864fa88bb4731c7237b7add62d5134be",
+  "status": "1919原刊2表・各脚注、1893年Wilde版を直接照合。第8章の個々の上演台本の公有判断はしない。",
+  "witnesses": {
+    "Baker_n7": "https://archive.org/details/dramatictechniqu00bake/page/n7/mode/1up",
+    "Baker_230": "https://archive.org/details/dramatictechniqu00bake/page/230/mode/1up",
+    "Baker_231": "https://archive.org/details/dramatictechniqu00bake/page/231/mode/1up",
+    "Wilde_1893": "https://archive.org/details/ladywindermeresf00wildrich",
+    "NYPL_1914_prompt_script_box13_f6": "https://nyplorg-data-archives.s3.amazonaws.com/uploads/collection/pdf_finding_aid/18362.pdf#page=11",
+    "JPN_current": "https://laws.e-gov.go.jp/law/345AC0000000048",
+    "Bunka_old_new_article": "https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/h30_hokaisei/pdf/r1406693_17.pdf"
+  },
+  "paper_actual": "Baker n7は著者が著作権のある脚本の抜粋の許諾を得たことを謝している。p230・231は双方とも右下脚注¹、PGで第6章通し63／64。p230『Lady Windermere’s Fan, Act II. Oscar Wilde. Acting version as arranged by Miss Margaret Anglin.』、p231はAct IVと同じ編者表示。脚注の位置は右欄末。それぞれ現代の翻訳・ネット転載への許諾は示さない。NYPLの資料目録に1914年台本あり、台本現物・別個の書籍としての初刊は未確認。NYPLは米国市民取得1911年とするが、出生国と市民権を単独で初刊国に代用しない。",
+  "ch6": [
+    {
+      "group": "dt-c06-windermere-table-act2",
+      "printed_page": "230",
+      "paper_hash_sha256": "3a0fbf5ad95cbe543ad3c424887779aa5f673e4c62da44e075eefea2bf7f3a77",
+      "anchor": "dt-c06-p122",
+      "note": "dt-c06-note-63",
+      "source_compare": "1893 Wilde初版46頁末付近とBaker左を照合。右は既存の台詞・ト書きの順序変更と台詞前半・後半の分割のみ（活字のコンマ程度は版面差）。新作台詞は認められないが、順序上の創作性は未判断。",
+      "substantive_delta": [
+        "c1 r03–05 → c2 r03–05：アーリン夫人のウィンダミア卿への挨拶が、ダーリントン卿が扇の落下を告げ拾って返す一連の動作より先になる。",
+        "c1 r05 → c2 r07：奥さまへの賛辞は挨拶から離され、卿が来訪をとがめた後、アーリン夫人が機知で応じる台詞に移る。"
+      ],
+      "minimization_ja": "右r01/r02/r06は同文を再掲せず同左と表示。必要なWildeの既存語句の短い訳（挨拶→扇の返却→賛辞）と移動の説明をBaker本文の直後に置き、残りは左から読めるようにする。転載でなく右欄全体を忠実に再構成できる代用品にもしない。上下・左右の意図が論評から直接読める。",
+      "paper_variants": ["r02-c2紙のdressedの直後にコンマあり、PGはなし。", "r05-c2紙はPicks it up, and hands it to her.、PGはupのコンマなし。"]
+    },
+    {
+      "group": "dt-c06-windermere-table-act4",
+      "printed_page": "231",
+      "paper_hash_sha256": "2b54bd5146bd385f0bcaa4df58dbf10e86f4732cf527992cd887485ef985c724",
+      "anchor": "dt-c06-p123",
+      "note": "dt-c06-note-64",
+      "source_compare": "1893 Wilde初版119頁付近・Act IVに左欄と同じ順。紙面にpart of a mother、Bakerの左右にはpart of mother。Wildeの既存文を使い、右は『二十年…』を章論評が示す前へ移し、左欄末『これからも…』を削り、苦しさを語る句で終える。新作の台詞は認められない。",
+      "substantive_delta": [
+        "右r01/r02・r03前半（挨拶、長いト書き、身の上を明かす気はない旨）は左と同内容。右に重掲不要。",
+        "右r03移動した1短句と結句のみをBakerの説明と照合。右に無い1短句は左で読める。"
+      ],
+      "minimization_ja": "右は『二十年、子どもなしで生きてきました』を回想の直前に移すこと、『これからも子どものないままでいたい』を切ること、結句が『あまりにもつらかったのです』になることのみ。Baker本文と短い引用を結び、独白全体・長いト書き・英日二重の再掲は不要。"
+    }
+  ],
+  "ch7": "Anglinには帰属しない。第VII章『ジョン王』の二欄は中世末の旧作者不明劇とShakespeare対照で、PG行10611–10933、1919原刊268–275。安全上最大2セルの既存限定省略以外の比較の意味は当該別処理。",
+  "ch8_relation": "ch08-D-Anglin-rights.json に第VIII章p388、389–390、402、404–405（原注51/52/61/63）の4右欄と現行非掲載版。第VI章の地方的修正2例と混ぜない。IV幕の短句など原文の表現そのものか・順序／削除だけか・固有追加台詞やト書きかの3分類で別々に記録。固有追加はその語句自体を論評が必要とする場合だけ、検証に必要な最短部分を区別・出所明示して使い、必要性が低ければ編集説明と原本リンク。",
+  "legal_editing_ja": "日本の現行著作権法32条1項の公表済・公正慣行・目的上正当な範囲を各例で確認。Bakerの批評・比較が主であり、独立朗読・別配布や抜粋一式を主にしない。引用と説明は視覚・データ双方で明瞭に区別。翻訳引用は旧43条ではなく現行47条の6第1項2号（32条の例による翻訳）、48条で著作物名、Wilde（原作）／Anglin（上演編）、Baker 1919原刊頁、原注、出所URLを併記。現行43条はNDLの収集。日本人文の翻訳にCC0を指定しても第三者の引用箇所の原権利や引用条件には及ばない。"
+}

@@ -1,0 +1,549 @@
+{
+  "chapter": 19,
+  "pg_range": [
+    7759,
+    7967
+  ],
+  "pg_source_sha256": "8885b04b447710403dc53e4b6c7accce05b8270e485e14ddab6b1b420e2f66f8",
+  "first_edition": {
+    "id": "cornell-1912",
+    "title": "Play-Making",
+    "publisher": "Chapman & Hall, London, 1912",
+    "file": "cu31924026078448.pdf",
+    "sha256": "95122bfa13e26ae67c2c2eea4e505ddd983ce2cec3270371ffd85b6deece781c",
+    "url": "https://archive.org/details/cu31924026078448",
+    "pdf_body_pages": [
+      267,
+      273
+    ],
+    "printed_pages": [
+      253,
+      259
+    ]
+  },
+  "sections": [
+    {
+      "id": "pm-c19",
+      "parent_id": "pm-b04",
+      "kind": "chapter",
+      "heading_segment_ids": [
+        "pm-c19-number",
+        "pm-c19-heading"
+      ],
+      "origin": "source"
+    }
+  ],
+  "notes": [
+    {
+      "id": "pm-c19-author-note-1",
+      "segment_id": "pm-c19-note-1",
+      "label": "1",
+      "target_segment_id": "pm-c19-p003",
+      "source_marker": "[1]",
+      "translation_marker": "[1]",
+      "printed_page": 254,
+      "pdf_page": 268,
+      "origin": "author",
+      "printed_label": "1"
+    },
+    {
+      "id": "pm-c19-author-note-2",
+      "segment_id": "pm-c19-note-2",
+      "label": "2",
+      "target_segment_id": "pm-c19-p016",
+      "source_marker": "[2]",
+      "translation_marker": "[2]",
+      "printed_page": 258,
+      "pdf_page": 272,
+      "origin": "author",
+      "printed_label": "1"
+    }
+  ],
+  "exceptions": [
+    {
+      "segment_id": "pm-c19-p019",
+      "type": "electronic_separator",
+      "reason_ja": "PGの章末注の前の星印は電子転写上の区切り。初版では原注は該当頁の下欄。",
+      "pdf_page": 273,
+      "printed_page": 259
+    },
+    {
+      "segment_id": "pm-c19-p004",
+      "type": "word_variant",
+      "pg_reading": "It shew little art",
+      "first_edition_reading": "It shews little art",
+      "reason_ja": "引用の綴りは底本PGと初版で一字異なるが、日本語訳に意味差なし。",
+      "pdf_page": 268,
+      "printed_page": 254
+    },
+    {
+      "segment_id": "pm-c19-note-2",
+      "type": "note_relabeling",
+      "pg_reading": "[2]",
+      "first_edition_reading": "1",
+      "reason_ja": "初版258頁では脚注番号が頁ごとに始まり、第1注の頁とは別の同番号。PGは章内の連番[2]。",
+      "pdf_page": 272,
+      "printed_page": 258
+    }
+  ],
+  "rows": [
+    {
+      "id": "pm-c19-number",
+      "section_id": "pm-c19",
+      "kind": "heading",
+      "line_start": 7759,
+      "line_end": 7759,
+      "pdf_page": 267,
+      "pdf_page_end": 267,
+      "translation_ja": "第19章",
+      "source_text": "CHAPTER XIX",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 0,
+            "end": 11,
+            "exact": "CHAPTER XIX"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c19-heading",
+      "section_id": "pm-c19",
+      "kind": "heading",
+      "line_start": 7761,
+      "line_end": 7761,
+      "pdf_page": 267,
+      "pdf_page_end": 267,
+      "translation_ja": "心変わり",
+      "source_text": "CONVERSION"
+    },
+    {
+      "id": "pm-c19-p001",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7764,
+      "line_end": 7768,
+      "pdf_page": 267,
+      "pdf_page_end": 267,
+      "translation_ja": "読者は、劇評でお決まりの用語のいくつかが、この本にはめったに出てこないか、まったく出てこないことに、不思議に思われたかもしれない。「デヌーマン」もその一つだ。正統な理論に従えば、一部まるごととはいかなくても、一章はデヌーマンにあてるべきだった。なぜそうしなかったのか。",
+      "source_text": "The reader may have noticed, possibly with surprise, that some of the stock terms of dramatic criticism occur but rarely in these pages, or not at all. One of them is dénouement. According to orthodox theory, I ought to have made the dénouement the subject of a whole chapter, if not of a whole book. Why have I not done so?",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 167,
+            "end": 177,
+            "exact": "dénouement"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 234,
+            "end": 244,
+            "exact": "dénouement"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c19-p002",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7770,
+      "line_end": 7784,
+      "pdf_page": 267,
+      "pdf_page_end": 267,
+      "translation_ja": "理由は二つある。小さいが、無視できないほうから言うと、もつれを解きほぐすことを表す都合のよい英語がない。フランス語のデヌーマンは英語に取り込みにくく、これに相当する英語も、誰もがそう認めるほど定着していない。「リュシス」という、的を射た優れたギリシア語を取り入れ、斜体を使わずに印刷できたらと思うことがある。だが、そんな大胆な新機軸を私の一存で試すわけにはいかない。第二の、決め手となった理由は、入り組んだ筋を扱う劇がもはや主流ではないので、もつれを解くというたとえも、かつてほどぴったりしなくなったことだ。今日の演劇がふつう扱うような危機に、ノドゥス、つまり結び目という言葉を当てるのは、少しこじつけた、型どおりの意味でしかできない。危機を自然に結び目と思えないなら、その終わりも、結び目をほどくこととは自然には思えない。",
+      "source_text": "For two reasons. The lesser, but not negligible, reason is that we possess no convenient English word for the unknotting or disentangling of a complication. Dénouement itself cannot be plausibly Anglicized, and no native word has as yet, by common consent, been accepted as its equivalent. I sometimes wish we could adopt, and print without italics, the excellent and expressive Greek word \"lusis\"; but I cannot, on my own responsibility, attempt so daring an innovation. The second and determining reason for not making the dénouement one of the heads of my argument, is that, the play of intrigue being no longer the dominant dramatic form, the image of disentangling has lost some of its special fitness. It is only in a somewhat strained and conventional sense that the term nodus, or knot, can be applied to the sort of crisis with which the modern drama normally deals; and if we do not naturally think of the crisis as a knot, we naturally do not think of its close as an unknotting.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 525,
+            "end": 535,
+            "exact": "dénouement"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 779,
+            "end": 784,
+            "exact": "nodus"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c19-p003",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7786,
+      "line_end": 7795,
+      "pdf_page": 267,
+      "pdf_page_end": 268,
+      "translation_ja": "とはいえ、もつれた糸を解きほぐすのによく似たことが、芝居の終わりを決める場合はよくある。おそらくそれ以上に多いのは、一人か何人かの登場人物の心の結び目がゆるんで、終わりに至る場合だ。これは昔の喜劇に典型的な結末だった。四幕半ものあいだ恋人たちを引き離してきた厳格な父親や口うるさい後見人が、突然心を変え、めでたしめでたしとなる。それでも、われわれの先人たちでさえ、これではもつれをほどくやり方が単純すぎると思った。ドライデンの対話篇[1]で、リシディアスはフランス演劇がイギリス演劇より優れている点を列挙し、こう述べている。",
+      "source_text": "Nevertheless, there are frequent cases in which the end of a play depends on something very like the unravelling of a tangled skein; and still more often, perhaps, is it brought about through the loosening of some knot in the mind of one or more of the characters. This was the characteristic end of the old comedy. The heavy father, or cantankerous guardian, who for four acts and a half had stood between the lovers, suddenly changed his mind, and all was well. Even by our ancestors this was reckoned a rather too simple method of disentanglement. Lisideius, in Dryden's dialogue,[1] in enumerating the points in which the French drama is superior to the English notes that--"
+    },
+    {
+      "id": "pm-c19-p004",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7797,
+      "line_end": 7802,
+      "pdf_page": 268,
+      "pdf_page_end": 268,
+      "translation_ja": "フランスの芝居が、ただ心を変え、意志が変わっただけで終わるのを見たことはありません。わが国の詩人は、たいていそれで終わらせます。四幕にわたって人の幸福を妨げてきた者たちが、その企てを断念する強い理由もなしに、第五幕で手を引くとしたら、劇詩の結末としては芸に乏しい。",
+      "source_kind": "quotation",
+      "source_text": "You never see any of their plays end with a conversion, or simple change of will, which is the ordinary way which our poets use to end theirs. It shew little art in the conclusion of a dramatick poem, when they who have hindered the felicity during the four acts, desist from it in the fifth, without some powerful cause to take them off their design."
+    },
+    {
+      "id": "pm-c19-p005",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7804,
+      "line_end": 7807,
+      "pdf_page": 268,
+      "pdf_page_end": 268,
+      "translation_ja": "リシディアスの言葉は、コルネイユの一節から思いつかれたものだ。コルネイユが、厳格な父親の心を変える巧みな手として挙げるのは、娘の恋人が父親を暗殺の危機から救い、恩を着せるというものだ。",
+      "source_text": "The remark of Lisideius is suggested by a passage in Corneille, who instances, as an apt and artistic method of bringing about the conversion of a heavy father, that his daughter's lover should earn his gratitude by rescuing him from assassination!"
+    },
+    {
+      "id": "pm-c19-p006",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7809,
+      "line_end": 7825,
+      "pdf_page": 268,
+      "pdf_page_end": 269,
+      "translation_ja": "よく調べてみると、心変わりは二種類に分けられる。決意が変わる場合と、気持ちが変わる場合だ。ドライデンが念頭に置いていたのは前者で、そこに限れば、彼の示した原則は今も妥当である。決意が変わるのは、ただ時間がたったから、つまり幕を下ろして観客を帰さねばならなくなったから、であってはならない。何か新しい事実や動機、理性か感情に訴える新しい働きかけがあってこそ、納得できるものになる。ただしこれは、守らせるまでもなく明らかな規則だ。もっとも、喜劇の古い約束事が続いていたあいだには、まったく無用でもなかった。ドライデンから一世紀半ほど、頑固な親が子どもたちの「幸福」に反対するのをやめるのに、第五幕がそろそろ終わる以上の理由などないことが多かった。しかし今では、こうした型はほぼ廃れた。今日の舞台でも、決意が変わる動機が足りないことはあるが、個々の作家の技量不足のせいで、動機が要るという原則そのものを認めないからではない。",
+      "source_text": "Conversions, closely examined, will be found to fall into two classes: changes in volition, and changes in sentiment. It was the former class that Dryden had in mind; and, with reference to this class, the principle he indicates remains a sound one. A change of resolve should never be due to a mere lapse of time--to the necessity for bringing the curtain down and letting the audience go home. It must always be rendered plausible by some new fact or new motive: some hitherto untried appeal to reason or emotion. This rule, however, is too obvious to require enforcement. It was not quite superfluous so long as the old convention of comedy endured. For a century and a half after Dryden's time, hard-hearted parents were apt to withdraw their opposition to their children's \"felicity\" for no better reason than that the fifth act was drawing to a close. But this formula is practically obsolete. Changes of will, on the modern stage, are not always adequately motived; but that is because of individual inexpertness, not because of any failure to recognize theoretically the necessity for adequate motivation."
+    },
+    {
+      "id": "pm-c19-p007",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7827,
+      "line_end": 7834,
+      "pdf_page": 269,
+      "pdf_page_end": 269,
+      "translation_ja": "気持ちが変わるほうが、はるかに重大で、扱いも難しい。決意が変わればいつでも行動に表せるが、ただ心の内が変わったことを、納得のいく形で外に表すのはとても難しい。しばしばあるように、それが芝居の結末を左右するなら、言葉でそう言うだけでなく、実際に証明することが何より大切になる。この条件に作者が注意を払わなかったり、満たせなかったりしたために、見込みのあった芝居がいくつもしくじった。",
+      "source_text": "Changes of sentiment are much more important and more difficult to handle. A change of will can always manifest itself in action but it is very difficult to externalize convincingly a mere change of heart. When the conclusion of a play hinges (as it frequently does) on a conversion of this nature, it becomes a matter of the first moment that it should not merely be asserted, but proved. Many a promising play has gone wrong because of the author's neglect, or inability, to comply with this condition."
+    },
+    {
+      "id": "pm-c19-p008",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7836,
+      "line_end": 7845,
+      "pdf_page": 269,
+      "pdf_page_end": 269,
+      "translation_ja": "『人形の家』から『ヨーン・ガブリエル・ボルクマン』までのイプセンの円熟期の作品では、『海の夫人』がいちばん緩く、構成にもいちばん手腕を感じさせないと、しばしば言われてきた。そういう印象が残るのは、大半が一つの欠点によると私は思う。芝居の結末でエリーダがヴァンゲルを選び、見知らぬ男を拒むのは、ひとえにヴァンゲルの心の持ちようが変わったからである。ところがその証拠は、本人の言葉のほかには一つもない。思い詰めたエリーダは、自分を求める見知らぬ男の不気味な誘いに明らかに屈しかけている。正気を失うおそれを悟ったヴァンゲルは、こう言う。",
+      "source_text": "It has often been observed that of all Ibsen's thoroughly mature works, from A Doll's House to John Gabriel Borkman, The Lady from the Sea is the loosest in texture, the least masterly in construction. The fact that it leaves this impression on the mind is largely due, I think, to a single fault. The conclusion of the play--Ellida's clinging to Wangel and rejection of the Stranger--depends entirely on a change in Wangel's mental attitude, of which we have no proof whatever beyond his bare assertion. Ellida, in her overwrought mood, is evidently inclining to yield to the uncanny allurement of the Stranger's claim upon her, when Wangel, realizing that her sanity is threatened, says:",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 77,
+            "end": 91,
+            "exact": "A Doll's House"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 95,
+            "end": 115,
+            "exact": "John Gabriel Borkman"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 117,
+            "end": 138,
+            "exact": "The Lady from the Sea"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 443,
+            "end": 503,
+            "exact": "of which we have no proof whatever beyond his bare assertion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c19-p009",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7847,
+      "line_end": 7850,
+      "pdf_page": 269,
+      "pdf_page_end": 269,
+      "translation_ja": "ヴァンゲル　そうはさせない。君が解き放たれる道は、ほかにはない。少なくとも私には見えない。だから、だから私は、今ここで二人の約束を取り消す。これで君は、自分の道を選べる。まったく、まったく自由に。",
+      "source_kind": "quotation",
+      "source_text": "WANGEL: It shall not come to that. There is no other way of deliverance for you--at least I see none. And therefore--therefore I--cancel our bargain on the spot. Now you can choose your own path, in full--full freedom."
+    },
+    {
+      "id": "pm-c19-p010",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7852,
+      "line_end": 7853,
+      "pdf_page": 269,
+      "pdf_page_end": 269,
+      "translation_ja": "エリーダ（言葉も出ないように、しばらく彼を見つめる）本当？　本当にそう言うの？　心の底からそう思うの？",
+      "source_kind": "quotation",
+      "source_text": "ELLIDA (Gazes at him awhile, as if speechless): Is this true--true--what you say? Do you mean it--from your inmost heart?",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 8,
+            "end": 45,
+            "exact": "Gazes at him awhile, as if speechless"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c19-p011",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7855,
+      "line_end": 7858,
+      "pdf_page": 269,
+      "pdf_page_end": 270,
+      "translation_ja": "ヴァンゲル　ああ、苦しくてたまらない心の底から、そう思う。……これで、君自身のほんとうの人生が、本来の道に、また戻れる。いまなら自由に、自分の責任で選べるのだから、エリーダ。",
+      "source_kind": "quotation",
+      "source_text": "WANGEL: Yes--from the inmost depths of my tortured heart, I mean it.... Now your own true life can return to its--its right groove again. For now you can choose in freedom; and on your own responsibility, Ellida."
+    },
+    {
+      "id": "pm-c19-p012",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7860,
+      "line_end": 7861,
+      "pdf_page": 270,
+      "pdf_page_end": 270,
+      "translation_ja": "エリーダ　自由に？　自分の責任で？　責任？　それなら、それなら何もかも変わるわ。",
+      "source_kind": "quotation",
+      "source_text": "ELLIDA: In freedom--and on my own responsibility? Responsibility? This--this transforms everything."
+    },
+    {
+      "id": "pm-c19-p013",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7863,
+      "line_end": 7878,
+      "pdf_page": 270,
+      "pdf_page_end": 270,
+      "translation_ja": "そう言うと、彼女はすぐ見知らぬ男を追い返す。これではどうしても結末が弱く感じられる。すべてがヴァンゲルの心境にかかっているのに、それについて確かで納得のいく証拠を出さないからだ。彼の心が変わっても、現実には何も変わらない。どのみちエリーダを力ずくで引き留められなかったろう。たとえ法律が建前としてその権利を与えていたとしても、彼にはそれを使うつもりなどまったくなかった。心理のうえでは、なるほど十分に納得できる。エリーダの心の分別あるほうはいつでもヴァンゲルに味方していた。それなら、彼女が自分を責める原因だった「約束」を言葉の上で取り消すだけでも、自然にヴァンゲルに大きく傾きうる。しかし、エリーダに十分なことが観客にも十分とは限らない。言葉だけで告げられた心変わりに、あまりにも多くを背負わせている。作者はヴァンゲルの心変わりに、具体的な証しを、少なくとも強く印象に残る象徴的な証しを、何か考え出すべきだった。そうしていれば、『海の夫人』はきっと彼の作品のうちでもっと高い位置を占めたろう。",
+      "source_text": "--and she promptly gives the Stranger his dismissal. Now this is inevitably felt to be a weak conclusion, because it turns entirely on a condition of Wangel's mind of which he gives no positive and convincing evidence. Nothing material is changed by his change of heart. He could not in any case have restrained Ellida by force; or, if the law gave him the abstract right to do so, he certainly never had the slightest intention of exercising it. Psychologically, indeed, the incident is acceptable enough. The saner part of Ellida's will was always on Wangel's side; and a merely verbal undoing of the \"bargain\" with which she reproached herself might quite naturally suffice to turn the scale decisively in his favour. But what may suffice for Ellida is not enough for the audience. Too much is made to hang upon a verbally announced conversion. The poet ought to have invented some material--or, at the very least, some impressively symbolic--proof of Wangel's change of heart. Had he done so, The Lady from the Sea would assuredly have taken a higher rank among his works.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 997,
+            "end": 1018,
+            "exact": "The Lady from the Sea"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c19-p014",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7880,
+      "line_end": 7899,
+      "pdf_page": 270,
+      "pdf_page_end": 271,
+      "translation_ja": "ごくささやかな芝居を一つ、大きな作品と比べ、もう少し説明しよう。故マーシャル大尉は『キリークランキー公爵』という「笑劇風のロマンス」を書いた。公爵はヘンリエッタ・アディソン嬢に幾度も断られた末、このつれない美女をさらい、ハイランドの岩山の城に閉じ込める。一週間、恭しくも軟禁し、自分が彼女の思っていた役立たずの間抜けではないと見せてから、牢の門を大きく開け、「お行きなさい。あなたは自由です！」と言う。門が開いたのを見て、いまなら望むときに望む所へ本当に行けると分かった瞬間、彼女は少しも行きたくないと悟り、自分を捕らえた人の腕に飛び込んだ。イプセンの状況を空想劇へ移し、『海の夫人』になかった目に見える「誠意の保証」を備えたのがここにある。公爵の心変わり、ヘンリエッタ嬢を自由にする意志は、実際に牢の門が開くので目に見えて伝わる。だから私たちはそれを信じ、彼女も信じたことが分かる。芝居そのものは軽いもので、忘れられたのも無理はない。だがこの場面は効いた。劇の筋の決定的なところで意志や気持ちが変わったなら、目に見える何かで確かめられなければ、観客の心は動かない、という原則にかなっているからだ。",
+      "source_text": "Let me further illustrate my point by comparing a very small thing with a very great. The late Captain Marshall wrote a \"farcical romance\" named The Duke of Killiecrankie, in which that nobleman, having been again and again rejected by the Lady Henrietta Addison, kidnapped the obdurate fair one, and imprisoned her in a crag-castle in the Highlands. Having kept her for a week in deferential durance, and shown her that he was not the inefficient nincompoop she had taken him for, he threw open the prison gate, and said to her: \"Go! I set you free!\" The moment she saw the gate unlocked, and realized that she could indeed go when and where she pleased, she also realized that she had not the least wish to go, and flung herself into her captor's arms. Here we have Ibsen's situation transposed into the key of fantasy, and provided with the material \"guarantee of good faith\" which is lacking in The Lady from the Sea. The Duke's change of mind, his will to set the Lady Henrietta free, is visibly demonstrated by the actual opening of the prison gate, so that we believe in it, and believe that she believes in it. The play was a trivial affair, and is deservedly forgotten; but the situation was effective because it obeyed the law that a change of will or of feeling, occurring at a crucial point in a dramatic action, must be certified by some external evidence, on pain of leaving the audience unimpressed.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 145,
+            "end": 170,
+            "exact": "The Duke of Killiecrankie"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 899,
+            "end": 920,
+            "exact": "The Lady from the Sea"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c19-p015",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7901,
+      "line_end": 7915,
+      "pdf_page": 271,
+      "pdf_page_end": 271,
+      "translation_ja": "これは一見する以上に大切なことだ。決定的な心変わりを観客にどう実感させるかは、劇作に繰り返し生じる問題の一つである。『海の夫人』でイプセンはこれを解けなかったが、『ロスメルスホルム』では大胆な手で解いた。ロスメルスホルムが自分を「高めて」くれたので、もう容赦のない利己心からベアータを水車の水路へ追いやったときと同じ女ではない、とレベッカは言う。その心変わりを証拠なしにはロスメルが受け入れられないことが、悲劇の結末をすべて決める。レベッカ自身が言う。「今日のことがあって、どうして私の言葉だけで信じられますか？」　彼女が出せる証拠は一つ、「ベアータの行った道を行く」ことだけだ。彼女はそうする。生きているかぎりは彼女を信じられず、死ねば後に残るつもりのないロスメルも、彼女と最後まで一緒に行く。だが幸い、これほど苛烈な証しがふさわしく、あるいは可能な場合はめったにない。劇作家はふつう、もっと穏やかな手で目的を達しなくてはならない。そしてしばしば、そもそも目的を達せられない。",
+      "source_text": "This is a more important matter than it may at first sight appear. How to bring home to the audience a decisive change of heart is one of the ever-recurring problems of the playwright's craft. In The Lady from the Sea, Ibsen failed to solve it: in Rosmersholm he solved it by heroic measures. The whole catastrophe is determined by Rosmer's inability to accept without proof Rebecca's declaration that Rosmersholm has \"ennobled\" her, and that she is no longer the same woman whose relentless egoism drove Beata into the mill-race. Rebecca herself puts it to him: \"How can you believe me on my bare word after to-day?\" There is only one proof she can give--that of \"going the way Beata went.\" She gives it: and Rosmer, who cannot believe her if she lives, and will not survive her if she dies, goes with her to her end. But the cases are not very frequent, fortunately, in which such drastic methods of proof are appropriate or possible. The dramatist must, as a rule, attain his end by less violent means; and often he fails to attain it at all.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 196,
+            "end": 217,
+            "exact": "The Lady from the Sea"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 248,
+            "end": 259,
+            "exact": "Rosmersholm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c19-p016",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7917,
+      "line_end": 7932,
+      "pdf_page": 271,
+      "pdf_page_end": 272,
+      "translation_ja": "ハドン・チェンバーズ氏の『目覚め』は、突然の心変わり、すなわち題名にある「目覚め」にかかっていた。女を口説くのが仕事のような、有名なドン・ジュアンが、純真な理想に胸をふくらませた田舎の娘に、気まぐれで言い寄っている。彼女は男の正体を、少なくとも世評を知ってぞっとする。そのほとんど同じ瞬間に、男は自分のこれまでの誤りに「目覚め」、娘が自分に寄せるのと同じ、一途で理想を求める情熱を抱く。しかしヒロインと観客は、どうしてそれが本当だと確信するのか。そこが難しく、作者はそれを解くのに効く手を何も打たない。もちろん、最後にはヒロインは納得する。だが観客の疑いは晴れず、ねらった効果は損なわれる。「疑い」というのは、やや正確でないかもしれない。架空の人物の心については、本当に信じたり疑ったりするわけではない。理屈の上では、作者が知らせることを受け入れるほかない。しかしこの作者は、それが真実だと身にしみて感じ、わかるようにはしてくれなかった。[2]",
+      "source_text": "A play by Mr. Haddon Chambers, The Awakening, turned on a sudden conversion--the \"awakening,\" in fact, referred to in the title. A professional lady-killer, a noted Don Juan, has been idly making love to a country maiden, whose heart is full of innocent idealisms. She discovers his true character, or, at any rate, his reputation, and is horror-stricken, while practically at the same moment, he \"awakens\" to the error of his ways, and is seized with a passion for her as single minded and idealistic as hers for him. But how are the heroine and the audience to be assured of the fact? That is just the difficulty; and the author takes no effectual measures to overcome it. The heroine, of course, is ultimately convinced; but the audience remains sceptical, to the detriment of the desired effect. \"Sceptical,\" perhaps, is not quite the right word. The state of mind of a fictitious character is not a subject for actual belief or disbelief. We are bound to accept theoretically what the author tells us; but in this case he has failed to make us intimately feel and know that it is true.[2]",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 31,
+            "end": 44,
+            "exact": "The Awakening"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c19-p017",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7934,
+      "line_end": 7949,
+      "pdf_page": 272,
+      "pdf_page_end": 273,
+      "translation_ja": "アルフレッド・スートロ氏の『橋を築く人』では、ドロシー・ファリンゲイが、文書を偽造した兄弟を思うあまり、あまりほめられない計画を立てている。兄弟の上役を自分に恋させ、事実上、犯罪の共犯者にしてしまおうというのだ。思った以上にうまくいく。エドワード・サーズフィールドは彼女に恋し、大きな犠牲を払って、兄弟が盗んだ金を穴埋めする。だが第三幕のたいへん力のある急転の場面で、サーズフィールドは、ドロシーがわざと自分をたぶらかしながら、実は別の男と婚約していたと知る。ところが本当は、彼女はサーズフィールドを激しく愛するようになっており、本気で想ったことのない、もう一人との婚約を破棄している。そう作者は語る。サーズフィールド本人がそれを信じるだけの方法を作者が見つけるなら、こちらもいくらでも信じてよい。私には、スートロ氏はこの難題を、それなりにうまく、ただし際立つほどではなく、さばいたように思える。解き方の良し悪しはさておき、問題の典型例として挙げた。",
+      "source_text": "In Mr. Alfred Sutro's play The Builder of Bridges, Dorothy Faringay, in her devotion to her forger brother, has conceived the rather disgraceful scheme of making one of his official superiors fall in love with her, in order to induce him to become practically an accomplice in her brother's crime. She succeeds beyond her hopes. Edward Thursfield does fall in love with her, and, at a great sacrifice, replaces the money the brother has stolen. But, in a very powerful peripety-scene in the third act, Thursfield learns that Dorothy has been deliberately beguiling him, while in fact she was engaged to another man. The truth is, however, that she has really come to love Thursfield passionately, and has broken her engagement with the other, for whom she never truly cared. So the author tells us, and so we are willing enough to believe--if he can devise any adequate method of making Thursfield believe it. Mr. Sutro's handling of the difficulty seems to me fairly, but not conspicuously, successful. I cite the case as a typical instance of the problem, apart from the merits or demerits of the solution.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 27,
+            "end": 49,
+            "exact": "The Builder of Bridges"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c19-p018",
+      "section_id": "pm-c19",
+      "kind": "paragraph",
+      "line_start": 7951,
+      "line_end": 7956,
+      "pdf_page": 273,
+      "pdf_page_end": 273,
+      "translation_ja": "感情が一変したこと、あるいは心の構えが根本から変わったことを実感させる難しさは、内面の状態や動きを説得力のある形で外に表すという、劇作家にとって一般的な難問の一例にすぎない、と言われるかもしれない。そのとおりだ。しかし筋の結び目をほどき、幕を下ろすことになる心変わりには、とりわけ大きな意味がある。だから特に取り上げる値打ちがあると思った。",
+      "source_text": "It may be said that the difficulty of bringing home to us the reality of a revulsion of feeling, or a radical change of mental attitude, is only a particular case of the playwright's general problem of convincingly externalizing inward conditions and processes. That is true: but the special importance of a conversion which unties the knot and brings the curtain down seemed to render it worthy of special consideration."
+    },
+    {
+      "id": "pm-c19-p019",
+      "section_id": "pm-c19",
+      "kind": "separator",
+      "line_start": 7958,
+      "line_end": 7958,
+      "pdf_page": 273,
+      "pdf_page_end": 273,
+      "translation_ja": "＊　＊　＊　＊　＊",
+      "source_text": "*       *       *       *       *"
+    },
+    {
+      "id": "pm-c19-note-1",
+      "section_id": "pm-c19",
+      "kind": "note_body",
+      "line_start": 7960,
+      "line_end": 7960,
+      "pdf_page": 268,
+      "pdf_page_end": 268,
+      "translation_ja": "ドライデン『劇詩論』、アーノルド版、1903年、51頁。",
+      "source_text": "[1] Of Dramatic Poesy, ed. Arnold, 1903, p. 51.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 4,
+            "end": 21,
+            "exact": "Of Dramatic Poesy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c19-note-2",
+      "section_id": "pm-c19",
+      "kind": "note_body",
+      "line_start": 7962,
+      "line_end": 7967,
+      "pdf_page": 272,
+      "pdf_page_end": 272,
+      "translation_ja": "サマセット・モーム氏の『グレイス』で、ヒロインはこれとやや似た心変わりをして、それまで軽蔑していた夫に愛情を抱くようになる。だがその変化を受け入れるのは難しくない。理由がはっきりしており、かなり納得のいくものであるうえ、夫はそれまで妻に軽蔑されていたとは思いもしなかったので、夫を納得させるという問題がないからだ。",
+      "source_text": "[2] In Mr. Somerset Maugham's Grace the heroine undergoes a somewhat analogous change of heart, coming to love the husband whom she has previously despised. But we have no difficulty in accepting her conversion, partly because its reasons are clear and fairly adequate, partly because there is no question of convincing the husband, who has never realized her previous contempt for him.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 30,
+            "end": 35,
+            "exact": "Grace"
+          }
+        }
+      ]
+    }
+  ],
+  "other_verification": {
+    "covered_nonblank_pg_lines": 186,
+    "rows": 23,
+    "notes": 2
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "method": "Case-insensitive exact 4-token shingles of OCR and edition YAML; low-confidence flags only. High score does not by itself verify every reading or translation.",
+  "draft_sha256": "aad01b1b4e00dd16265cd10a1c6f39eec6a7f01d43fc1b4e450881f6ce8d8210",
+  "segment_count": 636,
+  "ocr_token_count": 86084,
+  "transcription_token_count": 85784,
+  "shingle_match": {
+    "ocr_in_yaml": 0.9153234321109313,
+    "yaml_in_ocr": 0.9198340092426671
+  },
+  "low_match_source_blocks": [],
+  "consecutive_unmatched_ocr_blocks": [
+    [
+      38,
+      71822,
+      71860,
+      "t h u n i m m e r a n f d e m l e i ch t v e r st ä n d l i ch e n g r u n d zugeihreswesens",
+      "forttreiben der handlung haben muss so eingerichtet sein dass ihr erfolgreiches",
+      "beruht und nicht auf einer subtilität ihrer person oder auf einer"
+    ],
+    [
+      28,
+      84123,
+      84151,
+      "3471 verse 3027 maria stuart wallenstcins tod 3863 nathan 3847 hamlet 3713 richard iii 3603 torguato tasso 3433 jungfrau v orleans 3304 wilhelm tell 3286 könig lear 3238",
+      "bühnenbrauch zwanzig unserer grossen repertoirstiicke in versen haben folgende länge karlos",
+      "othello 3133 verse coriolan 3124 romeo und julia 2070 braut von"
+    ]
+  ]
+}

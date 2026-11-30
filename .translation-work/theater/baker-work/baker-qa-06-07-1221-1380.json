@@ -1,0 +1,92 @@
+{
+  "base_sha256": "3b456ad3f28d1c1b2d20eb6a6398d78f864fa88bb4731c7237b7add62d5134be",
+  "primary_review_positions": [
+    1221,
+    1380
+  ],
+  "count": 160,
+  "first": "dt-c07-shaw-william-29",
+  "last": "dt-c07-note-56-text",
+  "changes": [
+    {
+      "id": "dt-c07-brieux-child-01",
+      "field": "translation_ja",
+      "old": "ごくあたりまえに、まっすぐレーモンのところへ行く。",
+      "new": "ごく自然に、まっすぐレーモンのところへ行く。",
+      "reason_ja": "Very simplyは素直な動き。普通だと断定する評価ではなく、二人の関係が行為で露わになる点。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-brieux-child-02",
+      "field": "translation_ja",
+      "old": "（ごくあたりまえにロランスへ。）",
+      "new": "（ごく自然に、ロランスに。）",
+      "reason_ja": "直前のVery simplyを受ける。言い方が自明なのでなく、気負いのない言い方で。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-brieux-child-21",
+      "field": "translation_ja",
+      "old": "ゼニアオイだよ。",
+      "new": "ゼニアオイのお茶だよ。",
+      "reason_ja": "Mallowは直前で求められた飲み物。直後のdrankとhave the drink madeと一貫させる。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-brieux-child-26",
+      "field": "translation_ja",
+      "old": "それならゼニアオイね。",
+      "new": "それならゼニアオイのお茶ね。",
+      "reason_ja": "同じ飲み物を指す。処方当時の戯曲の話であることを変えない。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-webster-antonius-02",
+      "field": "translation_ja",
+      "old": "呼んだのはわたくしです。",
+      "new": "来るように言ったのです。",
+      "reason_ja": "I sent for youに強調構文はない。別の人が呼んだのではないと対比させない。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-webster-antonius-12",
+      "field": "translation_ja",
+      "old": "記憶の確かなうちに",
+      "new": "判断のはっきりしているうちに",
+      "reason_ja": "遺言の定型表現in perfect memoryは記憶力だけでなく意思・判断が明晰という意味。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-browning-valence-06",
+      "field": "translation_ja",
+      "old": "世間が身分と呼ぶものがそっくり二人を隔てるのです。",
+      "new": "世間の誰もが身分と呼ぶものが、二人を隔てるのです。",
+      "reason_ja": "allはworldにかかる。「そっくり」では身分だけが隔てると読め、直前のNot onlyに不整合。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-browning-valence-15",
+      "field": "translation_ja",
+      "old": "（こんなばかげたことをなぜ言うか、待って。）",
+      "new": "（なぜこんなばかげたことを言うか、最後までお聞き。）",
+      "reason_ja": "wait why I sayは理由を説明するまで彼を待たせる命令。時制を保ち直後の長い引用につなぐ。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-browning-valence-21",
+      "field": "translation_ja",
+      "old": "世間とならともかく、あなたとも？",
+      "new": "世間相手と同じように、あなたが相手でも？",
+      "reason_ja": "Even with you as with the worldの同等比較とevenの例外視。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-p072",
+      "field": "translation_ja",
+      "old": "人生を描いて真実に近づこうとする劇は、人物らしい人物造形によって、その人の性格を示さなければならない。",
+      "new": "人生を真実らしく描こうとする劇は、言葉や振る舞いがその人らしいと思える描き方で、性格を示さなければならない。",
+      "reason_ja": "章の結語。in characterは確立した性格にかなうという意味で、一般的な「人物らしい」という意味でない。",
+      "codepoint_span_rebase": true
+    }
+  ]
+}

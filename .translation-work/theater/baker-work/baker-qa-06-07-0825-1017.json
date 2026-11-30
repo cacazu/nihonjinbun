@@ -1,0 +1,100 @@
+{
+  "base_sha256": "3b456ad3f28d1c1b2d20eb6a6398d78f864fa88bb4731c7237b7add62d5134be",
+  "primary_review_positions": [
+    825,
+    1017
+  ],
+  "count": 193,
+  "first": "dt-c07-lessing-fifth-act",
+  "last": "dt-c07-euripides-electra-03",
+  "changes": [
+    {
+      "id": "dt-c07-profligate-acted-01",
+      "field": "translation_ja",
+      "old": "私が苦しんでいるあの罪より黒い！",
+      "new": "私が今そのために苦しんでいる、あの罪より黒い！",
+      "reason_ja": "for whichは苦しみの原因。比較対象が前に犯した罪であることを示す。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-profligate-acted-08",
+      "field": "translation_ja",
+      "old": "考えを……変える気は……ないのか？",
+      "new": "わたしを……許す気は……ないのか？",
+      "reason_ja": "relentは厳しさを和らげ、情を示すこと。続く「私がどんな男か」は彼女が許せない理由。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-profligate-acted-11",
+      "field": "translation_ja",
+      "old": "彼の頭に自分の頭を垂れる。",
+      "new": "彼の頭へそっと顔を寄せる。",
+      "reason_ja": "bows her head down to hisを意味の通じるト書きに。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-dryden-convention-02",
+      "field": "translation_ja",
+      "old": "私の批評家たちがこのことで彼をほめる",
+      "new": "私を批判する人たちはこのことで彼をほめる",
+      "reason_ja": "my criticsはドライデンを批判する人。両者の価値判断の対立。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-masqueraders-04",
+      "field": "translation_ja",
+      "old": "世界中で一ペニーも持っていない。",
+      "new": "どこを探しても一ペニーも持ち合わせていない。",
+      "reason_ja": "in the worldは資産が皆無であることの強調、「世界中で」では範囲の直訳。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-p034",
+      "field": "translation_ja",
+      "old": "その場面はどちらの男についても、少しもありそうにないということはない。",
+      "new": "その場面での振る舞いは、どちらの男にとっても不自然ではない。",
+      "reason_ja": "not at all improbable for eitherの二重否定の解消。ベイカーが先の例よりnaturalと比較。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-king-john-r12-c1",
+      "field": "translation_ja",
+      "old": "よい夕べですから、いかしてはいただけませんか。",
+      "new": "よい夕べです、少し外をお歩きになりませんか。",
+      "reason_ja": "take the benefite of the faire eveningは夕べの散策、直後アーサーがwalkingと応答。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-king-john-r14-c1",
+      "field": "translation_ja",
+      "old": "目を楽しませるものまで失いたくない。",
+      "new": "目で楽しむことまで失いたくはない。",
+      "reason_ja": "pleasure of the eyeは視覚の楽しみ、これから判明する視力喪失のアイロニーに照応。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-king-john-r20-c2",
+      "field": "translation_ja",
+      "old": "よく書けていませんか。",
+      "new": "きれいな字でしょう？",
+      "reason_ja": "fair writは字が整ってはっきり読めるという意味。応答のfair vs foulを「きれいな字」「むごいこと」で受ける。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-king-john-r23-c2",
+      "field": "translation_ja",
+      "old": "あんまりよく書けているよ、ヒューバート。することはひどいのに。",
+      "new": "字がきれいすぎるくらいだよ、ヒューバート。しろということはあんなにむごいのに。",
+      "reason_ja": "直前のfair writとfoul effectの対照。動作部分は変更しない。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c07-euripides-electra-02",
+      "field": "translation_ja",
+      "old": "ああ友よ、わたしの友よ。神が友になってくれるとしたら、",
+      "new": "ああ友よ、わたしの友よ。神にもそうあってほしい、そんな友よ。",
+      "reason_ja": "as God might be my friendは友のあり方を神にたとえる挿入で、only以下の条件節ではない。",
+      "codepoint_span_rebase": true
+    }
+  ]
+}

@@ -1,0 +1,953 @@
+schema_version: "2.0"
+work_id: "fuchs-revolution-of-the-theatre"
+metadata:
+  title_ja: "演劇の革命"
+  subtitle_ja: "ミュンヘン芸術劇場の成果"
+  title_original: "Die Revolution des Theaters"
+  original_languages: ["de"]
+  target_language: "ja"
+  contributors:
+    - id: "georg-fuchs"
+      name_ja: "ゲオルク・フックス"
+      name_original: "Georg Fuchs"
+      roles: ["author"]
+      url: "https://www.deutsche-biographie.de/gnd118693980.html"
+  translation_rights:
+    status: "licensed"
+    license_id: "CC0-1.0"
+    license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.ja"
+  genres: ["演劇", "演出論"]
+sources:
+  - id: "uoft-1909"
+    role: "primary"
+    title: "Die Revolution des Theaters: Ergebnisse aus dem Münchener Künstler-Theater"
+    languages: ["de", "fr"]
+    url: "https://archive.org/details/dierevolutiondes00fuchuoft"
+    edition: "München und Leipzig: Georg Müller, 1909. 初版。"
+    contributor_ids: ["georg-fuchs"]
+    work_rights:
+      status: "public_domain"
+      evidence_url: "https://www.deutsche-biographie.de/gnd118693980.html#ndbcontent"
+      jurisdiction: "日本、ドイツ、米国"
+      note_ja: "1909年刊のフックス（1949年没）による原文について。付録中の第三者の新聞評や図版は別に帰属・権利関係を確認する。"
+    transcription_rights:
+      status: "unknown"
+      attribution: "Robarts Library, University of Toronto / Internet Archive. dierevolutiondes00fuchuoft"
+      evidence_url: "https://archive.org/metadata/dierevolutiondes00fuchuoft"
+      note_ja: "底本のデジタル画像の個別ライセンス表示は確認できていない。原文は機械OCRを補助として原版画像の字形・段落・強調を直接確認して転記し、電子版の独自の本文・画像は収録していない。"
+    description_ja: "トロント大学ロバーツ図書館所蔵本。標題紙目次など原刊頁のない箇所は紙面画像URLで特定。組版上の改行、行末のハイフンと改頁による段落の分断は解消し、原著の旧綴り・字間を広げた強調は保持した。"
+scope:
+  included:
+    - source_id: "uoft-1909"
+      description_ja: "略標題紙、標題紙、目次、著者序文（原刊VII〜XII頁）全文、直後の図版の題字、第1章冒頭（原刊1〜8頁途中、観客が集う劇場の描写まで）を初稿として収録。"
+      section_ids:
+        - "half-title"
+        - "title-page"
+        - "contents"
+        - "preface"
+        - "frontispiece"
+        - "chapter-01"
+  excluded:
+    - source_id: "uoft-1909"
+      description_ja: "所蔵印、所蔵後の書き込み、白紙、出版社の装飾ロゴ、目次の組版上のリーダーを翻訳対象外とする。原著本文・原注・付録は対象。"
+  known_gaps:
+    - source_id: "uoft-1909"
+      description_ja: "第1章の原刊8頁途中（Es geschieht etwas. Nun, was denn?）から全9章と付録の末尾まで未訳。次の本文の固定IDは chapter-01-p005。第三者の寄稿・引用と図版は帰属・権利を別に調査する。"
+    - source_id: "uoft-1909"
+      description_ja: "序文直後のゲーテ劇場の写真は題字のみ収録。写真の帰属・再利用条件は未確認のため画像は同梱していない。"
+      figure_ids:
+        - "figure-lauchstaedt"
+sections:
+  - id: "half-title"
+    parent_id: null
+    kind: "editorial_group"
+    origin: "editorial"
+    label_ja: "略標題紙"
+    heading_segment_ids: ["half-title"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$5/full/850,/0/default.jpg"
+  - id: "title-page"
+    parent_id: null
+    kind: "editorial_group"
+    origin: "editorial"
+    label_ja: "標題紙"
+    heading_segment_ids: ["title-heading"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$7/full/1100,/0/default.jpg"
+  - id: "contents"
+    parent_id: null
+    kind: "section"
+    origin: "source"
+    heading_segment_ids: ["contents-heading"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$9/full/850,/0/default.jpg"
+  - id: "preface"
+    parent_id: null
+    kind: "section"
+    origin: "source"
+    heading_segment_ids: ["preface-heading"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$11/full/850,/0/default.jpg"
+        printed_page: "VII"
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$16/full/850,/0/default.jpg"
+        printed_page: "XII"
+  - id: "frontispiece"
+    parent_id: null
+    kind: "editorial_group"
+    origin: "editorial"
+    label_ja: "序文後の口絵"
+    heading_segment_ids: []
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$17/full/850,/0/default.jpg"
+  - id: "chapter-01"
+    parent_id: null
+    kind: "chapter"
+    origin: "source"
+    heading_segment_ids:
+      - "chapter-01-heading"
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://archive.org/details/dierevolutiondes00fuchuoft/page/n19/mode/1up"
+        printed_page: "1"
+        printed_page_end: "8"
+segments:
+  - id: "half-title"
+    section_id: "half-title"
+    kind: "heading"
+    origin: "source"
+    source_text: |-
+      GEORG FUCHS
+      DIE REVOLUTION
+      DES THEATERS
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$5/full/850,/0/default.jpg"
+    translation_ja: |-
+      ゲオルク・フックス
+      演劇の革命
+    translation_status: "draft"
+  - id: "title-heading"
+    section_id: "title-page"
+    kind: "heading"
+    origin: "source"
+    source_text: |-
+      DIE REVOLUTION
+      DES THEATERS
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$7/full/1100,/0/default.jpg"
+    translation_ja: |-
+      演劇の革命
+    translation_status: "draft"
+  - id: "title-subtitle"
+    section_id: "title-page"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      ERGEBNISSE AUS DEM
+      MÜNCHENER KÜNSTLER-THEATER
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$7/full/1100,/0/default.jpg"
+    translation_ja: |-
+      ミュンヘン芸術劇場の成果
+    translation_status: "draft"
+  - id: "title-author"
+    section_id: "title-page"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      VON
+      GEORG FUCHS
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$7/full/1100,/0/default.jpg"
+    translation_ja: |-
+      ゲオルク・フックス著
+    translation_status: "draft"
+  - id: "title-motto"
+    section_id: "title-page"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      „RHETHÉÂTRALISER LE THÉÂTRE!“
+    source_languages: ["fr"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$7/full/1100,/0/default.jpg"
+    translation_ja: |-
+      「演劇を、もう一度演劇に！」
+    translation_status: "draft"
+  - id: "title-plates"
+    section_id: "title-page"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      MIT 17 BILDBEILAGEN
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$7/full/1100,/0/default.jpg"
+    translation_ja: |-
+      図版17点入り
+    translation_status: "draft"
+  - id: "title-imprint"
+    section_id: "title-page"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      MÜNCHEN UND LEIPZIG
+      BEI GEORG MÜLLER
+      1909
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$7/full/1100,/0/default.jpg"
+    translation_ja: |-
+      ミュンヘン・ライプツィヒ
+      ゲオルク・ミュラー書店刊
+      1909年
+    translation_status: "draft"
+  - id: "contents-heading"
+    section_id: "contents"
+    kind: "heading"
+    origin: "source"
+    source_text: |-
+      Inhalt
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$9/full/850,/0/default.jpg"
+    translation_ja: |-
+      目次
+    translation_status: "draft"
+  - id: "contents-column"
+    section_id: "contents"
+    kind: "list_item"
+    origin: "source"
+    source_text: |-
+      Seite
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$9/full/850,/0/default.jpg"
+    translation_ja: |-
+      頁
+    translation_status: "draft"
+  - id: "contents-entry-01"
+    section_id: "contents"
+    kind: "list_item"
+    origin: "source"
+    source_text: |-
+      Vorwort VII
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$9/full/850,/0/default.jpg"
+    translation_ja: |-
+      序文　VII
+    translation_status: "draft"
+  - id: "contents-entry-02"
+    section_id: "contents"
+    kind: "list_item"
+    origin: "source"
+    source_text: |-
+      I. Das Theater als Kulturproblem 1
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$9/full/850,/0/default.jpg"
+    translation_ja: |-
+      第1章　文化の問題としての演劇　1
+    translation_status: "draft"
+  - id: "contents-entry-03"
+    section_id: "contents"
+    kind: "list_item"
+    origin: "source"
+    source_text: |-
+      II. Vom Zweck und Stil der Schaubühne 54
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$9/full/850,/0/default.jpg"
+    translation_ja: |-
+      第2章　舞台の目的と様式　54
+    translation_status: "draft"
+  - id: "contents-entry-04"
+    section_id: "contents"
+    kind: "list_item"
+    origin: "source"
+    source_text: |-
+      III. Die Schauspieler 67
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$9/full/850,/0/default.jpg"
+    translation_ja: |-
+      第3章　俳優　67
+    translation_status: "draft"
+  - id: "contents-entry-05"
+    section_id: "contents"
+    kind: "list_item"
+    origin: "source"
+    source_text: |-
+      IV. Bühne und Haus 94
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$9/full/850,/0/default.jpg"
+    translation_ja: |-
+      第4章　舞台と劇場　94
+    translation_status: "draft"
+  - id: "contents-entry-06"
+    section_id: "contents"
+    kind: "list_item"
+    origin: "source"
+    source_text: |-
+      V. Drama 133
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$9/full/850,/0/default.jpg"
+    translation_ja: |-
+      第5章　戯曲　133
+    translation_status: "draft"
+  - id: "contents-entry-07"
+    section_id: "contents"
+    kind: "list_item"
+    origin: "source"
+    source_text: |-
+      VI. Oper 166
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$9/full/850,/0/default.jpg"
+    translation_ja: |-
+      第6章　オペラ　166
+    translation_status: "draft"
+  - id: "contents-entry-08"
+    section_id: "contents"
+    kind: "list_item"
+    origin: "source"
+    source_text: |-
+      VII. Variété 179
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$9/full/850,/0/default.jpg"
+    translation_ja: |-
+      第7章　ヴァリエテ　179
+    translation_status: "draft"
+  - id: "contents-entry-09"
+    section_id: "contents"
+    kind: "list_item"
+    origin: "source"
+    source_text: |-
+      VIII. Aus der Vorgeschichte des Künstlertheaters 190
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$9/full/850,/0/default.jpg"
+    translation_ja: |-
+      第8章　芸術劇場ができるまで　190
+    translation_status: "draft"
+  - id: "contents-entry-10"
+    section_id: "contents"
+    kind: "list_item"
+    origin: "source"
+    source_text: |-
+      IX. Neue Bühnenkunst und Theatergeschäft 215
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$9/full/850,/0/default.jpg"
+    translation_ja: |-
+      第9章　新しい舞台芸術と劇場経営　215
+    translation_status: "draft"
+  - id: "contents-entry-11"
+    section_id: "contents"
+    kind: "list_item"
+    origin: "source"
+    source_text: |-
+      Anhang: Die prinzipiellen Ergebnisse des Künstlertheaters im Spiegel der Kritik 228
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$9/full/850,/0/default.jpg"
+    translation_ja: |-
+      付録　批評に見る芸術劇場の原則的な成果　228
+    translation_status: "draft"
+  - id: "preface-heading"
+    section_id: "preface"
+    kind: "heading"
+    origin: "source"
+    source_text: |-
+      Vorwort
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$11/full/850,/0/default.jpg"
+        printed_page: "VII"
+    translation_ja: |-
+      序文
+    translation_status: "draft"
+  - id: "preface-p001"
+    section_id: "preface"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      Das Münchener Künstlertheater ist hervorgegangen aus dem Geiste der deutschen Formgewalt, der in Münchens künstlerischer Kultur sich zu seiner höchsten, kraftvollsten Spannung verdichtet hat. Denn daß ich der Urheber des Künstlertheaters werden konnte, das war nur möglich durch meine Stellung innerhalb der künstlerischen Gesamtkultur Münchens, in der ich lebe und webe mit allen Fasern meiner Seele, innerhalb deren ich meine ganze geistige und künstlerische Entwicklung zurückgelegt habe und der ich es danke, daß meine vor nun einem Jahrzehnt begonnenen Vorarbeiten zu Ergebnissen heranreifen konnten, welche geeignet waren dem bildnerischen Wirken Münchener Meister auf der Schaubühne als Grundlage zu dienen und ihm den Erfolg sichern zu helfen.
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$11/full/850,/0/default.jpg"
+        printed_page: "VII"
+    translation_ja: |-
+      ミュンヘン芸術劇場は、形を生み出すドイツの力、その精神がミュンヘンの芸術文化の中で凝縮し、最も強く張りつめたところから生まれた。私が芸術劇場の創設者となれたのも、ミュンヘンの芸術文化全体の中に自分の居場所を得ていたからにほかならない。心のすみずみまでこの文化に浸って生き、精神と芸術の両面で成長を遂げたのも、その中でのことだった。十年前に始めた下準備が実を結び、ミュンヘンの名匠たちが舞台上に形を与える仕事の土台となって、その成功を支えられたのも、ひとえにこの文化のおかげである。
+    translation_status: "draft"
+  - id: "preface-p002"
+    section_id: "preface"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      Der Sieg des Künstlertheaters, der ernste Vorsatz so vieler hervorragender Bühnenmänner, das Errungene praktisch zu nützen, die warme Teilnahme, welche das gebildete Publikum diesen Absichten entgegenbringt, haben eine neue Ausgabe meiner kleinen Schrift „Die Schaubühne der Zukunft“ notwendig gemacht. Da nun aber der seitherige Verlag die von dem Intendanten Dr. Hagemann geleitete Monographien-Sammlung „Das Theater“ nicht fortzusetzen gedenkt, so mußte die Neuausgabe meiner Schrift außerhalb des Rahmens dieser Serie erfolgen. Wie ich dem Intendanten Dr. Hagemann zu aufrichtigem Danke verbunden bleibe dafür, daß er mir einst gestattet hat, meine damals höchst ketzerisch erscheinenden Ideen in seiner Monographien-Sammlung vorzulegen, so bin ich nun auch dem Verlag von Georg Müller in München zu Dank verpflichtet, für die neue Heimstätte, die er meinem Buche bereitet hat. Es wird dadurch nicht allein mit meinen dramatischen Werken und mit meinen übrigen kunstkritischen Schriften, sondern auch mit den offiziellen Publikationen des Münchener Künstlertheaters in einem Verlage vereinigt.
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$11/full/850,/0/default.jpg"
+        printed_page: "VII"
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$12/full/850,/0/default.jpg"
+        printed_page: "VIII"
+    translation_ja: |-
+      芸術劇場が成功を収め、舞台の第一線に立つ多くの人が、そこで成し遂げられたことを実地に役立てようと真剣に考えている。教養ある観客も、その試みに温かい関心を寄せている。こうして、私の小著『未来の舞台』の新版が必要になった。ところが、これまでの出版社は、劇場総監督ハーゲマン博士の主宰する叢書『演劇』を続けるつもりがないため、新版はこの叢書の外で出さざるを得なかった。当時はいかにも異端と見えた考えを叢書の中で述べさせてくれたハーゲマン博士への感謝は今も変わらない。そして、この本に新たな住まいを用意してくれたミュンヘンのゲオルク・ミュラー書店にも、感謝を申し上げたい。おかげで、私の戯曲や他の芸術批評だけでなく、ミュンヘン芸術劇場の公式刊行物とも同じ出版社から出ることになった。
+    translation_status: "draft"
+  - id: "preface-p003"
+    section_id: "preface"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      Ein unveränderter Abdruck des älteren Buches verbot sich von selbst. Die Erfahrungen, welche bei der Organisation wie beim Betriebe des Künstlertheaters sich ergaben, machten eine Umarbeitung nötig; freilich mehr Ergänzungen und Vertiefungen als eigentliche Aenderungen. Denn im Prinzip sind die in der „Schaubühne der Zukunft“ zuerst entwickelten Vorschläge durch das Künstlertheater lediglich bestätigt und bewährt worden; namentlich was den Bau des Hauses und der Bühne nebst der stilistischen Behandlung des Szenischen anlangt. Dies ergibt sich unmittelbar aus dem Vergleich der Planskizzen, welche Professor Max Littmann für das ältere Buch zu zeichnen die große Güte hatte, und die nun im vorliegenden neuen Buche den Abbildungen gegenüber gestellt sind, welche Littmann nach dem von ihm erbauten Künstlertheater anfertigen ließ und in einer von ihm herausgegebenen Denkschrift erläutert hat. Littmanns Denkschrift enthob mich auch der Pflicht, hier nochmals auf die Baugestaltung und die technischen Lösungen näher einzugehen.
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$12/full/850,/0/default.jpg"
+        printed_page: "VIII"
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$13/full/850,/0/default.jpg"
+        printed_page: "IX"
+    translation_ja: |-
+      旧著をそのまま刷り直すという選択肢は、初めからなかった。芸術劇場を立ち上げ、運営する中で得た経験を踏まえ、書き直す必要があった。といっても、実質的な変更より、補足し掘り下げたところのほうが多い。劇場の建物や舞台の設計、そして舞台表現の様式面での扱いをはじめ、『未来の舞台』で初めて展開した提案は、原則としてどれも芸術劇場で裏づけられ、実際に役立つと証明されたからだ。それは、マックス・リットマン教授が旧著のために好意で描いてくれた計画の素描を見比べればすぐにわかる。本書ではその素描に対して、リットマンが自ら建てた芸術劇場をもとに作らせ、自身の編んだ記録冊子で解説した図版を並べた。その冊子があるので、建築の設計や技術上の解決策について、ここであらためて細かく述べる必要はなくなった。
+    translation_status: "draft"
+    annotations:
+      - side: "source"
+        kind: "emphasis"
+        span: {start: 395, end: 404, exact: "bestätigt"}
+      - side: "translation"
+        kind: "emphasis"
+        span: {start: 161, end: 166, exact: "裏づけられ"}
+      - side: "source"
+        kind: "emphasis"
+        span: {start: 613, end: 625, exact: "Max Littmann"}
+      - side: "translation"
+        kind: "emphasis"
+        span: {start: 187, end: 197, exact: "マックス・リットマン"}
+  - id: "preface-p004"
+    section_id: "preface"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      Wo ich mich genötigt sah, auf Grund der praktischen Erfahrungen meine früher vorgetragenen Ansichten zu revidieren, da ist dies rückhaltlos geschehen. Freilich handelt es sich dabei immer nur um nicht-wesentliche Dinge. So habe ich z. B. meinen Vorschlag zurückgezogen, im festlichen Schauspielhause auch das Tageslicht zur Bühnenbeleuchtung gelegentlich mit heranzuziehen. Die Entwicklung der Elektrotechnik hat diesen Gedanken überholt, indem sie die Lichtquellen nicht nur quantitativ, sondern auch qualitativ — nämlich durch das mit Grün ergänzte Fünf-Farben-System — derart ergiebig ausgestattet hat, daß das Tageslicht entbehrt werden kann.
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$13/full/850,/0/default.jpg"
+        printed_page: "IX"
+    translation_ja: |-
+      実地の経験から、以前に述べた意見を改める必要があると判断したところは、ためらわずに改めた。もっとも、どれも本質にかかわることではない。たとえば、祝祭のための劇場では、ときに自然光も舞台照明に利用してはどうかという提案を取り下げた。電気技術の進歩がこの考えを追い越したからである。光源は光量の面だけでなく、質の面でも、緑を加えた五色方式によって使い道が広がり、もはや自然光に頼らなくてもよくなった。
+    translation_status: "draft"
+    annotations:
+      - side: "source"
+        kind: "emphasis"
+        span: {start: 195, end: 200, exact: "nicht"}
+      - side: "translation"
+        kind: "emphasis"
+        span: {start: 60, end: 66, exact: "ことではない"}
+  - id: "preface-p005"
+    section_id: "preface"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      Nichts lag mir ferner, als eine kritische, womöglich gar historisch-kritische Zusammenfassung geben zu wollen. Dazu ist die Zeit noch lange nicht gekommen. Denn wenn es im Künstlertheater auch gelang, eine Reihe abschließender Lösungen zu zeigen, so wissen wir, die Nächstbeteiligten, doch am besten, wie unendlich große und schwierige Aufgaben noch der Bewältigung harren. Ich mußte mich demnach unter Wahrung des durchaus prinzipiellen Charakters meines Buches, darauf beschränken, die Aufzeichnungen, welche ich mir während der Künstlertheater-Kampagne gemacht habe, sowie einige bereits in Zeitschriften veröffentlichte Studien im Anschluß an die vorhandene Kapitel-Einteilung nachzutragen. Man wolle also von mir nicht einmal den Versuch zu einem neuen System der dramatischen und Bühnen-Aesthetik erwarten, sondern nur die Offenlegung prinzipieller Probleme, namentlich der Lage des Theaters innerhalb der neueren Kultur.
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$13/full/850,/0/default.jpg"
+        printed_page: "IX"
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$14/full/1100,/0/default.jpg"
+        printed_page: "X"
+    translation_ja: |-
+      批評としての総括、まして歴史を踏まえた批評的な総括をしようという考えは、私にはまったくなかった。その時期はまだ遠い。芸術劇場では、いくつもの問題で決着をつけるような解決策を示せたとはいえ、なおどれほど大きく難しい課題が残っているかは、直接そこに携わった私たちがいちばんよく知っている。だから本書を原則に徹した書物のままにして、芸術劇場の活動中に書きとめておいたことと、すでに雑誌に発表した論考をいくつか、もとの章立てに沿って補うにとどめた。したがって、戯曲と舞台の美学を新たに体系づける試みさえ、ここに期待しないでいただきたい。私がするのは根本の問題、とりわけ近代の文化の中で演劇が置かれた位置を明るみに出すことだけだ。
+    translation_status: "draft"
+    annotations:
+      - side: "source"
+        kind: "emphasis"
+        span: {start: 424, end: 437, exact: "prinzipiellen"}
+      - side: "translation"
+        kind: "emphasis"
+        span: {start: 148, end: 154, exact: "原則に徹した"}
+      - side: "source"
+        kind: "emphasis"
+        span: {start: 841, end: 854, exact: "prinzipieller"}
+      - side: "translation"
+        kind: "emphasis"
+        span: {start: 270, end: 272, exact: "根本"}
+  - id: "preface-p006"
+    section_id: "preface"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      Die illustrative Wiedergabe von „Szenenbildern“ des Künstlertheaters war schon durch den ganz auf’s Grundsätzliche gerichteten Inhalt der Schrift ausgeschlossen. Sie würde auch lediglich falsche Eindrücke und noch falschere Schlußfolgerungen hervorgerufen haben. Die photographischen Versuche, welche im Künstlertheater unter Anwendung der fortgeschrittensten Hilfsmittel angestellt wurden, ergaben durchweg ein völlig unzureichendes Resultat. Das Drama ist unaufhaltsame Bewegung; die photographische Platte aber hält nur Ruhe-Momente fest, widerstrebt also ihrem Wesen nach dem dramatischen Grundgesetz. — Desgleichen wäre es unrichtig gewesen, hier die bildmäßigen Skizzen zu reproduzieren, welche die Künstler für die einzelnen Szenen entworfen haben. Diese sind und bleiben eben „Bilder“. Das Künstlertheater brachte aber keine „lebenden Bilder“, sondern dramatische Szenenfolgen, bei denen die Skizze in ganz anderer Weise verwertet wurde, als bei dem „Stellen“ von lebenden Bildern gebräuchlich. Die dramatisch-organische Transformation der bildlich notierten Ideen läßt sich nun einmal schlechterdings nicht illustrativ veranschaulichen. Und wenn man es dennoch täte in der wohlmeinenden Absicht, den Praktikern der Bühne eine Art von Rezeptenbuch in die Hand zu drücken, so würde man damit nur irreführend wirken.
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$14/full/1100,/0/default.jpg"
+        printed_page: "X"
+    translation_ja: |-
+      芸術劇場で上演された舞台の「場面図」を載せることは、根本の原則に的を絞った本書の性格からして、そもそもできなかった。載せたところで誤った印象を与え、いっそう誤った結論を招くばかりだったろう。芸術劇場では当時最も進んだ手段で写真撮影を試みたが、どの結果もまったく不十分だった。戯曲は止まることのない運動である。ところが写真乾板は動きの止まった瞬間だけをとらえる。だから、その本性からして戯曲の根本法則と相いれない。同じように、美術家が各場面のために描いた絵の素描をここで複製するのも、正しくはなかっただろう。そうした素描はどこまでも「絵」なのだ。芸術劇場で実現したのは「活人画」ではなく、一連のドラマの場面だった。人を絵のように静止させて配置する活人画とは、素描の使い方がまったく違う。絵で描きとめた着想が、舞台で有機的なドラマに変わっていく過程を、挿絵で示すことはどうしてもできない。舞台の実務家に手引きのようなものを与えようという善意から、無理にそうしても、かえって人を誤らせるだけだ。
+    translation_status: "draft"
+    annotations:
+      - side: "source"
+        kind: "emphasis"
+        span: {start: 187, end: 194, exact: "falsche"}
+      - side: "translation"
+        kind: "emphasis"
+        span: {start: 65, end: 68, exact: "誤った"}
+      - side: "source"
+        kind: "emphasis"
+        span: {start: 472, end: 480, exact: "Bewegung"}
+      - side: "translation"
+        kind: "emphasis"
+        span: {start: 148, end: 150, exact: "運動"}
+      - side: "source"
+        kind: "emphasis"
+        span: {start: 1003, end: 1043, exact: "Die dramatisch-organische Transformation"}
+      - side: "translation"
+        kind: "emphasis"
+        span: {start: 356, end: 372, exact: "有機的なドラマに変わっていく過程"}
+  - id: "preface-p007"
+    section_id: "preface"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      Mitteilungen über Entstehung und Tätigkeit des Künstlertheaters, von denen ich annehmen durfte, daß sie für weitere Kreise nicht ganz ohne Interesse sind, wurden in einem Anhange zusammengefaßt, ebenso Auszüge aus den stimmführenden Zeitungen des In- und Auslandes, da der Niederschlag in der Presse immerhin als Maßstab für die Tragweite der erzielten Wirkungen gelten darf. Der Wahrheit getreu darf nicht verschwiegen werden, daß sich die Vertreter der eigentlichen „Literatur“ in Deutschland, namentlich auch manche Bühnenschriftsteller, dem Künstlertheater und seinen kulturellen Absichten mit schroffer Feindseligkeit entgegengestellt haben. Die Gründe hierfür werden auch, wo es aus sachlichen Ursachen erforderlich ist, in dem vorliegenden Buche beleuchtet. Doch geschieht dies keineswegs um Feindschaft mit Feindschaft zu lohnen oder gar persönlicher Gehässigkeit einen höheren Wert zuzuerkennen, als sie hat. Nein, ich hoffe im Gegenteil, daß eine offene Aussprache die über die Schranken eines nun einmal unhaltbar gewordenen ästhetischen Zünftlertums hinaus schauenden literarischen Männer Deutschlands veranlaßt, ihre unproduktive Haltung aufzugeben.
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$14/full/1100,/0/default.jpg"
+        printed_page: "X"
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$15/full/850,/0/default.jpg"
+        printed_page: "XI"
+    translation_ja: |-
+      芸術劇場の成り立ちと活動に関する記録は、もっと広い人々にもいくらか関心を持ってもらえるだろうと思い、付録にまとめた。内外の主要新聞からの抜粋も付けた。新聞にどのように取り上げられたかは、芸術劇場の及ぼした影響の大きさを測る一つの手がかりになるからだ。事実に忠実であるなら、ドイツでいわゆる「文学」を代表する人々、とりわけ一部の劇作家が、芸術劇場とその文化的な目標に鋭い敵意を向けたことも、伏せるわけにはいかない。本書でも、論点を理解するために必要なところでは、その理由を取り上げる。とはいえ、敵意に敵意で報いるためでも、まして個人的な悪感情に実際以上の価値を認めるためでもない。むしろ私は、率直に話し合えば、もはや成り立たなくなった美学の仲間内の囲いを越えて考えるドイツの文学者たちが、実りのない態度を改めてくれると望んでいる。
+    translation_status: "draft"
+  - id: "preface-p008"
+    section_id: "preface"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      Es kann trotzdem nicht ausbleiben, daß meine Ausführungen, obzwar sie im „Künstlertheater“ praktisch, künstlerisch und geschäftlich hinreichend erprobt wurden, auf das heftigste angegriffen werden; denn ich weiß selbst zu wohl, daß Annahme oder Ablehnung der Stellung, die ich dem Theater zuweise, nicht zuerst eine ästhetische, sondern eher eine Frage der Weltanschauung ist. Zudem handelt es sich bei radikalen Geschmackswandlungen auch jedesmal um die Entwertung vorhandener, noch nicht völlig „abgeschriebener“ Anlagen, Produktionsmittel und Materialien, worunter sich beispielsweise ganze Kategorien von dramatischer Literatur befinden könnten. Es wäre unbillig, denen, die hierdurch sich bedroht fühlen, eine rücksichtslose Gegenwehr zu verargen.
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$15/full/850,/0/default.jpg"
+        printed_page: "XI"
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$16/full/850,/0/default.jpg"
+        printed_page: "XII"
+    translation_ja: |-
+      それでも私の論は、激しく攻撃されずにはすまないだろう。「芸術劇場」で実務、芸術、経営のどの面からも、すでに十分試されているとはいえ、私が演劇に与える位置を受け入れるか退けるかは、第一に美学の問題というより、むしろ世界観の問題だと、私自身がよく知っているからだ。しかも好みが根本から変わるたびに、まだ完全に「償却」されていない施設や制作手段、素材の価値まで失われる。劇文学の一分野が丸ごと、そうした素材に数えられることさえありうる。これによって自分の立場が脅かされると感じた人が、なりふり構わず抵抗しても、それを責めるのは公正ではない。
+    translation_status: "draft"
+    annotations:
+      - side: "source"
+        kind: "emphasis"
+        span: {start: 357, end: 371, exact: "Weltanschauung"}
+      - side: "translation"
+        kind: "emphasis"
+        span: {start: 106, end: 109, exact: "世界観"}
+  - id: "preface-p009"
+    section_id: "preface"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      Wer in dieser Hinsicht „engagiert“ ist, dem ist es vielleicht nicht unwichtig aus der entsprechenden Geschmackswandlung im sog. „Kunstgewerbe“ zu entnehmen, daß diejenigen Unternehmer geschäftlich am besten abschnitten, die — wenn sie gleich öffentlich wohl mitprotestierten gegen den „Umsturz“ — im Stillen sich die Verbindung mit den entscheidenden Kräften der „neuen Richtung“ sicherten und damit einen auf Jahrzehnte kaum einzuholenden Vorsprung vor allen Konkurrenten, welche es beim Wehegeschrei über den Verfall des schlechten Geschmackes allein hatten bewenden lassen.
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$16/full/850,/0/default.jpg"
+        printed_page: "XII"
+    translation_ja: |-
+      この点で「利害関係のある」人には、いわゆる「工芸」で起きた同様の好みの変化が、参考になるかもしれない。商売で最もうまくいったのは、公の場で「転覆」への抗議に加わることはあっても、ひそかに「新しい潮流」を担う決定的な人々との関係を確保した経営者たちだった。悪趣味がすたれていくと嘆くだけで終わった競争相手に対し、彼らは何十年かかっても追いつけないほどの先行を得た。
+    translation_status: "draft"
+    annotations:
+      - side: "source"
+        kind: "emphasis"
+        span: {start: 336, end: 350, exact: "entscheidenden"}
+      - side: "translation"
+        kind: "emphasis"
+        span: {start: 103, end: 107, exact: "決定的な"}
+  - id: "preface-p010"
+    section_id: "preface"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      Auf die allgemeine kulturelle Wandlung und die sich daraus für Theater, Drama, Schauspielkunst notwendig ergebenden Forderungen war in den nachstehenden Ausführungen vornehmlich einzugehen. — Ich möchte beweisen, daß unsere allgemeine kulturelle Erneuerung nun zuletzt auch die theatralische Kunst zur Revolution treiben muß, zu jener großen Revolution, die alle anderen Künste schon siegreich durchgekämpft, indem sie sich befreiten vom Joche der Literatur und von allen äußeren Pflichten, welche nicht in ihrer besonderen rein-künstlerischen Gesetzmäßigkeit begründet sind.“ — „Rethéâtraliser le théâtre“: unter diesem Wahlspruche stelle ich meine Aufzeichnungen zur Diskussion.
+    source_languages: ["de", "fr"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$16/full/850,/0/default.jpg"
+        printed_page: "XII"
+    translation_ja: |-
+      以下で主に論じるのは、文化全体の変化と、それによって劇場、戯曲、演技のそれぞれがどうしても応えなければならない要求である。私が示したいのは、私たちの文化全体の刷新が、いよいよ演劇芸術をも革命へと押し進めざるをえないということだ。他のあらゆる芸術は、すでにこの大きな革命を闘い抜き、勝ち取った。文学のくびきから、そしてそれぞれの芸術それ自体の法則に根ざしていない、外からのあらゆる義務から、みずからを解放したのである。「演劇を、もう一度演劇に」。この標語のもとに、ここに記したことを議論に付したい。
+    translation_status: "draft"
+    annotations:
+      - side: "source"
+        kind: "emphasis"
+        span: {start: 278, end: 297, exact: "theatralische Kunst"}
+      - side: "translation"
+        kind: "emphasis"
+        span: {start: 87, end: 91, exact: "演劇芸術"}
+      - side: "source"
+        kind: "emphasis"
+        span: {start: 302, end: 312, exact: "Revolution"}
+      - side: "translation"
+        kind: "emphasis"
+        span: {start: 93, end: 95, exact: "革命"}
+      - side: "source"
+        kind: "emphasis"
+        span: {start: 329, end: 575, exact: "jener großen Revolution, die alle anderen Künste schon siegreich durchgekämpft, indem sie sich befreiten vom Joche der Literatur und von allen äußeren Pflichten, welche nicht in ihrer besonderen rein-künstlerischen Gesetzmäßigkeit begründet sind."}
+      - side: "translation"
+        kind: "emphasis"
+        span: {start: 114, end: 208, exact: "他のあらゆる芸術は、すでにこの大きな革命を闘い抜き、勝ち取った。文学のくびきから、そしてそれぞれの芸術それ自体の法則に根ざしていない、外からのあらゆる義務から、みずからを解放したのである。"}
+      - side: "source"
+        kind: "language"
+        language: "fr"
+        span: {start: 580, end: 605, exact: "Rethéâtraliser le théâtre"}
+  - id: "preface-date"
+    section_id: "preface"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      München, 15. Oktober 1908
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$16/full/850,/0/default.jpg"
+        printed_page: "XII"
+    translation_ja: |-
+      ミュンヘン、1908年10月15日
+    translation_status: "draft"
+  - id: "preface-signature"
+    section_id: "preface"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      Georg Fuchs
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$16/full/850,/0/default.jpg"
+        printed_page: "XII"
+    translation_ja: |-
+      ゲオルク・フックス
+    translation_status: "draft"
+  - id: "frontispiece-lauchstaedt-caption"
+    section_id: "frontispiece"
+    kind: "figure_text"
+    origin: "source"
+    source_text: |-
+      Goethe-Theater in Lauchstädt.
+      Eingang vom Kurparke.
+    source_languages: ["de"]
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$17/full/850,/0/default.jpg"
+    translation_ja: |-
+      ラウフシュテットのゲーテ劇場。
+      保養公園側からの入口。
+    translation_status: "draft"
+  - id: "chapter-01-heading"
+    section_id: "chapter-01"
+    kind: "heading"
+    origin: "source"
+    source_text: |-
+      I.
+      Das Theater als Kulturproblem
+    source_languages:
+      - "de"
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://archive.org/details/dierevolutiondes00fuchuoft/page/n19/mode/1up"
+        printed_page: "1"
+    translation_ja: |-
+      I. 文化の問題としての演劇
+    translation_status: "draft"
+  - id: "chapter-01-p001"
+    section_id: "chapter-01"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      Warum ein Theater? — Seien wir, unter uns, ganz offen: Wir gehen in das Theater, um uns gesellig zu erfreuen, zu erheben, oder uns doch wenigstens gesellig zu unterhalten, auch auf die Gefahr hin, daß die Mittel dieser Unterhaltung etwas vom Grausen der Geisterbeschwörungen, etwas von der Augenweide der Richtplätze und der Scheiterhaufen an sich hätten, die einst unseren Ahnen solch erlesenes Vergnügen bereiteten. Sei es wie es sei: Wir wollen uns gesellig erregen; wir sind unter allen Umständen empört, wenn wir uns gelangweilt haben, und es kann uns nur zu Verwünschungen reizen, wenn man uns dann vorhält, wie der Verfasser des Stücks doch sehr ernsthafte Fragen ernsthaftest erörtert habe, daß man angeregt worden sei, zum Heil der Menschheit mitempfindend mitzuwirken, daß man uns in Abgründe der Seele hinabgeleuchtet, die sich noch keinem jemals aufgetan, daß man uns „das Weib“ enthüllt, und was dergleichen „Probleme“ mehr sind! — Neulich ging ich des Abends an einem Theater vorbei: Einer meiner Freunde eilte hastig die monumentale Freitreppe herab. Es mochte zwischen dem zweiten und dritten Akt sein: wir alle laufen heute aus dem Theater vor dem letzten Akt; denn im Grunde haben wir immer schon vom ersten genug. Auch mein Freund war sehr ungehalten, denn er war ein Mann von Geschmack. Er rief: „Ich wollte mich vergnügen, ich gestehe es, und ich hoffte, ich würde es im Theater geistreicher tun können als im Zirkus, in mannigfaltigerer Gesellschaft als im Klub, mit mehr Empfindung als auf dem Ball und mit mehr Weisheit und Geschmack als überall da, wo alle fortgesetzt reden — und ich auch. Nun aber — mein Herr begreifen, würdigen, ehren Sie mein Entsetzen, meine Erbitterung, mein Unglück! — man hat mich gefoltert, und ich mußte die Miene vollkommenen Entzückens dazu aufsetzen, denn der Autor des Stücks war einer unserer berühmtesten Literaten. Man hat mich in eine gemeine Gesellschaft gebracht, man hat mich gezwungen, immerzu das würdelose Benehmen gefühlvoller Schwächlinge zu sehen und immerfort auf die nachlässige Redeweise schlecht erzogener Menschen zu lauschen; man hat mich überredet, Partei zu ergreifen für Krankes, Hinfälliges, Niederdrückendes, und ich fühlte mich selbst krank, hinfällig und niedergedrückt. Ich bebte vor Abscheu, allein ich zeigte das Antlitz eines liebevollen Freundes der Menschheit, eines nachdenklichen Arztes, eines fortschrittlichen Soziologen, kurz eines Mannes, der sehr wohl weiß, welches gegenwärtig die Literaturmode in der Hauptstadt sei. Aber gestehen Sie selbst: wenn ich mich an den Anblick der plebejischen Laster hätte gewöhnen wollen, wäre ich dann nicht besser in ein verrufenes Haus gegangen? Hätte ich in einer Fabrik, in einem Spital, in einem Gefängnis, in einem Irrenhause nicht viel mehr Gelegenheit gehabt, meine sozialen Instinkte und meine Beobachtungsgabe zu schärfen? Ich soll zerknirscht und wieder erbaut werden, ich soll erkennen, bereuen, büßen? Gut, gut! Aber dann gehe ich in die Kirche. — Ich soll die Schönheit des Alltags, die Tragik des Durchschnittsmenschen empfinden, ich soll die Größe des Alls bewundern, auch noch im Ganz-Gemeinen, Allzu-Alltäglichen, Ganz-Gewöhnlichen? Vortrefflich! Aber dann bleibe ich zu Hause. — Ich kann Ihnen nicht verschweigen — obzwar ich befürchten muß, daß Sie mich für einen den Fortschritten des Zeitalters abgeneigten Böotier halten: so oft ich mich entschließe, das Theater zu besuchen, möchte ich dort allem anderen eher begegnen als dem Gewöhnlichen. Ich will nicht, daß man mich schone; ich will nicht, daß man aus Gründen der bürgerlichen Schicklichkeit irgend etwas ausschließe von der Bühne: nein, ich will ergriffen werden, ich will es! Doch wenn mich das Edle und Schöne ergreifen soll, dann zeige man es mir in einer Vollkommenheit, und sei es eine ruchlose, eine teuflische Vollkommenheit; und wenn mich das Gemeine und Häßliche ergreifen soll, dann zeige man auch dies in einer rücksichtslosen Vollkommenheit des Häßlichen und des Gemeinen, denn dann ist es mir wieder göttlich. Jedoch ich finde nur allzu oft und fand es auch heute: die Stücke jener neueren Autoren, die uns seither angepriesen wurden, geben uns das Außerordentliche ebenso gewöhnlich wie das Gewöhnliche selbst. — Und dazu hatte ich mich gut gekleidet — ja, das hatte ich getan, weil ich glaubte, in einem schönen Ganzen nicht geschmacklos erscheinen zu dürfen — dazu waren alle diese reizenden Damen ringsum in gewählter Toilette erschienen, dazu ein vergoldetes Haus, flammend von ungezählten Lichtern, dazu ein Palast, prunkend von Marmor und Erz und geziert mit Mosaiken und Symbolen der Schönheit, der Kraft, des Stolzes und der Lust! Welche Ungereimtheit! Bin ich deshalb ein Mann von verfeinertem Geschmack und vertiefter Bildung, habe ich mich deshalb ernsten Strebens entfernt von der gewöhnlichen Menge, die an albernen Schwänken und banalen Effekten Gefallen findet, damit ich mir nun nichts anderes mehr erschauen soll als Ekel, Aerger und Langeweile? Nicht doch! Ich werde mich in Zukunft zu denen halten, welche das Theater meiden wie einen schlechten Ort.“
+    source_languages:
+      - "de"
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://archive.org/details/dierevolutiondes00fuchuoft/page/n19/mode/1up"
+        printed_page: "1"
+        printed_page_end: "4"
+    translation_ja: |-
+      なぜ劇場なのか。ここだけの話だが、率直に言おう。私たちは人と連れ立って楽しみ、気持ちを高め、せめて一緒に面白い時を過ごすために、劇場へ行く。その楽しみの手段に、ときには霊を呼び出す儀式の戦慄や、処刑場や火刑が見世物として人の目を喜ばせたところがいくらかあるとしてもだ。かつてそれは、私たちの先祖にこのうえない楽しみを与えた。ともかく、私たちは人とともに心を揺さぶられたい。退屈させられれば、何がどうあれ腹を立てる。そのうえ、戯曲の作者はひどく真剣な問題をこのうえなく真剣に論じたのだ、人類の幸福のために心を寄せ、力を貸すよう私たちは促されたのだ、かつて誰にも開かれたことのない心の深淵を底まで照らして見せたのだ、「女というもの」を明らかにしてみせたのだ、といった「問題」をいくつも持ち出して説教されたら、悪態をつきたくなるばかりである。先日、夕方にある劇場の前を通りかかった。友人の一人が、立派な正面の大階段を大急ぎで駆け下りてきた。第二幕と第三幕のあいだだったのだろう。いまの私たちはみな、最後の幕になる前に劇場を飛び出す。何しろいつも、第一幕でもうたくさんだからだ。友人もすっかり機嫌を損ねていた。物の趣味を心得た人だったからだ。彼はこう叫んだ。「楽しみたかったんです、白状するとね。劇場ならサーカスより気が利いていて、クラブより顔ぶれが多彩で、舞踏会よりも気持ちのこもった楽しみ方ができると思ったんです。誰もが、ええ、私も、しゃべりっぱなしでいるような場所に比べて、もう少し知恵も趣味もある楽しみ方ができると。しかし、いいですか、どうかこの私の恐怖、憤り、不幸を、理解し、わかって、まともに受け止めてください。拷問のような目に遭わされたのに、恍惚とした顔まで作らなくてはならなかった。戯曲を書いたのが、わが国きっての有名な文学者の一人だったからです。下品な連中の中に放り込まれ、多感で気の弱い連中のみっともない振る舞いを延々と見せられ、しつけの悪い人たちのぞんざいな話し方を延々と聞かせられた。病んだもの、弱り切ったもの、気が滅入るものに肩入れするよう説き伏せられ、私まで病み、弱り、気が滅入った。嫌悪で震えながら、私は人類を慈しむ友人の顔、思慮深い医師の顔、進歩的な社会学者の顔、つまり首都でいまどんな文学が流行っているかをよくわきまえた人物の顔をしていたんです。でも、あなたも認めるでしょう。下層の人間の悪徳を目にすることに慣れたいのなら、いかがわしい店に行ったほうがよかったんじゃありませんか。工場や病院、刑務所や精神病院に行けば、社会に対する勘や観察力を磨く機会は、もっとあったはずじゃありませんか。打ちひしがれ、立ち直り、悟り、悔い、罪を償えと言うのですか。けっこう、けっこう。それなら教会に行きますよ。日常の美しさや、ありふれた人間の悲劇を感じ取れ、まったく卑俗で、あまりに日常的で、ごく平凡なものにも、宇宙の偉大さを見て感嘆しろと言うんですか。すばらしい。それなら家にいますよ。これは言わずにはいられません。こんな時代の進歩もわからない無粋なボイオティア人だと思われそうですがね。せっかく劇場に行こうと決めたら、そこで出会いたいのは、平凡なもの以外のあらゆるものなんです。遠慮してもらいたいのではない。世間体のために何かを舞台から外してほしいわけでもない。いや、心をつかまれたいんです。本気でそう願っています。気高く美しいものに心をつかませるなら、完全な姿で見せてください。それが悪辣な、悪魔じみた完全さでも、かまわない。卑しく醜いものに心をつかませるなら、こちらも醜さと卑しさを容赦なく徹底させ、完全な姿で見せてください。そうすれば、今度はそれも私には神々しいんです。それなのに今夜も、あまりにしばしば見てきたものを見た。近頃私たちに勧められてきた新しい作家の戯曲は、並外れたものでさえ、平凡なものと変わらず平凡にしか見せてくれない。それなのに私は着飾ってきた。ええ、美しい眺めの一部になるのだから、無粋な姿ではいけないと思ってね。周りには魅力的なご婦人たちが選び抜いた装いで来ている。劇場は金色に輝き、無数の灯でまばゆい。大理石と金属がきらめく宮殿に、モザイクや、美、力、誇り、歓びの象徴が飾られている。なんというちぐはぐさでしょう。趣味を洗練させ、教養を深め、ばかげた笑劇やありきたりな仕掛けを喜ぶ大衆から、真面目な努力を重ねて離れてきたのは、いまや嫌悪と腹立ちと退屈しか見せてもらえないためだったのですか。とんでもない。今後は私も、ろくでもない場所を避けるように劇場を避ける人たちの仲間に入りますよ。」
+    translation_status: "draft"
+    attributions:
+      - voice: "quoted_person"
+        source_span:
+          start: 1316
+          end: 5092
+          exact: "„Ich wollte mich vergnügen, ich gestehe es, und ich hoffte, ich würde es im Theater geistreicher tun können als im Zirkus, in mannigfaltigerer Gesellschaft als im Klub, mit mehr Empfindung als auf dem Ball und mit mehr Weisheit und Geschmack als überall da, wo alle fortgesetzt reden — und ich auch. Nun aber — mein Herr begreifen, würdigen, ehren Sie mein Entsetzen, meine Erbitterung, mein Unglück! — man hat mich gefoltert, und ich mußte die Miene vollkommenen Entzückens dazu aufsetzen, denn der Autor des Stücks war einer unserer berühmtesten Literaten. Man hat mich in eine gemeine Gesellschaft gebracht, man hat mich gezwungen, immerzu das würdelose Benehmen gefühlvoller Schwächlinge zu sehen und immerfort auf die nachlässige Redeweise schlecht erzogener Menschen zu lauschen; man hat mich überredet, Partei zu ergreifen für Krankes, Hinfälliges, Niederdrückendes, und ich fühlte mich selbst krank, hinfällig und niedergedrückt. Ich bebte vor Abscheu, allein ich zeigte das Antlitz eines liebevollen Freundes der Menschheit, eines nachdenklichen Arztes, eines fortschrittlichen Soziologen, kurz eines Mannes, der sehr wohl weiß, welches gegenwärtig die Literaturmode in der Hauptstadt sei. Aber gestehen Sie selbst: wenn ich mich an den Anblick der plebejischen Laster hätte gewöhnen wollen, wäre ich dann nicht besser in ein verrufenes Haus gegangen? Hätte ich in einer Fabrik, in einem Spital, in einem Gefängnis, in einem Irrenhause nicht viel mehr Gelegenheit gehabt, meine sozialen Instinkte und meine Beobachtungsgabe zu schärfen? Ich soll zerknirscht und wieder erbaut werden, ich soll erkennen, bereuen, büßen? Gut, gut! Aber dann gehe ich in die Kirche. — Ich soll die Schönheit des Alltags, die Tragik des Durchschnittsmenschen empfinden, ich soll die Größe des Alls bewundern, auch noch im Ganz-Gemeinen, Allzu-Alltäglichen, Ganz-Gewöhnlichen? Vortrefflich! Aber dann bleibe ich zu Hause. — Ich kann Ihnen nicht verschweigen — obzwar ich befürchten muß, daß Sie mich für einen den Fortschritten des Zeitalters abgeneigten Böotier halten: so oft ich mich entschließe, das Theater zu besuchen, möchte ich dort allem anderen eher begegnen als dem Gewöhnlichen. Ich will nicht, daß man mich schone; ich will nicht, daß man aus Gründen der bürgerlichen Schicklichkeit irgend etwas ausschließe von der Bühne: nein, ich will ergriffen werden, ich will es! Doch wenn mich das Edle und Schöne ergreifen soll, dann zeige man es mir in einer Vollkommenheit, und sei es eine ruchlose, eine teuflische Vollkommenheit; und wenn mich das Gemeine und Häßliche ergreifen soll, dann zeige man auch dies in einer rücksichtslosen Vollkommenheit des Häßlichen und des Gemeinen, denn dann ist es mir wieder göttlich. Jedoch ich finde nur allzu oft und fand es auch heute: die Stücke jener neueren Autoren, die uns seither angepriesen wurden, geben uns das Außerordentliche ebenso gewöhnlich wie das Gewöhnliche selbst. — Und dazu hatte ich mich gut gekleidet — ja, das hatte ich getan, weil ich glaubte, in einem schönen Ganzen nicht geschmacklos erscheinen zu dürfen — dazu waren alle diese reizenden Damen ringsum in gewählter Toilette erschienen, dazu ein vergoldetes Haus, flammend von ungezählten Lichtern, dazu ein Palast, prunkend von Marmor und Erz und geziert mit Mosaiken und Symbolen der Schönheit, der Kraft, des Stolzes und der Lust! Welche Ungereimtheit! Bin ich deshalb ein Mann von verfeinertem Geschmack und vertiefter Bildung, habe ich mich deshalb ernsten Strebens entfernt von der gewöhnlichen Menge, die an albernen Schwänken und banalen Effekten Gefallen findet, damit ich mir nun nichts anderes mehr erschauen soll als Ekel, Aerger und Langeweile? Nicht doch! Ich werde mich in Zukunft zu denen halten, welche das Theater meiden wie einen schlechten Ort.“"
+        translation_span:
+          start: 525
+          end: 1915
+          exact: "「楽しみたかったんです、白状するとね。劇場ならサーカスより気が利いていて、クラブより顔ぶれが多彩で、舞踏会よりも気持ちのこもった楽しみ方ができると思ったんです。誰もが、ええ、私も、しゃべりっぱなしでいるような場所に比べて、もう少し知恵も趣味もある楽しみ方ができると。しかし、いいですか、どうかこの私の恐怖、憤り、不幸を、理解し、わかって、まともに受け止めてください。拷問のような目に遭わされたのに、恍惚とした顔まで作らなくてはならなかった。戯曲を書いたのが、わが国きっての有名な文学者の一人だったからです。下品な連中の中に放り込まれ、多感で気の弱い連中のみっともない振る舞いを延々と見せられ、しつけの悪い人たちのぞんざいな話し方を延々と聞かせられた。病んだもの、弱り切ったもの、気が滅入るものに肩入れするよう説き伏せられ、私まで病み、弱り、気が滅入った。嫌悪で震えながら、私は人類を慈しむ友人の顔、思慮深い医師の顔、進歩的な社会学者の顔、つまり首都でいまどんな文学が流行っているかをよくわきまえた人物の顔をしていたんです。でも、あなたも認めるでしょう。下層の人間の悪徳を目にすることに慣れたいのなら、いかがわしい店に行ったほうがよかったんじゃありませんか。工場や病院、刑務所や精神病院に行けば、社会に対する勘や観察力を磨く機会は、もっとあったはずじゃありませんか。打ちひしがれ、立ち直り、悟り、悔い、罪を償えと言うのですか。けっこう、けっこう。それなら教会に行きますよ。日常の美しさや、ありふれた人間の悲劇を感じ取れ、まったく卑俗で、あまりに日常的で、ごく平凡なものにも、宇宙の偉大さを見て感嘆しろと言うんですか。すばらしい。それなら家にいますよ。これは言わずにはいられません。こんな時代の進歩もわからない無粋なボイオティア人だと思われそうですがね。せっかく劇場に行こうと決めたら、そこで出会いたいのは、平凡なもの以外のあらゆるものなんです。遠慮してもらいたいのではない。世間体のために何かを舞台から外してほしいわけでもない。いや、心をつかまれたいんです。本気でそう願っています。気高く美しいものに心をつかませるなら、完全な姿で見せてください。それが悪辣な、悪魔じみた完全さでも、かまわない。卑しく醜いものに心をつかませるなら、こちらも醜さと卑しさを容赦なく徹底させ、完全な姿で見せてください。そうすれば、今度はそれも私には神々しいんです。それなのに今夜も、あまりにしばしば見てきたものを見た。近頃私たちに勧められてきた新しい作家の戯曲は、並外れたものでさえ、平凡なものと変わらず平凡にしか見せてくれない。それなのに私は着飾ってきた。ええ、美しい眺めの一部になるのだから、無粋な姿ではいけないと思ってね。周りには魅力的なご婦人たちが選び抜いた装いで来ている。劇場は金色に輝き、無数の灯でまばゆい。大理石と金属がきらめく宮殿に、モザイクや、美、力、誇り、歓びの象徴が飾られている。なんというちぐはぐさでしょう。趣味を洗練させ、教養を深め、ばかげた笑劇やありきたりな仕掛けを喜ぶ大衆から、真面目な努力を重ねて離れてきたのは、いまや嫌悪と腹立ちと退屈しか見せてもらえないためだったのですか。とんでもない。今後は私も、ろくでもない場所を避けるように劇場を避ける人たちの仲間に入りますよ。」"
+        evidence_ja: "本文でフックスが匿名の友人の発言として引く。発言者の実名は底本に記されていない。"
+  - id: "chapter-01-p002"
+    section_id: "chapter-01"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      Zugestanden auch, daß eine solche Auffassung des Theaters nicht sonderlich tiefsinnig wäre, so vermag ich doch nicht abzusehen, was es schaden könnte, wenn wir bei Erneuerung der Debatte über diese Streitfrage von den Forderungen und Bedürfnissen des Lebens und der Lebendigen ausgingen. Ja, wir können uns hierbei der Vermutung nicht erwehren, daß es vielleicht nur auf die Art ankomme, wie diesen Forderungen entsprochen werde, um aus ihnen, gerade aus ihnen, die Gesetze des Adels, des Stils und der Schönheit zu empfangen.
+    source_languages:
+      - "de"
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://archive.org/details/dierevolutiondes00fuchuoft/page/n22/mode/1up"
+        printed_page: "4"
+    translation_ja: |-
+      こんな演劇の捉え方は、さほど深いものではないと認めてもよい。それでも、この問題を改めて論じるにあたり、暮らしと、いま生きている人々が何を求め、何を必要としているかから出発して、何の差し支えがあるのか、私にはわからない。むしろ、そうした求めにどう応えるかが肝心で、まさにその求めそのものから、気高さと様式、美の法則を受け取れるのではないか。そう思わずにはいられない。
+    translation_status: "draft"
+    annotations:
+      - side: "source"
+        kind: "emphasis"
+        span:
+          start: 388
+          end: 391
+          exact: "wie"
+      - side: "source"
+        kind: "emphasis"
+        span:
+          start: 444
+          end: 450
+          exact: "gerade"
+      - side: "translation"
+        kind: "emphasis"
+        span:
+          start: 120
+          end: 122
+          exact: "どう"
+      - side: "translation"
+        kind: "emphasis"
+        span:
+          start: 131
+          end: 134
+          exact: "まさに"
+  - id: "chapter-01-separator-01"
+    section_id: "chapter-01"
+    kind: "separator"
+    origin: "source"
+    source_text: |-
+      *   *
+        *
+    source_languages:
+      - "de"
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://archive.org/details/dierevolutiondes00fuchuoft/page/n22/mode/1up"
+        printed_page: "4"
+    translation_ja: |-
+      *   *
+        *
+    translation_status: "draft"
+  - id: "chapter-01-p003"
+    section_id: "chapter-01"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      Es gibt einen seltsamen Rausch, der uns überkommt, wenn wir uns als Menge, als einheitlich bewegte Menge fühlen. Mag es den Untersuchungen der Gelehrten überlassen bleiben, festzustellen, aus welchen Vorgängen unserer urzeitlichen Vor-Vergangenheit uns der Hang zu diesem Rausch vererbt wurde, ob er halbtierischen Orgien oder halbgöttlichen Kulten entsprang: das ist sicher, daß uns ein Schauer durchschüttelt, sobald wir uns mit anderen, ungezählten anderen in einer Leidenschaft als ungeheuere Einheit, als Masse empfinden. Welch ehrwürdige, uralte Zaubergewalten sind es, die dort das Bauernvolk im Taumel des Kirmeß berücken, da den zu Hunderttausenden sich rottenden Pöbel der Städte zu blutigen Aufständen entflammen, welche auch den herzlosen Feigling im Massentritt der Bataillone zu Heldentaten hinreißen? Weil wir nun aber in modernen Verhältnissen nur selten Gelegenheit haben, uns an prunkvollen Aufzügen zu beteiligen oder im Tumult zügelloser Feste einherzustürmen oder, den Knüttel in der Faust, anzutoben gegen die Schranken einer ungerechten Macht, so suchen wir um so gieriger neue Formen, teils bürgerlichere, teils auch feinere, vergeistigte, in denen wir den alten starken Zauber kosten könnten. Wir versammeln uns in prunkvollen Häusern, wir kleiden uns festlich, wir schauen und lassen uns beschauen, wir fluten durch wimmelnde Hallen und weiden unsere Sinne an Menge, Mannigfaltigkeit, Pracht, Lärm, Laune, Licht, an schweifenden Wohlgerüchen und an dem erhitzenden Gedränge. Das ist es, was wir erstlich wollen, auch heute noch. Ein Zweites ist, daß die Kunst hinzutritt. Wenn sie aber hinzutreten und dem Zweck gemäß, also stilistisch, also „Kunst“ sein soll, so kann sie nichts anderes sein, als eben eine irgendwie rhythmisch geordnete Befriedigung jener orgiastischen Begierde nach Lebenssteigerung. An einer Stelle steht also eben diese versammelte Menge selbst, die Absicht, die Stimmung und die Form, in welcher sie erscheint, das Haus, das sie umfängt, gliedert, gruppiert, ihr aus sich selbst ein Schaustück zubereitend. „Spectatum veniunt, veniunt spectentur et ipsae; Et tacito pectore multa movent“, so oder ähnlich sagt Ovid von den Römerinnen. Doch warum zaudern wir zu bekennen, daß auch wir kommen, um zu sehen, daß auch wir selbst gesehen sein wollen und in schweigender Brust viel, ach so viel bewegen, ein Sehnen, Ahnen, Hoffen, Verlangen, das nur der Zauber der orgiastischen, gleichgestimmten Masse befriedigen kann, und dessen Erfüllung wir als einzelne nie und nimmer erleben dürften? Wir wollen uns nicht anfechten lassen von jenen Stoikern der Kunst, die uns mit fanatischen Bußpredigten hinaustreiben möchten aus dem holden Diesseits des Lebens, damit wir einzig noch dem Jenseits der rein vom Leben und seinen Freuden losgelösten „Literatur“ dahin gegeben seien. O diese Puritaner der Kunst, diese zeternden Kunst-Zeloten, welche so grimmig wider das Leben und seine Forderungen eifern, weil sie eine „Kunst“ treiben oder befürworten, die nicht notwendig aus dem Leben entsprang, von der sie darum befürchten müssen, daß sie vor dem Leben und seinen Forderungen nicht standhalte! Darum lehrten sie das Evangelium von der Weltflucht des „Aestheten“ und darum ordneten sie das Leben unter die Dogmatik artistischer Sekten, unter die Willkür der Literatur: darum allein. Man hat in Gefängnissen Kirchen eingerichtet dergestalt, daß jeder Sträfling einzeln in seinem Verschlage hockt und nichts anderes sehen kann als den Prediger. So wollen auch unsere Literatur-Fachleute und Puritaner das Theater in ein pädagogisches Kunst-Zuchthaus „reformieren“, das sich im Prinzip vielleicht nur noch dadurch von jenen Gefängnis-Kirchen unterscheiden würde, daß seine Insassen sich doch wohl meistens im Vollbesitz der bürgerlichen Ehrenrechte befänden. Will man da diejenigen noch verdammen, welche von derlei Reformation und Kunst-Kirchenzucht nichts wissen wollen, auch auf die Gefahr hin, im Theater gelegentlich ein wenig Unzucht mit in den Kauf nehmen zu müssen? In der Tat: jene Forderungen der Fanatiker und „Reformatoren“ sind uns ganz unleidlich; mehr noch: sie sind falsch.
+    source_languages:
+      - "de"
+      - "la"
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://archive.org/details/dierevolutiondes00fuchuoft/page/n22/mode/1up"
+        printed_page: "4"
+        printed_page_end: "7"
+    translation_ja: |-
+      自分が群衆の一部だと感じるとき、一つになって動く群衆だと感じるとき、不思議な陶酔が私たちを襲う。その陶酔に引かれる性向が、人類のはるか昔の、さらに昔に起こった何を通じて私たちに伝わったのか、半ばけものじみた酒宴からか、半ば神がかった祭祀からか。それを確かめるのは学者たちの研究に任せればよい。ただ確かなのは、ほかの人々、数えきれない人々と、一つの情熱のもとにひとまとまりの巨大な群衆になったと感じるやいなや、戦慄が私たちの全身を揺さぶることだ。かたや村祭りの陶酔のなかで農民を魅了し、かたや何十万と集まる都会のならず者たちを血なまぐさい反乱へとたきつけ、足並みをそろえた大隊のなかでは、情のない臆病者まで英雄的な行為へとかき立てる。いったいどんな由緒ある太古の魔力だろう。ところが近代の暮らしでは、華やかな行列に加わったり、羽目を外した祭りの騒がしさのなかを突き進んだり、棍棒を手に不当な権力のしきりへ荒々しく向かっていったりする機会はめったにない。だからこそ私たちは、昔ながらの強い魔力を味わえる、市民生活にもっとなじむ、あるいはもっと洗練され、精神的な新しい形を、いっそう貪欲に探す。華やかな建物に集まり、晴れ着をまとい、見ると同時に見られる。人でごった返す広間を波のように行き来して、群衆、多彩な人々、きらびやかさ、音、気ままな振る舞い、光、漂う香り、熱気を帯びた人いきれに、五感を楽しませる。いまでも、私たちがまず求めるのはそれである。次に芸術が加わる。だが加わる以上、目的にふさわしい様式を備え、つまり「芸術」であるためには、生を高めたいという、祭りの陶酔に似たあの欲求を、何らかのリズムに従って満たすものにほかならない。だから一方には、まさにこの集った群衆そのものがある。どんな意図、気分、姿で人々が現れるか、彼らを包む建物は、いかに群衆を分け、いくつもの組にし、群衆そのものを見世物に仕立て直すか。オウィディウスはローマの女たちについて、こうか、これに似たことを言っている。「見るために来る。自分たちも見られるために来る。そして声に出さず、胸のうちに多くを思いめぐらせる」。ところで私たちはなぜ、自分たちも見るために来て、自分たちも見られたくて、何も言わない胸のうちで多くを、ああ、実に多くを思いめぐらせていると認めるのをためらうのか。あこがれ、予感、期待、切望がある。同じ気分で陶酔する群衆の魔力だけがそれを満たしてくれるのであって、私たちがめいめい一人でいたら、けっしてかなうことはない。私たちは、芸術のストア派の連中にかき乱されたくない。熱狂的な悔悛の説教で、生の麗しいこの世から私たちを追い出し、生とその喜びからすっかり切り離された「文学」というあの世にだけ、身を任せさせようとする連中だ。ああ、芸術の清教徒たち、騒ぎ立てる芸術の狂信者たち。彼らが生とその求めにこれほど激しく敵対するのは、必ずしも生から生まれたわけでない「芸術」を行い、あるいは支持していて、それが生とその求めの前にはもちこたえられないと恐れるほかないからである。だから彼らは「耽美家」の現世逃避という福音を教え、生を芸術の宗派の教義と、文学の身勝手さに従わせた。ほかに理由はない。監獄の教会には、囚人が一人ひとり仕切りの中にうずくまり、説教者しか見えないようにできたものがある。私たちの文学の専門家や清教徒も、劇場を、教育を施す芸術の監獄へと「改革」しようとする。おそらく原理的に見れば、監獄の教会との違いは、劇場の収容者の大半は、市民としての名誉にかかわる権利を失っていない、ということくらいしかない。そんな改革や、芸術を教会の規律で縛ることには関わりたくない、劇場でたまには少しばかり不品行につき合わされてもやむを得ない、という人たちを、なお罪ある者と決めつけたいのだろうか。実際、こうした狂信者や「改革者」の求めは、私たちにはまったく耐えがたい。それだけではない。間違っている。
+    translation_status: "draft"
+    annotations:
+      - side: "source"
+        kind: "language"
+        language: "la"
+        span:
+          start: 2057
+          end: 2135
+          exact: "Spectatum veniunt, veniunt spectentur et ipsae; Et tacito pectore multa movent"
+      - side: "source"
+        kind: "emphasis"
+        span:
+          start: 2203
+          end: 2206
+          exact: "wir"
+      - side: "translation"
+        kind: "emphasis"
+        span:
+          start: 898
+          end: 902
+          exact: "私たちは"
+    attributions:
+      - voice: "quoted_person"
+        name_ja: "オウィディウス"
+        name_original: "Ovidius"
+        source_span:
+          start: 2057
+          end: 2135
+          exact: "Spectatum veniunt, veniunt spectentur et ipsae; Et tacito pectore multa movent"
+        translation_span:
+          start: 845
+          end: 892
+          exact: "見るために来る。自分たちも見られるために来る。そして声に出さず、胸のうちに多くを思いめぐらせる"
+        evidence_ja: "原著はローマ女性をめぐるオウィディウスの言葉を概略として引く。引用文は原著表記。"
+  - id: "chapter-01-separator-02"
+    section_id: "chapter-01"
+    kind: "separator"
+    origin: "source"
+    source_text: |-
+      *   *
+        *
+    source_languages:
+      - "de"
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://archive.org/details/dierevolutiondes00fuchuoft/page/n25/mode/1up"
+        printed_page: "7"
+    translation_ja: |-
+      *   *
+        *
+    translation_status: "draft"
+  - id: "chapter-01-p004"
+    section_id: "chapter-01"
+    kind: "paragraph"
+    origin: "source"
+    source_text: |-
+      Vergessen wir nicht, wo wir uns befinden! Von Lichtern strahlt ein prangendes Haus. Es füllt sich mit Damen und Herren, mit allerlei Volk, und sie alle sind erwartungsvoll. Ihre Kleidung verrät es: sie wollen sich vergnügen; ihre Mienen verkünden es: sie wollen sich vergnügen. Sie grüßen, sie plaudern, sie scherzen, sie lächeln sich zu, sie kokettieren, sie flirten, sie schauen umher: dort eine schöne Frau, hier ein stolzer Mann, dort funkelnde Geschmeide, hier ein schwellendes Gelock; Fürsten und Große, gute Freunde und seltsame Fremdlinge, Helden und Heldinnen der Kämpfe, der Gespräche, der Abenteuer des Tages, herausfordernde Kokotten, verschlossene Männer mit dem unheimlich stillen Blick der Macht, minderwertiges, geputztes, vergnügtes Gesindel: die Welt, die ganze, schöne Welt! Und wir dabei! Auch uns sieht man, von da und dort fangen wir Blicke, neugierige und bewundernde, spöttische und feindliche, auch von uns wird gesprochen: hier vielleicht mit Achtung, dort ganz gewiß mit Geringschätzung und Haß. Und ihrer werden immer mehr und mehr und mehr. Es summt, schwirrt und flimmert, brandet, braust, uns schwindelt fast, wir fiebern, es ist uns, als müßte nun etwas geschehen — da, ein Glockenton, ein Akkord, ein überraschender Hauch aus anderer Luft, ein verändertes Licht, eine gebieterische Stimme: Ah! Es wird etwas geschehen! Laßt uns sehen, laßt uns hören! O, wir sind dabei! Nur zu, nur zu! Es ist nicht anders, als wenn im Kreise der Tafelnden einer aufsteht und an sein Glas klopft, daß es schrillt, oder wenn im Salon einer aus der Gruppe der Plaudernden zum Flügel tritt und einen Akkord anschlägt. Es ist, wie wenn eine flüsternde Menge in lauer Nacht durch die Gärten wogt und plötzlich eine Rakete emporprasselt. Ah! Was gibt’s? Laßt uns sehen, laßt uns dabei sein! Es ist, wie wenn auf dem Jahrmarkt, wo sich das Volk durch die Budengassen schiebt, der Spaßmacher auf die Plattform springt und plärrt und Kapriolen schießt. Ah! Laßt uns sehen, laßt uns hören! Wir wußten ja, es würde etwas geschehen. Wohlan wir sind dabei!
+    source_languages:
+      - "de"
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://archive.org/details/dierevolutiondes00fuchuoft/page/n25/mode/1up"
+        printed_page: "7"
+        printed_page_end: "8"
+    translation_ja: |-
+      私たちがどこにいるのか、忘れないようにしよう！　華やかな建物が明かりに輝く。紳士淑女やさまざまな人々で埋まり、誰もが期待に胸をふくらませている。身なりを見ればわかる。楽しみたいのだ。表情にもはっきり出ている。楽しみたいのだ。挨拶し、おしゃべりをし、冗談を言い、笑顔を交わし、気を引き合い、浮かれ、辺りを見回す。あちらには美しい女、こちらには誇らしげな男。あちらにはきらめく宝飾、こちらには豊かに波打つ巻き毛。君侯や名士、親しい友人や見慣れぬよそ者、その日の争いや会話や冒険の、男と女の主人公たち。挑発的な高級娼婦たち、権力を感じさせる不気味に静かな目をした無口な男たち、着飾って上機嫌なつまらぬ連中。世間だ、華やかな世間がまるごとここにいる！　私たちもその中にいる！　私たちも見られており、あちらこちらから、好奇や称賛、嘲りや敵意のまなざしを受ける。私たちのことも話題になる。ここでは敬意をもって語られるかもしれないが、あちらでは紛れもなく軽蔑と憎しみをこめて語られる。人はますます、ますます増える。ざわめき、さざめき、きらめき、波打ち、どよめく。私たちはめまいを覚えるほど熱に浮かされ、いまに何かが起こるに違いないと思う。そのとき、鐘の音、一つの和音、思いがけず別のところから吹く微風、変わった光、威厳ある声。あっ、何かが起こる！　見よう、聞こう！　ああ、私たちもそこにいる！　さあ、早く！　食卓を囲む誰かが立ち上がり、グラスを澄んだ音が鳴るまで叩くのと変わらない。あるいは、客間で談笑の輪から一人が離れてグランドピアノに歩み寄り、和音を打ち鳴らすのと同じだ。ささやき交わす群衆がぬるい夜の庭を波のように進み、突然、花火が音を立てて打ち上がるようなものだ。あっ、何だ？　見よう、私たちもその場にいよう！　縁日で人々が露店の間の小路を押し合いながら進むとき、道化が台に跳び乗り、わめき、宙返りをするようなものだ。あっ、見よう、聞こう！　わかっていたのだ、何かが起こると。さあ、私たちはそこにいる！
+    translation_status: "draft"
+assets:
+  - id: "plate-lauchstaedt"
+    status: "planned"
+    path: "assets/fuchs-revolution-of-the-theatre/plate-lauchstaedt.jpg"
+    media_type: "image/jpeg"
+    rights:
+      status: "unknown"
+      note_ja: "1909年版序文直後の無署名写真。撮影者とデジタル画像の個別の再利用条件は未確認。"
+    source_locations:
+      - source_id: "uoft-1909"
+        precision: "page"
+        url: "https://iiif.archive.org/iiif/dierevolutiondes00fuchuoft$17/full/850,/0/default.jpg"
+figures:
+  - id: "figure-lauchstaedt"
+    asset_id: "plate-lauchstaedt"
+    caption_ja: null
+    caption_segment_ids: ["frontispiece-lauchstaedt-caption"]
+    alt_ja: "庭園の木立と低い塀の先に見える、ラウフシュテットのゲーテ劇場。"
+    placement:
+      anchor_type: "section"
+      anchor_id: "frontispiece"
+      position: "start"
+    required: true
+workflow:
+  stage: "translating"
+  full_review:
+    status: "not_started"

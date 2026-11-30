@@ -1,0 +1,109 @@
+{
+  "scope": "PG 13662–14749, last nonblank 14748. Boston first printing printed 332–357.",
+  "raw_sha256": "c58bf6253b0f390ecf15208ceaf2cb518f0bd04102a8ba7b66db727b5c0907cb",
+  "html_sha256": "a9f11f2017a23c2f5b267f3743f549f8aee224383c473642e337f880fbbe4625",
+  "parts": [
+    {
+      "basename": "ch08-B-01.json",
+      "line_range": [
+        13662,
+        13938
+      ],
+      "first_id": "dt-c08b-01-001",
+      "last_id": "dt-c08b-01-070",
+      "count": 70,
+      "characters_ja": 5694,
+      "sha256": "5050946e37ed5457de80654a225df99c3f864284f72bd94271c85c72d14e8fbd"
+    },
+    {
+      "basename": "ch08-B-02.json",
+      "line_range": [
+        13940,
+        14124
+      ],
+      "first_id": "dt-c08b-02-001",
+      "last_id": "dt-c08b-02-030",
+      "count": 30,
+      "characters_ja": 4320,
+      "sha256": "0772c005ecc19ccb984eab3d8bdcbfe4187b3f03b3b2d0824c4cb9d13fb41856"
+    },
+    {
+      "basename": "ch08-B-03.json",
+      "line_range": [
+        14126,
+        14412
+      ],
+      "first_id": "dt-c08b-03-001",
+      "last_id": "dt-c08b-03-050",
+      "count": 50,
+      "characters_ja": 5463,
+      "sha256": "54848a6a000bb253abb8b307ecee88aee30b03e1c02f9ea82c1989b4573c6506"
+    },
+    {
+      "basename": "ch08-B-04.json",
+      "line_range": [
+        14414,
+        14748
+      ],
+      "first_id": "dt-c08b-04-001",
+      "last_id": "dt-c08b-04-076",
+      "count": 76,
+      "characters_ja": 6657,
+      "sha256": "c995fb0603d5cb2e3da72e2154fb040f205def424f11e085b4cf412e6d08b9d8"
+    }
+  ],
+  "total": 226,
+  "characters_ja": 22134,
+  "footnote_calls": {
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "13": 1,
+    "14": 1,
+    "15": 1,
+    "16": 1,
+    "17": 1,
+    "18": 1,
+    "19": 2,
+    "20": 1,
+    "21": 1,
+    "22": 1,
+    "23": 1,
+    "24": 1,
+    "25": 1,
+    "26": 1
+  },
+  "table_cells": {
+    "dt-c08-b-table-26": 4,
+    "dt-c08-b-table-27": 6,
+    "dt-c08-b-table-28": 18,
+    "dt-c08-b-table-29": 14
+  },
+  "hold_groups": {
+    "b-senator-morse": {
+      "state": "hold_author_identity",
+      "units": 2,
+      "first_id": "dt-c08b-01-032",
+      "last_id": "dt-c08b-01-033"
+    },
+    "b-le-clerc-beatrice-novel": {
+      "state": "hold_author_dates",
+      "units": 24,
+      "first_id": "dt-c08b-04-022",
+      "last_id": "dt-c08b-04-045"
+    },
+    "b-beatrice-stage-version": {
+      "state": "hold_author_identity",
+      "units": 30,
+      "first_id": "dt-c08b-04-047",
+      "last_id": "dt-c08b-04-076"
+    }
+  },
+  "safety_editorial_blocks": [
+    "dt-c08b-03-014",
+    "dt-c08b-04-032",
+    "dt-c08b-04-068"
+  ],
+  "source_editions_ja": "英語はPG 36580後刷のローカル固定転記、校合は1919年Boston Public Library紙面。すべての頁を1行ずつ初版と新版比較したとの意味ではない。原刊p347はPDF抜粋確認（中央統合版ではp347頁内番号1を章通番[19]と混同しない）。著者本文は全訳。",
+  "publication_scope_ja": "作業用の初稿。hold行は権利の確定まで原文・試訳とも公開対象から分離。館蔵資料や他者引用を版全体と一括CC0扱いにしない。黙って翻刻を変えず、原刊とPG比較の所見を保持。"
+}

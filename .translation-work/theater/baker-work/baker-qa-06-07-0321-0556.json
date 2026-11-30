@@ -1,0 +1,92 @@
+{
+  "base_sha256": "3b456ad3f28d1c1b2d20eb6a6398d78f864fa88bb4731c7237b7add62d5134be",
+  "primary_review_positions": [
+    321,
+    556
+  ],
+  "count": 236,
+  "first": "dt-c06-windermere-handover-03",
+  "last": "dt-c06-taylor-still-before-03",
+  "changes": [
+    {
+      "id": "dt-c06-p51",
+      "field": "translation_ja",
+      "old": "そこで同じ幕の先のほうで",
+      "new": "そこで同じ幕のもっと前で",
+      "reason_ja": "earlier in the actであり、後にするのではない。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c06-torch-thesis-03",
+      "field": "translation_ja",
+      "old": "もう少し鼻につきはじめています。",
+      "new": "そろそろ少し鼻につきはじめました。",
+      "reason_ja": "just a trifleの程度。現訳「もう少し」は比較に読める。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c06-becket-tennyson-07",
+      "field": "translation_ja",
+      "old": "位を下げられただけだ。",
+      "new": "聖職者の位を剥奪されただけだ。",
+      "reason_ja": "They degraded himは教会裁判での聖職位剥奪をさす。単なる序列降格でない。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c06-becket-tennyson-26",
+      "field": "translation_ja",
+      "old": "真に慕う友としてなのです。",
+      "new": "心を寄せてくれる者、真の友としてなのです。",
+      "reason_ja": "true lover and friendの二語の意味。近世・近代戯曲のloverをここで恋人と解さない。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c06-p81",
+      "field": "translation_ja",
+      "old": "姉妹を撃つと脅す。",
+      "new": "姉か妹に当たる相手を撃つと脅す。",
+      "reason_ja": "his sisterは単数。直前の若い男と二人だけの状況。自然な文として「きょうだいの女性」を候補にしてもよい。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c06-p81",
+      "field": "translation_ja",
+      "old": "怒った兄弟の場面",
+      "new": "いがみ合うこの二人の場面",
+      "reason_ja": "the angry brother and sisterは上記同じ男女二人で、兄と弟ではない。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c06-p83",
+      "field": "translation_ja",
+      "old": "逆さに読んでいるのがこちらに見えるように本を持つ。",
+      "new": "本を逆さに持っているのがこちらに見える。",
+      "reason_ja": "本人は読み始めず上の空。逆さに読むのが行為なのではない。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c06-lytton-money-letter",
+      "field": "translation_ja",
+      "old": "B夫人とクララの場面と",
+      "new": "第2場のB夫人とクララのやり取りと",
+      "reason_ja": "書状Act 4--the 2 scene with Lady B. & Claraの第2場表示。印刷数字そのまま、もう一例と区別。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c06-archer-suspense-01",
+      "field": "translation_ja",
+      "old": "たった一晩の、なくてもよい味つけだ。",
+      "new": "たまたま一晩味わえるだけの楽しみだ。",
+      "reason_ja": "accidental relishを必ずしも不要と断じず、次のessential and abidingとの一時的な対比を残す。",
+      "codepoint_span_rebase": true
+    },
+    {
+      "id": "dt-c06-p99",
+      "field": "translation_ja",
+      "old": "漁師である恋人や息子を思い、気も狂わんばかりの二人の女、ヨーとクネイルチェが残される。",
+      "new": "ともに漁師の、ヨーは恋人を、クネイルチェは息子を案じて気も狂わんばかりだ。その女二人が取り残される。",
+      "reason_ja": "their fisherman-lover and sonはそれぞれの恋人と息子で、同じ男または範囲不明と読ませない。",
+      "codepoint_span_rebase": true
+    }
+  ]
+}

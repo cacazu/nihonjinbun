@@ -1,0 +1,248 @@
+{
+  "part": "種植部",
+  "yaml_base_sha256": "7dca5e8931cd2177d7a9dd42c35d55cb6bcd1a8e36e48465b84cb0e071edeb58",
+  "source_sha256": "17d48cfc04e2a0e1439a9f30421c45b83f44ba4f477af2d433d75bd2e1d8dfe3",
+  "source": "Project Gutenberg eBook 25471, 25471-0.txt",
+  "ids": [
+    "s0513",
+    "s0664"
+  ],
+  "pg_lines": [
+    4131,
+    4880
+  ],
+  "human_reviewed_units": 152,
+  "snapshot_sha256": "5d8265e39bb4b0e78d27e5351a4dd79ba803b7a7844e522e359ea8866713aa73",
+  "unit_counts_by_kind": {
+    "heading": 71,
+    "paragraph": 81
+  },
+  "correction_units": 16,
+  "corrections": [
+    {
+      "id": "s0519",
+      "line_start": 4165,
+      "line_end": 4181,
+      "source_phrase": "奈何别置品，使后来居上",
+      "old_ja": "どうして外に格を設け、後から出たものを上に置くのか。",
+      "new_ja": "なぜ別の基準で品位を決め、後から出るものを上に置くのか。",
+      "reason_ja": "「別置品」は、開花・結実の早い順とは別の格付けをすること。外部に格を置く意味ではない。",
+      "source_text_sha256": "3876bec0ddbf1d3e95060e33b706e7459978fa8983e07d60ac63bca1c336a14d",
+      "translation_ja_sha256_at_review": "870ac06ec61ff6dd48593d2214a78d6c155e16000b871e211ee22e1ec7d50c36"
+    },
+    {
+      "id": "s0530",
+      "line_start": 4236,
+      "line_end": 4246,
+      "source_phrase": "则海棠无香之说，亦可备证于前，而稍白于后矣",
+      "old_ja": "そうなら香りがないという説も、前の記述を証とし、後の記述で少し明らかにできよう。",
+      "new_ja": "そうなら、海棠は香らないという先の評判にも一応の証はあったにせよ、いまは少し汚名をすすげよう。",
+      "reason_ja": "「稍白」は海棠の無香の評判を多少そそぐという反論。旧訳では無香説を追認するように見える。",
+      "source_text_sha256": "b6534bac43a45644947ca579381b9ae4673966cb60bf2de06b38ae12d0825fe3",
+      "translation_ja_sha256_at_review": "d4e62dc1e98a174cb7e9094c73304a6272b7eaa4eb7a4dbdb49aab8761b834a4"
+    },
+    {
+      "id": "s0531",
+      "line_start": 4248,
+      "line_end": 4252,
+      "source_phrase": "不怪少陵无赠句",
+      "old_ja": "少陵に贈る句がないのをあやしむな。",
+      "new_ja": "少陵がこの花に贈る句を残さなかったのをあやしむな。",
+      "reason_ja": "詩を書く側は杜少陵（杜甫）。海棠から少陵への贈句ではない。",
+      "source_text_sha256": "648c0e298f608f695fc46609e2b56edcd0e392c51eb84798de7f15c1695a98d3",
+      "translation_ja_sha256_at_review": "45c51c2593544d55472895477f3ca3d8ab443d30eda7345f01abd2b3a518c87f"
+    },
+    {
+      "id": "s0545",
+      "line_start": 4312,
+      "line_end": 4314,
+      "source_phrase": "窄袍紧袂，衣瘦身肥",
+      "old_ja": "上着が狭く袖がきつい。一方の衣は細く、もう一方の身は太い。",
+      "new_ja": "上着は狭く袖もきつい。衣が細いのに体は太い。",
+      "reason_ja": "一人の体とその服を対照したもので、二者を「一方」「もう一方」と区別していない。",
+      "source_text_sha256": "c1fa5a739dadd9879783d93448988f8d935f9fb585198437b199c3a83ccc0405",
+      "translation_ja_sha256_at_review": "d0fbbbda965d12be745c2b4de703eb2d4921c8e5dd0c451e775511c8ea4f5c8f"
+    },
+    {
+      "id": "s0551",
+      "line_start": 4330,
+      "line_end": 4336,
+      "source_phrase": "芥子园之地不及三亩，而屋居其一，石居其一",
+      "old_ja": "芥子園の敷地は三畝にも足りず、うち一つを家が一つを石が占める。",
+      "new_ja": "芥子園の敷地は三畝にも足りず、その三分の一を家が、もう三分の一を石が占める。",
+      "reason_ja": "「其一」は敷地を三つに分けた一つ。旧訳の「うち一つ」では何を数えているのか分かりにくい。",
+      "source_text_sha256": "26ca13d7600e32901a80f0ea38efb555b2d1950775332628bd24a7c6755dcfcd",
+      "translation_ja_sha256_at_review": "bcfe73a3edbcd1ab073037c33a7c2f3311d606a136cbbb61dd4b71b0fd23ac3b"
+    },
+    {
+      "id": "s0557",
+      "line_start": 4360,
+      "line_end": 4371,
+      "source_phrase": "荆棣宜在友于之场",
+      "old_ja": "椿と萱草は父母を喜ばせる場所、茨と棣は兄弟が親しむ場にふさわしく",
+      "new_ja": "椿と萱草は父母を喜ばせる場所、荊と棣は兄弟が親しむ場にふさわしく",
+      "reason_ja": "底本の字は「荆」＝「荊」で、「茨」ではない。下の訳注も同じ修正をする。",
+      "source_text_sha256": "183bcf1e7e4d1e1875727cf1d7aa664095d1ce141ddd00228e2cd8edb5cf1529",
+      "translation_ja_sha256_at_review": "56d64d40cf51cb603d1fe16db9a78dee13781ae28fc58075a0423d3c81d10655"
+    },
+    {
+      "id": "s0557",
+      "line_start": 4360,
+      "line_end": 4371,
+      "source_phrase": "荆棣宜在友于之场",
+      "old_ja": "椿と萱は父母、茨と棣は兄弟にちなむ。",
+      "new_ja": "椿と萱は父母、荊と棣は兄弟にちなむ。",
+      "reason_ja": "本文と同じく植物名の表記を底本に合わせる。",
+      "source_text_sha256": "183bcf1e7e4d1e1875727cf1d7aa664095d1ce141ddd00228e2cd8edb5cf1529",
+      "translation_ja_sha256_at_review": "56d64d40cf51cb603d1fe16db9a78dee13781ae28fc58075a0423d3c81d10655"
+    },
+    {
+      "id": "s0563",
+      "line_start": 4390,
+      "line_end": 4398,
+      "source_phrase": "得此可搔目痒",
+      "old_ja": "これを得て目のかゆいところをかけるからで",
+      "new_ja": "この花で目を楽しませられるからで",
+      "reason_ja": "「目痒を搔く」は、花の少ない早春に見る楽しみを満たす比喩。",
+      "source_text_sha256": "8a71247ed49042ef040260690ddcaeb3f856bc4aee6a664f09cb065822cf5f41",
+      "translation_ja_sha256_at_review": "9b54197792b9ba953801498ed348d6efb8035c41e24a0f140bdff4de5a03c7cb"
+    },
+    {
+      "id": "s0568",
+      "line_start": 4415,
+      "line_end": 4430,
+      "source_phrase": "后日之市廛，不又变为今日之园圃",
+      "old_ja": "後日の市場が今日の園にまた変わってしまわない保証はないが",
+      "new_ja": "いずれ市場に、今の庭と同じしつらえがまた出回らないとはいえないが",
+      "reason_ja": "前段の店が庭園の花屏をまねる話に対応する。市場を物理的に庭へ変える意味ではない。",
+      "source_text_sha256": "423e705bf921f93134a1c98160cdc76b1825fd131630877ba0d3d9458e2b209a",
+      "translation_ja_sha256_at_review": "c10d29a7b0678ad8ace2bd3a3b358490707e7c660769e3729306e37140a1b4c0"
+    },
+    {
+      "id": "s0568",
+      "line_start": 4415,
+      "line_end": 4430,
+      "source_phrase": "复何劳扰锱铢之足避哉",
+      "old_ja": "わずかな利を争う煩わしさを避けるのに、何の労がいろう。",
+      "new_ja": "わずかな利を争うだけの町だといって、わざわざ避ける必要がどこにあろう。",
+      "reason_ja": "公正な商いをすれば風雅な人も喜んで交わる、と直前にいう。ここは避ける手間でなく、避ける必要を問う反語。",
+      "source_text_sha256": "423e705bf921f93134a1c98160cdc76b1825fd131630877ba0d3d9458e2b209a",
+      "translation_ja_sha256_at_review": "c10d29a7b0678ad8ace2bd3a3b358490707e7c660769e3729306e37140a1b4c0"
+    },
+    {
+      "id": "s0581",
+      "line_start": 4475,
+      "line_end": 4479,
+      "source_phrase": "花之有利于人，而我无一不为所奉者，玫瑰是也",
+      "old_ja": "人を利し、私に仕えないところがない花は玫瑰である。",
+      "new_ja": "人を利し、私の体のどこにも恩恵を与えてくれる花は玫瑰である。",
+      "reason_ja": "蓮は花の全体を使えるのに対し、玫瑰は人間の側のすべての部位が恩恵を受ける。対比は後続の「口眼鼻舌以至肌体毛发」で明瞭。",
+      "source_text_sha256": "cae1dcb8dc820e63c7d7c4864fe216050a5908cb6a2b2f7e332ca26185676c09",
+      "translation_ja_sha256_at_review": "06149664195cc1fb8bbdea947d8ff9417ddfcc855c64b18de20aa0a720b2b63b"
+    },
+    {
+      "id": "s0581",
+      "line_start": 4475,
+      "line_end": 4479,
+      "source_phrase": "口眼鼻舌以至肌体毛发，无一不在所奉之中",
+      "old_ja": "口、目、鼻、舌、さらには肌や髪まで一つも仕えない分野がない。",
+      "new_ja": "口、目、鼻、舌、さらには肌や髪まで、その恩恵を受けないところがない。",
+      "reason_ja": "奉仕の受け手は読者の身体の各部位。「仕えない分野」とは訳の向きが逆。",
+      "source_text_sha256": "cae1dcb8dc820e63c7d7c4864fe216050a5908cb6a2b2f7e332ca26185676c09",
+      "translation_ja_sha256_at_review": "06149664195cc1fb8bbdea947d8ff9417ddfcc855c64b18de20aa0a720b2b63b"
+    },
+    {
+      "id": "s0596",
+      "line_start": 4543,
+      "line_end": 4553,
+      "source_phrase": "相去皆止一间耳",
+      "old_ja": "差は一間だけだ。",
+      "new_ja": "どちらも差はほんのわずかだ。",
+      "reason_ja": "類似性を述べる慣用句。長さの単位「間」で測った違いではない。",
+      "source_text_sha256": "560463c8fe65be0d24767e74cc5af7ca9544a316fe320f2ed64af211c8538fad",
+      "translation_ja_sha256_at_review": "0c7128c390b43e2263c588adc21d14bd08b1fc38f6d82cadb92cf4f6d2c0c132"
+    },
+    {
+      "id": "s0601",
+      "line_start": 4577,
+      "line_end": 4592,
+      "source_phrase": "及花之既谢，亦可告无罪于主人矣",
+      "old_ja": "花が散ったなら、主人に咎はないと告げてよい。",
+      "new_ja": "花が散ったなら、主人に向かって、咲く務めはもう果たしたと言ってよい。",
+      "reason_ja": "「於主人」は報告の相手。主人に咎がないのでなく、花が咲く務めを果たしたという擬人化。",
+      "source_text_sha256": "9617ab2414092c0b962fc7073cd46066f2d5f9e5a117872b8ab03a12c7ed0e1e",
+      "translation_ja_sha256_at_review": "daf804cc8f7d85b336bcd55eaa95bae0539ac30b291d0de357a207ea9d92555f"
+    },
+    {
+      "id": "s0615",
+      "line_start": 4637,
+      "line_end": 4656,
+      "source_phrase": "其思路纷驰而不聚",
+      "old_ja": "思いがあちらこちらに駆け集まらず",
+      "new_ja": "思いがあちらこちらに駆けて一つにまとまらず",
+      "reason_ja": "「紛馳」と「不聚」は別の述語。思いがあちこちに走るため、集約できていない。",
+      "source_text_sha256": "e4de7e03329f3fe1849d8062aee9661232a440091e91f22ff96d500675c88884",
+      "translation_ja_sha256_at_review": "44faf68cb60e73c2874d5471824ecff2a8ac1ecd9c590483f3f1d455bd62d390"
+    },
+    {
+      "id": "s0635",
+      "line_start": 4740,
+      "line_end": 4747,
+      "source_phrase": "叶从秋后变",
+      "old_ja": "葉は秋の後から変わり",
+      "new_ja": "葉は秋に入ってから変わり",
+      "reason_ja": "「秋後」はここでは秋を迎えてから。秋の季節が終わった後ではない。直前「經秋更媚」と対応する。",
+      "source_text_sha256": "99c69f2d0b43c9663c2027ac7d80e20070c25658e911915eaffdd9a9b557e8f1",
+      "translation_ja_sha256_at_review": "8318776dab8a184c8bb49bf3fdeaa980e2204250fe2fb65d284f51d7912e9b90"
+    },
+    {
+      "id": "s0648",
+      "line_start": 4784,
+      "line_end": 4801,
+      "source_phrase": "是移地而未尝移土",
+      "old_ja": "地所を移してもその土は移さない。",
+      "new_ja": "植える場所は移しても、根がもとの土に包まれたままなのは変わらない。",
+      "reason_ja": "根土は竹と一緒に移すので、根にとっての土は変わらない。直後の寝台ごと運ぶたとえに対応。旧訳は土を運ばないと逆に読める。",
+      "source_text_sha256": "4832124a353d0215f53da1af06ba88a693802037d05de2f91e06da97946fc792",
+      "translation_ja_sha256_at_review": "75272edaeded01e9c5f54b1bb51ca21b20a4f4ef76b3d4185317b2ab69bd5b9a"
+    },
+    {
+      "id": "s0648",
+      "line_start": 4784,
+      "line_end": 4801,
+      "source_phrase": "只有四字当记：“宜阴忌日”是也",
+      "old_ja": "「陰によく、日を忌む」の四字だけ覚えればよい。",
+      "new_ja": "「宜陰忌日」の四字、つまり日陰がよく、日差しは避けるとだけ覚えればよい。",
+      "reason_ja": "四字と呼ぶ対象の漢字を実際に残し、対訳を添える。",
+      "source_text_sha256": "4832124a353d0215f53da1af06ba88a693802037d05de2f91e06da97946fc792",
+      "translation_ja_sha256_at_review": "75272edaeded01e9c5f54b1bb51ca21b20a4f4ef76b3d4185317b2ab69bd5b9a"
+    },
+    {
+      "id": "s0654",
+      "line_start": 4832,
+      "line_end": 4835,
+      "source_phrase": "古人以厦为大者，非无取义",
+      "old_ja": "昔の人が「厦」を大としたのは意味がなくてではない、というのが私の考えだ。",
+      "new_ja": "昔の人が「厦」を大きな建物の意味に使ったのには、ちゃんと理由がある、というのが私の考えだ。",
+      "reason_ja": "二重否定は「理由がある」。続く夏の大きな屋の説明へのつなぎ。",
+      "source_text_sha256": "adb48a0cbeced7d2ccf57a5090dbff7c60b7c0591db5ed198448d49d9eeda32f",
+      "translation_ja_sha256_at_review": "932e6f8cdfede830c24bcc2ceb30d794353a0885b913a27f0e034f54730bed27"
+    },
+    {
+      "id": "s0664",
+      "line_start": 4878,
+      "line_end": 4880,
+      "source_phrase": "有松柏之实而不居其名",
+      "old_ja": "松柏の実質を備えながらその名におらず",
+      "new_ja": "松柏に等しい実質を備えながら、その名声を自分のものにしない",
+      "reason_ja": "「居其名」は名声を得てその地位にあること。下文の改名「人に知られることを求めぬ木」にもつながる。",
+      "source_text_sha256": "938d965eefe46f2ccf1c3919066f538f6dcd22357728de51ce8848450bea8343",
+      "translation_ja_sha256_at_review": "5c028e46c157dd5ce0caf4a3197ad3b41b56ebd88820af8e1064343febf08293"
+    }
+  ],
+  "notes_ja": [
+    "PGの段落境界と原文から全152単位を読み合わせた。活字に疑義のある箇所の既存注・底本の欠図は置換していない。",
+    "花屏三図のs0568・s0576はPGに図がない旨の注が現稿にあるため、別古版・図の照合は別工程。",
+    "固定正本は未編集。"
+  ]
+}

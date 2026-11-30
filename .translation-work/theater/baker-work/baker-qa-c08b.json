@@ -1,0 +1,194 @@
+{
+  "checks": "All 173 current central segments and all 226 private B source rows, full source and translation. Checked printed 334,344,348–351, including all comparison dialogues with I am saved / stage left. Do not replace editorial omissions with raw operational details. During rights re-integration check upper/left scene notation plus note/attribution spans after fixes.",
+  "replacements": [
+    {
+      "id": "dt-c08b-01-004",
+      "field": "translation_ja",
+      "find": "今夜、シーザー",
+      "replace": "昨夜、シーザー",
+      "reason_ja": "外出前にすでに見た夢。"
+    },
+    {
+      "id": "dt-c08b-01-036",
+      "field": "translation_ja",
+      "find": "私に跡取りはなく、子はおまえ一人だ。",
+      "replace": "私の跡を継ぐ子は、おまえ以外にいない。",
+      "reason_ja": "no heir, no child but thee：娘に遺産すべてを託す文脈。"
+    },
+    {
+      "id": "dt-c08b-01-037",
+      "field": "translation_ja",
+      "find": "ここに来る大勢の宮廷人",
+      "replace": "うちに通ってくる大勢の求婚者",
+      "reason_ja": "court her の意味。この場は商家、訪れる男たちは結婚を申し込んでいる。"
+    },
+    {
+      "id": "dt-c08b-01-038",
+      "field": "translation_ja",
+      "find": "ソロ　",
+      "replace": "ソログッド　",
+      "reason_ja": "話者名の印刷上の省略を別名にしない。"
+    },
+    {
+      "id": "dt-c08b-01-039",
+      "field": "translation_ja",
+      "find": "マラ　",
+      "replace": "マライア　",
+      "reason_ja": "同上。"
+    },
+    {
+      "id": "dt-c08b-01-040",
+      "field": "translation_ja",
+      "find": "ソロ　",
+      "replace": "ソログッド　",
+      "reason_ja": "同上。"
+    },
+    {
+      "id": "dt-c08b-01-041",
+      "field": "translation_ja",
+      "find": "マラ　",
+      "replace": "マライア　",
+      "reason_ja": "同上。"
+    },
+    {
+      "id": "dt-c08b-01-042",
+      "field": "translation_ja",
+      "find": "ソロ　",
+      "replace": "ソログッド　",
+      "reason_ja": "同上。"
+    },
+    {
+      "id": "dt-c08b-02-003",
+      "field": "translation_ja",
+      "find": "みずからを説明する悲しみの弱さ",
+      "replace": "悲しむ本人に悲しみを説明させる手法の弱点",
+      "reason_ja": "self-descriptive woe を劇の台詞の問題として。"
+    },
+    {
+      "id": "dt-c08b-02-026",
+      "field": "translation_ja",
+      "find": "この件には水に流そう",
+      "replace": "この件は水に流そう",
+      "reason_ja": "助詞。"
+    },
+    {
+      "id": "dt-c08b-02-030",
+      "field": "translation_ja",
+      "find": "秋の週末に催される休日の行事",
+      "replace": "秋の週末の休暇",
+      "reason_ja": "原刊に休日の行事を開催するとの記載はない。"
+    },
+    {
+      "id": "dt-c08b-03-003",
+      "field": "source_text",
+      "find": "Hamlet.. O good Horatio",
+      "replace": "Hamlet. O good Horatio",
+      "reason_ja": "原刊344頁右欄。"
+    },
+    {
+      "id": "dt-c08b-03-003",
+      "field": "source_text",
+      "find": "my story; What warlike",
+      "replace": "my story: What warlike",
+      "reason_ja": "同頁、コロン。"
+    },
+    {
+      "id": "dt-c08b-03-023",
+      "field": "source_text",
+      "find": "Nora. Read it.",
+      "replace": "Nora. Read it!",
+      "reason_ja": "原刊348頁右欄。左右の台詞差の一つ。"
+    },
+    {
+      "id": "dt-c08b-03-023",
+      "field": "translation_ja",
+      "find": "読んでください。",
+      "replace": "読んでください！",
+      "reason_ja": "右欄初版の感嘆符。"
+    },
+    {
+      "id": "dt-c08b-03-025",
+      "field": "source_text",
+      "find": "both you and I. Ah!",
+      "replace": "both you and I! Ah!",
+      "reason_ja": "348頁。同上。"
+    },
+    {
+      "id": "dt-c08b-03-025",
+      "field": "source_text",
+      "find": "reads a few few lines",
+      "replace": "reads a few lines",
+      "reason_ja": "原刊348頁、fewのPG重出除去。"
+    },
+    {
+      "id": "dt-c08b-03-029",
+      "field": "source_text",
+      "find": "Nora! Oh, I must",
+      "replace": "Nora! Oh! I must",
+      "reason_ja": "原刊348頁。"
+    },
+    {
+      "id": "dt-c08b-03-029",
+      "field": "source_text",
+      "find": "I are saved, Nora, I am saved.",
+      "replace": "I am saved! Nora, I am saved!",
+      "reason_ja": "原刊348頁右、ベイカーが評する最重要行。"
+    },
+    {
+      "id": "dt-c08b-03-029",
+      "field": "translation_ja",
+      "find": "私は、助かった。ノラ、私は助かったんだ。",
+      "replace": "私は助かった！　ノラ、私は助かったんだ！",
+      "reason_ja": "ベイカーが評する人称と原刊の感嘆符。"
+    },
+    {
+      "id": "dt-c08b-03-033",
+      "field": "source_text",
+      "find": "appologises",
+      "replace": "apologises",
+      "reason_ja": "原刊348頁右。"
+    },
+    {
+      "id": "dt-c08b-03-033",
+      "field": "source_text",
+      "find": "Oh, matter what he writes. We are saved, Nora!",
+      "replace": "Oh, what matter what he writes. We are saved, Nora!",
+      "reason_ja": "原刊348頁、脱落what。"
+    },
+    {
+      "id": "dt-c08b-04-003",
+      "field": "translation_ja",
+      "find": "声は、戯曲作家の助けになる仕方では小説家の助けにならない。",
+      "replace": "声は、小説家には使えない仕方で劇作家を助ける。",
+      "reason_ja": "否定のかかり方を明瞭に。"
+    },
+    {
+      "id": "dt-c08b-04-004",
+      "field": "translation_ja",
+      "find": "手前、下手側に戸口。",
+      "replace": "手前、舞台左（俳優から見て左）に戸口。",
+      "reason_ja": "down stage left は観客側から見た左＝日本の下手ではない。紙面351頁。"
+    },
+    {
+      "id": "dt-c08b-04-005",
+      "field": "translation_ja",
+      "find": "（下手から従僕、",
+      "replace": "（舞台左から従僕、",
+      "reason_ja": "同上。"
+    },
+    {
+      "id": "dt-c08b-04-023",
+      "field": "translation_ja",
+      "find": "訪ねて来たのは私に違いない",
+      "replace": "私に用があって訪ねてきたのに違いない",
+      "reason_ja": "小説の引用を復元する場合。自分が訪ねたわけではない。"
+    },
+    {
+      "id": "dt-c08b-04-073",
+      "field": "translation_ja",
+      "find": "しばらくして言う。）馬に乗った！",
+      "replace": "しばらくして言う。）\nビル　馬に乗った！",
+      "reason_ja": "脚色の引用を復元する場合。ト書きの後はベアトリスでなくビル。"
+    }
+  ]
+}

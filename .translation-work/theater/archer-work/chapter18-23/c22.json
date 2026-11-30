@@ -1,0 +1,474 @@
+{
+  "chapter": 22,
+  "pg_range": [
+    8643,
+    8877
+  ],
+  "pg_source_sha256": "8885b04b447710403dc53e4b6c7accce05b8270e485e14ddab6b1b420e2f66f8",
+  "first_edition": {
+    "id": "cornell-1912",
+    "title": "Play-Making",
+    "publisher": "Chapman & Hall, London, 1912",
+    "file": "cu31924026078448.pdf",
+    "sha256": "95122bfa13e26ae67c2c2eea4e505ddd983ce2cec3270371ffd85b6deece781c",
+    "url": "https://archive.org/details/cu31924026078448",
+    "pdf_cover_pages": [
+      297,
+      297
+    ],
+    "pdf_body_pages": [
+      299,
+      306
+    ],
+    "printed_pages": [
+      285,
+      292
+    ]
+  },
+  "sections": [
+    {
+      "id": "pm-b05",
+      "parent_id": null,
+      "kind": "part",
+      "heading_segment_ids": [
+        "pm-b05-number",
+        "pm-b05-heading"
+      ],
+      "origin": "source"
+    },
+    {
+      "id": "pm-c22",
+      "parent_id": "pm-b05",
+      "kind": "chapter",
+      "heading_segment_ids": [
+        "pm-c22-number",
+        "pm-c22-heading"
+      ],
+      "origin": "source"
+    }
+  ],
+  "notes": [
+    {
+      "id": "pm-c22-author-note-1",
+      "segment_id": "pm-c22-note-1",
+      "label": "1",
+      "printed_label": "1",
+      "target_segment_id": "pm-c22-p004",
+      "source_marker": "[1]",
+      "translation_marker": "[1]",
+      "printed_page": 286,
+      "pdf_page": 300,
+      "origin": "author"
+    },
+    {
+      "id": "pm-c22-author-note-2",
+      "segment_id": "pm-c22-note-2",
+      "label": "2",
+      "printed_label": "2",
+      "target_segment_id": "pm-c22-p004",
+      "source_marker": "[2]",
+      "translation_marker": "[2]",
+      "printed_page": 286,
+      "pdf_page": 300,
+      "origin": "author",
+      "internal_target_id": "pm-c19-heading"
+    }
+  ],
+  "exceptions": [
+    {
+      "segment_id": "pm-c22-p007",
+      "type": "electronic_separator",
+      "reason_ja": "PGの星印は初版287頁本文の空き行。",
+      "pdf_page": 301,
+      "printed_page": 287
+    },
+    {
+      "segment_id": "pm-c22-p013",
+      "type": "electronic_separator",
+      "reason_ja": "PGの章末注の前の星印は電子転写上の区切り。初版原注は同じ286頁下欄。",
+      "pdf_page": 306,
+      "printed_page": 292
+    },
+    {
+      "segment_id": "pm-c22-p008",
+      "type": "word_variant",
+      "pg_reading": "simply a more pedantic term",
+      "first_edition_reading": "simply a mere pedantic term",
+      "reason_ja": "初版288頁の実字はmere。和訳は『単に…学者めかして』と原義を保持。",
+      "pdf_page": 302,
+      "printed_page": 288
+    },
+    {
+      "segment_id": "pm-c22-p009",
+      "type": "punctuation_variant",
+      "pg_reading": "moral conditions and, mental processes",
+      "first_edition_reading": "moral conditions and mental processes",
+      "reason_ja": "初版にand直後のコンマなし。",
+      "pdf_page": 302,
+      "printed_page": 288
+    }
+  ],
+  "rows": [
+    {
+      "id": "pm-b05-number",
+      "section_id": "pm-b05",
+      "kind": "heading",
+      "line_start": 8643,
+      "line_end": 8643,
+      "pdf_page": 297,
+      "pdf_page_end": 297,
+      "translation_ja": "第5部",
+      "source_text": "BOOK V",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 0,
+            "end": 6,
+            "exact": "BOOK V"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-b05-heading",
+      "section_id": "pm-b05",
+      "kind": "heading",
+      "line_start": 8645,
+      "line_end": 8645,
+      "pdf_page": 297,
+      "pdf_page_end": 297,
+      "translation_ja": "エピローグ",
+      "source_text": "EPILOGUE"
+    },
+    {
+      "id": "pm-c22-number",
+      "section_id": "pm-c22",
+      "kind": "heading",
+      "line_start": 8650,
+      "line_end": 8650,
+      "pdf_page": 299,
+      "pdf_page_end": 299,
+      "translation_ja": "第22章",
+      "source_text": "CHAPTER XXII",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 0,
+            "end": 12,
+            "exact": "CHAPTER XXII"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c22-heading",
+      "section_id": "pm-c22",
+      "kind": "heading",
+      "line_start": 8652,
+      "line_end": 8652,
+      "pdf_page": 299,
+      "pdf_page_end": 299,
+      "translation_ja": "人物と心理",
+      "source_text": "CHARACTER AND PSYCHOLOGY"
+    },
+    {
+      "id": "pm-c22-p001",
+      "section_id": "pm-c22",
+      "kind": "paragraph",
+      "line_start": 8655,
+      "line_end": 8663,
+      "pdf_page": 299,
+      "pdf_page_end": 299,
+      "translation_ja": "出来事を考え出し、順序を組み立てることなら、規則を定められないとしても、少なくとももっともらしい助言はできる。だが人の性格を観察し、見抜き、再現する力は、理論上の助言によって身につきもせず、律することもできない。もちろん、これまでの章の技術上の議論はすべて、間接的には、人物を効果的に描き出すことを目指している。少なくとも目指すべきだ。少しでも知性のある劇では、構成にそれと別の目的はないからである。しかし人物を描く具体的な手順を指示するのは、身長を六フィートにする規則を教えるようなものだ。もともとその力があるか、ないかである。",
+      "source_text": "For the invention and ordering of incident it is possible, if not to lay down rules, at any rate to make plausible recommendations; but the power to observe, to penetrate, and to reproduce character can neither be acquired nor regulated by theoretical recommendations. Indirectly, of course, all the technical discussions of the previous chapters tend, or ought to tend, towards the effective presentment of character; for construction, in drama of any intellectual quality, has no other end. But specific directions for character-drawing would be like rules for becoming six feet high. Either you have it in you, or you have it not."
+    },
+    {
+      "id": "pm-c22-p002",
+      "section_id": "pm-c22",
+      "kind": "paragraph",
+      "line_start": 8665,
+      "line_end": 8667,
+      "pdf_page": 299,
+      "pdf_page_end": 299,
+      "translation_ja": "もっとも、人物については、少し論じてもよい二つの問題がある。第一に、人物の性格は、つねに発展を目指すべきなのか。第二に、「心理」とは何を意味しているのか、また何を意味するべきなのか。",
+      "source_text": "Under the heading of character, however, two points arise which may be worth a brief discussion: first, ought we always to aim at development in character? second, what do we, or ought we to, mean by \"psychology\"?"
+    },
+    {
+      "id": "pm-c22-p003",
+      "section_id": "pm-c22",
+      "kind": "paragraph",
+      "line_start": 8669,
+      "line_end": 8674,
+      "pdf_page": 299,
+      "pdf_page_end": 299,
+      "translation_ja": "これこれの人物には「発展がない」、芝居を通して同じままだ、あるいは、人間ではなく一つの変わらぬ態度にすぎない、というのは、批評によくある不満だ。少し考えてみると、批評家がこういう場合、本当の欠点を指摘していることはあっても、その言い方はあまり正確でない、とわかるだろう。",
+      "source_text": "It is a frequent critical complaint that in such-and-such a character there is \"no development\": that it remains the same throughout a play; or (so the reproach is sometimes worded) that it is not a character but an invariable attitude. A little examination will show us, I think, that, though the critic may in these cases be pointing to a real fault, he does not express himself quite accurately."
+    },
+    {
+      "id": "pm-c22-p004",
+      "section_id": "pm-c22",
+      "kind": "paragraph",
+      "line_start": 8676,
+      "line_end": 8697,
+      "pdf_page": 299,
+      "pdf_page_end": 300,
+      "translation_ja": "性格とは何だろうか。劇作家の実用のためには、考え方、感じ方、神経の働き方の習慣が組み合わさったもの、と定義してよい。そのうちには、生まれつきの気質による習慣もある。おそらく遠い先祖が形づくった習慣だ。[1] だが、ここでその区別は関係ない。気質の傾きも他と同じく習慣で、いくらか古くからのものだから、方向を変えたり取り除いたりするのが難しいだけだ。それでは、ある人物には発展がないと不満を言うとき、私たちは何を求めているのか。その人物が芝居の時間のうちに、言葉や行動のもとになる心の習慣を変えるべきだったと言っているのである。だが、それは理にかなった要求だろうか。劇にはふつう時間の限りがあり、限りがあるのが望ましい。それと両立するだろうか。小説なら長い経過のあいだに、習慣が徐々に変わる時間もある。ふつう一つの危機からなる劇では、性格が本当に変わるとすれば、激変というほかない。そういうものを、経験からはあまり信用できない。さきに引いたドライデンが指摘したように、[2] おおらかな先人たちの弱みの一つは、幕を下ろす時間が近づくと、性格はほとんど裏返せるように扱ったことだ。同じ約束事は、ある種の劇にいまも残っている。イプセンでさえ、初期の作品では振り落としていなかった。『社会の柱』のベルニックが、急に高潔になるのを見よ。だが、批評家がなくてはならないと言う「発展」は、まずこういうものではなかろう。それでは、彼らは何を考えているのか。",
+      "source_text": "What is character? For the practical purposes of the dramatist, it may be defined as a complex of intellectual, emotional, and nervous habits. Some of these habits are innate and temperamental--habits formed, no doubt, by far-off ancestors.[1] But this distinction does not here concern us. Temperamental bias is a habit, like another, only somewhat older, and, therefore, harder to deflect or eradicate. What do we imply, then, when we complain that, in a given character, no development has taken place? We imply that he ought, within the limits of the play, to have altered the mental habits underlying his speech and actions. But is this a reasonable demand? Is it consistent with the usual and desirable time-limits of drama? In the long process of a novel, there may be time for the gradual alteration of habits: in the drama, which normally consists of a single crisis, any real change of character would have to be of a catastrophic nature, in which experience does not encourage us to put much faith. It was, indeed--as Dryden pointed out in a passage quoted above[2]--one of the foibles of our easy-going ancestors to treat character as practically reversible when the time approached for ringing down the curtain. The same convention survives to this day in certain forms of drama. Even Ibsen, in his earlier work, had not shaken it off; witness the sudden ennoblement of Bernick in Pillars of Society. But it can scarcely be that sort of \"development\" which the critics consider indispensable. What is it, then, that they have in mind?",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 1394,
+            "end": 1412,
+            "exact": "Pillars of Society"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c22-p005",
+      "section_id": "pm-c22",
+      "kind": "paragraph",
+      "line_start": 8699,
+      "line_end": 8716,
+      "pdf_page": 300,
+      "pdf_page_end": 301,
+      "translation_ja": "私が思うに、彼らが性格の「発展」と呼ぶのは、変化でなく、むしろ覆いが取れ、隠れたものが現れることだ。劇的な危機は、主に関わる人々に隠れていた性質を明らかにし、性格を変えはしなくても、いわば余すところなく現すべきだと考えている。それは無理のない考えだ。最もすぐれた劇のおもしろさは、一連の決定的な体験に、人物の性格がどう反応するかにあるべきだ。芝居の終わりには、始めの時点で主人公自身や最も親しい友人が知りえたより、私たちのほうがその性格を深く知っていたい。筋が、これまでにない厳しい試みに、その性格をかけたはずだからだ。英語の「ディヴェロップメント」は、写真の「現像」の意味で使うと、たいへんふさわしい。写真の薬品がネガに潜む形を「現す」ように、芝居は人物の性格を現すべきである。だがこれは、成長や根本的な変化の意味での発展とは、まったく違う。近代劇のすべてを見渡しても、通常の意味でこれほど驚くような「発展」を遂げる人物は、イプセンのノラのほかにおそらくいない。それでも私たちは、実際なら何か月もかかる変化を、作者が一週間に縮めたと感じずにいられない。",
+      "source_text": "By \"development\" of character, I think they mean, not change, but rather unveiling, disclosure. They hold, not unreasonably, that a dramatic crisis ought to disclose latent qualities in the persons chiefly concerned in it, and involve, not, indeed, a change, but, as it were, an exhaustive manifestation of character. The interest of the highest order of drama should consist in the reaction of character to a series of crucial experiences. We should, at the end of a play, know more of the protagonist's character than he himself, or his most intimate friend, could know at the beginning; for the action should have been such as to put it to some novel and searching test. The word \"development\" might be very aptly used in the photographic sense. A drama ought to bring out character as the photographer's chemicals \"bring out\" the forms latent in the negative. But this is quite a different thing from development in the sense of growth or radical change. In all modern drama, there is perhaps no character who \"develops,\" in the ordinary sense of the word, so startlingly as Ibsen's Nora; and we cannot but feel that the poet has compressed into a week an evolution which, in fact, would have demanded many months."
+    },
+    {
+      "id": "pm-c22-p006",
+      "section_id": "pm-c22",
+      "kind": "paragraph",
+      "line_start": 8718,
+      "line_end": 8734,
+      "pdf_page": 301,
+      "pdf_page_end": 301,
+      "translation_ja": "ある人物はいつも同じ態度だという不満が正しければ、その人物はまったく人間でなく、二つ三つの特徴を形にしただけということになる。始めの十分で特徴は出尽くし、あとは循環小数のように同じことを繰り返す。これは類型の喜劇、すなわち「気質」の喜劇の手であり、強い舞台効果を出すこともできる。だが今日では、人物はまず一人の人間であって、類型のあれこれに入るのは、入るとしても付随的なことにすぎないと、一般に、そしてもっともにも考えられている。ほんの1889年に、サルセがこう断言したのは、少し意外だ。「性格とは、残りのすべてを吸い取る、支配的な能力または情念である。……だから性格を研究し描くとは、ある人をいくつかの状況に置き、彼の本性を動かすこの一番の力が、別人だったら働いただろう他のすべての力を消し去るか、一定の方向へ向けるかを示すことである」。この「支配的な情念」の教義は、十九世紀末より、むしろ十八世紀にふさわしい。",
+      "source_text": "The complaint that a character preserves the same attitude throughout means (if it be justified) that it is not a human being at all, but a mere embodiment of two or three characteristics which are fully displayed within the first ten minutes, and then keep on repeating themselves, like a recurrent decimal. Strong theatrical effects can be produced by this method, which is that of the comedy of types, or of \"humors.\" But it is now generally, and rightly, held that a character should be primarily an individual, and only incidentally (if at all) capable of classification under this type or that. It is a little surprising to find Sarcey, so recently as 1889, laying it down that \"a character is a master faculty or passion, which absorbs all the rest.... To study and paint a character is, therefore, by placing a man in a certain number of situations, to show how this principal motive force in his nature annihilates or directs all those which, if he had been another man, would probably have come into action.\" This dogma of the \"ruling passion\" belongs rather to the eighteenth century than to the close of the nineteenth."
+    },
+    {
+      "id": "pm-c22-p007",
+      "section_id": "pm-c22",
+      "kind": "separator",
+      "line_start": 8736,
+      "line_end": 8736,
+      "pdf_page": 301,
+      "pdf_page_end": 301,
+      "translation_ja": "＊　＊　＊　＊　＊",
+      "source_text": "*       *       *       *       *"
+    },
+    {
+      "id": "pm-c22-p008",
+      "section_id": "pm-c22",
+      "kind": "paragraph",
+      "line_start": 8738,
+      "line_end": 8744,
+      "pdf_page": 301,
+      "pdf_page_end": 302,
+      "translation_ja": "では、先に挙げた二番目の問いへ進もう。もっとはっきり言い換えると、「心理」とは、単に「人物描写」を学者めかして言ったものなのか。それとも、二つの考え方に区別を立てられるのか。実のところ、世間でその違いがはっきり認められているとは思わない。だがもし受け入れられれば、批評家にも劇作家にも役立つかもしれない区別を立てることはできる、と提案したい。",
+      "source_text": "We come now to the second of the questions above propounded, which I will state more definitely in this form: Is \"psychology\" simply a more pedantic term for \"character-drawing\"? Or can we establish a distinction between the two ideas? I do not think that, as a matter of fact, any difference is generally and clearly recognized; but I suggest that it is possible to draw a distinction which might, if accepted, prove serviceable both to critics and to playwrights."
+    },
+    {
+      "id": "pm-c22-p009",
+      "section_id": "pm-c22",
+      "kind": "paragraph",
+      "line_start": 8746,
+      "line_end": 8779,
+      "pdf_page": 302,
+      "pdf_page_end": 303,
+      "translation_ja": "例を引いて説明しよう。ロバート・ヒッチェンズ氏とジェイムズ・B・フェイガン氏の『ベラ・ドンナ』には、そう珍しくも、ありえなくもない型の殺人話がある。ひどく評判の悪い女が、自分に夢中の、気立てのよい理想主義者と結婚する。彼女には当然ながら、彼の理想主義は理解できず、人のよさは退屈だ。爵位を継ぐ見込みだった彼の立場が、優先される嫡継承者の誕生で崩れる。彼女はエジプト人の富豪を激しく愛するようになり、その東洋人の恋人から手に入れた鉛糖で、夫を毒殺しようとする。賢明なユダヤ人医師が彼女の犯罪の意図をどう挫くかは、ここでは関係ない。殺意という点では、ルクレツィア・ボルジアやブランヴィリエ侯爵夫人に劣らぬ女殺人者だ。そして作者たちは、彼女の性格をなかなか巧みに描いている。第一幕では心の浅い物質主義者、後の幕では虚栄心が強く、いらいらしやすく、肉欲におぼれ、良心にとがめを感じない人間である。しかし、その心理を少しでものぞかせてくれただろうか。いや、それこそが、してくれなかったことだ。冷酷無残な殺人がおよそ考えられないようでは困るので、それを考えられるだけの性質は彼女に与えた。しかし、それが考えられるばかりか、ほとんど日常事となる心の条件や動きは、少しも見せてくれなかった。ふつうの人にとって、犯罪の心理、とりわけ偽善の陰でじわじわ殺す残忍な行為の心理は、否定できない興味をそそるものと思う。多くの人には忌まわしい奇跡としか映らない。それを多少とも理解の範囲に入れ、理解でき、実際に理解している他の心の現象とつなぎ合わせられれば、私たちは大いに興味を覚えるだろう。だが『ベラ・ドンナ』には、そう照らし出されるものが一つもない。毒殺者の心の働きは、相変わらず闇に包まれたままである。その限りでは、殺人裁判の記事を読んでも同じだ。事実が知らされ、動機について少し表面的に憶測してあるかもしれないが、その奥の心の状態を見抜こうとはしない。それなのに、探偵や記者、陪審員や裁判官に明らかな表面の向こうに、奥底にまで、私たちを案内できることは、芸術の最高の特権ではないか。",
+      "source_text": "Let me illustrate my meaning by an example. In Bella Donna, by Messrs. Robert Hichens and James B. Fagan, we have a murder-story of a not uncommon or improbable type. A woman of very shady reputation marries an amiable idealist who is infatuated with her. She naturally finds his idealism incomprehensible and his amiability tedious. His position as heir-presumptive to a peerage is shattered by the birth of an heir-apparent. She becomes passionately enamoured of an Egyptian millionaire; and she sets to work to poison her husband with sugar-of-lead, provided by her oriental lover. How her criminal purpose is thwarted by a wise Jewish physician is nothing to the present purpose. In intent she is a murderess, no less than Lucrezia Borgia or the Marquise de Brinvilliers. And the authors have drawn her character cleverly enough. They have shown her in the first act as a shallow-souled materialist, and in the later acts as a vain, irritable, sensual, unscrupulous creature. But have they given us any insight into her psychology? No, that is just what they have not done. They have assigned to her certain characteristics without which cruel and cold-blooded murder would be inconceivable; but they have afforded us no insight into the moral conditions and, mental processes which make it, not only conceivable, but almost an everyday occurrence. For the average human mind, I suppose, the psychology of crime, and especially of fiendish, hypocritical murder-by-inches, has an undeniable fascination. To most of us it seems an abhorrent miracle; and it would interest us greatly to have it brought more or less within the range of our comprehension, and co-ordinated with other mental phenomena which we can and do understand. But of such illumination we find nothing in Bella Donna. It leaves the working of a poisoner's mind as dark to us as ever. So far as that goes, we might just as well have read the report of a murder-trial, wherein the facts are stated with, perhaps, some superficial speculation as to motive, but no attempt is made to penetrate to underlying soul-states. Yet this is surely the highest privilege of art--to take us behind and beneath those surfaces of things which are apparent to the detective and the reporter, the juryman and the judge.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 47,
+            "end": 58,
+            "exact": "Bella Donna"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 1777,
+            "end": 1788,
+            "exact": "Bella Donna"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c22-p010",
+      "section_id": "pm-c22",
+      "kind": "paragraph",
+      "line_start": 8781,
+      "line_end": 8818,
+      "pdf_page": 303,
+      "pdf_page_end": 304,
+      "translation_ja": "それなら、ここに人物描写と心理の違いがあるのではないか。人物描写は、人の性を、広く知られ、理解され、受け入れられている面において描くことだ。心理は、いわば性格を探検し、それまで測られたことのない土地を、私たちの知識と理解の範囲へ入れることである。言い換えれば、人物描写は総合に、心理は分析にあたる。だからといって、どちらかが必ず劣るわけではない。創造的な芸術の最高の傑作には、既知の要素を総合して成し遂げられたものがある。たとえばフォルスタッフは、創作の中で最も鮮やかで生き生きした人物の一人だ。それでも、シェイクスピアがこの人物で、ハムレットやリアの場合と同じように、まだ測られたことのない人間の奥深くまで私たちを連れていった、とは言えない。ある人物が、既知のものを形にしただけなのか、未知のものを見抜いたのか、判断が難しいことは確かによくある。たとえばクレオパトラ、シャイロック、マクベスをどう言えばよいのか。反対に、リチャード二世が心理の仕事であることは、『ロミオとジュリエット』の乳母が人物描写の仕事であることと同じくらい明らかだ。類型の喜劇は必然的に、知られたものの範囲にとどまる傾向がある。アルセストやドン・ジュアンを描いたとはいえ、モリエールは典型的な人物描写の作家であり、ラシーヌは典型的な心理の作家である。イプセンは、心理の作家でなければ何者でもない。スクーレ伯とニコラス司教、ヘッダ・ガーブレルとヨーン・ガブリエル・ボルクマンは、人の魂のまだ地図のなかった領域を大胆に探るものである。ただしイプセンも、必要なら人物描写の作家になった。ブランには心理がない、妥協を知らない理想主義の化身にすぎない、と言いたくなる一方、ペール・ギュントはドン・キホーテに劣らぬ鮮やかな心理のひらめきだ。ストックマン医師は力強く描き出された人物で、ヤルマール・エクダルは鋭く掘り下げられた心理の例である。最後に、私の言いたいことを示すには、『ロスメルスホルム』のレベッカと『ベラ・ドンナ』のヒロインを比べるのが、冷酷な比較だが、たいへん有益だ。二人とも実質的に人を殺す女であり、レベッカが使ったのは鉱物の毒でなく、心をむしばむ毒だった。だがアーマイン夫人の心の動きは、私たちにはまったくわからない。レベッカについては、誘惑、葛藤、詭弁、ためらい、決意、気持ちの急変まですべて私たちの前にさらされる。だから怪物ではなく、生身の女だと感じる。知性で理解でき、いくら責めるべきところがあっても、共感の及ばないところに完全にいるわけではない。心理の仕事でこれほど大きな達成はめったにない。",
+      "source_text": "Have we not here, then, the distinction between character-drawing and psychology? Character-drawing is the presentment of human nature in its commonly-recognized, understood, and accepted aspects; psychology is, as it were, the exploration of character, the bringing of hitherto unsurveyed tracts within the circle of our knowledge and comprehension. In other words, character-drawing is synthetic, psychology analytic. This does not mean that the one is necessarily inferior to the other. Some of the greatest masterpieces of creative art have been achieved by the synthesis of known elements. Falstaff, for example--there is no more brilliant or more living character in all fiction; yet it is impossible to say that Shakespeare has here taken us into previously unplumbed depths of human nature, as he has in Hamlet, or in Lear. No doubt it is often very hard to decide whether a given personage is a mere projection of the known or a divination of the unknown. What are we to say, for example, of Cleopatra, or of Shylock, or of Macbeth? Richard II, on the other hand, is as clearly a piece of psychology as the Nurse in Romeo and Juliet is a piece of character-drawing. The comedy of types necessarily tends to keep within the limits of the known, and Molière--in spite of Alceste and Don Juan--is characteristically a character-drawer, as Racine is characteristically a psychologist. Ibsen is a psychologist or he is nothing. Earl Skule and Bishop Nicholas, Hedda Gabler and John Gabriel Borkman are daring explorations of hitherto uncharted regions of the human soul. But Ibsen, too, was a character-drawer when it suited him. One is tempted to say that there is no psychology in Brand--he is a mere incarnation of intransigent idealism--while Peer Gynt is as brilliant a psychological inspiration as Don Quixote. Dr. Stockmann is a vigorously-projected character, Hialmar Ekdal a piece of searching psychology. Finally, my point could scarcely be better illustrated than by a comparison--cruel but instructive--between Rebecca in Rosmersholm and the heroine in Bella Donna. Each is, in effect, a murderess, though it was a moral, not a mineral, poison that Rebecca employed. But while we know nothing whatever of Mrs. Armine's mental processes, Rebecca's temptations, struggles, sophistries, hesitations, resolves, and revulsions of feeling are all laid bare to us, so that we feel her to be no monster, but a living woman, comprehensible to our intelligence, and, however blameworthy, not wholly beyond the range of our sympathies. There are few greater achievements of psychology.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 1125,
+            "end": 1141,
+            "exact": "Romeo and Juliet"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 2038,
+            "end": 2049,
+            "exact": "Rosmersholm"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 2069,
+            "end": 2080,
+            "exact": "Bella Donna"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c22-p011",
+      "section_id": "pm-c22",
+      "kind": "paragraph",
+      "line_start": 8820,
+      "line_end": 8847,
+      "pdf_page": 304,
+      "pdf_page_end": 305,
+      "translation_ja": "今日の劇作家では、グランヴィル・バーカー氏を何よりも心理の作家と呼びたい。人物の踏み荒らされていない領域へ踏み込むか、少なくとも、ほかの人が気づいたとしても表面的にしか見なかった現象を深く探るのは、彼の本能である。そのためせりふがときどき難解になる。ショー氏は第一に、人物描写をする人でも心理の作家でもなく、考えを人の姿にしたものを扱う作家だ。主な人物は概して、作者の代弁者か、笑いものになる者である。本当に人を描いた場合は、たいてい脇の人物にそれが見つかる。ゴールズワージー氏は、『争い』では心理の作家、『銀の箱』と『正義』では人物描写の作家といってよかろう。実に多才な人物描写の作家であるアーサー・ピネロ卿は、アイリスやレティ、『ミッド・チャネル』の不運なヒロインなど、女性の類型のいくつかを研究するときには、心理の作家となる。クライド・フィッチ氏にも少なくとも、心理の探求を目指す、称賛すべき志があった。『真実』のベッキーや『緑の目の娘』のジニーは、描写が成功しているかぎり、女性の人間性についての私たちの理解を、本当にいくらか進めている。残念ながら作者の仕事が器用すぎ、性急すぎるため、ときどき描写がゆがむ。アメリカ劇で知る限り、最も際立った心理の例は、ウィリアム・ヴォーン・ムーディの同名の劇に描かれる、信仰で病を癒やす人である。『信仰治療師』の最後の幕がほかの部分と同じほどよければ、大西洋の向こうで、少なくとも英語で書かれた芝居のうち、最高のものと言ってまちがいないだろう。近代フランス劇で心理の作家というなら、ド・キュレル氏とド・ポルト＝リシュ氏であろう。ブリユー氏もエルヴュー氏もショー氏と同じく、思想に関心が向きすぎて、人物の奥深くまでは探らない。ドイツでは、ハウプトマンと、私が理解するかぎりではヴェーデキントが心理の作家、ズーダーマンは力強い人物描写の作家だ。",
+      "source_text": "Among the playwrights of to-day, I should call Mr. Granville Barker above all things a psychologist. It is his instinct to venture into untrodden fields of character, or, at any rate, to probe deeply into phenomena which others have noted but superficially, if at all. Hence the occasional obscurity of his dialogue. Mr. Shaw is not, primarily, either a character-drawer or a psychologist, but a dealer in personified ideas. His leading figures are, as a rule, either his mouthpieces or his butts. When he gives us a piece of real character-drawing, it is generally in some subordinate personage. Mr. Galsworthy, I should say, shows himself a psychologist in Strife, a character-drawer in The Silver Box and Justice. Sir Arthur Pinero, a character-drawer of great versatility, becomes a psychologist in some of his studies of feminine types--in Iris, in Letty, in the luckless heroine of Mid-Channel. Mr. Clyde Fitch had, at least, laudable ambitions in the direction of psychology. Becky in The Truth, and Jinny in The Girl with the Green Eyes, in so far as they are successfully drawn, really do mean a certain advance on our knowledge of feminine human nature. Unfortunately, owing to the author's over-facile and over-hasty method of work, they are now and then a little out of drawing. The most striking piece of psychology known to me in American drama is the Faith Healer in William Vaughn Moody's drama of that name. If the last act of The Faith Healer were as good as the rest of it, one might safely call it the finest play ever written, at any rate in the English language, beyond the Atlantic. The psychologists of the modern French stage, I take it, are M. de Curel and M. de Porto-Riche. MM. Brieux and Hervieu are, like Mr. Shaw, too much concerned with ideas to probe very deep into character. In Germany, Hauptmann, and, so far as I understand him, Wedekind, are psychologists, Sudermann, a vigorous character-drawer.",
+      "annotations": [
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 659,
+            "end": 665,
+            "exact": "Strife"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 689,
+            "end": 703,
+            "exact": "The Silver Box"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 708,
+            "end": 715,
+            "exact": "Justice"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 888,
+            "end": 899,
+            "exact": "Mid-Channel"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 992,
+            "end": 1001,
+            "exact": "The Truth"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 1016,
+            "end": 1044,
+            "exact": "The Girl with the Green Eyes"
+          }
+        },
+        {
+          "side": "source",
+          "kind": "emphasis",
+          "span": {
+            "start": 1444,
+            "end": 1460,
+            "exact": "The Faith Healer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pm-c22-p012",
+      "section_id": "pm-c22",
+      "kind": "paragraph",
+      "line_start": 8849,
+      "line_end": 8869,
+      "pdf_page": 305,
+      "pdf_page_end": 306,
+      "translation_ja": "この区別が受け入れられれば、批評家に役立つのは明らかだろう。普通の一語に学者めいた同義語を一つ添えるのでなく、二つの考えのために二つの言葉が得られるからだ。しかし、芸術家や作る人には、何が役立つだろうか。答えは単純で、「心理」が作家にとって明確な意味を持てば、想像力と志を同時に刺激するかもしれないということだ。たとえばヒッチェンズ氏とフェイガン氏は、自分たちに、あるいは互いにこう問いかけられたかもしれない。「この女の本性の表面の下まで届いているか？　その謎の核心をつかんでいるか？　人を殺す女の心が具体的にどう動くかを、自分たちにも、観客にも、もっとはっきりさせられないか？」　二人にこの機会に応じるだけの力があったかはわからない。だが他の作家についてなら、「考えてさえみれば、この人は問題のもっと深いところまで私たちを連れていけたのに」と感じることは、決してまれではない。もっとも、まじめな劇作家は誰でも、いつも心理の探検を目指せと言う気はない。人物描写の作家が、誰もが知っていることに訴え、すぐに認めてもらえば、それで十分であり、ふさわしいことも多い。しかし、これまで書きとめられず、十分に見つめられてこなかった性格の面を、私たちが理解し、共感できる範囲へ入れようと、少なくとも試みなければ、みすみす好機を逃す場合も、少なくないのである。",
+      "source_text": "It is pretty clear that, if this distinction were accepted, it would be of use to the critic, inasmuch as we should have two terms for two ideas, instead of one popular term with a rather pedantic synonym. But what would be its practical use to the artist, the craftsman? Simply this, that if the word \"psychology\" took on for him a clear and definite meaning, it might stimulate at once his imagination and his ambition. Messrs. Hichens and Fagan, for example, might have asked themselves--or each other--\"Are we getting beneath the surface of this woman's nature? Are we plucking the heart out of her mystery? Cannot we make the specific processes of a murderess's mind clearer to ourselves and to our audiences?\" Whether they would have been capable of rising to the opportunity, I cannot tell; but in the case of other authors one not infrequently feels: \"This man could have taken us deeper into this problem if he had only thought of it.\" I do not for a moment mean that every serious dramatist should always be aiming at psychological exploration. The character-drawer's appeal to common knowledge and instant recognition is often all that is required, or that would be in place. But there are also occasions not a few when the dramatist shows himself unequal to his opportunities if he does not at least attempt to bring hitherto unrecorded or unscrutinized phases of character within the scope of our understanding and our sympathies."
+    },
+    {
+      "id": "pm-c22-p013",
+      "section_id": "pm-c22",
+      "kind": "separator",
+      "line_start": 8871,
+      "line_end": 8871,
+      "pdf_page": 306,
+      "pdf_page_end": 306,
+      "translation_ja": "＊　＊　＊　＊　＊",
+      "source_text": "*       *       *       *       *"
+    },
+    {
+      "id": "pm-c22-note-1",
+      "section_id": "pm-c22",
+      "kind": "note_body",
+      "line_start": 8873,
+      "line_end": 8875,
+      "pdf_page": 300,
+      "pdf_page_end": 300,
+      "translation_ja": "これが生物学の最新の正統説に反するなら、申し訳ない。いずれにせよ習慣は、別の方法では無理でも、模倣によっては受け継がれうる。",
+      "source_text": "[1] If this runs counter to the latest biological orthodoxy, I am sorry. Habits are at any rate transmissible by imitation, if not otherwise."
+    },
+    {
+      "id": "pm-c22-note-2",
+      "section_id": "pm-c22",
+      "kind": "note_body",
+      "line_start": 8877,
+      "line_end": 8877,
+      "pdf_page": 300,
+      "pdf_page_end": 300,
+      "translation_ja": "第19章。",
+      "source_text": "[2] Chapter XIX."
+    }
+  ],
+  "other_verification": {
+    "covered_nonblank_pg_lines": 213,
+    "rows": 19,
+    "notes": 2
+  }
+}
