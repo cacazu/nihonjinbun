@@ -4210,7 +4210,7 @@ assets:
     precision: page
     pdf_page: 33
     url: https://rsh.inion.ru/publications/download/1789/#page=33
-  sha256: 6aa9d6f7998b47257cef6d7986850e3d4e596336daa6093ab17cfb1f348ee07b
+  sha256: 3ce881a5b7a4b2537fa54e251e40cfbbcb5cfd25161488eadc439636662a4e33
   bytes: 19706
   width: 1310
   height: 818
@@ -4228,8 +4228,8 @@ assets:
     precision: page
     pdf_page: 191
     url: https://rsh.inion.ru/publications/download/1789/#page=191
-  sha256: 3676f900b6a0486a63350117b66d012426ecfba0ed04c10aa85a2eb050648046
-  bytes: 15059
+  sha256: 7c0afde4af9f8e3f20cec10525142443fdbfa0a43a015679872380324e910daa
+  bytes: 15062
   width: 360
   height: 1105
 - id: berlin-diagram-191-ja
@@ -68628,12 +68628,12 @@ workflow:
   stage: ready
   full_review:
     status: complete
-    content_sha256: 61883d626bcdde9cbc3f28dccecda551fa7925eeee201fa5e01dbcafac1ba6b8
-    completed_at: '2026-12-08T09:30:08Z'
-    reviewed_by: 各節の独立した原文・和訳の校閲担当、および合本校閲
+    content_sha256: b1f4b744343725fc769b9ee117a58cb61c941ee11e66aaf0b22d6cf1f5a01cca
+    completed_at: '2026-12-08T09:39:46Z'
+    reviewed_by: 各節の独立原文・和訳校閲担当、合本独立校閲担当および原図独立校閲担当
 provenance:
   primary_witness_url: https://rsh.inion.ru/publications/details/1789/
-  assembly_status: all source-pair and final canonical structural reviews passed
+  assembly_status: all source-pair, final canonical structural review, and diagram layout corrections confirmed
   review_map:
   - range: front,1-4
     source: sections01-04/sections01-04.full-draft.pairs.yaml
@@ -69534,8 +69534,8 @@ provenance:
   accessible_mobile_diagram_assets:
   - figure_id: berlin-original-diagram-191
     path: assets/ilyin-o-soprotivlenii-zlu-siloyu/diagram-191-ja-mobile.svg
-    sha256: 3676f900b6a0486a63350117b66d012426ecfba0ed04c10aa85a2eb050648046
-    bytes: 15059
+    sha256: 7c0afde4af9f8e3f20cec10525142443fdbfa0a43a015679872380324e910daa
+    bytes: 15062
     width: 360
     height: 1105
   - figure_id: berlin-original-diagram-33
