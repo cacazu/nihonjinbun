@@ -1,0 +1,5382 @@
+schema_version: '2.0'
+work_id: ilyin-demagogia-i-provokatsiya
+metadata:
+  title_ja: デマゴギーと挑発
+  title_original: Демагогия и провокация
+  original_languages:
+  - ru
+  target_language: ja
+  contributors:
+  - id: ivan-ilyin
+    name_original: Иван Александрович Ильин
+    name_ja: イワン・イリイン
+    roles:
+    - author
+    url: https://letopis.msu.ru/peoples/7164
+  - id: chatgpt
+    name_original: ChatGPT
+    name_ja: ChatGPT
+    roles:
+    - translator
+    url: https://chatgpt.com/
+  translation_rights:
+    status: licensed
+    license_id: CC0-1.0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    attribution: ChatGPT
+  genres:
+  - 政治思想
+  - 民主主義
+  reader_notes_ja:
+  - 本書の「挑発者」は、身分や目的を隠して運動を破滅に導こうとする者を指す。
+  - 本文の節番号は底本どおり、第3節の次が第5節になっている。
+  - 第12節（底本11–12頁）の1文のうち、集団への暴力を誘発する具体例を挙げた2箇所を露文・訳文の双方で省いた。原文には […]、日本語訳には〔 〕で位置を示した。
+sources:
+- id: narodnoe-pravo-1917
+  role: primary
+  title: Демагогія и провокація. Серія «Задачи момента», № 4.
+  languages:
+  - ru
+  url: https://rsh.inion.ru/publications/details/5601/
+  edition: 'Москва: Народное право, 1917. Серия «Задачи момента», № 4. 21 с. ИНИОН РАН 所蔵版の画像。'
+  contributor_ids:
+  - ivan-ilyin
+  sha256: 60fe0e0378cbbf2bf18af680fdf433928ee5a7fa958d3289ac1efe541ec2742c
+  work_rights:
+    status: public_domain
+    jurisdiction: 日本
+    evidence_url: https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html
+    note_ja: イリイン（1883–1954）の実名で1917年にモスクワで刊行された文章。日本では2018年の保護期間延長前に保護期間が満了。
+  transcription_rights:
+    status: public_domain
+    jurisdiction: 日本
+    note_ja: 1917年版の著者本文および刊記。現代版の注釈・翻訳は用いていない。
+  page_inventory:
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 1
+      url: https://rsh.inion.ru/publications/download/5601/#page=1
+    role: front-cover
+    segment_ids:
+    - cover-001
+    - cover-002
+    - cover-003
+    - cover-004
+    - cover-005
+    - cover-006
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 2
+      url: https://rsh.inion.ru/publications/download/5601/#page=2
+    role: printer
+    segment_ids:
+    - imprint-001
+    - imprint-002
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 3
+      url: https://rsh.inion.ru/publications/download/5601/#page=3
+      printed_page: '3'
+    role: body
+    segment_ids:
+    - title-head
+    - s01-head
+    - s01-001
+    - s01-002
+    - s02-head
+    - s02-001
+    - s02-002
+    - s02-003
+    - s02-004
+    - s02-005
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 4
+      url: https://rsh.inion.ru/publications/download/5601/#page=4
+      printed_page: '4'
+    role: body
+    segment_ids:
+    - s02-005
+    - s02-006
+    - s02-007
+    - s03-head
+    - s03-001
+    - s03-002
+    - s03-003
+    - s03-004
+    - s03-005
+    - s03-006
+    - s03-007
+    - s03-008
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 5
+      url: https://rsh.inion.ru/publications/download/5601/#page=5
+      printed_page: '5'
+    role: body
+    segment_ids:
+    - s03-008
+    - s03-009
+    - s03-010
+    - s03-011
+    - s03-012
+    - s05-head
+    - s05-001
+    - s05-002
+    - s05-003
+    - s05-004
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 6
+      url: https://rsh.inion.ru/publications/download/5601/#page=6
+      printed_page: '6'
+    role: body
+    segment_ids:
+    - s05-004
+    - s05-005
+    - s05-006
+    - s05-007
+    - s05-008
+    - s05-009
+    - s06-head
+    - s06-001
+    - s06-002
+    - s06-003
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 7
+      url: https://rsh.inion.ru/publications/download/5601/#page=7
+      printed_page: '7'
+    role: body
+    segment_ids:
+    - s06-003
+    - s06-004
+    - s06-005
+    - s07-head
+    - s07-001
+    - s07-002
+    - s07-003
+    - s07-004
+    - s07-005
+    - s07-006
+    - s07-007
+    - s07-008
+    - s08-head
+    - s08-001
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 8
+      url: https://rsh.inion.ru/publications/download/5601/#page=8
+      printed_page: '8'
+    role: body
+    segment_ids:
+    - s08-001
+    - s08-002
+    - s08-003
+    - s08-004
+    - s08-005
+    - s08-006
+    - s09-head
+    - s09-001
+    - s09-002
+    - s09-003
+    - s09-004
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 9
+      url: https://rsh.inion.ru/publications/download/5601/#page=9
+      printed_page: '9'
+    role: body
+    segment_ids:
+    - s09-005
+    - s09-006
+    - s09-007
+    - s09-008
+    - s10-head
+    - s10-001
+    - s10-002
+    - s10-003
+    - s10-004
+    - s10-005
+    - s10-006
+    - s10-007
+    - s10-008
+    - s10-009
+    - s10-010
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 10
+      url: https://rsh.inion.ru/publications/download/5601/#page=10
+      printed_page: '10'
+    role: body
+    segment_ids:
+    - s10-010
+    - s10-011
+    - s10-012
+    - s10-013
+    - s11-head
+    - s11-001
+    - s11-002
+    - s11-003
+    - s11-004
+    - s11-005
+    - s11-006
+    - s11-007
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 11
+      url: https://rsh.inion.ru/publications/download/5601/#page=11
+      printed_page: '11'
+    role: body
+    segment_ids:
+    - s12-head
+    - s12-001
+    - s12-002
+    - s12-003
+    - s12-004
+    - s12-005
+    - s12-006
+    - s12-007
+    - s12-008
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 12
+      url: https://rsh.inion.ru/publications/download/5601/#page=12
+      printed_page: '12'
+    role: body
+    segment_ids:
+    - s12-008
+    - s12-009
+    - s13-head
+    - s13-001
+    - s13-002
+    - s13-003
+    - s13-004
+    - s13-005
+    - s13-006
+    - s13-007
+    - s13-008
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 13
+      url: https://rsh.inion.ru/publications/download/5601/#page=13
+      printed_page: '13'
+    role: body
+    segment_ids:
+    - s13-009
+    - s13-010
+    - s14-head
+    - s14-001
+    - s14-002
+    - s14-003
+    - s14-004
+    - s14-005
+    - s14-006
+    - s14-007
+    - s14-008
+    - s14-009
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 14
+      url: https://rsh.inion.ru/publications/download/5601/#page=14
+      printed_page: '14'
+    role: body
+    segment_ids:
+    - s14-010
+    - s14-011
+    - s14-012
+    - s14-013
+    - s14-014
+    - s14-015
+    - s14-016
+    - s14-017
+    - s14-018
+    - s14-019
+    - s14-020
+    - s14-021
+    - s14-022
+    - s15-head
+    - s15-001
+    - s15-002
+    - s15-003
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 15
+      url: https://rsh.inion.ru/publications/download/5601/#page=15
+      printed_page: '15'
+    role: body
+    segment_ids:
+    - s15-003
+    - s15-004
+    - s15-005
+    - s15-006
+    - s15-007
+    - s15-008
+    - s15-009
+    - s15-010
+    - s15-011
+    - s16-head
+    - s16-001
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 16
+      url: https://rsh.inion.ru/publications/download/5601/#page=16
+      printed_page: '16'
+    role: body
+    segment_ids:
+    - s16-001
+    - s16-002
+    - s16-003
+    - s16-004
+    - s16-005
+    - s16-006
+    - s16-007
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 17
+      url: https://rsh.inion.ru/publications/download/5601/#page=17
+      printed_page: '17'
+    role: body
+    segment_ids:
+    - s16-007
+    - s17-head
+    - s17-001
+    - s17-002
+    - s17-003
+    - s17-004
+    - s17-005
+    - s17-006
+    - s17-007
+    - s17-008
+    - s17-009
+    - s17-010
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 18
+      url: https://rsh.inion.ru/publications/download/5601/#page=18
+      printed_page: '18'
+    role: body
+    segment_ids:
+    - s17-010
+    - s17-011
+    - s17-012
+    - s17-013
+    - s17-014
+    - s17-015
+    - s17-016
+    - s17-017
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 19
+      url: https://rsh.inion.ru/publications/download/5601/#page=19
+      printed_page: '19'
+    role: body
+    segment_ids:
+    - s18-head
+    - s18-001
+    - s18-002
+    - s18-003
+    - s18-004
+    - s18-005
+    - s18-006
+    - s18-007
+    - s18-008
+    - s18-009
+    - s18-010
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 20
+      url: https://rsh.inion.ru/publications/download/5601/#page=20
+      printed_page: '20'
+    role: body
+    segment_ids:
+    - s18-010
+    - s19-head
+    - s19-001
+    - s19-002
+    - s19-003
+    - s19-004
+    - s19-005
+    - s19-006
+    - s19-007
+    - s19-008
+    - s19-009
+    - s19-010
+    - s19-011
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 21
+      url: https://rsh.inion.ru/publications/download/5601/#page=21
+      printed_page: '21'
+    role: body
+    segment_ids:
+    - s19-012
+    - s19-013
+    - s19-014
+    - s19-015
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 22
+      url: https://rsh.inion.ru/publications/download/5601/#page=22
+    role: blank
+    segment_ids: []
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 23
+      url: https://rsh.inion.ru/publications/download/5601/#page=23
+    role: blank
+    segment_ids: []
+  - location:
+      source_id: narodnoe-pravo-1917
+      precision: page
+      pdf_page: 24
+      url: https://rsh.inion.ru/publications/download/5601/#page=24
+    role: back-cover
+    segment_ids:
+    - distribution-001
+    - distribution-002
+    - distribution-003
+scope:
+  included:
+  - source_id: narodnoe-pravo-1917
+    section_ids:
+    - cover
+    - imprint
+    - title
+    - s01
+    - s02
+    - s03
+    - s05
+    - s06
+    - s07
+    - s08
+    - s09
+    - s10
+    - s11
+    - s12
+    - s13
+    - s14
+    - s15
+    - s16
+    - s17
+    - s18
+    - s19
+    - distribution
+    description_ja: 1917年モスクワ版の表紙・印刷所表示、本文3–21頁（原本の第3節から第5節への飛び番を保持）、裏表紙の書籍取扱所表示を収録。 第12節（底本11–12頁）の1文のうち、集団への暴力を誘発する具体例を挙げた2箇所を露文・訳文の双方で省いた。原文には […]、日本語訳には〔 〕で位置を示した。
+  excluded:
+  - source_id: narodnoe-pravo-1917
+    description_ja: 白紙（画像22・23）、後代の蔵書印・整理記号、ノンブル・罫線等の装飾は本文外とした。
+  known_gaps:
+  - source_id: narodnoe-pravo-1917
+    segment_ids:
+    - s12-008
+    description_ja: 第12節（底本11–12頁）の1文のうち、集団への暴力を誘発する具体例を挙げた2箇所を露文・訳文の双方で省いた。原文には […]、日本語訳には〔 〕で位置を示した。
+sections:
+- id: cover
+  parent_id: null
+  kind: section
+  heading_segment_ids: []
+  origin: editorial
+  label_ja: 表紙
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 1
+    url: https://rsh.inion.ru/publications/download/5601/#page=1
+- id: imprint
+  parent_id: null
+  kind: section
+  heading_segment_ids: []
+  origin: editorial
+  label_ja: 印刷所
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 2
+    url: https://rsh.inion.ru/publications/download/5601/#page=2
+- id: title
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - title-head
+  origin: source
+  label_ja: 本文標題
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 3
+    url: https://rsh.inion.ru/publications/download/5601/#page=3
+    printed_page: '3'
+- id: s01
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s01-head
+  origin: source
+  label_ja: 一
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 3
+    url: https://rsh.inion.ru/publications/download/5601/#page=3
+    printed_page: '3'
+- id: s02
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s02-head
+  origin: source
+  label_ja: 二
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 3
+    url: https://rsh.inion.ru/publications/download/5601/#page=3
+    printed_page: '3'
+- id: s03
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s03-head
+  origin: source
+  label_ja: 三
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 4
+    url: https://rsh.inion.ru/publications/download/5601/#page=4
+    printed_page: '4'
+- id: s05
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s05-head
+  origin: source
+  label_ja: 五
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 5
+    url: https://rsh.inion.ru/publications/download/5601/#page=5
+    printed_page: '5'
+- id: s06
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s06-head
+  origin: source
+  label_ja: 六
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 6
+    url: https://rsh.inion.ru/publications/download/5601/#page=6
+    printed_page: '6'
+- id: s07
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s07-head
+  origin: source
+  label_ja: 七
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 7
+    url: https://rsh.inion.ru/publications/download/5601/#page=7
+    printed_page: '7'
+- id: s08
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s08-head
+  origin: source
+  label_ja: 八
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 7
+    url: https://rsh.inion.ru/publications/download/5601/#page=7
+    printed_page: '7'
+- id: s09
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s09-head
+  origin: source
+  label_ja: 九
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 8
+    url: https://rsh.inion.ru/publications/download/5601/#page=8
+    printed_page: '8'
+- id: s10
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s10-head
+  origin: source
+  label_ja: 十
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+- id: s11
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s11-head
+  origin: source
+  label_ja: 十一
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 10
+    url: https://rsh.inion.ru/publications/download/5601/#page=10
+    printed_page: '10'
+- id: s12
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s12-head
+  origin: source
+  label_ja: 十二
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 11
+    url: https://rsh.inion.ru/publications/download/5601/#page=11
+    printed_page: '11'
+- id: s13
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s13-head
+  origin: source
+  label_ja: 十三
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 12
+    url: https://rsh.inion.ru/publications/download/5601/#page=12
+    printed_page: '12'
+- id: s14
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s14-head
+  origin: source
+  label_ja: 十四
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 13
+    url: https://rsh.inion.ru/publications/download/5601/#page=13
+    printed_page: '13'
+- id: s15
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s15-head
+  origin: source
+  label_ja: 十五
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+- id: s16
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s16-head
+  origin: source
+  label_ja: 十六
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 15
+    url: https://rsh.inion.ru/publications/download/5601/#page=15
+    printed_page: '15'
+- id: s17
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s17-head
+  origin: source
+  label_ja: 十七
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 17
+    url: https://rsh.inion.ru/publications/download/5601/#page=17
+    printed_page: '17'
+- id: s18
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s18-head
+  origin: source
+  label_ja: 十八
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 19
+    url: https://rsh.inion.ru/publications/download/5601/#page=19
+    printed_page: '19'
+- id: s19
+  parent_id: null
+  kind: section
+  heading_segment_ids:
+  - s19-head
+  origin: source
+  label_ja: 十九
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 20
+    url: https://rsh.inion.ru/publications/download/5601/#page=20
+    printed_page: '20'
+- id: distribution
+  parent_id: null
+  kind: section
+  heading_segment_ids: []
+  origin: editorial
+  label_ja: 裏表紙・取扱所
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 24
+    url: https://rsh.inion.ru/publications/download/5601/#page=24
+segments:
+- id: cover-001
+  section_id: cover
+  kind: paragraph
+  origin: source
+  source_text: Издание «Народное право».
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 1
+    url: https://rsh.inion.ru/publications/download/5601/#page=1
+    source_sequence: 1
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-cover-001
+  translation_ja: 「ナロードノエ・プラーヴォ」（人民の権利）刊。
+  translation_status: reviewed
+  attributions:
+  - voice: editor
+    name_ja: 「ナロードノエ・プラーヴォ」刊本
+- id: cover-002
+  section_id: cover
+  kind: paragraph
+  origin: source
+  source_text: Серия «Задачи момента» № 4.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 1
+    url: https://rsh.inion.ru/publications/download/5601/#page=1
+    source_sequence: 2
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-cover-002
+  translation_ja: 「当面の課題」叢書、第4号。
+  translation_status: reviewed
+  attributions:
+  - voice: editor
+    name_ja: 「ナロードノエ・プラーヴォ」刊本
+- id: cover-003
+  section_id: cover
+  kind: paragraph
+  origin: source
+  source_text: Прив. доц. И. А. Ильин.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 1
+    url: https://rsh.inion.ru/publications/download/5601/#page=1
+    source_sequence: 3
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-cover-003
+  translation_ja: 私講師 I・A・イリイン。
+  translation_status: reviewed
+  attributions:
+  - voice: editor
+    name_ja: 「ナロードノエ・プラーヴォ」刊本
+- id: cover-004
+  section_id: cover
+  kind: paragraph
+  origin: source
+  source_text: Демагогия и провокация.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 1
+    url: https://rsh.inion.ru/publications/download/5601/#page=1
+    source_sequence: 4
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-cover-004
+  translation_ja: デマゴギーと挑発
+  translation_status: reviewed
+  attributions:
+  - voice: editor
+    name_ja: 「ナロードノエ・プラーヴォ」刊本
+- id: cover-005
+  section_id: cover
+  kind: paragraph
+  origin: source
+  source_text: Цена 15 коп.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 1
+    url: https://rsh.inion.ru/publications/download/5601/#page=1
+    source_sequence: 5
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-cover-005
+  translation_ja: 定価15コペイカ。
+  translation_status: reviewed
+  attributions:
+  - voice: editor
+    name_ja: 「ナロードノエ・プラーヴォ」刊本
+- id: cover-006
+  section_id: cover
+  kind: paragraph
+  origin: source
+  source_text: Москва. 1917.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 1
+    url: https://rsh.inion.ru/publications/download/5601/#page=1
+    source_sequence: 6
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-cover-006
+  translation_ja: モスクワ、1917年。
+  translation_status: reviewed
+  attributions:
+  - voice: editor
+    name_ja: 「ナロードノエ・プラーヴォ」刊本
+- id: imprint-001
+  section_id: imprint
+  kind: paragraph
+  origin: source
+  source_text: Типография. Переплетная. Стереотипная.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 2
+    url: https://rsh.inion.ru/publications/download/5601/#page=2
+    source_sequence: 7
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-imprint-001
+  translation_ja: 印刷・製本・鉛版製作。
+  translation_status: reviewed
+  attributions:
+  - voice: editor
+    name_ja: 「ナロードノエ・プラーヴォ」刊本
+- id: imprint-002
+  section_id: imprint
+  kind: paragraph
+  origin: source
+  source_text: Г. Ламберт. Москва. Тел. 1-04-12.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 2
+    url: https://rsh.inion.ru/publications/download/5601/#page=2
+    source_sequence: 8
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-imprint-002
+  translation_ja: G・ランベルト。モスクワ。電話1-04-12。
+  translation_status: reviewed
+  attributions:
+  - voice: editor
+    name_ja: 「ナロードノエ・プラーヴォ」刊本
+- id: title-head
+  section_id: title
+  kind: heading
+  origin: source
+  source_text: Демагогия и провокация.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 3
+    url: https://rsh.inion.ru/publications/download/5601/#page=3
+    printed_page: '3'
+    source_sequence: 9
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-title-head
+  translation_ja: デマゴギーと挑発
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s01-head
+  section_id: s01
+  kind: heading
+  origin: source
+  source_text: '1.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 3
+    url: https://rsh.inion.ru/publications/download/5601/#page=3
+    printed_page: '3'
+    source_sequence: 10
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s01-head
+  translation_ja: 一
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s01-001
+  section_id: s01
+  kind: paragraph
+  origin: source
+  source_text: 'В тех странах, где народные массы не обладают ни достаточным политическим развитием, ни достаточной политической организованностью, народное правление приводит с собой целый ряд дурных, болезненных явлений, которые можно обозначить так: политическая нечестность пользуется темнотою народа.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 3
+    url: https://rsh.inion.ru/publications/download/5601/#page=3
+    printed_page: '3'
+    source_sequence: 11
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s01-001
+  translation_ja: 民衆が政治的に十分成熟しておらず、政治的な組織も十分に整っていない国では、民衆による統治に伴って、好ましくない病的な現象が次々に生じる。一言でいえば、政治上の不誠実が民衆の無知につけこむのである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s01-002
+  section_id: s01
+  kind: paragraph
+  origin: source
+  source_text: 'Если эти явления получают распространение, или, даже, господство, то народное правление оказывается неспособным руководить жизнью государства: оно быстро вырождается и, надорвав веру в свободу и демократию, уступает место старому строю и старому гнету.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 3
+    url: https://rsh.inion.ru/publications/download/5601/#page=3
+    printed_page: '3'
+    source_sequence: 12
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s01-002
+  translation_ja: こうした現象が広まり、まして支配的になれば、民衆による統治は国家の営みを導く力を失う。それは急速に堕落し、自由と民主政への信頼を打ち砕いたあげく、旧来の体制と旧来の圧政に席を譲る。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s02-head
+  section_id: s02
+  kind: heading
+  origin: source
+  source_text: '2.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 3
+    url: https://rsh.inion.ru/publications/download/5601/#page=3
+    printed_page: '3'
+    source_sequence: 13
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s02-head
+  translation_ja: 二
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s02-001
+  section_id: s02
+  kind: paragraph
+  origin: source
+  source_text: Введение народного правления сразу резко изменяет самое строение государства.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 3
+    url: https://rsh.inion.ru/publications/download/5601/#page=3
+    printed_page: '3'
+    source_sequence: 14
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s02-001
+  translation_ja: 民衆による統治を導入すると、国家の成り立ちそのものが一挙に大きく変わる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s02-002
+  section_id: s02
+  kind: paragraph
+  origin: source
+  source_text: Без полномочия на власть («публичного полномочия») вообще нельзя властвовать от лица государства, — ни при каком строе.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 3
+    url: https://rsh.inion.ru/publications/download/5601/#page=3
+    printed_page: '3'
+    source_sequence: 15
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s02-002
+  translation_ja: 統治の権限（「公的権限」）を授けられずに国家の名で権力を行使することは、そもそもどんな体制のもとでもできない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s02-003
+  section_id: s02
+  kind: paragraph
+  origin: source
+  source_text: 'Но по введении народного правления источником такого полномочия оказывается сам народ, передающий его посредством избрания: властвовать от лица государства может только тот, кто заручился на выборах доверием и одобрением народа.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 3
+    url: https://rsh.inion.ru/publications/download/5601/#page=3
+    printed_page: '3'
+    source_sequence: 16
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s02-003
+  translation_ja: ところが民衆による統治が導入されると、この権限の源は民衆自身となり、民衆は選挙を通じてそれを委ねる。国家の名で権力を行使できるのは、選挙で民衆の信任と賛同を得た者だけである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s02-004
+  section_id: s02
+  kind: paragraph
+  origin: source
+  source_text: 'В этом основная сущность демократии: правление исходит от самого народа, который должен избирать наилучших и честнейших граждан и передавать им на срок ведение государственных дел, за их личной ответственностью и за ответственностью их партий.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 3
+    url: https://rsh.inion.ru/publications/download/5601/#page=3
+    printed_page: '3'
+    source_sequence: 17
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s02-004
+  translation_ja: ここに民主政の根本がある。統治は民衆自身に発する。民衆は最も優れた、最も誠実な市民を選び、当人とその所属政党とに責任を負わせたうえで、一定の期間、国政の運営を彼らに委ねるのである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s02-005
+  section_id: s02
+  kind: paragraph
+  origin: source
+  source_text: При этом граждане, уполномоченные народом к власти, должны вести себя, как ответственные слуги государства.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 3
+    url: https://rsh.inion.ru/publications/download/5601/#page=3
+    printed_page: '3'
+    pdf_page_end: 4
+    printed_page_end: '4'
+    source_sequence: 18
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s02-005
+  translation_ja: その際、民衆から統治を委ねられた市民は、責任を負って国家に仕える者として行動しなければならない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s02-006
+  section_id: s02
+  kind: paragraph
+  origin: source
+  source_text: Служение их состоит в том, что они посредством законов, указов и распоряжений устраивают государственную жизнь, руководясь своею политическою программою; в политической же программе, которою они себя связывают, — изложено их понимание государственного, т. е. всенародного блага.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 4
+    url: https://rsh.inion.ru/publications/download/5601/#page=4
+    printed_page: '4'
+    source_sequence: 19
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s02-006
+  translation_ja: 彼らの務めは、自分たちの政治綱領を指針とし、法律・布告・命令を通じて国家の営みを整えることにある。みずからを拘束するその綱領には、国家の善、すなわち民衆全体の善をどう考えるかが述べられている。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s02-007
+  section_id: s02
+  kind: paragraph
+  origin: source
+  source_text: Голосуя на выборах за какую-нибудь партию, народ выражает ей свое доверие и одобряет ее программу, а партия оказывается связанной обещаниями и обязательствами своей программы; и так, доверяя и одобряя, народ передает ей полномочие служить государству, властвуя от его лица и исполняя свои политические обязательства.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 4
+    url: https://rsh.inion.ru/publications/download/5601/#page=4
+    printed_page: '4'
+    source_sequence: 20
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s02-007
+  translation_ja: 選挙である政党に票を投じるとき、民衆はその党に信任を表し、その綱領に賛同する。一方、党は綱領に掲げた約束と義務に拘束される。このようにして民衆は、信任と賛同を通じ、国家の名で権力を行使し、政治上の義務を果たすことによって国家に仕える権限を、その党に授けるのである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s03-head
+  section_id: s03
+  kind: heading
+  origin: source
+  source_text: '3.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 4
+    url: https://rsh.inion.ru/publications/download/5601/#page=4
+    printed_page: '4'
+    source_sequence: 21
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s03-head
+  translation_ja: 三
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s03-001
+  section_id: s03
+  kind: paragraph
+  origin: source
+  source_text: В этом порядке есть глубокая правильность.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 4
+    url: https://rsh.inion.ru/publications/download/5601/#page=4
+    printed_page: '4'
+    source_sequence: 22
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s03-001
+  translation_ja: この仕組みには深い道理がある。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s03-002
+  section_id: s03
+  kind: paragraph
+  origin: source
+  source_text: 'Нельзя решать за взрослых и сознательных граждан, в чем их благо и наделять их этим благом принудительно: это значит рассматривать их, как малолетних.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 4
+    url: https://rsh.inion.ru/publications/download/5601/#page=4
+    printed_page: '4'
+    source_sequence: 23
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s03-002
+  translation_ja: 成人し、自分で判断できる市民に代わって、その人たちの善は何かを決め、それを無理に与えてはならない。それでは子ども扱いである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s03-003
+  section_id: s03
+  kind: paragraph
+  origin: source
+  source_text: 'Нельзя управлять народом, вопреки его воле: это значит делать людей рабами.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 4
+    url: https://rsh.inion.ru/publications/download/5601/#page=4
+    printed_page: '4'
+    source_sequence: 24
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s03-003
+  translation_ja: 民衆の意志に逆らって民衆を統治してはならない。それでは人を奴隷にしてしまう。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s03-004
+  section_id: s03
+  kind: paragraph
+  origin: source
+  source_text: 'Нельзя заставлять людей жить так, как они этого не хотят: это значит ставить их в положение животных.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 4
+    url: https://rsh.inion.ru/publications/download/5601/#page=4
+    printed_page: '4'
+    source_sequence: 25
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s03-004
+  translation_ja: 人々に望みもしない生き方を強いてはならない。それでは彼らを動物と同じ境遇に落とすことになる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s03-005
+  section_id: s03
+  kind: paragraph
+  origin: source
+  source_text: Но этот порядок имеет свои затруднения и опасности.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 4
+    url: https://rsh.inion.ru/publications/download/5601/#page=4
+    printed_page: '4'
+    source_sequence: 26
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s03-005
+  translation_ja: しかしこの仕組みには、それなりの困難と危険がある。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s03-006
+  section_id: s03
+  kind: paragraph
+  origin: source
+  source_text: Далеко не всякий, не всегда и не во всех отношениях, — знает и понимает, в чем состоит его собственное благо, в чем интерес его класса и в чем благо всего народа и государства.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 4
+    url: https://rsh.inion.ru/publications/download/5601/#page=4
+    printed_page: '4'
+    source_sequence: 27
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s03-006
+  translation_ja: 自分自身の善が何にあり、自分の属する階級の利益が何にあり、民衆全体と国家の善が何にあるかを、だれもが、いつでも、あらゆる面で知り、理解しているとはとうていいえない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s03-007
+  section_id: s03
+  kind: paragraph
+  origin: source
+  source_text: Народ часто бредет в политике ощупью, недостаточно понимая свою задачу и не зная, кому верить и за что стоять.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 4
+    url: https://rsh.inion.ru/publications/download/5601/#page=4
+    printed_page: '4'
+    source_sequence: 28
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s03-007
+  translation_ja: 政治となると、民衆はしばしば手探りでよろめきながら進む。自分のなすべきことを十分に理解できず、だれを信じ、何を擁護すべきかも分からないのである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s03-008
+  section_id: s03
+  kind: paragraph
+  origin: source
+  source_text: И поэтому в его среде легко распространяется уверенность, что в политике надо и можно стоять только за себя, да разве еще за свой класс; что политическая жизнь есть простое состязание частных и классовых интересов; и что средняя линия государственного дела слагается сама в этой борьбе неограниченных притязаний; что надо всегда «требовать» как можно больше и что всякая ссылка на государственный интерес есть простое лицемерие.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 4
+    url: https://rsh.inion.ru/publications/download/5601/#page=4
+    printed_page: '4'
+    pdf_page_end: 5
+    printed_page_end: '5'
+    source_sequence: 29
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s03-008
+  translation_ja: そこで、政治で守るべきもの、守れるものは自分自身、せいぜい自分の階級だけであり、政治生活は個人の利害や階級の利害の競い合いにすぎず、際限のない要求がぶつかり合えば国政の折り合う線はおのずと定まる、だからいつでもできるだけ多くを「要求」すべきで、国家の利益を持ち出すのはすべて偽善にすぎない、という確信が民衆のあいだに容易に広まる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s03-009
+  section_id: s03
+  kind: paragraph
+  origin: source
+  source_text: Неспособность подняться до правильного понимания политической жизни заставляет темного, несознательного человека верить только тому, кто отстаивает его личный и его классовый интерес без всяких ограничений и голосовать за ту партию, которая «обещает» ему больше других.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 5
+    url: https://rsh.inion.ru/publications/download/5601/#page=5
+    printed_page: '5'
+    source_sequence: 30
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s03-009
+  translation_ja: 政治生活を正しく理解するところまで達していないために、見識も自覚もない人は、自分個人の利益と自分の階級の利益とを無条件に擁護する者だけを信じ、ほかの党よりも多くを「約束」してくれる党に投票してしまう。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s03-010
+  section_id: s03
+  kind: paragraph
+  origin: source
+  source_text: Несознательность мешает ему понять, что исключительное торжество какого-нибудь одного класса может идти только в ущерб другим классам, и что оно неизбежно должно вызвать с их стороны, рано или поздно, такой озлобленный отпор, который сведет к нулю все добытое.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 5
+    url: https://rsh.inion.ru/publications/download/5601/#page=5
+    printed_page: '5'
+    source_sequence: 31
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s03-010
+  translation_ja: 自覚がないので、ある一つの階級だけの勝利は他の階級を犠牲にしてしか成り立たず、遅かれ早かれ、そこから激しい反発が必ず起こって、それまでに得たもののすべてを無にしてしまうことが分からない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s03-011
+  section_id: s03
+  kind: paragraph
+  origin: source
+  source_text: Точно так же неосведомленность мешает ему рассмотреть, возможно ли, осуществимо ли то, чего он требует и что ему обещает его партия.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 5
+    url: https://rsh.inion.ru/publications/download/5601/#page=5
+    printed_page: '5'
+    source_sequence: 32
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s03-011
+  translation_ja: 同様に、知識がないので、自分が要求し、自分の党が約束していることがそもそも可能なのか、実行できるのかを見きわめられない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s03-012
+  section_id: s03
+  kind: paragraph
+  origin: source
+  source_text: В результате всего этого народная темнота ведет к тому, что народу не удается выйти на верный путь государственной политики, а узко-классовая борьба, лишенная государственного понимания, отдает его во власть демагогов.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 5
+    url: https://rsh.inion.ru/publications/download/5601/#page=5
+    printed_page: '5'
+    source_sequence: 33
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s03-012
+  translation_ja: 結局、民衆はその無知のために国政の正しい道に踏み出せず、国家への理解を欠いた狭い階級闘争は、民衆を扇動家の手に渡してしまう。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s05-head
+  section_id: s05
+  kind: heading
+  origin: source
+  source_text: '5.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 5
+    url: https://rsh.inion.ru/publications/download/5601/#page=5
+    printed_page: '5'
+    source_sequence: 34
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s05-head
+  translation_ja: 五
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s05-001
+  section_id: s05
+  kind: paragraph
+  origin: source
+  source_text: Политическая партия, стоящая на высоте, не ищет и не может искать власти во что бы то ни стало.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 5
+    url: https://rsh.inion.ru/publications/download/5601/#page=5
+    printed_page: '5'
+    source_sequence: 35
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s05-001
+  translation_ja: その名に値する政党は、何がなんでも権力を求めることはないし、求めることもできない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s05-002
+  section_id: s05
+  kind: paragraph
+  origin: source
+  source_text: Она составляет свою программу на основании того, как она действительно понимает государственный, т. е. всенародный интерес.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 5
+    url: https://rsh.inion.ru/publications/download/5601/#page=5
+    printed_page: '5'
+    source_sequence: 36
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s05-002
+  translation_ja: その党は、国家の利益、すなわち民衆全体の利益を実際にどう理解しているかに基づいて綱領を立てる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s05-003
+  section_id: s05
+  kind: paragraph
+  origin: source
+  source_text: Она отправляется от того, что благо государства включает в себя каждый справедливый общественный интерес каждого гражданина и каждого класса, и что, обратно, каждый интерес государства есть тем самым кровный интерес каждого класса и каждого гражданина.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 5
+    url: https://rsh.inion.ru/publications/download/5601/#page=5
+    printed_page: '5'
+    source_sequence: 37
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s05-003
+  translation_ja: その出発点にあるのは、一人ひとりの市民と一つひとつの階級がもつ正当な社会的利益はすべて国家の善に含まれ、逆に国家のどの利益も、それゆえにこそ各階級、各市民自身の切実な利益である、という考えである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s05-004
+  section_id: s05
+  kind: paragraph
+  origin: source
+  source_text: Нет и не может быть такого справедливого классового интереса, который не был бы в то же самое время интересом всего государства в целом; но зато и интерес каждого класса неизбежно ограничивается интересом государства и справедливыми интересами других классов.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 5
+    url: https://rsh.inion.ru/publications/download/5601/#page=5
+    printed_page: '5'
+    pdf_page_end: 6
+    printed_page_end: '6'
+    source_sequence: 38
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s05-004
+  translation_ja: 国家全体の利益を同時に兼ねていないような正当な階級利益は、存在しないし、存在しえない。だがそれだけに、各階級の利益もまた、国家の利益と他の階級の正当な利益によって、おのずと制限される。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s05-005
+  section_id: s05
+  kind: paragraph
+  origin: source
+  source_text: Поэтому ни одна сознательная и честная политическая партия не может включать в свою программу требований, отстаивающих несправедливый или противогосударственный интерес какого-нибудь класса; ни одна сознательная и честная политическая партия не может отстаивать такой классовый интерес, который совершенно исключает существование граждан другого класса, как бы стирая их с лица земли; и, наконец, ни одна сознательная и честная политическая партия не может и не должна строить свою программу на требованиях народа, которые она признает неподлежащими, по справедливости, удовлетворению.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 6
+    url: https://rsh.inion.ru/publications/download/5601/#page=6
+    printed_page: '6'
+    source_sequence: 39
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s05-005
+  translation_ja: したがって、自覚と誠実さのある政党なら、ある階級の不正な利益、あるいは国家に反する利益を守る要求を綱領に盛り込むことはできない。別の階級の市民をあたかも地上からぬぐい去るかのように、その存在そのものを認めない階級利益を擁護することもできない。そして最後に、正義に照らしてかなえるべきでないと自ら認める民衆の要求に基づいて、綱領を立てることはできないし、してもならない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s05-006
+  section_id: s05
+  kind: paragraph
+  origin: source
+  source_text: Всякие отступления от этого правила, всякие допущения партийных «подачек» народу, «приманок», «соблазнов», «зазывающих обещаний» и «посулов» — вносят в политическую жизнь разложение; они низводят политику на уровень недостойного торгашества, разжигают корысть и строят государственную жизнь на явной лжи и тайном подкупе.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 6
+    url: https://rsh.inion.ru/publications/download/5601/#page=6
+    printed_page: '6'
+    source_sequence: 40
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s05-006
+  translation_ja: この原則から少しでも外れ、党から民衆への「施し」、「餌」、「誘惑」、「呼び込みのための約束」、「口先だけのうまい話」を少しでも認めれば、政治生活は内側から腐っていく。それらは政治を卑しい商売の水準に引き下げ、私欲をあおり、公然の虚偽とひそかな買収の上に国家の営みを築くからである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s05-007
+  section_id: s05
+  kind: paragraph
+  origin: source
+  source_text: Такие партии лишают уважения и себя, и все государственное дело.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 6
+    url: https://rsh.inion.ru/publications/download/5601/#page=6
+    printed_page: '6'
+    source_sequence: 41
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s05-007
+  translation_ja: そうした党は、自らも、国政全体も、尊敬されないものにしてしまう。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s05-008
+  section_id: s05
+  kind: paragraph
+  origin: source
+  source_text: 'Нельзя взывать к корыстной слепоте народа: иначе в жизни водворяется политическая порочность.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 6
+    url: https://rsh.inion.ru/publications/download/5601/#page=6
+    printed_page: '6'
+    source_sequence: 42
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s05-008
+  translation_ja: 私欲に目のくらんだ民衆の心に訴えてはならない。さもなければ、政治の腐敗が社会に根を下ろす。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s05-009
+  section_id: s05
+  kind: paragraph
+  origin: source
+  source_text: Но именно так поступают демагоги.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 6
+    url: https://rsh.inion.ru/publications/download/5601/#page=6
+    printed_page: '6'
+    source_sequence: 43
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s05-009
+  translation_ja: だが扇動家は、まさしくそうするのである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s06-head
+  section_id: s06
+  kind: heading
+  origin: source
+  source_text: '6.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 6
+    url: https://rsh.inion.ru/publications/download/5601/#page=6
+    printed_page: '6'
+    source_sequence: 44
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s06-head
+  translation_ja: 六
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s06-001
+  section_id: s06
+  kind: paragraph
+  origin: source
+  source_text: Демагог — есть политический деятель, который старается во что бы то ни стало привлечь к себе доверие и одобрение народа и, особенно, избирателей.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 6
+    url: https://rsh.inion.ru/publications/download/5601/#page=6
+    printed_page: '6'
+    source_sequence: 45
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s06-001
+  translation_ja: 扇動家とは、何がなんでも民衆の、とりわけ有権者の信任と賛同とを自分に引き寄せようとする政治家である。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s06-002
+  section_id: s06
+  kind: paragraph
+  origin: source
+  source_text: Подобно тому, как при старом строе честолюбцы и властолюбцы, искавшие власти во что бы ни стало, — толпились вокруг трона, стараясь попасться на глаза, угодить, выслужиться и получить полномочие на власть; подобно этому при новом строе все, ищущие власти во что бы то ни стало, идут к народу с тем, чтобы угодить ему, выслужиться перед ним на словах и заручиться его голосами на выборах.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 6
+    url: https://rsh.inion.ru/publications/download/5601/#page=6
+    printed_page: '6'
+    source_sequence: 46
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s06-002
+  translation_ja: 昔の体制のもとでは、何としても権力を手に入れようとする野心家や権勢欲の強い者たちが玉座のまわりに群がり、君主の目にとまり、機嫌をとり、取り入って統治の権限を授かろうとした。それと同じように、新しい体制のもとでは、何としても権力を求める者はこぞって民衆のもとへ赴き、その機嫌をとり、口先で取り入り、選挙で票を確保しようとする。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s06-003
+  section_id: s06
+  kind: paragraph
+  origin: source
+  source_text: Такие люди преследуют в политике не всенародный интерес и не государственные цели; они имеют в виду частный интерес своей политической партии и своего класса, а в худшем случае — частный интерес своей личной карьеры.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 6
+    url: https://rsh.inion.ru/publications/download/5601/#page=6
+    printed_page: '6'
+    pdf_page_end: 7
+    printed_page_end: '7'
+    source_sequence: 47
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s06-003
+  translation_ja: こうした人々が政治で追い求めるのは、民衆全体の利益でも国家の目的でもない。彼らの眼中にあるのは、自分の政党と自分の階級の個別の利益であり、最悪の場合は、自分の出世という私利である。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s06-004
+  section_id: s06
+  kind: paragraph
+  origin: source
+  source_text: Политическое воспитание народа, научающее людей быть гражданами, т. е. по доброй воле сливать свой интерес с интересом государства и переживать свою политическую свободу, как ряд ответственных обязанностей, ничего не говорит их уму и сердцу.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 7
+    url: https://rsh.inion.ru/publications/download/5601/#page=7
+    printed_page: '7'
+    source_sequence: 48
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s06-004
+  translation_ja: 人々が市民となること、すなわち自由意志によって自身の利益を国家の利益と一つにし、みずからの政治的自由を、責任を伴う一連の義務として生きることを教える民衆の政治教育は、彼らの頭にも心にも響かない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s06-005
+  section_id: s06
+  kind: paragraph
+  origin: source
+  source_text: Они строят благо свое и своей партии не на зрелости народа, а на его незрелости, и обращаются к народу не с тем, чтобы воспитать его к государственной жизни, а с тем, чтобы упрочить в нем неспособность к ней.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 7
+    url: https://rsh.inion.ru/publications/download/5601/#page=7
+    printed_page: '7'
+    source_sequence: 49
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s06-005
+  translation_ja: 彼らは民衆の成熟ではなく未熟さの上に、自分と自分の党の繁栄を築く。民衆に語りかけるのも、国政に携われるよう育てるためではなく、それに携わる能力のない状態を民衆の内に定着させるためである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s07-head
+  section_id: s07
+  kind: heading
+  origin: source
+  source_text: '7.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 7
+    url: https://rsh.inion.ru/publications/download/5601/#page=7
+    printed_page: '7'
+    source_sequence: 50
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s07-head
+  translation_ja: 七
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s07-001
+  section_id: s07
+  kind: paragraph
+  origin: source
+  source_text: Политическое воспитание народа состоит прежде всего в том, чтобы научить народ самостоятельно думать о государственной жизни, понимать ее задачи и самостоятельно действовать во имя ее целей.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 7
+    url: https://rsh.inion.ru/publications/download/5601/#page=7
+    printed_page: '7'
+    source_sequence: 51
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s07-001
+  translation_ja: 民衆の政治教育とは何よりもまず、国家の営みについて民衆が自分で考え、その課題を理解し、その目的のために自分で行動できるよう教えることである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s07-002
+  section_id: s07
+  kind: paragraph
+  origin: source
+  source_text: Именно эта самостоятельность в мысли и действовании неизбежно положит конец демагогии.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 7
+    url: https://rsh.inion.ru/publications/download/5601/#page=7
+    printed_page: '7'
+    source_sequence: 52
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s07-002
+  translation_ja: 思考と行動におけるまさにこの自立こそが、必ず扇動に終止符を打つ。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s07-003
+  section_id: s07
+  kind: paragraph
+  origin: source
+  source_text: Понятно, что демагог совсем не имеет интереса спешить навстречу своему концу и поэтому относится враждебно к политической самодеятельности народа.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 7
+    url: https://rsh.inion.ru/publications/download/5601/#page=7
+    printed_page: '7'
+    source_sequence: 53
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s07-003
+  translation_ja: 扇動家にとって自分の終わりを急ぐのは少しも得策でない。したがって民衆が政治の場で自主的に活動することに敵意を抱くのも当然である。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s07-004
+  section_id: s07
+  kind: paragraph
+  origin: source
+  source_text: Он не просвещает тех, к кому говорит, а запутывает, отводит глаза и наводит на ложный след.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 7
+    url: https://rsh.inion.ru/publications/download/5601/#page=7
+    printed_page: '7'
+    source_sequence: 54
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s07-004
+  translation_ja: 彼は耳を傾ける人々を啓発するのではなく、惑わせ、目をそらさせ、見当違いの跡を追わせる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s07-005
+  section_id: s07
+  kind: paragraph
+  origin: source
+  source_text: Он обращается не к разуму народа и не к доброй воле его, а к темному чувству и корыстной страсти.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 7
+    url: https://rsh.inion.ru/publications/download/5601/#page=7
+    printed_page: '7'
+    source_sequence: 55
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s07-005
+  translation_ja: 民衆の理性や善意に語りかけるのではなく、道理を知らない感情と利己的な欲情に訴える。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s07-006
+  section_id: s07
+  kind: paragraph
+  origin: source
+  source_text: Лишенный чувства ответственности, он не выясняет истинное положение дел и не объясняет его, а искажает так, как это ему нужно.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 7
+    url: https://rsh.inion.ru/publications/download/5601/#page=7
+    printed_page: '7'
+    source_sequence: 56
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s07-006
+  translation_ja: 責任感を欠く彼は、真の事態を明らかにして説明するのではなく、自分の都合のよいようにねじ曲げる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s07-007
+  section_id: s07
+  kind: paragraph
+  origin: source
+  source_text: Он не доказывает, а прельщает или пугает; он старается разбудить в душах чувство подозрения, обострить недоверие, вызвать непримиримую жадность и ненависть.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 7
+    url: https://rsh.inion.ru/publications/download/5601/#page=7
+    printed_page: '7'
+    source_sequence: 57
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s07-007
+  translation_ja: 論証するのではなく、甘い言葉で誘い、あるいは脅す。人々の心に疑念を呼び覚まし、不信を深め、けっして譲ろうとしない貪欲と憎悪をかき立てようとする。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s07-008
+  section_id: s07
+  kind: paragraph
+  origin: source
+  source_text: Он все время работает над тем, чтобы ослепить взор и заглушить разум, и в этой темноте выковывает свой успех.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 7
+    url: https://rsh.inion.ru/publications/download/5601/#page=7
+    printed_page: '7'
+    source_sequence: 58
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s07-008
+  translation_ja: 彼はたえず、人の目をくらませ、理性の声をかき消すことに励み、その暗がりのなかで自らの成功を鍛え上げる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s08-head
+  section_id: s08
+  kind: heading
+  origin: source
+  source_text: '8.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 7
+    url: https://rsh.inion.ru/publications/download/5601/#page=7
+    printed_page: '7'
+    source_sequence: 59
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s08-head
+  translation_ja: 八
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s08-001
+  section_id: s08
+  kind: paragraph
+  origin: source
+  source_text: Демагог ищет слепого доверия к себе; только оно удовлетворяет его, ибо зрячий ум быстро разглядит его настоящую цель, быстро поймет, что за неистовыми словами скрывается не государственный интерес, а частный.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 7
+    url: https://rsh.inion.ru/publications/download/5601/#page=7
+    printed_page: '7'
+    pdf_page_end: 8
+    printed_page_end: '8'
+    source_sequence: 60
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s08-001
+  translation_ja: 扇動家が求めるのは自分への盲信であり、それ以外では満足しない。見る目のある知性なら、たちまち彼の真の目的を見抜き、激しい言葉の裏に隠れているのは国家の利益ではなく私益であると悟るからである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s08-002
+  section_id: s08
+  kind: paragraph
+  origin: source
+  source_text: Добиваясь слепого доверия, демагог стремится освободить себя от возможной проверки его слов и необходимого контроля за его делами.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 8
+    url: https://rsh.inion.ru/publications/download/5601/#page=8
+    printed_page: '8'
+    source_sequence: 61
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s08-002
+  translation_ja: 盲信を取りつけることで、扇動家は自分の言葉が検証される可能性をなくし、自分の行為が受けて当然の監督からも逃れようとする。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s08-003
+  section_id: s08
+  kind: paragraph
+  origin: source
+  source_text: Для этого между прочим он стремится поселить недоверие в народе ко всем остальным деятелям и партиям.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 8
+    url: https://rsh.inion.ru/publications/download/5601/#page=8
+    printed_page: '8'
+    source_sequence: 62
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s08-003
+  translation_ja: そのために彼がすることの一つは、自分以外のすべての政治家と政党への不信を民衆の心に植えつけることである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s08-004
+  section_id: s08
+  kind: paragraph
+  origin: source
+  source_text: Он ищет всегда изобразить своего противника, как «обманщика» и «предателя», или, по крайней мере, как «контрреволюционера», изобразить его, как хитрого лжеца и лишить его всякого доверия; критика его постоянно похожа на инсинуацию (т. е. недостойное и неверное обвинение), возражения его постоянно компрометируют (т. е. лишают доброго имени).
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 8
+    url: https://rsh.inion.ru/publications/download/5601/#page=8
+    printed_page: '8'
+    source_sequence: 63
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s08-004
+  translation_ja: 彼はつねに、対立者を「詐欺師」で「裏切り者」、少なくとも「反革命家」として描き、狡猾なうそつきに仕立てて、一切の信用を奪おうとする。その批判はきまって中傷（すなわち卑劣で根拠のない非難）に似ており、その反論はきまって相手の名誉を傷つける（すなわち良い評判を奪う）。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s08-005
+  section_id: s08
+  kind: paragraph
+  origin: source
+  source_text: Добиваясь слепого доверия к себе, он истребляет доверие к другим; а сам не доверяет никому — ни другим партиям, ни самому народу.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 8
+    url: https://rsh.inion.ru/publications/download/5601/#page=8
+    printed_page: '8'
+    source_sequence: 64
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s08-005
+  translation_ja: 自分は盲信されようとしながら、他人への信頼を根絶やしにする。しかも彼自身は、他の政党も民衆そのものも、だれひとり信用しない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s08-006
+  section_id: s08
+  kind: paragraph
+  origin: source
+  source_text: Поэтому демагог вносит в политическую жизнь дух вражды, злобы и разъединения, подрывающий ту необходимую волю к единению, без которого народ не может создавать и иметь единую и общую государственную власть, — т. е. не может оставаться единым государственным союзом.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 8
+    url: https://rsh.inion.ru/publications/download/5601/#page=8
+    printed_page: '8'
+    source_sequence: 65
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s08-006
+  translation_ja: だから扇動家は政治生活に敵意と悪意と分裂の精神をもちこみ、結び合おうとする不可欠な意志を損なう。結び合うことなしに、民衆が単一で共通の国家権力を創り出し、保つことはできない。つまり、一つの国家共同体であり続けることはできない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s09-head
+  section_id: s09
+  kind: heading
+  origin: source
+  source_text: '9.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 8
+    url: https://rsh.inion.ru/publications/download/5601/#page=8
+    printed_page: '8'
+    source_sequence: 66
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s09-head
+  translation_ja: 九
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s09-001
+  section_id: s09
+  kind: paragraph
+  origin: source
+  source_text: Демагог ведет себя перед народом как угодливый льстец, а в отсутствие народа — как повелитель и деспот.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 8
+    url: https://rsh.inion.ru/publications/download/5601/#page=8
+    printed_page: '8'
+    source_sequence: 67
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s09-001
+  translation_ja: 扇動家は民衆の前では相手にへつらう追従者として、民衆のいないところでは支配者・専制君主として振る舞う。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s09-002
+  section_id: s09
+  kind: paragraph
+  origin: source
+  source_text: Обращаясь к народу он ставит его выше себя, преклоняется перед ним, заискивает, а подчас бывает готов и на публичное унижение.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 8
+    url: https://rsh.inion.ru/publications/download/5601/#page=8
+    printed_page: '8'
+    source_sequence: 68
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s09-002
+  translation_ja: 民衆に語りかけるときには、民衆を自分の上に置き、その前にひざまずき、気に入られようとし、ときには人前で恥をさらすことさえいとわない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s09-003
+  section_id: s09
+  kind: paragraph
+  origin: source
+  source_text: Но именно тот, кто в глаза унижается перед народом, тот за глаза относится к нему с пренебрежением.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 8
+    url: https://rsh.inion.ru/publications/download/5601/#page=8
+    printed_page: '8'
+    source_sequence: 69
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s09-003
+  translation_ja: だが面と向かって民衆に卑屈になる者こそ、陰では民衆を侮っている。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s09-004
+  section_id: s09
+  kind: paragraph
+  origin: source
+  source_text: В этом демагог подобен льстивому царедворцу, который часто тем больше презирает своего владыку, чем раболепнее склоняется перед ним, угождая.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 8
+    url: https://rsh.inion.ru/publications/download/5601/#page=8
+    printed_page: '8'
+    source_sequence: 70
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s09-004
+  translation_ja: この点で扇動家は、主君の機嫌をとって卑屈に身をかがめればかがめるほど、かえって主君を軽蔑することの多い、へつらい上手な宮廷人に似ている。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s09-005
+  section_id: s09
+  kind: paragraph
+  origin: source
+  source_text: Демагог старается говорить народу то самое, чего народу хочется; но только для того, чтобы преклонить народное мнение на свою сторону и навязать ему свое желание.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+    source_sequence: 71
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s09-005
+  translation_ja: 扇動家は民衆がまさに聞きたいことを語ろうとする。しかしそれは、民衆の意見を自分の側に引き寄せ、自分の望みを民衆に押しつけるためにすぎない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s09-006
+  section_id: s09
+  kind: paragraph
+  origin: source
+  source_text: Слепое доверие необходимо ему для того, чтобы потом, заручившись им, говорить от себя за народ, вместо народа.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+    source_sequence: 72
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s09-006
+  translation_ja: 彼に盲信が必要なのは、ひとたびそれを手に入れれば、自分一人の考えで民衆のためと称し、民衆に代わって発言できるからである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s09-007
+  section_id: s09
+  kind: paragraph
+  origin: source
+  source_text: Демагог ищет деспотической власти, но делает вид, будто ищет народную волю и творит только ее.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+    source_sequence: 73
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s09-007
+  translation_ja: 扇動家が求めているのは専制的権力である。それなのに民衆の意志を探り、その意志だけを実行しているようなふりをする。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s09-008
+  section_id: s09
+  kind: paragraph
+  origin: source
+  source_text: 'Бросая народу подачки, он стремится самовластно вести его за собою так, как опытный сторож ведет за собою в клетку убежавшего носорога: бросив ему в рот желанную жвачку, но не давая проглотить, он подергивает за нее и побуждает тем идти за собою.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+    source_sequence: 74
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s09-008
+  translation_ja: 民衆に施しを投げてやりながら、彼は自分の思いのままに民衆を従わせようとする。手慣れた番人が逃げたサイを檻へ連れ戻すのと同じである。サイの欲しがる噛み餌を口に投げてやり、のみこませずに餌をくいくいと引いて、自分のあとについて来させるのだ。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s10-head
+  section_id: s10
+  kind: heading
+  origin: source
+  source_text: '10.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+    source_sequence: 75
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s10-head
+  translation_ja: 十
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s10-001
+  section_id: s10
+  kind: paragraph
+  origin: source
+  source_text: 'Но, если демагог не ищет подлинного выяснения народной воли, то он не является демократом: ибо демократ стремится, прежде всего, выяснить действительную и сознательную политическую волю народа, с тем, чтобы подчинить ей пути государственной власти.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+    source_sequence: 76
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s10-001
+  translation_ja: だが扇動家が民衆の意志を本当に確かめようとしないのなら、彼は民主主義者ではない。民主主義者はまず何よりも、実際に民衆が自覚して抱いている政治的意志を明らかにし、その意志に国家権力の歩みを従わせようとするからである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s10-002
+  section_id: s10
+  kind: paragraph
+  origin: source
+  source_text: 'Демагог есть менее всего демократ: он — деспот, преследующий свой партийный или личный интерес.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+    source_sequence: 77
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s10-002
+  translation_ja: 扇動家ほど民主主義者から遠い者はいない。彼は自党の利益か自分個人の利益を追い求める専制者である。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s10-003
+  section_id: s10
+  kind: paragraph
+  origin: source
+  source_text: Он — деспот, который стремится господствовать не силой окрика или оружия, а силою лести, корысти и темноты.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+    source_sequence: 78
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s10-003
+  translation_ja: 彼は、どなり声や武器の力ではなく、お世辞と私欲と無知の力によって支配しようとする専制者である。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s10-004
+  section_id: s10
+  kind: paragraph
+  origin: source
+  source_text: Он не ищет народной власти, а стремится выдать свою волю за волю народа.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+    source_sequence: 79
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s10-004
+  translation_ja: 民衆による支配を求めているのではなく、自分の意志を民衆の意志だと称して通そうとしているのである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s10-005
+  section_id: s10
+  kind: paragraph
+  origin: source
+  source_text: Он ищет власти, а не народовластия.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+    source_sequence: 80
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s10-005
+  translation_ja: 求めているのは権力であって、民衆の権力ではない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s10-006
+  section_id: s10
+  kind: paragraph
+  origin: source
+  source_text: Он хочет властно вести народ за собою, а не быть несомым народною силою.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+    source_sequence: 81
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s10-006
+  translation_ja: 彼は権力をもって民衆を自分のあとに従わせたいのであって、民衆の力に担がれて進みたいのではない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s10-007
+  section_id: s10
+  kind: paragraph
+  origin: source
+  source_text: Ему важно, не что народ идет, а что он ведет за собою толпу.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+    source_sequence: 82
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s10-007
+  translation_ja: 彼にとって大切なのは、民衆が前へ進むことではなく、自分が群衆を率いていることである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s10-008
+  section_id: s10
+  kind: paragraph
+  origin: source
+  source_text: Ему важно получить голоса, но ему не важно, чтобы эти голоса были поданы сознательно и согласно с интересами государства.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+    source_sequence: 83
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s10-008
+  translation_ja: 彼にとって大切なのは票を得ることであって、それらの票が、自覚をもって国家の利益に沿って投じられたかどうかはどうでもよい。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s10-009
+  section_id: s10
+  kind: paragraph
+  origin: source
+  source_text: Он яростно изобличает других в том, что они не считаются с «желаниями многомиллионного народа»; а сам стремится — не взять свои лозунги у сознательного народа, но навязать свой лозунг бессознательным массам.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+    source_sequence: 84
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s10-009
+  translation_ja: 他の者たちが「幾百万の民衆の願い」を顧みないと激しく糾弾する。ところが当人がしようとしているのは、自覚ある民衆から標語をくみ取ることではなく、自覚のない大衆に自分の標語を押しつけることなのだ。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s10-010
+  section_id: s10
+  kind: paragraph
+  origin: source
+  source_text: Демагог не верит в народ, в его природный разум, в его способность понимать и иметь свою собственную волю.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 9
+    url: https://rsh.inion.ru/publications/download/5601/#page=9
+    printed_page: '9'
+    pdf_page_end: 10
+    printed_page_end: '10'
+    source_sequence: 85
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s10-010
+  translation_ja: 扇動家は民衆を、その生来の理性を、物事を理解して自分自身の意志をもつ能力を、信じていない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s10-011
+  section_id: s10
+  kind: paragraph
+  origin: source
+  source_text: Он боится этого понимания и этой самостоятельной воли; он боится народа и его подлинного голоса и не верит ему.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 10
+    url: https://rsh.inion.ru/publications/download/5601/#page=10
+    printed_page: '10'
+    source_sequence: 86
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s10-011
+  translation_ja: 民衆のそうした理解力と自立した意志を恐れている。民衆とその真の声を恐れ、民衆を信用していない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s10-012
+  section_id: s10
+  kind: paragraph
+  origin: source
+  source_text: В сущности говоря, народ всегда остается в его глазах — толпою, или, даже, чернью.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 10
+    url: https://rsh.inion.ru/publications/download/5601/#page=10
+    printed_page: '10'
+    source_sequence: 87
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s10-012
+  translation_ja: 実のところ、彼の目には民衆はいつまでもただの群衆、それどころか下賤なやからにしか見えない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s10-013
+  section_id: s10
+  kind: paragraph
+  origin: source
+  source_text: 'Поэтому демагог есть худшая разновидность деспота: он — пресмыкающийся властолюбец.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 10
+    url: https://rsh.inion.ru/publications/download/5601/#page=10
+    printed_page: '10'
+    source_sequence: 88
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s10-013
+  translation_ja: それゆえ、扇動家は専制者のなかでも最悪の部類である。人にへつらいながら権力をむさぼる者だからである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s11-head
+  section_id: s11
+  kind: heading
+  origin: source
+  source_text: '11.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 10
+    url: https://rsh.inion.ru/publications/download/5601/#page=10
+    printed_page: '10'
+    source_sequence: 89
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s11-head
+  translation_ja: 十一
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s11-001
+  section_id: s11
+  kind: paragraph
+  origin: source
+  source_text: Демагоги, завладевая вниманием и доверием народа, ведут политические дела так, что народная организация оказывается мнимою и существует только по внешней видимости.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 10
+    url: https://rsh.inion.ru/publications/download/5601/#page=10
+    printed_page: '10'
+    source_sequence: 90
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s11-001
+  translation_ja: 扇動家が民衆の関心と信任を手中に収めて政治を動かすと、民衆の組織は実体のない、見かけばかりのものになってしまう。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s11-002
+  section_id: s11
+  kind: paragraph
+  origin: source
+  source_text: Они не имеют за собою никакой действительной силы и не умеют ее организовать.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 10
+    url: https://rsh.inion.ru/publications/download/5601/#page=10
+    printed_page: '10'
+    source_sequence: 91
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s11-002
+  translation_ja: 彼らを支える実力は何一つなく、力を組織するすべも知らない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s11-003
+  section_id: s11
+  kind: paragraph
+  origin: source
+  source_text: 'Поэтому они не знают, что такое настоящий учет сил: им некого и нечего подсчитывать, потому что они остаются всегда минутными вожаками толпы и теряют связь с народом тотчас же после того, как пройдет минута шумного выступления.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 10
+    url: https://rsh.inion.ru/publications/download/5601/#page=10
+    printed_page: '10'
+    source_sequence: 92
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s11-003
+  translation_ja: したがって、ほんとうに勢力を把握するとはどういうことかを知らない。数に入れるべき人も物もないのだ。彼らはいつもその場かぎりの群衆の頭目にすぎず、騒々しい行動のひとときが過ぎれば、ただちに民衆とのつながりを失うからである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s11-004
+  section_id: s11
+  kind: paragraph
+  origin: source
+  source_text: Проходит момент, волна движения стихает, вожаки уходят к власти, или исчезают, а распыленная и бессознательная масса народа остается с преувеличенными надеждами и требованиями, и в состоянии острого разочарования.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 10
+    url: https://rsh.inion.ru/publications/download/5601/#page=10
+    printed_page: '10'
+    source_sequence: 93
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s11-004
+  translation_ja: その瞬間が過ぎ、運動の波が静まれば、頭目たちは権力の座へ移るか、姿をくらます。ばらばらにされ、自覚をもたない民衆の集団には、ふくらみすぎた期待と要求、そして激しい失望だけが残る。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s11-005
+  section_id: s11
+  kind: paragraph
+  origin: source
+  source_text: Между тем, настоящая политическая организация, если она действительно возникла, существует не только во время общественного подъема, но и во время упадка движения.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 10
+    url: https://rsh.inion.ru/publications/download/5601/#page=10
+    printed_page: '10'
+    source_sequence: 94
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s11-005
+  translation_ja: これに対して、真の政治組織がほんとうに生まれたのであれば、社会の機運が高まっているときだけでなく、運動が下火になったときにもそれは存続する。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s11-006
+  section_id: s11
+  kind: paragraph
+  origin: source
+  source_text: 'Политические деятели и борцы, раз устроив политическую партию, — не теряют связи друг с другом и в то время, когда политическая жизнь, по-видимому, входит в свое обычное русло и как будто затихает: они по-прежнему помнят свою общую цель, сохраняют свой союз и поддерживают друг в друге бодрость, веру в цель и желание бороться дальше.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 10
+    url: https://rsh.inion.ru/publications/download/5601/#page=10
+    printed_page: '10'
+    source_sequence: 95
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s11-006
+  translation_ja: 政治家や闘士たちは、いったん政党を組織すると、政治生活がいつもの流れに戻り、静まったかに見える時期にも、互いのつながりを失わない。かつてと同じく共通の目的を忘れず、結束を保ち、気力と、目的に対する信念と、さらに闘い続ける意欲とを、互いに支え合う。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s11-007
+  section_id: s11
+  kind: paragraph
+  origin: source
+  source_text: Политическая партия, хорошо организованная, не идет за демагогами и не разделяет их судьбу.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 10
+    url: https://rsh.inion.ru/publications/download/5601/#page=10
+    printed_page: '10'
+    source_sequence: 96
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s11-007
+  translation_ja: よく組織された政党は、扇動家のあとを追わず、その運命をともにすることもない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s12-head
+  section_id: s12
+  kind: heading
+  origin: source
+  source_text: '12.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 11
+    url: https://rsh.inion.ru/publications/download/5601/#page=11
+    printed_page: '11'
+    source_sequence: 97
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s12-head
+  translation_ja: 十二
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s12-001
+  section_id: s12
+  kind: paragraph
+  origin: source
+  source_text: Понятно, что такое состояние бессознательности и распыления, такая ослепленность страстью и узко-классовым интересом, — оказывается в высшей степени подходящим для врагов народа.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 11
+    url: https://rsh.inion.ru/publications/download/5601/#page=11
+    printed_page: '11'
+    source_sequence: 98
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s12-001
+  translation_ja: このように民衆が自覚を欠き、ばらばらになり、激情と狭い階級利益とに目をくらまされていれば、民衆の敵にとってすこぶる好都合なのはいうまでもない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s12-002
+  section_id: s12
+  kind: paragraph
+  origin: source
+  source_text: Наемные слуги старой власти умеют ловко пользоваться этим состоянием и сами принимают на себя обличие демагогов.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 11
+    url: https://rsh.inion.ru/publications/download/5601/#page=11
+    printed_page: '11'
+    source_sequence: 99
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s12-002
+  translation_ja: 旧権力に雇われた手先は、この状態を巧みに利用するすべを心得ており、自らも扇動家を装う。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s12-003
+  section_id: s12
+  kind: paragraph
+  origin: source
+  source_text: Пользуясь тем, что массы народа не знают своих вожаков и что вожаки приходят к народу извне, агенты старого порядка проникают в революционные партии, или даже сами устраивают подобие особых партий, — то крайних левых, то крайних правых.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 11
+    url: https://rsh.inion.ru/publications/download/5601/#page=11
+    printed_page: '11'
+    source_sequence: 100
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s12-003
+  translation_ja: 旧体制の手先は、大衆が自分たちの頭目をよく知らず、頭目が民衆の外からやってくることにつけこんで、革命政党に潜りこむ。ときには自分たちで、あるときは極左、あるときは極右の、独自の政党らしきものまで作り上げる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s12-004
+  section_id: s12
+  kind: paragraph
+  origin: source
+  source_text: Они легко и быстро усваивают манеры и речи демагогов, а страстность движения и бессознательность народа помогает им укрываться за личиною вожаков.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 11
+    url: https://rsh.inion.ru/publications/download/5601/#page=11
+    printed_page: '11'
+    source_sequence: 101
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s12-004
+  translation_ja: 彼らは扇動家の身ぶりと言葉づかいを苦もなくまたたく間に身につける。運動の熱狂と民衆の自覚のなさは、頭目の仮面の下に身を隠す彼らの助けになる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s12-005
+  section_id: s12
+  kind: paragraph
+  origin: source
+  source_text: Они вкрадываются в доверие и ловкими маневрами ищут погубить все дело.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 11
+    url: https://rsh.inion.ru/publications/download/5601/#page=11
+    printed_page: '11'
+    source_sequence: 102
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s12-005
+  translation_ja: 彼らはうまく取り入って信用を得、巧妙な立ち回りで事業全体を破滅させようとする。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s12-006
+  section_id: s12
+  kind: paragraph
+  origin: source
+  source_text: Задача этих агентов, называемых «провокаторами», состоит не только в том, чтобы узнать имена и замыслы революционных вождей и положить конец их деятельности доносом и арестом, но нередко и в том, чтобы усилить среди них демагогию, овладеть движением изнутри и направить его к гибели.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 11
+    url: https://rsh.inion.ru/publications/download/5601/#page=11
+    printed_page: '11'
+    source_sequence: 103
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s12-006
+  translation_ja: 「挑発者」と呼ばれるこうした手先の任務は、革命の指導者の名前と企てを探り、密告と逮捕によってその活動に終止符を打つことだけではない。しばしば彼らのあいだで扇動をいっそう盛んにし、内部から運動を牛耳り、それを破滅に導くことでもある。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s12-007
+  section_id: s12
+  kind: paragraph
+  origin: source
+  source_text: Задача их в том, чтобы окончательно запутать сознание народа, разжечь в нем страсти, ослепить его разум и, в то же время, сосредоточить на себе его доверие, а в своих руках руководство движением.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 11
+    url: https://rsh.inion.ru/publications/download/5601/#page=11
+    printed_page: '11'
+    source_sequence: 104
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s12-007
+  translation_ja: 彼らの任務は、民衆の判断をすっかり混乱させ、激情をあおり、理性の目をくらませると同時に、民衆の信頼を自分たちに集中させ、運動の指揮を自分たちの手に握ることである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s12-008
+  section_id: s12
+  kind: paragraph
+  origin: source
+  source_text: 'Достигнув этого, они вызывают в партии и в народе склонность к нелепым и вредным начинаниям: […] пока старое правительство на месте, они стараются отвлечь от него гнев народа и устроить ему «революционный громоотвод», сливая вину на евреев, на армян, на масонов, на студентов, на профессоров или на кого угодно; а как только старое правительство оказывается низложенным, они подговаривают народ идти против временного правительства, выдумывая о нем разные небылицы и всячески стараясь обострить беспорядки […].'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 11
+    url: https://rsh.inion.ru/publications/download/5601/#page=11
+    printed_page: '11'
+    pdf_page_end: 12
+    printed_page_end: '12'
+    source_sequence: 105
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s12-008
+  translation_ja: それができると彼らは、政党と民衆を不条理で有害な企てに傾かせる。〔武力衝突や襲撃を誘発する具体例は省く。〕旧政府が存続するあいだは、民衆の怒りを政府からそらし、ユダヤ人、アルメニア人、フリーメイソン、学生、教授、そのほかだれにでも責めをかぶせて、政府にとっての「革命の避雷針」に仕立てようとする。一方、旧政府が倒れるやいなや、今度は臨時政府についてあれこれと作り話をこしらえ、あらゆる仕方で混乱を深めようとして、民衆を臨時政府への反抗にそそのかす。〔農村で暴力を誘発する具体例は省く。〕
+  translation_status: partial
+  issues:
+  - kind: source_untranscribed
+    status: resolved
+    message_ja: 第12節（底本11–12頁）の1文のうち、集団への暴力を誘発する具体例を挙げた2箇所を露文・訳文の双方で省いた。原文には […]、日本語訳には〔 〕で位置を示した。
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s12-009
+  section_id: s12
+  kind: paragraph
+  origin: source
+  source_text: Им необходимо как можно скорее растратить и утомить революционную волю, напугать всех беспорядком и безначалием, и заставить желать порядка во что бы то ни стало, хотя бы ценою свободы и обновления.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 12
+    url: https://rsh.inion.ru/publications/download/5601/#page=12
+    printed_page: '12'
+    source_sequence: 106
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s12-009
+  translation_ja: 彼らには、できるだけ早く革命の意志を浪費させて疲れさせ、混乱と無統治によってすべての人をおびえさせ、たとえ自由と刷新を代償にしても、何がなんでも秩序が欲しいと思わせる必要がある。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s13-head
+  section_id: s13
+  kind: heading
+  origin: source
+  source_text: '13.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 12
+    url: https://rsh.inion.ru/publications/download/5601/#page=12
+    printed_page: '12'
+    source_sequence: 107
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s13-head
+  translation_ja: 十三
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s13-001
+  section_id: s13
+  kind: paragraph
+  origin: source
+  source_text: Их называют «провокаторами» потому, что они стремятся вызвать (провоцировать) народ на такие поступки, которые выгодны им, но пагубны для народного дела.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 12
+    url: https://rsh.inion.ru/publications/download/5601/#page=12
+    printed_page: '12'
+    source_sequence: 108
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s13-001
+  translation_ja: 彼らが「挑発者」と呼ばれるのは、自分たちにとっては都合がよくても民衆の大義には致命的であるような行為に、民衆を誘いこむ（挑発する）ことをめざすからである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s13-002
+  section_id: s13
+  kind: paragraph
+  origin: source
+  source_text: Когда им надо, они вызывают панику, а когда надо, — ярость.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 12
+    url: https://rsh.inion.ru/publications/download/5601/#page=12
+    printed_page: '12'
+    source_sequence: 109
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s13-002
+  translation_ja: 必要とあれば恐慌を起こし、また必要とあれば激怒を引き起こす。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s13-003
+  section_id: s13
+  kind: paragraph
+  origin: source
+  source_text: Они подражают ловкому карманнику, который кричит в театре «пожар!» и во время общей сутолоки вытаскивает кошельки и бумажники.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 12
+    url: https://rsh.inion.ru/publications/download/5601/#page=12
+    printed_page: '12'
+    source_sequence: 110
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s13-003
+  translation_ja: 彼らは、劇場で「火事だ！」と叫んで、人々が右往左往するあいだに小銭入れや札入れを抜き取る、手慣れたすりのまねをする。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s13-004
+  section_id: s13
+  kind: paragraph
+  origin: source
+  source_text: Или они подражают той овце, которая бросается бежать через рельсы, сама перебегает и спасается, но увлекает все остальное стадо под поезд.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 12
+    url: https://rsh.inion.ru/publications/download/5601/#page=12
+    printed_page: '12'
+    source_sequence: 111
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s13-004
+  translation_ja: あるいは、線路を駆け渡って自分は無事に逃げおおせるが、ほかの羊の群れをまるごと列車の下へ引き込んでしまう一頭の羊のまねをする。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s13-005
+  section_id: s13
+  kind: paragraph
+  origin: source
+  source_text: 'Они знают, что гнев народа непобедим, если он накопляется медленно, если он зреет в страданиях и размышлениях, и организуется; именно поэтому они стремятся то отвести его на другое, то разрядить его раньше времени, то не дать ему сорганизоваться: разряженный пистолет не опасен и они стараются заставить разрядить его в воздух.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 12
+    url: https://rsh.inion.ru/publications/download/5601/#page=12
+    printed_page: '12'
+    source_sequence: 112
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s13-005
+  translation_ja: 民衆の怒りがゆっくりと蓄積し、苦しみと思索のうちに熟し、組織された力になるならば、それを打ち負かすことはできない、と彼らは知っている。だからこそそれをよそへそらしたり、機が熟す前に発散させたり、組織化を妨げたりしようとする。撃ち尽くした拳銃は危険ではない。だから彼らは空に向けて撃ち尽くさせようとするのである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s13-006
+  section_id: s13
+  kind: paragraph
+  origin: source
+  source_text: Они выбирают то вредный момент, то вредный способ действий, то вредное направление.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 12
+    url: https://rsh.inion.ru/publications/download/5601/#page=12
+    printed_page: '12'
+    source_sequence: 113
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s13-006
+  translation_ja: 彼らが選ぶのは、あるときは有害な時機、あるときは有害な行動の仕方、あるときは有害な方向である。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s13-007
+  section_id: s13
+  kind: paragraph
+  origin: source
+  source_text: Они овладевают рулем только для того, чтобы посадить корабль на мель или бросить его на скалу.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 12
+    url: https://rsh.inion.ru/publications/download/5601/#page=12
+    printed_page: '12'
+    source_sequence: 114
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s13-007
+  translation_ja: 彼らが舵を奪うのは、船を浅瀬に乗り上げさせるか、岩礁にぶつけるためにすぎない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s13-008
+  section_id: s13
+  kind: paragraph
+  origin: source
+  source_text: 'Для них хороши все средства, когда надо добиться успеха: провокатор может притвориться революционером для того, чтобы потом провороваться и подорвать доверие к партии; но он может притвориться и монархистом, который кричит и проливает слезы при виде царя.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 12
+    url: https://rsh.inion.ru/publications/download/5601/#page=12
+    printed_page: '12'
+    source_sequence: 115
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s13-008
+  translation_ja: 目的を達する必要があれば、彼らにとってはどんな手段もよい。挑発者は革命家のふりをして、のちに横領を働き、党の信用を損なうこともあれば、皇帝の姿を見るなり歓声をあげて涙を流す君主主義者のふりをすることもある。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s13-009
+  section_id: s13
+  kind: paragraph
+  origin: source
+  source_text: Провокатор есть человек, который, служа за деньги старому порядку, стремится погубить народное движение посредством политического притворства, лжи и предательства, — посредством коварного подталкивания людей на вредные и глупые поступки.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 13
+    url: https://rsh.inion.ru/publications/download/5601/#page=13
+    printed_page: '13'
+    source_sequence: 116
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s13-009
+  translation_ja: 挑発者とは、金で旧体制に仕え、政治的な偽装と虚言と裏切りによって、すなわち、人々を有害で愚かな行為へと陰険に駆り立てることによって、民衆運動を破滅させようとする者である。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s13-010
+  section_id: s13
+  kind: paragraph
+  origin: source
+  source_text: Понятно, что народная темнота и неорганизованность открывают ему настежь двери; понятно также, почему поведение демагогов особенно благоприятствует его пагубным начинаниям.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 13
+    url: https://rsh.inion.ru/publications/download/5601/#page=13
+    printed_page: '13'
+    source_sequence: 117
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s13-010
+  translation_ja: 民衆の無知と組織の不在がこの者に門戸を大きく開くのは当然である。扇動家の行いが彼の破滅的な企てにとりわけ好都合なのも、これで分かるだろう。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-head
+  section_id: s14
+  kind: heading
+  origin: source
+  source_text: '14.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 13
+    url: https://rsh.inion.ru/publications/download/5601/#page=13
+    printed_page: '13'
+    source_sequence: 118
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-head
+  translation_ja: 十四
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-001
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: Провокация может иметь успех только там, где народ политически бессознателен и неорганизован, где ум его ослеплен страстью и не может трезво разбираться в событиях жизни.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 13
+    url: https://rsh.inion.ru/publications/download/5601/#page=13
+    printed_page: '13'
+    source_sequence: 119
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-001
+  translation_ja: 挑発が成功しうるのは、民衆に政治的な自覚と組織がなく、その知性が激情に目をくらまされ、身に起こる出来事を冷静に見きわめられないところだけである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-002
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: Но именно такое состояние поддерживает в народе демагогия.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 13
+    url: https://rsh.inion.ru/publications/download/5601/#page=13
+    printed_page: '13'
+    source_sequence: 120
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-002
+  translation_ja: だが民衆のなかにまさにこの状態を保ち続けるのが、扇動である。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-003
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: 'Поэтому демагоги, иногда сами того не зная, готовят почву для провокаторов: они создают в политике ту «мутную воду», которая необходима агентам старого порядка.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 13
+    url: https://rsh.inion.ru/publications/download/5601/#page=13
+    printed_page: '13'
+    source_sequence: 121
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-003
+  translation_ja: それゆえ扇動家は、ときには自分でも知らずに、挑発者のために地ならしをする。旧体制の手先にとってなくてはならない「濁り水」を、政治のなかに作り出すのである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-004
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: Недостаточная политическая честность создает те условия, в которых потом делает свое дело политическая подлость и политическое предательство.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 13
+    url: https://rsh.inion.ru/publications/download/5601/#page=13
+    printed_page: '13'
+    source_sequence: 122
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-004
+  translation_ja: 政治上の誠実さが足りないところでは、やがて政治上の卑劣と裏切りが働く条件が整えられる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-005
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: Так, если партийный вождь способен утверждать неправду, а народ способен ему верить, — то для злостной лжи провокатора в душах приготовлено помещение.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 13
+    url: https://rsh.inion.ru/publications/download/5601/#page=13
+    printed_page: '13'
+    source_sequence: 123
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-005
+  translation_ja: たとえば党の指導者が事実でないことを言い張ることができ、民衆がそれを信じうるなら、挑発者の悪意あるうそを迎え入れる部屋は人々の心にもう用意されている。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-006
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: Если партийный вожак не умеет учитывать и беречь силы, и народ не привык к обдуманности в решениях, — то провокатору ничего не стоит толкнуть движение в сторону нелепого и вредоносного взрыва.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 13
+    url: https://rsh.inion.ru/publications/download/5601/#page=13
+    printed_page: '13'
+    source_sequence: 124
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-006
+  translation_ja: 党の頭目が力量を見きわめて温存することを知らず、民衆にも熟慮して決断する習慣がなければ、挑発者が運動を不条理で有害な爆発へと押しやるのに、何の苦もいらない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-007
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: Если партийный вождь недостаточно известен народу и пристегивается к движению извне или в последний момент, — то провокатору легко пристегнуться рядом с ним.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 13
+    url: https://rsh.inion.ru/publications/download/5601/#page=13
+    printed_page: '13'
+    source_sequence: 125
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-007
+  translation_ja: 党の指導者が民衆によく知られておらず、外から、あるいは土壇場で運動にくっついてきたのなら、挑発者がその隣にくっつくのも容易である。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-008
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: Если народ неорганизован, — то он представляет из себя пеструю толпу со случайным составом, а толпа всегда имеет неустойчивое настроение и, подобно ребенку, отдается первому острому впечатлению и порыву.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 13
+    url: https://rsh.inion.ru/publications/download/5601/#page=13
+    printed_page: '13'
+    source_sequence: 126
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-008
+  translation_ja: 民衆が組織されていなければ、偶然に居合わせたいろいろな人からなる雑多な群衆でしかない。群衆の気分はいつも移ろいやすく、子どものように、最初に受けた強い印象と衝動に身を任せる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-009
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: И так же во всем остальном.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 13
+    url: https://rsh.inion.ru/publications/download/5601/#page=13
+    printed_page: '13'
+    source_sequence: 127
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-009
+  translation_ja: ほかのすべてについても同じことである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-010
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: Вредно и пагубно жить в политике одним чувством; еще вреднее и пагубнее приучать к этому народ.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 128
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-010
+  translation_ja: 政治において感情だけで生きるのは有害であり、破滅を招く。民衆にそうする習慣をつけるのは、いっそう有害であり、いっそう破滅的である。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-011
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: Политическое просвещение («пропаганда») должно всегда и непременно подготовлять всякое политическое действие; призыв действовать («агитация») только тогда не есть призыв губить дело, когда призывающий объясняет, а призываемый понимает, — что нужно делать и для чего именно.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 129
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-011
+  translation_ja: どのような政治行動にも、必ず前もって政治教育（「宣伝」）がなくてはならない。行動の呼びかけ（「煽動」）が大義を台なしにする呼びかけにならずにすむのは、何をなすべきか、まさに何のためにそれをするのかを、呼びかける側が説明し、呼びかけられる側が理解している場合にかぎる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-012
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: Политическая борьба имеет смысл только тогда, если ею руководит воспитанная воля и просвещенный разум, т. е. воля, умеющая владеть страстью, и разум, понимающий цель политической борьбы и ее средства.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 130
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-012
+  translation_ja: 政治闘争が意味をもつのは、鍛えられた意志と啓発された理性、すなわち激情を制するすべを心得た意志と、政治闘争の目的および手段を理解する理性とが、それを導く場合にかぎる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-013
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: 'Тот, кто хочет участвовать в политической жизни, должен прежде всего отчетливо понять: что такое государство?'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 131
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-013
+  translation_ja: 政治生活に参加したいと思う者は、まず次のことをはっきりと理解しなければならない。国家とは何か。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-014
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: каковы его цели?
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 132
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-014
+  translation_ja: その目的は何か。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-015
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: в чем задачи политической борьбы?
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 133
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-015
+  translation_ja: 政治闘争の課題はどこにあるか。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-016
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: что такое право?
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 134
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-016
+  translation_ja: 法とは何か。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-017
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: что значит быть гражданином?
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 135
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-017
+  translation_ja: 市民であるとはどういうことか。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-018
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: что такое политическая свобода?
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 136
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-018
+  translation_ja: 政治的自由とは何か。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-019
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: что такое политическая партия?
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 137
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-019
+  translation_ja: 政党とは何か。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-020
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: что такое партийная программа?
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 138
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-020
+  translation_ja: 党の綱領とは何か。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-021
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: и какими путями можно и нельзя идти в политике?
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 139
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-021
+  translation_ja: そして政治において、どの道を進んでよく、どの道を進んではならないのか。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s14-022
+  section_id: s14
+  kind: paragraph
+  origin: source
+  source_text: 'Тогда он поймет все опасности, к которым ведет господство чувства и страсти в политике: он поймет, что демагог взывает к одному чувству, а провокатор разжигает необузданную страсть.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 140
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s14-022
+  translation_ja: そのとき初めて、政治が感情と激情に支配されるところから生じる一切の危険を理解できる。扇動家は感情だけに訴え、挑発者は歯止めのない激情をあおり立てるのだと分かるだろう。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s15-head
+  section_id: s15
+  kind: heading
+  origin: source
+  source_text: '15.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 141
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s15-head
+  translation_ja: 十五
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s15-001
+  section_id: s15
+  kind: paragraph
+  origin: source
+  source_text: Теперь уже не трудно понять, почему именно крайние партии особенно подвержены ошибкам демагогов и участию провокаторов.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 142
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s15-001
+  translation_ja: これで、なぜほかならぬ両極端の政党が、とりわけ扇動家の誤りに陥りやすく、挑発者の加わる余地を生みやすいのかを理解するのは難しくない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s15-002
+  section_id: s15
+  kind: paragraph
+  origin: source
+  source_text: 'Это объясняется тем, что в крайние партии входят люди особенно остро неудовлетворенные существующим строем: крайние правые хотят резко изменить его в пользу деспотизма, богатых классов и несправедливости; крайние левые хотят резко изменить его в сторону народного правления, в пользу неимущих классов и справедливости.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    source_sequence: 143
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s15-002
+  translation_ja: その理由は、極端な政党に加入する人々が、現体制に対してとりわけ強い不満を抱いていることにある。極右は体制を激変させて、専制と富裕階級と不正とに有利にしようとする。極左は、民衆による統治へと体制を激変させて、無産階級と正義とに有利にしようとする。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s15-003
+  section_id: s15
+  kind: paragraph
+  origin: source
+  source_text: Между теми и другими есть глубокое различие — и политическое, и общественное, и нравственное.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 14
+    url: https://rsh.inion.ru/publications/download/5601/#page=14
+    printed_page: '14'
+    pdf_page_end: 15
+    printed_page_end: '15'
+    source_sequence: 144
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s15-003
+  translation_ja: 両者のあいだには、政治的にも、社会的にも、道徳的にも、深い相違がある。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s15-004
+  section_id: s15
+  kind: paragraph
+  origin: source
+  source_text: И, несмотря на все эти различия, они похожи друг на друга в том, что руководятся в политике прежде всего страстным чувством.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 15
+    url: https://rsh.inion.ru/publications/download/5601/#page=15
+    printed_page: '15'
+    source_sequence: 145
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s15-004
+  translation_ja: ところが、これだけ多くの違いがあるにもかかわらず、政治において何よりも激しい感情に導かれているという点では、両者はよく似ている。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s15-005
+  section_id: s15
+  kind: paragraph
+  origin: source
+  source_text: 'Страсть всюду остается страстью: дурная страсть крайних правых, отстаивающих свой несправедливый классовый интерес, настолько же может отнять руководство у воли и разума, насколько и благородная страсть крайних левых, отстаивающих справедливый классовый интерес.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 15
+    url: https://rsh.inion.ru/publications/download/5601/#page=15
+    printed_page: '15'
+    source_sequence: 146
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s15-005
+  translation_ja: 激情はどこまでいっても激情である。不正な階級利益を守る極右の邪悪な激情も、正当な階級利益を守る極左の気高い激情も、意志と理性から主導権を奪いうる点では変わらない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s15-006
+  section_id: s15
+  kind: paragraph
+  origin: source
+  source_text: Эта классовая и политическая страсть ослепляет взгляд вождя и туманит понимание народа.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 15
+    url: https://rsh.inion.ru/publications/download/5601/#page=15
+    printed_page: '15'
+    source_sequence: 147
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s15-006
+  translation_ja: この階級的・政治的な激情が、指導者の目をくらませ、民衆の理解を曇らせる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s15-007
+  section_id: s15
+  kind: paragraph
+  origin: source
+  source_text: Злая корысть, направляя поведение крайних правых («союз русского народа»), лишает их всякого нравственного и политического смысла; она ведет их по пути погромов, доносов и беззастенчивой лжи и ставит их на одну доску с провокаторами.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 15
+    url: https://rsh.inion.ru/publications/download/5601/#page=15
+    printed_page: '15'
+    source_sequence: 148
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s15-007
+  translation_ja: 邪悪な私欲に行動を支配された極右（「ロシア人民同盟」）は、道徳的にも政治的にも一切の分別を失う。その私欲が彼らを集団襲撃と密告と厚顔無恥なうその道へと導き、挑発者と同列に置くのである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s15-008
+  section_id: s15
+  kind: paragraph
+  origin: source
+  source_text: Это люди совершенно лишены правосознания и чувства ответственности.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 15
+    url: https://rsh.inion.ru/publications/download/5601/#page=15
+    printed_page: '15'
+    source_sequence: 149
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s15-008
+  translation_ja: こうした人々は、法意識と責任感をまったく欠いている。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s15-009
+  section_id: s15
+  kind: paragraph
+  origin: source
+  source_text: Справедливо, но узко и односторонне понятый классовый интерес, направляя крайних левых (социал-демократы «большевики», максималисты, анархисты), лишает их трезвого и верного понимания того, что теперь на самом деле происходит и что при существующих условиях возможно и осуществимо; это заставляет их тяготеть к длительным революционным беспорядкам, к захватной борьбе и разжиганию классовой ненависти.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 15
+    url: https://rsh.inion.ru/publications/download/5601/#page=15
+    printed_page: '15'
+    source_sequence: 150
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s15-009
+  translation_ja: 正当ではあるものの狭く一面的にしか理解されていない階級利益に導かれる極左（社会民主主義者の「ボリシェヴィキ」、最大限綱領派、無政府主義者）は、今まさに何が起きており、現状のもとで何が可能で実行できるのかを、冷静に正しくつかめない。そのため彼らは、革命に伴う騒乱を長引かせること、奪い取るための闘争、階級的憎悪の煽り立てへと傾く。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s15-010
+  section_id: s15
+  kind: paragraph
+  origin: source
+  source_text: Они не видят того, что такой способ борьбы растрачивает революционную волю народа на мимолетные завоевания и отвлекает силы от организации.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 15
+    url: https://rsh.inion.ru/publications/download/5601/#page=15
+    printed_page: '15'
+    source_sequence: 151
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s15-010
+  translation_ja: このような闘い方は、つかのまの成果のために民衆の革命への意志をすり減らし、組織を築くことから力をそらしてしまうのだが、彼らにはそれが見えない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s15-011
+  section_id: s15
+  kind: paragraph
+  origin: source
+  source_text: И когда они допускают демагогические приемы в обращении к народу, то они обнаруживают, что у них в душе живет нездоровое, изуродованное правосознание, — печальное наследие старого строя.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 15
+    url: https://rsh.inion.ru/publications/download/5601/#page=15
+    printed_page: '15'
+    source_sequence: 152
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s15-011
+  translation_ja: そして民衆に語りかけるのに扇動家の手口を許すとき、彼らは自分たちの心のなかに、旧体制の悲しい遺産である、不健全でゆがめられた法意識が生きていることをさらけ出す。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s16-head
+  section_id: s16
+  kind: heading
+  origin: source
+  source_text: '16.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 15
+    url: https://rsh.inion.ru/publications/download/5601/#page=15
+    printed_page: '15'
+    source_sequence: 153
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s16-head
+  translation_ja: 十六
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s16-001
+  section_id: s16
+  kind: paragraph
+  origin: source
+  source_text: Не следует думать, однако, что демагогия уживается только в крайних партиях, и что провокация есть прием борьбы, свойственный только переодетым агентам старого строя.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 15
+    url: https://rsh.inion.ru/publications/download/5601/#page=15
+    printed_page: '15'
+    pdf_page_end: 16
+    printed_page_end: '16'
+    source_sequence: 154
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s16-001
+  translation_ja: とはいえ、扇動が根を下ろすのは極端な政党だけであり、挑発は旧体制の手先が姿を偽るときにかぎって用いる闘争手段である、と考えてはならない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s16-002
+  section_id: s16
+  kind: paragraph
+  origin: source
+  source_text: Демагогические приемы могут пускаться в ход людьми самых различных партий и воззрений; но всюду и всегда эти приемы остаются порочными.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 16
+    url: https://rsh.inion.ru/publications/download/5601/#page=16
+    printed_page: '16'
+    source_sequence: 155
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s16-002
+  translation_ja: 扇動家の手口は、実にさまざまな政党や見解に属する人が用いうるが、どこであれ、いつであれ、この手口が悪質であることには変わりがない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s16-003
+  section_id: s16
+  kind: paragraph
+  origin: source
+  source_text: Каждый раз, как партия, для привлечения голосов на выборах, включает в свою программу пункт, отстаивающий, в виде «подачки», интерес, который она не признает справедливым и которому она не сочувствует, — она оказывается повинною в частичной демагогии.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 16
+    url: https://rsh.inion.ru/publications/download/5601/#page=16
+    printed_page: '16'
+    source_sequence: 156
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s16-003
+  translation_ja: ある党が、選挙で票を引き寄せようとして、自ら正当とも認めず、共感もしていない利益を「施し」のつもりで擁護する一項を綱領に入れるたび、その党はそのかぎりにおいて扇動の責めを負う。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s16-004
+  section_id: s16
+  kind: paragraph
+  origin: source
+  source_text: 'Каждый раз, как оратор, обращаясь к народу, доказывает свое мнение не по существу, не от предмета, а стараясь привлечь на свою сторону корысть, или честолюбие, или слепую страсть, или дурную склонность своих слушателей, — он бывает повинен в демагогии: он низводит политику и сам опускается до уровня тех людей, которые ищут не политической правды, а политической заразы.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 16
+    url: https://rsh.inion.ru/publications/download/5601/#page=16
+    printed_page: '16'
+    source_sequence: 157
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s16-004
+  translation_ja: 演説者が民衆に向かい、問題の本質や対象そのものから自説を論証せずに、聴衆の私欲、名誉欲、盲目的な激情、その他のよくない性向を味方につけようとするたび、彼は扇動の責めを負う。政治を引きずり下ろし、自らも、政治の真実ではなく政治をむしばむ病を求める者たちの水準に落ちるのである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s16-005
+  section_id: s16
+  kind: paragraph
+  origin: source
+  source_text: 'Всякий, кто думает, что истина меняется, в зависимости от человеческого мнения; что о любом предмете можно говорить и за, и против, сразу имея два «убеждения»; что истина это то, в чем я сумею «убедить» других и т. д.; всякий, кто говорит к народу не по совести и не от совести, не будучи сам твердо убежден в том, что отстаивает, — всякий в большей или меньшей степени окажется, сам того не замечая, повинным в демагогии: он начнет неизбежно приспособлять истину и свое убеждение к мнению слушателей, заставляя свою совесть и свою речь пресмыкаться перед мнением толпы.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 16
+    url: https://rsh.inion.ru/publications/download/5601/#page=16
+    printed_page: '16'
+    source_sequence: 158
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s16-005
+  translation_ja: 真理は人の意見しだいで変わる、何事についても同時に二つの「信念」を抱いて賛成とも反対とも論じられる、真理とは自分が他人を「説き伏せ」て認めさせることのできるものだ、などと考える者。あるいは、自分が擁護していることを自ら固く信じてはおらず、良心に従うことも良心から語ることもせずに民衆に語りかける者。いずれも多かれ少なかれ、知らず知らず扇動の責めを負うことになる。必然的に、真理と自分の信念を聴衆の意見に合わせ始め、自らの良心と言葉を群衆の意見の前に平伏させるからである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s16-006
+  section_id: s16
+  kind: paragraph
+  origin: source
+  source_text: К демагогическим приемам может обращаться и дурное правительство с тем, чтобы прикрыть свою корысть волею народа.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 16
+    url: https://rsh.inion.ru/publications/download/5601/#page=16
+    printed_page: '16'
+    source_sequence: 159
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s16-006
+  translation_ja: 悪い政府も、自分の私欲を民衆の意志という覆いで隠すために、扇動家の手口に訴えることがある。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s16-007
+  section_id: s16
+  kind: paragraph
+  origin: source
+  source_text: Демагогия есть яд, который незаметно проникает в людские души, и только мысль да честное повиновение совести в делах политики могут служить здесь противоядием.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 16
+    url: https://rsh.inion.ru/publications/download/5601/#page=16
+    printed_page: '16'
+    pdf_page_end: 17
+    printed_page_end: '17'
+    source_sequence: 160
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s16-007
+  translation_ja: 扇動とは、知らぬまに人の心にしみ込む毒である。その解毒剤となりうるのは、自分でものを考えることと、政治の事柄において誠実に良心に従うことだけである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-head
+  section_id: s17
+  kind: heading
+  origin: source
+  source_text: '17.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 17
+    url: https://rsh.inion.ru/publications/download/5601/#page=17
+    printed_page: '17'
+    source_sequence: 161
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-head
+  translation_ja: 十七
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-001
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: Тяготение к демагогии вспыхивает в политической жизни особенно тогда, когда в связи с народным движением выдвигаются идеи демократии.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 17
+    url: https://rsh.inion.ru/publications/download/5601/#page=17
+    printed_page: '17'
+    source_sequence: 162
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-001
+  translation_ja: 政治生活のなかで扇動に傾く気運がとりわけ激しく燃え上がるのは、民衆運動と結びついて民主政の理念が前面に押し出されるときである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-002
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: При недостаточной политической зрелости народа это тяготение обнаруживается в самых различных общественных организациях.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 17
+    url: https://rsh.inion.ru/publications/download/5601/#page=17
+    printed_page: '17'
+    source_sequence: 163
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-002
+  translation_ja: 民衆の政治的な成熟が不十分であれば、この傾向は実にさまざまな社会組織に現れる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-003
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: Всегда и всюду есть высшие и низшие.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 17
+    url: https://rsh.inion.ru/publications/download/5601/#page=17
+    printed_page: '17'
+    source_sequence: 164
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-003
+  translation_ja: いつの時代にも、どこにでも、上位の者と下位の者とがいる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-004
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: Более опытные, более образованные, руководители дела, начальники — всегда стоят и всегда будут стоять выше менее опытных, менее образованных, сотрудников, помощников и подчиненных.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 17
+    url: https://rsh.inion.ru/publications/download/5601/#page=17
+    printed_page: '17'
+    source_sequence: 165
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-004
+  translation_ja: より経験があり、より教育を受けた者、仕事の責任者、上司は、経験が浅く、教育を受ける機会が少なかった者、スタッフ、助手、部下よりも、つねに上位に立っており、これからも立ち続ける。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-005
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: Никакое политическое равенство не устраняет этого и не устранит.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 17
+    url: https://rsh.inion.ru/publications/download/5601/#page=17
+    printed_page: '17'
+    source_sequence: 166
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-005
+  translation_ja: どんな政治的平等も、これを取り除いてはいないし、今後も取り除かない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-006
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: Политическое равенство состоит в том, что каждый человек, без исключения, признается гражданином, имеет один голос на выборах и может получить доступ (в зависимости от ума, таланта, знаний, честности и опыта) ко всякому званию и должности.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 17
+    url: https://rsh.inion.ru/publications/download/5601/#page=17
+    printed_page: '17'
+    source_sequence: 167
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-006
+  translation_ja: 政治的平等とは、すべての人が例外なく市民として認められ、選挙で一票をもち、（その知力、才能、知識、誠実さと経験に応じて）いかなる地位にも職にも就く道が開かれている、ということである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-007
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: Но такое равенство совсем не означает, что каждый гражданин способен занять всякое место и всякую должность по своему усмотрению; такое равенство совсем не означает, что каждый гражданин может делать все, что захочет; что всякий ко всему уполномочен; или что никто никому не обязан подчиняться; или что необразованный человек способен делать то же самое, что делает образованный и т. д.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 17
+    url: https://rsh.inion.ru/publications/download/5601/#page=17
+    printed_page: '17'
+    source_sequence: 168
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-007
+  translation_ja: しかしこの平等は、どの市民も自分の判断だけでどんな地位や職にも就ける能力がある、という意味ではまったくない。どの市民も望みどおりに何をしてもよいとか、だれにも何でもする権限があるとか、だれもほかのだれにも従う義務はないとか、教育を受けていない者にも教育を受けた者と同じことができるとか、そのような意味でもまったくない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-008
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: Учитель всегда останется выше ученика, директор — выше подчиненного, врач — выше фельдшера и сиделки, офицер — выше солдата, мастер — выше рабочего, министр — выше простых чиновников.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 17
+    url: https://rsh.inion.ru/publications/download/5601/#page=17
+    printed_page: '17'
+    source_sequence: 169
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-008
+  translation_ja: 教師は生徒より、責任者は部下より、医師は医療助手や付添看護人より、将校は兵士より、親方は職工より、大臣は一般の官吏より、つねに上位であり続ける。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-009
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: Они будут всегда равны, как граждане, но в своем деле — они будут всегда не равны.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 17
+    url: https://rsh.inion.ru/publications/download/5601/#page=17
+    printed_page: '17'
+    source_sequence: 170
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-009
+  translation_ja: 市民としてはつねに平等であっても、それぞれの職務においては、つねに対等ではないのである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-010
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: И вот, дурное, ложное понимание демократии приводит к тому, что люди перестают с этим считаться и воображают, что каждый равен каждому во всех отношениях.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 17
+    url: https://rsh.inion.ru/publications/download/5601/#page=17
+    printed_page: '17'
+    pdf_page_end: 18
+    printed_page_end: '18'
+    source_sequence: 171
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-010
+  translation_ja: ところが、民主政をよくない仕方で誤解すると、人々はこのことを顧みなくなり、あらゆる点でだれもがだれとでも平等だと思いこむ。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-011
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: 'Они не понимают, что большее полномочие возлагает на человека большую обязанность и большую ответственность и что не всякий человек способен взять на себя эту большую ответственность и большую обязанность; они не понимают, что тот, кто желает иметь высшее полномочие должен обладать высшими способностями; мало того: что он по праву, в определенном правовом порядке, т. е. с согласия других, ведающих это дело, должен взять на себя и эту высшую обязанность, и эту высшую ответственность.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 18
+    url: https://rsh.inion.ru/publications/download/5601/#page=18
+    printed_page: '18'
+    source_sequence: 172
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-011
+  translation_ja: 彼らには、より大きな権限にはより重い義務と責任が伴い、だれもがその重い責任と義務を引き受けられるわけではないことが分からない。より高い権限を望む者にはそれだけ高い能力が求められることも分からない。そればかりか、その人は正当な権利に基づき、定められた法的手続きのもとで、すなわち同じ事柄を所管する他の人々の同意を得て、その重い義務と責任をも引き受けなければならないのである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-012
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: После долгого политического гнета душами людей овладевает слепое влечение к равенству и слепое преклонение перед ним.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 18
+    url: https://rsh.inion.ru/publications/download/5601/#page=18
+    printed_page: '18'
+    source_sequence: 173
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-012
+  translation_ja: 長い政治的圧迫が続いたあとでは、平等に対する盲目的なあこがれと、平等への盲目的な崇拝とが人の心をとらえる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-013
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: 'Дурная привычка беспрекословно и во всем повиноваться и лишь про себя протестовать, превращается в полное нежелание повиноваться; всякий думает, что он во всем «не глупее других» и «тоже может распоряжаться»; мало того: слагается уверенность, что в этом то и состоит сущность демократии и что все устроится быстро и к лучшему, если властей будет столько, сколько голов.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 18
+    url: https://rsh.inion.ru/publications/download/5601/#page=18
+    printed_page: '18'
+    source_sequence: 174
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-013
+  translation_ja: どんなことにも一言の異議も唱えず従い、心のなかだけで抗議するという悪い習慣が、今度はいっさい従いたくないという気持ちに転じる。だれもが、何についても自分は「人に劣らず分別がある」、「自分だって指図ができる」と考える。それどころか、まさにそこに民主政の本質があり、人の頭の数だけ権力者がいれば、何もかもすぐによい方向に片づくのだという確信が形をとる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-014
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: Если высшие не стараются разъяснить низшим ошибочность этого убеждения, но сами подговаривают их действовать в этом направлении, то они становятся демагогами самого неприглядного свойства.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 18
+    url: https://rsh.inion.ru/publications/download/5601/#page=18
+    printed_page: '18'
+    source_sequence: 175
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-014
+  translation_ja: 上位の者が、この確信が誤りであることを下位の者に説明しようとせず、逆に自らそちらの方向へ行動するようそそのかすなら、彼らは最も見苦しいたぐいの扇動家になる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-015
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: Из страха, или из корысти, или от политической незрелости, они отдают свое дело, свое ответственное полномочие, свое призвание — в безответственные, неумелые, непризванные руки и тем обнаруживают, что сами не понимают сущности демократии.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 18
+    url: https://rsh.inion.ru/publications/download/5601/#page=18
+    printed_page: '18'
+    source_sequence: 176
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-015
+  translation_ja: 恐怖からであれ、私欲からであれ、政治的な未熟さからであれ、自分の仕事を、責任ある権限を、自分の使命を、責任を負わず、力量もなく、その任にも召されていない者の手に引き渡す。そうして、民主政の本質が分かっていないのはほかならぬ自分たちであることをさらけ出す。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-016
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: Ибо демократия не состоит в том, чтобы правили худшие, а в том, чтобы народ умел выбирать лучших, призывая их к правлению, помогал им устраивать государственную жизнь к лучшему.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 18
+    url: https://rsh.inion.ru/publications/download/5601/#page=18
+    printed_page: '18'
+    source_sequence: 177
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-016
+  translation_ja: 民主政とは、最も劣る者が治めることではなく、民衆が最も優れた者を選ぶすべを知り、その人々を統治に招いて、国家の営みをよりよく整えるのに力を貸すことにあるからである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s17-017
+  section_id: s17
+  kind: paragraph
+  origin: source
+  source_text: Можно быть заранее уверенным, что такой демагог станет худшим деспотом при возвращении старого строя.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 18
+    url: https://rsh.inion.ru/publications/download/5601/#page=18
+    printed_page: '18'
+    source_sequence: 178
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s17-017
+  translation_ja: このような扇動家は、旧体制が復活すれば最悪の専制者になると、前もって断言できる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s18-head
+  section_id: s18
+  kind: heading
+  origin: source
+  source_text: '18.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 19
+    url: https://rsh.inion.ru/publications/download/5601/#page=19
+    printed_page: '19'
+    source_sequence: 179
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s18-head
+  translation_ja: 十八
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s18-001
+  section_id: s18
+  kind: paragraph
+  origin: source
+  source_text: Неправильно было бы, дальше, думать, что провокация есть прием борьбы, свойственный только переодетым агентам старого строя.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 19
+    url: https://rsh.inion.ru/publications/download/5601/#page=19
+    printed_page: '19'
+    source_sequence: 180
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s18-001
+  translation_ja: さらに、挑発とは、身をやつした旧体制の手先だけが使う闘争手段である、と考えるのも誤りである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s18-002
+  section_id: s18
+  kind: paragraph
+  origin: source
+  source_text: 'В общественной жизни люди часто обращаются к таким приемам, которыми они пытаются вызвать со стороны противника вредный для его собственного дела поступок: например, в споре — обнаружить слабую сторону своего воззрения; или на войне — обнажить какую-нибудь часть своего фронта; или в игре и фехтовании — сделать неловкое движение.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 19
+    url: https://rsh.inion.ru/publications/download/5601/#page=19
+    printed_page: '19'
+    source_sequence: 181
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s18-002
+  translation_ja: 社会生活のなかで人はしばしば、相手が自分自身の目的を損なう行為をするよう仕向ける手段に訴える。たとえば論争なら自説の弱みをさらけ出すように、戦争なら自軍の戦線の一部をむき出しにするように、あるいは競技や剣術なら不器用な動きをするように、相手を誘うのである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s18-003
+  section_id: s18
+  kind: paragraph
+  origin: source
+  source_text: В политике провокация получает порочный характер тогда, когда она ищет погубить противника коварством или обманом.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 19
+    url: https://rsh.inion.ru/publications/download/5601/#page=19
+    printed_page: '19'
+    source_sequence: 182
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s18-003
+  translation_ja: 政治における挑発が邪悪になるのは、それが奸計または欺瞞によって対立者を破滅させようとするときである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s18-004
+  section_id: s18
+  kind: paragraph
+  origin: source
+  source_text: Так, фабриканты могут в подходящий момент объявить рабочим массовый расчет (локаут) для того, чтобы вызвать с их стороны беспорядки, которые затем будут подавлены вооруженною силою, арестами и высылками.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 19
+    url: https://rsh.inion.ru/publications/download/5601/#page=19
+    printed_page: '19'
+    source_sequence: 183
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s18-004
+  translation_ja: たとえば工場主が、ころあいを見て労働者に一斉解雇（ロックアウト）を通告することがある。労働者の側に騒乱を引き起こし、そのあとで武力、逮捕、流刑によって鎮圧させるのがその目的である。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s18-005
+  section_id: s18
+  kind: paragraph
+  origin: source
+  source_text: Так, венское реакционное правительство отменило 19 августа 1848 года правительственное пособие безработным для того, чтобы вызвать волнения среди рабочих и тем внести раскол между рабочими и национальною гвардиею.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 19
+    url: https://rsh.inion.ru/publications/download/5601/#page=19
+    printed_page: '19'
+    source_sequence: 184
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s18-005
+  translation_ja: こうしてウィーンの反動政府は1848年8月19日、失業者への政府給付を廃止した。労働者のあいだに動揺を引き起こし、それによって労働者と国民衛兵のあいだに亀裂を入れるためであった。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s18-006
+  section_id: s18
+  kind: paragraph
+  origin: source
+  source_text: 'Таким образом, политическая провокация обычно пускает в ход все те уловки, которые известны под названием военных хитростей: это, естественно делает борющихся — врагами и вводит в жизнь начало гражданской войны.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 19
+    url: https://rsh.inion.ru/publications/download/5601/#page=19
+    printed_page: '19'
+    source_sequence: 185
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s18-006
+  translation_ja: このように、政治上の挑発はふつう、「戦場の計略」として知られるあらゆる策略を用いる。それは当然、争う双方を敵同士に変え、社会生活に内戦の原理をもちこむ。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s18-007
+  section_id: s18
+  kind: paragraph
+  origin: source
+  source_text: Деление народа на политические партии отходит на задний план и уступает свое место делению народа на два или более враждебных лагеря.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 19
+    url: https://rsh.inion.ru/publications/download/5601/#page=19
+    printed_page: '19'
+    source_sequence: 186
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s18-007
+  translation_ja: 民衆がいくつかの政党に分かれているという区別は背後に退き、代わって民衆が二つないしそれ以上の敵対する陣営に分断される。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s18-008
+  section_id: s18
+  kind: paragraph
+  origin: source
+  source_text: Враги стараются посредством взаимной провокации — не дать друг другу собрать и сорганизовать свои силы, не дать заключить союз, вызвать друг у друга несогласие, раздор, панику, разложение и т. д.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 19
+    url: https://rsh.inion.ru/publications/download/5601/#page=19
+    printed_page: '19'
+    source_sequence: 187
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s18-008
+  translation_ja: 敵対する者たちは互いに挑発し合い、相手が自分の力を集めて組織するのを妨げ、同盟を結ぶのを妨げ、互いの内部に意見の不一致、いさかい、恐慌、腐敗などを生じさせようとする。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s18-009
+  section_id: s18
+  kind: paragraph
+  origin: source
+  source_text: Государственная жизнь превращается тогда в поле брани, политическое единение исчезает и гражданская война охватывает страну.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 19
+    url: https://rsh.inion.ru/publications/download/5601/#page=19
+    printed_page: '19'
+    source_sequence: 188
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s18-009
+  translation_ja: そうなると国家の営みは戦場と化し、政治的な結束は消え、内戦が国を包みこむ。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s18-010
+  section_id: s18
+  kind: paragraph
+  origin: source
+  source_text: Борьба на путях взаимной провокации оказывается не политическим состязанием, а противогосударственною взаимною враждою сограждан; она расшатывает самые основы государства и готовит конец политическому обновлению.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 19
+    url: https://rsh.inion.ru/publications/download/5601/#page=19
+    printed_page: '19'
+    pdf_page_end: 20
+    printed_page_end: '20'
+    source_sequence: 189
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s18-010
+  translation_ja: 相互の挑発によって進む闘争は、もはや政治上の競い合いではない。同じ国の市民が互いに敵となり、国家そのものに逆らうことである。それは国家の土台を揺るがし、政治の刷新を終わらせる地ならしとなる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-head
+  section_id: s19
+  kind: heading
+  origin: source
+  source_text: '19.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 20
+    url: https://rsh.inion.ru/publications/download/5601/#page=20
+    printed_page: '20'
+    source_sequence: 190
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-head
+  translation_ja: 十九
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-001
+  section_id: s19
+  kind: paragraph
+  origin: source
+  source_text: Политическая сознательность и организованность постепенно искореняют и демагогию, и провокацию.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 20
+    url: https://rsh.inion.ru/publications/download/5601/#page=20
+    printed_page: '20'
+    source_sequence: 191
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-001
+  translation_ja: 政治的な自覚と組織があれば、扇動も挑発も次第に根絶されていく。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-002
+  section_id: s19
+  kind: paragraph
+  origin: source
+  source_text: Демагогия исчезает по мере того, как народ научается знать что ему нужно, чего он желает и, вместе с тем, что возможно и невозможно.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 20
+    url: https://rsh.inion.ru/publications/download/5601/#page=20
+    printed_page: '20'
+    source_sequence: 192
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-002
+  translation_ja: 自分に必要なものは何か、何を望んでいるのか、そして同時に、何が可能で何が不可能かを民衆がわきまえるようになるにつれて、扇動は消える。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-003
+  section_id: s19
+  kind: paragraph
+  origin: source
+  source_text: Народная воля и народное решение не предлагаются уже народу извне, со стороны, но вырастают из подлинной народной потребности и подлинного народного понимания.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 20
+    url: https://rsh.inion.ru/publications/download/5601/#page=20
+    printed_page: '20'
+    source_sequence: 193
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-003
+  translation_ja: 民衆の意志も民衆の決定も、もはや外から、よそから民衆に与えられるのではなく、民衆自身の本当の必要と本当の理解のなかから育つ。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-004
+  section_id: s19
+  kind: paragraph
+  origin: source
+  source_text: 'Политическая программа начинает слагаться в правильном порядке: в нее входят потребности народа, которые народ сам осознал и удовлетворения которых он действительно желает.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 20
+    url: https://rsh.inion.ru/publications/download/5601/#page=20
+    printed_page: '20'
+    source_sequence: 194
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-004
+  translation_ja: 政治綱領はしかるべき順序で形づくられ始める。そこに盛りこまれるのは、民衆が自分で自覚し、満たされることをほんとうに望んでいる、自分たちの必要である。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-005
+  section_id: s19
+  kind: paragraph
+  origin: source
+  source_text: Сам выдвигая свои потребности и слагая свою волю, народ начинает выдвигать и своих вождей, из своих собственных рядов.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 20
+    url: https://rsh.inion.ru/publications/download/5601/#page=20
+    printed_page: '20'
+    source_sequence: 195
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-005
+  translation_ja: 自ら必要を打ち出し、自ら意志を形づくる民衆は、自分たちの指導者をも、自分たち自身の列から送り出し始める。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-006
+  section_id: s19
+  kind: paragraph
+  origin: source
+  source_text: 'Руководитель партии, выдвигаясь из народной среды, перестает быть «вожаком» и становится истинным вождем: он сам выстрадал то, о чем говорит и сам, подлинным опытом, дошел до необходимости того, что теперь отстаивает; умудренный своими и народными страданиями, он несет свои требования от народа и из народа.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 20
+    url: https://rsh.inion.ru/publications/download/5601/#page=20
+    printed_page: '20'
+    source_sequence: 196
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-006
+  translation_ja: 民衆のなかから出てきた党の指導者は、もはや「群れの頭目」ではなく、真の指導者となる。彼が語るのは自分自身が苦しみ抜いて得たことであり、今擁護しているものが必要だと悟ったのも、みずから真に経験したからである。自分自身と民衆の苦しみを経て知恵を得た彼の掲げる要求は、民衆から託されたものであり、民衆の内から生まれたものでもある。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-007
+  section_id: s19
+  kind: paragraph
+  origin: source
+  source_text: 'Он уже не ведет за собою темную толпу: сознательный народ несет его на своей вершине.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 20
+    url: https://rsh.inion.ru/publications/download/5601/#page=20
+    printed_page: '20'
+    source_sequence: 197
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-007
+  translation_ja: もはや、無知な群衆を自分のあとに従えているのではない。今度は自覚ある民衆が、彼を自分たちの頂に担い上げているのである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-008
+  section_id: s19
+  kind: paragraph
+  origin: source
+  source_text: Он уже не боится народа, потому что он сам живой орган народа.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 20
+    url: https://rsh.inion.ru/publications/download/5601/#page=20
+    printed_page: '20'
+    source_sequence: 198
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-008
+  translation_ja: もはや彼は民衆を恐れない。彼自身が民衆の生きた器官だからである。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-009
+  section_id: s19
+  kind: paragraph
+  origin: source
+  source_text: Он несет свое полномочие, как трудную обязанность и сам дорожит своею ответственностью перед народом.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 20
+    url: https://rsh.inion.ru/publications/download/5601/#page=20
+    printed_page: '20'
+    source_sequence: 199
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-009
+  translation_ja: 授けられた権限を困難な義務として担い、自ら民衆に対して負う責任を大切にする。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-010
+  section_id: s19
+  kind: paragraph
+  origin: source
+  source_text: Народ доверяет ему, как самому себе, а он доверяет народу, как своей политической совести.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 20
+    url: https://rsh.inion.ru/publications/download/5601/#page=20
+    printed_page: '20'
+    source_sequence: 200
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-010
+  translation_ja: 民衆は自分自身を信じるように彼を信じ、彼は自らの政治的良心を信じるように民衆を信じる。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-011
+  section_id: s19
+  kind: paragraph
+  origin: source
+  source_text: 'Вождь и народ оказываются спаянными общею целью, общею деятельностью и общею ответственностью: их питает одинаковое сознание, их ведет одинаковая воля.'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 20
+    url: https://rsh.inion.ru/publications/download/5601/#page=20
+    printed_page: '20'
+    source_sequence: 201
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-011
+  translation_ja: 指導者と民衆は、共通の目的、共通の活動、共通の責任によって固く結ばれる。両者を養うのは同じ自覚であり、両者を導くのは同じ意志である。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-012
+  section_id: s19
+  kind: paragraph
+  origin: source
+  source_text: В среду таких вождей уже не может замешаться провокатор, и призывы его, идущие со стороны, такому народу не страшны.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 21
+    url: https://rsh.inion.ru/publications/download/5601/#page=21
+    printed_page: '21'
+    source_sequence: 202
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-012
+  translation_ja: このような指導者たちのなかに、もはや挑発者が紛れ込むことはできない。その者が外から投げかける呼び声も、このような民衆には恐るるに足りない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-013
+  section_id: s19
+  kind: paragraph
+  origin: source
+  source_text: Организованность народа и духовная связь между ним и его вождем — исключают возможность случайных влияний; истинная организация связывает своих членов непоколебимым взаимным доверием и поддерживает в них сознательное и мужественное спокойствие.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 21
+    url: https://rsh.inion.ru/publications/download/5601/#page=21
+    printed_page: '21'
+    source_sequence: 203
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-013
+  translation_ja: 民衆が組織され、民衆とその指導者とのあいだに精神的なきずながあるとき、偶発的な影響の入りこむ余地はなくなる。真の組織は、揺るぎない相互の信頼によって成員を結び、その心に自覚に裏打ちされた勇気ある平静を保つ。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-014
+  section_id: s19
+  kind: paragraph
+  origin: source
+  source_text: Организованный народ никому не позволит вызвать себя на вредные решения и нелепые поступки.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 21
+    url: https://rsh.inion.ru/publications/download/5601/#page=21
+    printed_page: '21'
+    source_sequence: 204
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-014
+  translation_ja: 組織された民衆は、有害な決定や愚かな行為へと自分たちを駆り立てることを、だれにも許さない。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: s19-015
+  section_id: s19
+  kind: paragraph
+  origin: source
+  source_text: Он уверенно и спокойно идет к своей цели, создавая истинное народное правление и свободную, достойную жизнь.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 21
+    url: https://rsh.inion.ru/publications/download/5601/#page=21
+    printed_page: '21'
+    source_sequence: 205
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-s19-015
+  translation_ja: 民衆は確信をもって静かに自分の目的へ向かい、民衆自身による真の統治と、自由で尊厳ある生活とを築いていく。
+  translation_status: reviewed
+  attributions:
+  - voice: author
+    contributor_id: ivan-ilyin
+- id: distribution-001
+  section_id: distribution
+  kind: paragraph
+  origin: source
+  source_text: 'Склад издания:'
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 24
+    url: https://rsh.inion.ru/publications/download/5601/#page=24
+    source_sequence: 206
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-distribution-001
+  translation_ja: 本書取扱所
+  translation_status: reviewed
+  attributions:
+  - voice: editor
+    name_ja: 「ナロードノエ・プラーヴォ」刊本
+- id: distribution-002
+  section_id: distribution
+  kind: paragraph
+  origin: source
+  source_text: Книж. склад «Народное право».
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 24
+    url: https://rsh.inion.ru/publications/download/5601/#page=24
+    source_sequence: 207
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-distribution-002
+  translation_ja: 「ナロードノエ・プラーヴォ」書籍取扱所。
+  translation_status: reviewed
+  attributions:
+  - voice: editor
+    name_ja: 「ナロードノエ・プラーヴォ」刊本
+- id: distribution-003
+  section_id: distribution
+  kind: paragraph
+  origin: source
+  source_text: Москва, Моховая, 14. Телеф. 1-28-59.
+  source_languages:
+  - ru
+  source_locations:
+  - source_id: narodnoe-pravo-1917
+    precision: page
+    pdf_page: 24
+    url: https://rsh.inion.ru/publications/download/5601/#page=24
+    source_sequence: 208
+  source_alignment:
+  - source_id: narodnoe-pravo-1917
+    original_unit_id: narodnoe-pravo-1917-distribution-003
+  translation_ja: モスクワ、モホヴァヤ通り14番地。電話1-28-59。
+  translation_status: reviewed
+  attributions:
+  - voice: editor
+    name_ja: 「ナロードノエ・プラーヴォ」刊本
+notes: []
+references: []
+workflow:
+  stage: ready
+  full_review:
+    status: complete
+    completed_at: '2026-12-08T05:53:13Z'
+    reviewed_by: Dot Astra 6.2 Ultra（独立校閲）
+    content_sha256: 5915d3354f7c42b1a7d4d436161617eb246efa6fd1d0e3349dc5acd469db2f7c
+provenance:
+  normalization_ja: 1917年版の本文・表紙・刊記を画像から翻刻。ロシア語旧綴りを現代綴りに整え、行末の語分割、字間を広げた強調、改行・引用符等の組版を正規化した。原本の節番号は変更しない。本文は原文の文ごとに対訳し、文中の複数の要素を日本語では複数文に分ける場合がある。二つの省略を同一の一文に明示した。
