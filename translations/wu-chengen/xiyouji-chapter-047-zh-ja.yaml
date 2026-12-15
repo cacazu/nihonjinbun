@@ -426,7 +426,7 @@
       - "kundoku_ja": "只だ三蔵の経に慇懃を尽くし、努力修持して一元を輝かさんが為なり。"
         "source_span": {"start": 4, "end": 20, "exact": "只為慇懃經三藏，努力修持光一元。"}
         "translation_span": {"start": 5, "end": 50, "exact": "心を尽くすのは、三蔵（さんぞう）の経を求めるため。\n修行に励み、すべての源を光らせるため。"}
-        "furigana": [["只", "ただ"], ["三蔵", "さんぞう"], ["経", "きょう"], ["慇懃", "いんぎん"], ["尽", "つ"], ["努力", "どりょく"], ["修持", "しゅじ"], ["一元", "いちげん"], ["輝", "かがや"], ["為", "ため"]]
+        "furigana": [["只", "た"], ["三蔵", "さんぞう"], ["経", "きょう"], ["慇懃", "いんぎん"], ["尽", "つ"], ["努力", "どりょく"], ["修持", "しゅじ"], ["一元", "いちげん"], ["輝", "かがや"], ["為", "ため"]]
         "glosses":
           - {"entry_id": "xy-ch47-root-one", "form_id": "xy-ch47-root-one-form", "term_ja": "一元", "reading_ja": "いちげん", "gloss_ja": "ここでは修行によって輝かせる、根源の元気と解する。"}
     "translation_status": "reviewed"
@@ -979,7 +979,7 @@
       - "kundoku_ja": |-
           恩多しと雖も還た怨み有り、縦ひ慈恵なりとも却つて人を傷つく。
           只だ童男童女を喫らはんと欲するに因り、是れ昭彰正直の神ならず。」
-        "furigana": [["恩", "おん"], ["多", "おお"], ["雖", "いえど"], ["還", "ま"], ["怨", "うら"], ["有", "あ"], ["縦", "たと"], ["慈恵", "じけい"], ["却", "かえ"], ["人", "ひと"], ["傷", "きず"], ["只", "ただ"], ["童男", "どうなん"], ["童女", "どうじょ"], ["喫", "く"], ["欲", "ほっ"], ["因", "よ"], ["是", "こ"], ["昭彰", "しょうしょう"], ["正直", "しょうじき"], ["神", "かみ"]]
+        "furigana": [["恩", "おん"], ["多", "おお"], ["雖", "いえど"], ["還", "ま"], ["怨", "うら"], ["有", "あ"], ["縦", "たと"], ["慈恵", "じけい"], ["却", "かえ"], ["人", "ひと"], ["傷", "きず"], ["只", "た"], ["童男", "どうなん"], ["童女", "どうじょ"], ["喫", "く"], ["欲", "ほっ"], ["因", "よ"], ["是", "こ"], ["昭彰", "しょうしょう"], ["正直", "しょうじき"], ["神", "かみ"]]
     "translation_status": "reviewed"
   - "id": "xy-ch47-027"
     "section_id": "chapter-47"
@@ -1889,9 +1889,9 @@
   "stage": "ready"
   "full_review":
     "status": "complete"
-    "completed_at": "2026-12-15T13:41:00Z"
-    "reviewed_by": "既存の全文校閲を継承。詩歌を原文と逐次対照し、書き下し文の読み仮名と現代日本語の詩訳を独立したAIが照合。人間・専門家による校訂ではない。"
-    "content_sha256": "0d00c9c69eb29bf41387779494c51536f3017c20999cf883afe71f4475a05e8a"
+    "completed_at": "2026-12-15T23:58:31Z"
+    "reviewed_by": "既存の全文校閲を継承。書き下し文の「只だ」「惟だ」について、原文と送り仮名を照合し、漢字に付く読みのみをAIが修正。人間・専門家による校訂ではない。"
+    "content_sha256": "8da0c18be24ec7adc772b97517c416eedb3d90e19c1e1b9849a49dc37ae746ff"
 "lexicon":
   "dictionary_id": "xiyouji"
   "file": "lexicons/xiyouji.yaml"
@@ -2503,6 +2503,7 @@
       "rendered_text": "台盤（だいばん）"
       "gloss_ja": "物を載せる台や盤。「上台盤」には立派な場へ出るという意味もある。"
 "provenance":
+  "before_kundoku_tada_furigana_correction": {"status": "complete", "completed_at": "2026-12-15T13:41:00Z", "reviewed_by": "既存の全文校閲を継承。詩歌を原文と逐次対照し、書き下し文の読み仮名と現代日本語の詩訳を独立したAIが照合。人間・専門家による校訂ではない。", "content_sha256": "0d00c9c69eb29bf41387779494c51536f3017c20999cf883afe71f4475a05e8a"}
   "before_verse_furigana_and_poetic_translation": {"status": "complete", "completed_at": "2026-12-15T12:48:34Z", "reviewed_by": "既存の全単位独立AI校閲を継承。本改訂では詩の書き下し文と現代語訳を原文に照らしてAI校閲し、変更箇所と対訳の対応を検証。人間・専門家による校訂ではない。", "content_sha256": "e59b86b54e3627455cac61fe981dbf36a803ad3785479dfd62dccb34a0aa993e"}
   "before_verse_readings": {"status": "complete", "completed_at": "2026-10-25T01:22:46Z", "reviewed_by": "ChatGPT independent AI reviewer (not the author; not human or expert editing)", "content_sha256": "e4ee2ef622d7e38ce8429b345d10279af74fe92275d121ebab5e9b5feee690b9"}
   "source_snapshot": "translations/wu-chengen/verification/xiyouji-chapter-047-source-2598626-zh-hant.txt"

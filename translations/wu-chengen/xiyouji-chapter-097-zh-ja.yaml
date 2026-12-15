@@ -1068,7 +1068,7 @@
       - "kundoku_ja": |-
           地闢けて能く凶悪の事を存し、天高くして善心の人に背かず。
           逍遥として穏やかに歩む如来の径、只だ到る霊山極楽の門。
-        "furigana": [["地", "ち"], ["闢", "ひら"], ["能", "よ"], ["凶悪", "きょうあく"], ["事", "こと"], ["存", "そん"], ["天", "てん"], ["高", "たか"], ["善心", "ぜんしん"], ["人", "ひと"], ["背", "そむ"], ["逍遥", "しょうよう"], ["穏", "おだ"], ["歩", "あゆ"], ["如来", "にょらい"], ["径", "こみち"], ["只", "ただ"], ["到", "いた"], ["霊山", "れいざん"], ["極楽", "ごくらく"], ["門", "もん"]]
+        "furigana": [["地", "ち"], ["闢", "ひら"], ["能", "よ"], ["凶悪", "きょうあく"], ["事", "こと"], ["存", "そん"], ["天", "てん"], ["高", "たか"], ["善心", "ぜんしん"], ["人", "ひと"], ["背", "そむ"], ["逍遥", "しょうよう"], ["穏", "おだ"], ["歩", "あゆ"], ["如来", "にょらい"], ["径", "こみち"], ["只", "た"], ["到", "いた"], ["霊山", "れいざん"], ["極楽", "ごくらく"], ["門", "もん"]]
     "translation_status": "reviewed"
   - "id": "xy-ch97-034"
     "section_id": "chapter-97"
@@ -1790,10 +1790,11 @@
   "stage": "ready"
   "full_review":
     "status": "complete"
-    "completed_at": "2026-12-15T13:41:00Z"
-    "reviewed_by": "既存の全文校閲を継承。詩歌を原文と逐次対照し、書き下し文の読み仮名と現代日本語の詩訳を独立したAIが照合。人間・専門家による校訂ではない。"
-    "content_sha256": "28dc0a802a39ab1e94bcd69ee72b58e448ca71a5527c9ccc6f97e08f9ac756a8"
+    "completed_at": "2026-12-15T23:58:31Z"
+    "reviewed_by": "既存の全文校閲を継承。書き下し文の「只だ」「惟だ」について、原文と送り仮名を照合し、漢字に付く読みのみをAIが修正。人間・専門家による校訂ではない。"
+    "content_sha256": "b3d474652a8d44cf46e46e1d58af2f823f17979084865fcbb151dd45727f0dfc"
 "provenance":
+  "before_kundoku_tada_furigana_correction": {"status": "complete", "completed_at": "2026-12-15T13:41:00Z", "reviewed_by": "既存の全文校閲を継承。詩歌を原文と逐次対照し、書き下し文の読み仮名と現代日本語の詩訳を独立したAIが照合。人間・専門家による校訂ではない。", "content_sha256": "28dc0a802a39ab1e94bcd69ee72b58e448ca71a5527c9ccc6f97e08f9ac756a8"}
   "before_verse_furigana_and_poetic_translation": {"status": "complete", "completed_at": "2026-12-15T12:48:34Z", "reviewed_by": "既存の全単位独立AI校閲を継承。本改訂では詩の書き下し文と現代語訳を原文に照らしてAI校閲し、変更箇所と対訳の対応を検証。人間・専門家による校訂ではない。", "content_sha256": "2dccbf46120b84359133b9e4654d682db65bf0a5292ce6a9e33f776b0c02c261"}
   "before_verse_readings": {"status": "complete", "completed_at": "2026-10-25T11:50:23Z", "reviewed_by": "independent AI reviewer /review_xiyouji_chapter_097", "content_sha256": "9df0d603a8aee901b2bc89cb397e04355bff8ec8688955ccad9d6676fc8af07e"}
   "source_revision": "1455646"

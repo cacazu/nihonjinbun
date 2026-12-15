@@ -215,7 +215,7 @@
     - "kundoku_ja": "只だ天のみ上に在り、更に与（とも）に斉しき山無し。"
       "source_span": {"start": 82, "end": 94, "exact": "只有天在上，更無山與齊。"}
       "translation_span": {"start": 150, "end": 172, "exact": "『上にはただ天ばかり、\n肩を並べる山はない』"}
-      "furigana": [["只", "ただ"], ["天", "てん"], ["上", "うえ"], ["在", "あ"], ["更", "さら"], ["与", "とも"], ["斉", "ひと"], ["山", "やま"], ["無", "な"]]
+      "furigana": [["只", "た"], ["天", "てん"], ["上", "うえ"], ["在", "あ"], ["更", "さら"], ["与", "とも"], ["斉", "ひと"], ["山", "やま"], ["無", "な"]]
   "translation_status": "reviewed"
 - "id": "xy-ch65-006"
   "section_id": "chapter-65"
@@ -1718,9 +1718,9 @@
   "stage": "ready"
   "full_review":
     "status": "complete"
-    "completed_at": "2026-12-15T13:41:00Z"
-    "reviewed_by": "既存の全文校閲を継承。詩歌を原文と逐次対照し、書き下し文の読み仮名と現代日本語の詩訳を独立したAIが照合。人間・専門家による校訂ではない。"
-    "content_sha256": "3ef24e6e1fb4233cdce76af622e532a1c2a587851f33f279df179d0d0efbfaac"
+    "completed_at": "2026-12-15T23:58:31Z"
+    "reviewed_by": "既存の全文校閲を継承。書き下し文の「只だ」「惟だ」について、原文と送り仮名を照合し、漢字に付く読みのみをAIが修正。人間・専門家による校訂ではない。"
+    "content_sha256": "ba348b5ac1cba588d2300af37ac2cb16ed8e9c949720c22d8a2d4c451e2addea"
 "lexicon":
   "dictionary_id": "xiyouji"
   "file": "lexicons/xiyouji.yaml"
@@ -2753,6 +2753,7 @@
     "rendered_text": "五行（ごぎょう）"
     "gloss_ja": "木・火・土・金・水の五つの働き。詩では心身や師弟の離散にも重なる。"
 "provenance":
+  "before_kundoku_tada_furigana_correction": {"status": "complete", "completed_at": "2026-12-15T13:41:00Z", "reviewed_by": "既存の全文校閲を継承。詩歌を原文と逐次対照し、書き下し文の読み仮名と現代日本語の詩訳を独立したAIが照合。人間・専門家による校訂ではない。", "content_sha256": "3ef24e6e1fb4233cdce76af622e532a1c2a587851f33f279df179d0d0efbfaac"}
   "before_verse_furigana_and_poetic_translation": {"status": "complete", "completed_at": "2026-12-15T12:48:34Z", "reviewed_by": "既存の全単位独立AI校閲を継承。本改訂では詩の書き下し文と現代語訳を原文に照らしてAI校閲し、変更箇所と対訳の対応を検証。人間・専門家による校訂ではない。", "content_sha256": "a065390d82e5da9fedd033b2ed4d39445c6302c20bca81691d2a97ff46f5d928"}
   "before_verse_readings": {"status": "complete", "completed_at": "2026-10-25T04:43:17Z", "reviewed_by": "independent AI reviewer (separate from translator; not human/expert)", "content_sha256": "be6c4712c86d95ea56aa867705676c64a295ccc4ded1f1f68a1dcce8f711f4b9"}
   "source_snapshot": "translations/wu-chengen/verification/xiyouji-chapter-065-source-1455614-zh-hant.txt"

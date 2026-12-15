@@ -763,7 +763,7 @@
       - "kundoku_ja": |-
           猴王猛く、魔王強し、刀は迎へ棒は架して敢へて相ひ当たる。
           一天の雲霧 三界を迷はすは、只だ当朝に帝王を立てんが為なり。
-        "furigana": [["猴王", "こうおう"], ["猛", "たけ"], ["魔王", "まおう"], ["強", "つよ"], ["刀", "かたな"], ["迎", "むか"], ["棒", "ぼう"], ["架", "か"], ["敢", "あ"], ["相", "あい"], ["当", "あ"], ["一天", "いってん"], ["雲霧", "うんむ"], ["三界", "さんがい"], ["迷", "まよ"], ["只", "ただ"], ["当朝", "とうちょう"], ["帝王", "ていおう"], ["立", "た"], ["為", "ため"]]
+        "furigana": [["猴王", "こうおう"], ["猛", "たけ"], ["魔王", "まおう"], ["強", "つよ"], ["刀", "かたな"], ["迎", "むか"], ["棒", "ぼう"], ["架", "か"], ["敢", "あ"], ["相", "あい"], ["当", "あ"], ["一天", "いってん"], ["雲霧", "うんむ"], ["三界", "さんがい"], ["迷", "まよ"], ["只", "た"], ["当朝", "とうちょう"], ["帝王", "ていおう"], ["立", "た"], ["為", "ため"]]
         "glosses":
           - {"entry_id": "xy-vocab-143", "form_id": "xy-vocab-143-form", "term_ja": "三界", "reading_ja": "さんがい", "gloss_ja": "仏教で、生き物の住む世界を三つに分けたもの。"}
     "translation_status": "reviewed"
@@ -1126,9 +1126,9 @@
   "stage": "ready"
   "full_review":
     "status": "complete"
-    "completed_at": "2026-12-15T13:41:00Z"
-    "reviewed_by": "既存の全文校閲を継承。詩歌を原文と逐次対照し、書き下し文の読み仮名と現代日本語の詩訳を独立したAIが照合。人間・専門家による校訂ではない。"
-    "content_sha256": "fdbcd32da48962807b35e66d0d0c1872d2ba9bc146a71bf659ffcf6479d4ab4b"
+    "completed_at": "2026-12-15T23:58:31Z"
+    "reviewed_by": "既存の全文校閲を継承。書き下し文の「只だ」「惟だ」について、原文と送り仮名を照合し、漢字に付く読みのみをAIが修正。人間・専門家による校訂ではない。"
+    "content_sha256": "f9e72f8a4c29499d59936f11b035c8b7705274ac7c2270784b07674c3bdf3c5c"
 "notes":
   - "id": "xy-ch39-n001"
     "origin": "translator"
@@ -2407,6 +2407,7 @@
         "exact": "五台山"
       "rendered_text": "五台山（ごだいさん）"
 "provenance":
+  "before_kundoku_tada_furigana_correction": {"status": "complete", "completed_at": "2026-12-15T13:41:00Z", "reviewed_by": "既存の全文校閲を継承。詩歌を原文と逐次対照し、書き下し文の読み仮名と現代日本語の詩訳を独立したAIが照合。人間・専門家による校訂ではない。", "content_sha256": "fdbcd32da48962807b35e66d0d0c1872d2ba9bc146a71bf659ffcf6479d4ab4b"}
   "before_verse_furigana_and_poetic_translation": {"status": "complete", "completed_at": "2026-12-15T12:48:34Z", "reviewed_by": "既存の全単位独立AI校閲を継承。本改訂では詩の書き下し文と現代語訳を原文に照らしてAI校閲し、変更箇所と対訳の対応を検証。人間・専門家による校訂ではない。", "content_sha256": "ad58ba90446b7c8ec2290156992e3ad6f4bb477a3a43e879cbf91e13db4cd4ed"}
   "before_verse_readings": {"status": "complete", "completed_at": "2026-11-19T10:58:50Z", "reviewed_by": "独立AI校閲：完稿後に原文と日本語訳を全単位対照（人間・専門家校訂ではない）", "content_sha256": "e726a2363a5908e5a08c5a0bbdc5795e6da15f073b87f4ebc76fc80094eb11f7"}
   "source_snapshot": "translations/wu-chengen/verification/xiyouji-chapter-039-source-1500596-zh-hant.txt"

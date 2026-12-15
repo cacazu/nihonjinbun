@@ -504,7 +504,7 @@
       - "kundoku_ja": |-
           「若し是れ真王 宝座に登らば、自ら祥光と五色の雲と有らん。
           只だ妖怪の竜位を侵すに因り、騰騰たる黒気 金門を鎖す。」
-        "furigana": [["若", "も"], ["是", "こ"], ["真王", "しんおう"], ["宝座", "ほうざ"], ["登", "のぼ"], ["自", "みずか"], ["祥光", "しょうこう"], ["五色", "ごしき"], ["雲", "くも"], ["有", "あ"], ["只", "ただ"], ["妖怪", "ようかい"], ["竜位", "りゅうい"], ["侵", "おか"], ["因", "よ"], ["騰騰", "とうとう"], ["黒気", "こっき"], ["金門", "きんもん"], ["鎖", "とざ"]]
+        "furigana": [["若", "も"], ["是", "こ"], ["真王", "しんおう"], ["宝座", "ほうざ"], ["登", "のぼ"], ["自", "みずか"], ["祥光", "しょうこう"], ["五色", "ごしき"], ["雲", "くも"], ["有", "あ"], ["只", "た"], ["妖怪", "ようかい"], ["竜位", "りゅうい"], ["侵", "おか"], ["因", "よ"], ["騰騰", "とうとう"], ["黒気", "こっき"], ["金門", "きんもん"], ["鎖", "とざ"]]
     "translation_status": "reviewed"
   - "id": "xy-ch37-016"
     "section_id": "chapter-37"
@@ -1335,9 +1335,9 @@
   "stage": "ready"
   "full_review":
     "status": "complete"
-    "completed_at": "2026-12-15T13:41:00Z"
-    "reviewed_by": "既存の全文校閲を継承。詩歌を原文と逐次対照し、書き下し文の読み仮名と現代日本語の詩訳を独立したAIが照合。人間・専門家による校訂ではない。"
-    "content_sha256": "baf1ffc414a4cddb09b17bf834ae7f4511748189d03a438917726511ae4a695f"
+    "completed_at": "2026-12-15T23:58:31Z"
+    "reviewed_by": "既存の全文校閲を継承。書き下し文の「只だ」「惟だ」について、原文と送り仮名を照合し、漢字に付く読みのみをAIが修正。人間・専門家による校訂ではない。"
+    "content_sha256": "f3600da89efbbf9062d49cc30dbc5a8607d233265f108a5cd64a9a177a8b288f"
 "lexicon":
   "dictionary_id": "xiyouji"
   "file": "lexicons/xiyouji.yaml"
@@ -2028,6 +2028,7 @@
       "rendered_text": "後宰門（こうさいもん）"
       "gloss_ja": "王宮の後方にある門。後宮へ入るため、こちらから行くよう指示される。"
 "provenance":
+  "before_kundoku_tada_furigana_correction": {"status": "complete", "completed_at": "2026-12-15T13:41:00Z", "reviewed_by": "既存の全文校閲を継承。詩歌を原文と逐次対照し、書き下し文の読み仮名と現代日本語の詩訳を独立したAIが照合。人間・専門家による校訂ではない。", "content_sha256": "baf1ffc414a4cddb09b17bf834ae7f4511748189d03a438917726511ae4a695f"}
   "before_verse_furigana_and_poetic_translation": {"status": "complete", "completed_at": "2026-12-15T12:48:34Z", "reviewed_by": "既存の全単位独立AI校閲を継承。本改訂では詩の書き下し文と現代語訳を原文に照らしてAI校閲し、変更箇所と対訳の対応を検証。人間・専門家による校訂ではない。", "content_sha256": "66906e10be45424413028cdf4331017f64f627389d735e53c3c0243bdd1af714"}
   "before_verse_readings": {"status": "complete", "completed_at": "2026-10-25T00:15:00Z", "reviewed_by": "ChatGPT（作者とは別のAIによる全34対訳・全注釈の独立レビュー。専門家校訂ではない）", "content_sha256": "5e159db1fb929a9f56d49f48bc8a8dfddac5b7da19365e367c6c2d8a51ec42c6"}
   "source_snapshot": "translations/wu-chengen/verification/xiyouji-chapter-037-source-1808441-zh-hant.txt"
