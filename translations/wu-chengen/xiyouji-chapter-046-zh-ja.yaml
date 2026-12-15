@@ -580,8 +580,14 @@
     "translation_ja": |-
       頭を落とされても話せるし、腕を斬られても人を殴れる。
       脚を断たれても歩けるし、腹を裂かれても元に戻る。まったく無類の妙技だ。
-      ちょうど家で匾食（へんしょく）を包むように、ひとつまみすれば、一つずつ元どおり。
+      ちょうど家で餃子のような匾食（へんしょく）を包むように、ひとつまみすれば、一つずつ元どおり。
       油鍋での湯浴みはなお簡単、湯で汚れを洗い落とすと思えばいい。」
+    "verse_readings":
+      - "kundoku_ja": |-
+          頭を斬り落とさるるも能く物言ひ、臂膊を断たるるも人を打つを得。
+          腿脚を斬り取らるるも能く路を行き、腹を剖きて還た平らかなること妙絶倫なり。
+          恰も人家の匾食を包むに似て、一捻ごとに一個たちまち全し。
+          油鍋に身を浴すは更に容易に、只だ温湯もて垢塵を滌ふと思はんのみ。」
     "translation_status": "reviewed"
   - "id": "xy-ch46-019"
     "section_id": "chapter-46"
@@ -737,6 +743,10 @@
         "line_start": 155
         "line_end": 155
     "translation_ja": "道士は続けて三度呼んだが、頭は戻らなかった。悟空ほどの腕があるわけではなく、生やすこともできない。胴からは、ぼうぼうと赤い光がほとばしった。哀れにも、雨を呼び、風を招く術があろうと、長生を成就した真の仙人には及ばない。ほどなく塵の中へ倒れ伏した。人々が見てみると、それは首のない、黄色い毛の虎であった。"
+    "verse_readings":
+      - "kundoku_ja": "空しく雨を喚び風を呼ぶ法有るも、争でか長生を果たせる正仙に比せん。"
+        "source_span": {"start": 42, "end": 58, "exact": "空有喚雨呼風法，怎比長生果正仙。"}
+        "translation_span": {"start": 75, "end": 109, "exact": "雨を呼び、風を招く術があろうと、長生を成就した真の仙人には及ばない。"}
     "translation_status": "reviewed"
   - "id": "xy-ch46-026"
     "section_id": "chapter-46"
@@ -1004,6 +1014,12 @@
       ともに大道を成就することを願っていたのに、今日、お前があの世へ行こうとは。
       生きているあいだは、ただ経を求めようとし、死んだ後も、なお仏を念じる心は残る。
       万里を行く気高い魂よ、待っていておくれ。冥府の霊となっても、ともに雷音（らいおん）へ上ろう。」
+    "verse_readings":
+      - "kundoku_ja": |-
+          戒を受け禅林に拝してより、我を護りて西に来たり恩愛深し。
+          指し望む 同時に大道を成さんことを、何ぞ期せん 今日汝が陰に帰せんとは。
+          生前 只だ経を求むる意の為にし、死後 還た仏を念ずる心を存す。
+          万里の英魂 須らく待つべし、幽冥に鬼と為りても雷音に上らん。」
     "translation_status": "reviewed"
   - "id": "xy-ch46-039"
     "section_id": "chapter-46"
@@ -1134,6 +1150,12 @@
       神を使い、水に呪をかける術はあっても、寿命を延ばし命を守る霊薬はない。
       円明（えんみょう）の心が濁っていて、どうして涅槃（ねはん）へ至れよう。むなしく知恵を巡らせても、命は安らかでない。
       こんなにもあっけなく命を折られると早くに知っていたなら、ひそかに食をとり、山に落ち着いて暮らすほうが、よかったではないか。」
+    "verse_readings":
+      - "kundoku_ja": |-
+          「人身得難しとは果たして難きかな、真伝に遇はずんば丹を煉る莫れ。
+          空しく神を駆り水に呪するの術有れども、却つて寿を延べ生を保つの丸無し。
+          円明 混濁す、安んぞ涅槃せん。徒らに心機を用ゐて命安からず。
+          早く此の般に軽く折挫せらるるを覚らば、秘かに食して穏やかに山に居るにいかんぞ若かん。」
     "translation_status": "reviewed"
   - "id": "xy-ch46-045"
     "section_id": "chapter-46"
@@ -1164,6 +1186,8 @@
         "line_start": 196
         "line_end": 196
     "translation_ja": "金を生み、水銀を煉っても、何の役に立とう。雨を呼び、風を招いても、結局はすべて空しい！"
+    "verse_readings":
+      - "kundoku_ja": "金を点じ汞を煉りて何の済をか成さん、雨を喚び風を呼ぶも総べて是れ空なり。"
     "translation_status": "reviewed"
   - "id": "xy-ch46-047"
     "section_id": "chapter-46"
@@ -1719,9 +1743,9 @@
   "stage": "ready"
   "full_review":
     "status": "complete"
-    "completed_at": "2026-10-25T01:26:32Z"
-    "reviewed_by": "Independent AI reviewer, separate from translator; not human or expert editing"
-    "content_sha256": "50480516986ed9b975556421fdb415784b147c62547ab1e3d27704ff2f9bba1b"
+    "completed_at": "2026-12-15T12:48:34Z"
+    "reviewed_by": "既存の全単位独立AI校閲を継承。本改訂では詩の書き下し文と現代語訳を原文に照らしてAI校閲し、変更箇所と対訳の対応を検証。人間・専門家による校訂ではない。"
+    "content_sha256": "5c49d287839e28150c21d59e1ceab71556919c38204de56a2bcaa0b1f6de8e6f"
 "lexicon":
   "dictionary_id": "xiyouji"
   "file": "lexicons/xiyouji.yaml"
@@ -2020,8 +2044,8 @@
       "form_id": "xy-ch46-dumpling-form"
       "segment_id": "xy-ch46-018"
       "translation_span":
-        "start": 69
-        "end": 71
+        "start": 75
+        "end": 77
         "exact": "匾食"
       "rendered_text": "匾食（へんしょく）"
       "gloss_ja": "ワンタンや水餃子など、粉の皮で具を包む食品。"
@@ -2282,6 +2306,7 @@
       "rendered_text": "涅槃（ねはん）"
       "gloss_ja": "迷いや煩悩を離れた、仏教の悟りの境地。"
 "provenance":
+  "before_verse_readings": {"status": "complete", "completed_at": "2026-10-25T01:26:32Z", "reviewed_by": "Independent AI reviewer, separate from translator; not human or expert editing", "content_sha256": "50480516986ed9b975556421fdb415784b147c62547ab1e3d27704ff2f9bba1b"}
   "source_snapshot": "translations/wu-chengen/verification/xiyouji-chapter-046-source-1557967-zh-hant.txt"
   "source_manifest": "translations/wu-chengen/verification/xiyouji-chapter-046-manifest-1557967.json"
   "acquired_at": "2026-10-25"

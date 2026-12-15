@@ -221,6 +221,22 @@
       六人そろって空へ上がる術を使い、雲の中でそれぞれ翻り舞う。
       たちまち霧を吐き雲を噴き、天地は暗くなり、
       ただ吠え声、叫び声ばかりが響く。
+    "verse_readings":
+      - "kundoku_ja": |-
+          六般の体相に六般の兵、六様の形骸に六様の情。
+          六悪六根は六欲に縁り、六門六道は輸贏を賭す。
+          三十六宮、春自在なり、六六の形色、名有るを恨む。
+          此の一箇の金箍棒、千般の解数、
+          彼の一箇の方天戟、百様の崢嶸。
+          八戒の釘鈀は兇にして更に猛く、二怪の長槍は俊にして亦た巧みなり。
+          小沙僧の宝杖は凡に非ず、打ち殺さんとの心有り、
+          老魔頭の鋼刀は快利にして、手を挙ぐるに情無し。
+          此の三箇は是れ真僧を護衛する無敵の将、
+          彼の三箇は是れ法を乱し君を欺く潑野の精。
+          初めは猶ほ可なれども、後になるほどいよいよ凶なり。
+          六人都て空に昇るの法を使ひ、雲端の内に各々翻騰す。
+          一時に霧を吐き雲を噴きて天地暗く、
+          哮哮吼吼として只だ声を聞くのみ。
     "translation_status": "reviewed"
   - "id": "xy-ch77-004"
     "section_id": "chapter-77"
@@ -648,6 +664,12 @@
       あなたを守り、婆娑（ばさ）の地までお連れすることもできなかった。
       西方のすぐれた境地へ至る縁もなく、
       気は散り、魂は消え、どうすればよいのでしょう」
+    "verse_readings":
+      - "kundoku_ja": |-
+          「我れ天を欺きて網羅に苦しみしを恨む、師来たりて我を救ひ沈痾を脱せしむ。
+          心を潜め志を篤くして同に仏に参じ、力を努め身を修めて共に魔を煉る。
+          豈に料らんや、今朝蜇害に遭ひ、汝を保ちて婆娑に上る能はざらんとは。
+          西方の勝境に到るに縁無く、気散じ魂消えていかんともせん。」
     "translation_status": "reviewed"
   - "id": "xy-ch77-022"
     "section_id": "chapter-77"
@@ -767,6 +789,10 @@
       文殊菩薩「七日になります」
       如来「山中ではわずか七日でも、世では幾千年にもなる。向こうで、どれほど多くの命を損なったことか。早く私についてきて、捕らえなさい」
       二菩薩は左右に従い、一同とともに空を飛んだ。そのありさまはこうだ。
+    "verse_readings":
+      - "kundoku_ja": "山中方に七日、世上幾千年。"
+        "source_span": {"start": 74, "end": 86, "exact": "山中方七日，世上幾千年。"}
+        "translation_span": {"start": 132, "end": 156, "exact": "「山中ではわずか七日でも、世では幾千年にもなる。"}
     "translation_status": "reviewed"
   - "id": "xy-ch77-027"
     "section_id": "chapter-77"
@@ -792,6 +818,12 @@
       地を開き、身を現した話を細かに説く。
       前には五百の阿羅漢、後ろには三千の掲諦神（ぎゃていしん）。
       迦葉と阿儺が左右に従い、普賢と文殊の菩薩が妖気を払い尽くす。
+    "verse_readings":
+      - "kundoku_ja": |-
+          満天縹緲として瑞雲分かれ、我が仏慈悲もて法門より降る。
+          明らかに天を開き物を生ずるの理を示し、細かに地を闢き身を化するの文を言ふ。
+          面前には五百の阿羅漢、脳後には三千の掲諦神。
+          迦葉・阿儺は左右に随ひ、普・文の菩薩は妖氛を滅ぼし尽くす。
     "translation_status": "reviewed"
   - "id": "xy-ch77-028"
     "section_id": "chapter-77"
@@ -919,6 +951,8 @@
     "translation_ja": |-
       真の経は、必ず真の人が取りに行くもの。
       思いを騒がせ、心を疲れさせても、すべてはむなしい。
+    "verse_readings":
+      - "kundoku_ja": "真経は必ず真人の取るべきものなり、意騒ぎ心労するも総て是れ虚なり。"
     "translation_status": "reviewed"
   - "id": "xy-ch77-034"
     "section_id": "chapter-77"
@@ -1698,9 +1732,9 @@
   "stage": "ready"
   "full_review":
     "status": "complete"
-    "completed_at": "2026-11-19T10:58:50Z"
-    "reviewed_by": "既存の独立AI全文対照と現原稿の一致を確認し再認定（人間・専門家校訂ではない）"
-    "content_sha256": "efb97bafbd5430460f485d67c1195ac18a43308d818780877eb8b63d887612fa"
+    "completed_at": "2026-12-15T12:48:34Z"
+    "reviewed_by": "既存の全単位独立AI校閲を継承。本改訂では詩の書き下し文と現代語訳を原文に照らしてAI校閲し、変更箇所と対訳の対応を検証。人間・専門家による校訂ではない。"
+    "content_sha256": "eb2f1fb8ee8d45c8e079bafad82e2228529a362d8db37148c4475d0ff220bc38"
 "lexicon":
   "dictionary_id": "xiyouji"
   "file": "lexicons/xiyouji.yaml"
@@ -2625,6 +2659,7 @@
       "rendered_text": "降妖杖（ごうようじょう）"
       "gloss_ja": "沙悟浄の、妖怪を降すための宝杖。"
 "provenance":
+  "before_verse_readings": {"status": "complete", "completed_at": "2026-11-19T10:58:50Z", "reviewed_by": "既存の独立AI全文対照と現原稿の一致を確認し再認定（人間・専門家校訂ではない）", "content_sha256": "efb97bafbd5430460f485d67c1195ac18a43308d818780877eb8b63d887612fa"}
   "source_snapshot": "translations/wu-chengen/verification/xiyouji-chapter-077-source-1455626-zh-hant.txt"
   "source_manifest": "translations/wu-chengen/verification/xiyouji-chapter-077-manifest-1455626.json"
   "acquired_at": "2026-10-25"

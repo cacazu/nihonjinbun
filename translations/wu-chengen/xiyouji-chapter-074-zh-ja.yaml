@@ -216,6 +216,16 @@
       塵ひとつ染みつかぬ心は、中天にかかる月。
       功を積み、道を進むにも、踏み違えてはならぬ。
       行いが満ち、功が成れば、大いなる悟りの仙となる。
+    "verse_readings":
+      - "kundoku_ja": |-
+          情欲の原因総て一般、
+          情有り欲有るは自ら然るが如し。
+          沙門修錬する紛紛の士、
+          欲を断ち情を忘るるは即ち是れ禅。
+          須らく意を著くべく、心堅きを要す、
+          一塵も染まずして月天に当たる。
+          功を行ひ歩を進むるに錯るを休め、
+          行満ち功完くして大覚の仙。
     "translation_status": "reviewed"
   - "id": "xy-ch74-003"
     "section_id": "chapter-74"
@@ -258,6 +268,16 @@
       赤い蓼は砂州一面を覆う。
       蒲と柳が真っ先にしおれ落ち、
       秋の蝉が時節にかなって鳴いている。
+    "verse_readings":
+      - "kundoku_ja": |-
+          急雨残暑を収め、
+          梧桐の一葉に驚く。
+          蛍飛ぶ莎径の晩、
+          蛩語りて月華明らかなり。
+          黄葵開きて露に映じ、
+          紅蓼沙汀に遍し。
+          蒲柳先づ零落し、
+          寒蟬律に応じて鳴く。
     "translation_status": "reviewed"
   - "id": "xy-ch74-005"
     "section_id": "chapter-74"
@@ -278,6 +298,10 @@
       悟空は笑った。
       悟空「お師匠さま、何をおっしゃいます。昔から『山が高くても旅人の行く道はあり、水が深くても渡しをする人はいる』と言うでしょう。通れないわけがありません。安心してお進みください。」
       それを聞くと、三蔵の顔には花が咲くような笑みが広がった。鞭を上げて馬を促し、そのまま高い岩場へ登っていった。
+    "verse_readings":
+      - "kundoku_ja": "山高くとも自ずから客の行く路有り、水深くとも自ずから船を渡す人有り。"
+        "source_span": {"start": 79, "end": 95, "exact": "山高自有客行路，水深自有渡船人。"}
+        "translation_span": {"start": 157, "end": 190, "exact": "『山が高くても旅人の行く道はあり、水が深くても渡しをする人はいる』"}
     "translation_status": "reviewed"
   - "id": "xy-ch74-006"
     "section_id": "chapter-74"
@@ -764,6 +788,10 @@
     "translation_ja": |-
       千変の姿を見せる美猴王（びこうおう）、
       万通りに身を運ぶ、その腕前は本物だ！
+    "verse_readings":
+      - "kundoku_ja": |-
+          千般に変化する美猴王、
+          万様の騰那真の本事。
     "translation_status": "reviewed"
   - "id": "xy-ch74-024"
     "section_id": "chapter-74"
@@ -1578,9 +1606,9 @@
   "stage": "ready"
   "full_review":
     "status": "complete"
-    "completed_at": "2026-10-25T06:00:00Z"
-    "reviewed_by": "independent-ai-reviewer-ch074 (separate from author)"
-    "content_sha256": "126aa5db6ae07cc1ab206607f5ccb3feef12b7339a683326e85cfd4f1152ad23"
+    "completed_at": "2026-12-15T12:48:34Z"
+    "reviewed_by": "既存の全単位独立AI校閲を継承。本改訂では詩の書き下し文と現代語訳を原文に照らしてAI校閲し、変更箇所と対訳の対応を検証。人間・専門家による校訂ではない。"
+    "content_sha256": "173ee87385e75e7af9a3a11cba021030d4be0a6f6c07e0d6cfcac53dcc786ee8"
 "lexicon":
   "dictionary_id": "xiyouji"
   "file": "lexicons/xiyouji.yaml"
@@ -2179,6 +2207,7 @@
         "exact": "楚"
       "rendered_text": "楚（そ）"
 "provenance":
+  "before_verse_readings": {"status": "complete", "completed_at": "2026-10-25T06:00:00Z", "reviewed_by": "independent-ai-reviewer-ch074 (separate from author)", "content_sha256": "126aa5db6ae07cc1ab206607f5ccb3feef12b7339a683326e85cfd4f1152ad23"}
   "source_snapshot": "translations/wu-chengen/verification/xiyouji-chapter-074-source-1500622-zh-hant.txt"
   "source_manifest": "translations/wu-chengen/verification/xiyouji-chapter-074-manifest-1500622.json"
   "acquired_at": "2026-10-25"

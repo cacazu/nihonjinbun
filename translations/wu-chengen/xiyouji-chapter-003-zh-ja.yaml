@@ -233,6 +233,13 @@
     あらゆる商いの場から商人や旅人が消え、どんな生業の場にも人影がない。
     御殿の王は奥の院へ逃げ帰り、階段前の文官武官は役所へ駆け込む。
     千年続くはずの宝座まで吹き倒され、五鳳楼（ごほうろう）の高殿も根元から揺れ動く。
+  "verse_readings":
+    - "kundoku_ja": |-
+        炮雲起こる処乾坤を蕩かし、黒霧陰霾大地昏し。
+        江海に波翻りて魚蟹怕れ、山林に樹折れて虎狼奔る。
+        諸般の売買に商旅無く、各様の生涯に人を見ず。
+        殿上の君王は内院に帰り、階前の文武は衙門に転ず。
+        千秋の宝座都べて吹き倒され、五鳳の高楼根を幌動す。
   "translation_status": "reviewed"
 - "id": "xy-ch03-005"
   "section_id": "chapter-03"
@@ -817,6 +824,10 @@
   "translation_ja": |-
     高く昇って上位の天仙（てんせん）の位へ進み、
     雲上に並ぶ仙人たちの、尊い名簿に名を連ねる。
+  "verse_readings":
+    - "kundoku_ja": |-
+        高く上品天仙の位に遷り、
+        名は雲班の宝籙の中に列す。
   "translation_status": "reviewed"
 - "id": "xy-ch03-032"
   "section_id": "chapter-03"
@@ -836,9 +847,9 @@
   "stage": "ready"
   "full_review":
     "status": "complete"
-    "completed_at": "2026-11-19T10:58:50Z"
-    "reviewed_by": "独立AI校閲：完稿後に原文と日本語訳を全単位対照（人間・専門家校訂ではない）"
-    "content_sha256": "cc20731020482884fefcff96f34961a475f680460130d7e28a0744bd2de723d2"
+    "completed_at": "2026-12-15T12:48:34Z"
+    "reviewed_by": "既存の全単位独立AI校閲を継承。本改訂では詩の書き下し文と現代語訳を原文に照らしてAI校閲し、変更箇所と対訳の対応を検証。人間・専門家による校訂ではない。"
+    "content_sha256": "d364e7468b20b302df3ff55bb0a3108d875762e12ad8fb03ea8b658d481f4281"
 "groups":
 - "id": "petition-aoguang"
   "kind": "quotation"
@@ -910,6 +921,7 @@
   "translation_ja": "十種の生き物"
   "note_ja": "冥界の名簿に用いられる生類の分類。十王とは別。"
 "provenance":
+  "before_verse_readings": {"status": "complete", "completed_at": "2026-11-19T10:58:50Z", "reviewed_by": "独立AI校閲：完稿後に原文と日本語訳を全単位対照（人間・専門家校訂ではない）", "content_sha256": "cc20731020482884fefcff96f34961a475f680460130d7e28a0744bd2de723d2"}
   "source_snapshot": "translations/wu-chengen/verification/xiyouji-chapter-003-source-2610943-zh-hant.txt"
   "source_manifest": "translations/wu-chengen/verification/xiyouji-chapter-003-manifest-2610943.json"
   "acquired_at": "2026-10-23"
